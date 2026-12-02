@@ -1,0 +1,145 @@
+"""Unit tests for offline logic in scripts/ (no live game window required)."""
+
+from __future__ import annotations
+
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+import cv2
+import numpy as np
+
+SCRIPTS_DIR = Path(__file__).resolve().parent
+if str(SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS_DIR))
+
+from ak_window import rel_box_to_screen, rel_to_screen
+from cost_bar import compute_tick_delta, estimate_px_per_tick, measure_cost_bar_array
+from fk_video import build_ticks_from_bar_widths, cmd_frame, cmd_sheet, cmd_timeline
+
+
+class TestCoordinateHelpers(unittest.TestCase):
+    def test_rel_to_screen_and_box(self) -> None:
+        rect = [100, 50, 1100, 650]  # 1000 x 600
+        self.assertEqual(rel_to_screen(rect, 0.5, 0.25), (600, 200))
+        self.assertEqual(rel_box_to_screen(rect, [0.1, 0.2, 0.9, 0.8]), (200, 170, 1000, 530))
+
+
+class TestCostBarMath(unittest.TestCase):
+    def test_measure_cost_bar_array(self) -> None:
+        img = np.zeros((40, 220, 3), dtype=np.uint8)
+        # Draw a bright noise blob on the right (higher x), and the actual cost bar starting at x=12
+        img[5:9, 150:190] = 240
+        img[22:25, 12:12 + 85] = 250
+        res = measure_cost_bar_array(img)
+        self.assertIsNotNone(res)
+        assert res is not None
+        self.assertEqual(res["left"], 12)
+        self.assertEqual(res["width"], 85)
+        self.assertIn(res["row"], (22, 23, 24))
+
+    def test_estimate_px_per_tick(self) -> None:
+        # Simulate 30 phases with 5.0 px per tick starting at 4 px
+        widths = [int(round(4 + 5.0 * k)) for k in range(30)]
+        est = estimate_px_per_tick(widths)
+        self.assertEqual(est["width_min"], 4)
+        self.assertEqual(est["width_max"], 149)
+        self.assertAlmostEqual(est["px_per_tick_est"], 5.0, places=2)
+
+    def test_compute_tick_delta_normal_and_wrap(self) -> None:
+        d1 = compute_tick_delta(before_width=54, after_width=64, px_per_tick=5.0, bar_px_at_phase0=4.0)
+        self.assertFalse(d1["wrapped"])
+        self.assertAlmostEqual(d1["delta_ticks_est"], 2.0, places=2)
+
+        # Phase 28 (144px) -> Phase 1 (9px) = +3 ticks across wrap
+        d2 = compute_tick_delta(before_width=144, after_width=9, px_per_tick=5.0, bar_px_at_phase0=4.0)
+        self.assertTrue(d2["wrapped"])
+        self.assertAlmostEqual(d2["delta_ticks_est"], 3.0, places=2)
+
+
+class TestFkVideoPipeline(unittest.TestCase):
+    def test_build_ticks_with_pause_and_wrap(self) -> None:
+        # 1 full cycle (3 frames per phase) with a 25-frame pause at phase 5, then wrap to phase 2
+        phases: list[int] = []
+        for p in range(30):
+            phases.extend([p] * (25 if p == 5 else 3))
+        phases.extend([0, 1, 2])
+        widths = np.array([int(round(5 + p * 4.0)) for p in phases])
+        ticks, px, e0 = build_ticks_from_bar_widths(widths)
+        self.assertAlmostEqual(px, 4.0, places=2)
+        self.assertAlmostEqual(e0, 5.0, places=2)
+        self.assertEqual(int(ticks[-1]), 32)
+        # During the 25-frame pause at phase 5 (indices 15..39), tick must stay constant at 5
+        self.assertTrue(np.all(ticks[15:40] == 5))
+
+    def test_end_to_end_synthetic_video(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            video_path = root / "synthetic.mp4"
+            out_dir = root / "fk_out"
+            sheet_path = root / "sheet_日本語.jpg"
+            frame_path = root / "frame_テスト.png"
+
+            W, H = 640, 360
+            writer = cv2.VideoWriter(str(video_path), cv2.VideoWriter_fourcc(*"mp4v"), 30.0, (W, H))
+            self.assertTrue(writer.isOpened())
+
+            # Generate 45 ticks (1.5 cost points), 3 video frames per tick so every width appears >= 3 times
+            # Bar placed inside detect_bar search region: x in [460..640], y in [245..316]
+            bar_x = 490
+            bar_y = 290
+            for t in range(45):
+                phase = t % 30
+                width = 4 + phase * 4
+                for _rep in range(3):
+                    frame = np.zeros((H, W, 3), dtype=np.uint8)
+                    frame[bar_y : bar_y + 4, bar_x : bar_x + width] = 245
+                    # Simulated enemy counter flash at tick 35
+                    if t >= 35:
+                        frame[20:45, 300:360] = 220
+                    writer.write(frame)
+            writer.release()
+
+            class Args:
+                pass
+
+            t_args = Args()
+            t_args.video = str(video_path)
+            t_args.bar = None
+            t_args.counter = "300,20,60,25"
+            t_args.counter_threshold = 12.0
+            t_args.out = str(out_dir)
+            cmd_timeline(t_args)
+
+            summary = json.loads((out_dir / "summary.json").read_text(encoding="utf-8"))
+            self.assertEqual(summary["frames"], 135)
+            self.assertAlmostEqual(summary["px_per_tick"], 4.0, delta=0.25)
+            self.assertTrue(any(chg[1] == 35 for chg in summary["counter_changes[frame,tick,diff]"]))
+
+            s_args = Args()
+            s_args.video = str(video_path)
+            s_args.timeline = str(out_dir)
+            s_args.ticks = "30:40"
+            s_args.crop = "280,10,100,60"
+            s_args.extra = ["480,280,150,25"]
+            s_args.step = 2
+            s_args.width = 160
+            s_args.cols = 3
+            s_args.out = str(sheet_path)
+            cmd_sheet(s_args)
+            self.assertTrue(sheet_path.exists())
+            self.assertGreater(sheet_path.stat().st_size, 0)
+
+            f_args = Args()
+            f_args.video = str(video_path)
+            f_args.at = 10
+            f_args.crop = None
+            f_args.out = str(frame_path)
+            cmd_frame(f_args)
+            self.assertTrue(frame_path.exists())
+
+
+if __name__ == "__main__":
+    unittest.main()

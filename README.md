@@ -28,11 +28,27 @@
 arknights-agent-lab/
 ├── README.md
 ├── docs/
-│   ├── vision-and-themes.md   # 4つのテーマと設計方針
-│   └── prior-knowledge.md     # arknights-fk から引き継いだ実証済み知見
-├── knowledge/                 # 操作知見・ギミック定石・手持ち・キャラ仕様の蓄積
-├── experiments/               # 実験ログ・検証レポート・試行履歴
-└── scripts/                   # 画面計測・低遅延ステップ操作・動画解析スクリプト
+│   ├── vision-and-themes.md       # 4つのテーマと設計方針
+│   └── prior-knowledge.md         # arknights-fk から引き継いだ実証済み知見
+├── knowledge/                     # 操作知見・ギミック定石・キャラ仕様・環境プロファイル
+│   ├── README.md
+│   ├── ui-and-controls.md         # クライアント比較・ポーズ/スロー仕様・安全チェック
+│   ├── profiles/template.json     # 解像度・コストバー・UIボタン較正プロファイル雛形
+│   ├── mechanics/timing-and-clock.md
+│   ├── operators/_template.md
+│   └── stages/                    # ステージ知見（_template.md, cf-8.md）
+├── experiments/                   # 実験ログ・検証レポート・反省履歴
+│   ├── README.md
+│   ├── _template/report.md
+│   └── 2026-12-01_cf8-horn-1fk/report.md
+└── scripts/                       # ウィンドウ制御・コストバー計測・原子ステップ・動画解析
+    ├── README.md
+    ├── requirements.txt
+    ├── ak_window.py               # ウィンドウ検出・オーバーレイ検証・キャプチャ・SendInput
+    ├── cost_bar.py                # コストバー計測・自動較正（--sample / --calib）
+    ├── step_ctrl.py               # 疑似ターン制原子ステップ（step / pause-action / click-observe）
+    ├── fk_video.py                # OBS録画のコストバー時計解析・コンタクトシート生成
+    └── test_core.py               # オフライン単体テスト
 ```
 
 ## 運用上の安全ルール（厳守）
