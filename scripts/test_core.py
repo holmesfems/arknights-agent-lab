@@ -7,6 +7,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from typing import Any
 
 import cv2
 import numpy as np
@@ -15,12 +16,13 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
-from ak_backend import crop_relative
+from ak_backend import GameBackend, crop_relative
 from ak_mumu import decode_rgba_framebuffer
 from ak_recorder import record_loop
 from ak_window import interpolate_points, rel_box_to_screen, rel_to_screen
 from cost_bar import compute_tick_delta, estimate_px_per_tick, measure_cost_bar_array
 from fk_video import build_ticks_from_bar_widths, cmd_frame, cmd_sheet, cmd_timeline
+from step_ctrl import DEFAULT_BUTTONS, run_batch_ops
 
 
 class TestCoordinateHelpers(unittest.TestCase):
@@ -186,6 +188,68 @@ class TestRecorder(unittest.TestCase):
             self.assertEqual(summary["dropped"], 0)
             self.assertIsNone(summary["writer_error"])
             self.assertTrue(Path(summary["frames_csv"]).exists())
+
+
+class _DummyBackend(GameBackend):
+    name = "dummy"
+
+    def __init__(self) -> None:
+        self.events: list[tuple[str, Any]] = []
+
+    def get_size(self) -> tuple[int, int]:
+        return (320, 180)
+
+    def capture_full(self) -> np.ndarray:
+        self.events.append(("capture", None))
+        return np.zeros((180, 320, 3), dtype=np.uint8)
+
+    def check_rel_point(self, rx: float, ry: float) -> tuple[bool, dict[str, Any]]:
+        return True, {"rx": rx, "ry": ry}
+
+    def click_rel(self, rx: float, ry: float, hold_ms: float = 18.0, force: bool = False) -> dict[str, Any]:
+        self.events.append(("click", (rx, ry)))
+        return {"clicked_rel": [rx, ry]}
+
+    def drag_rel(
+        self,
+        rx0: float,
+        ry0: float,
+        rx1: float,
+        ry1: float,
+        duration_ms: float = 320.0,
+        steps: int = 20,
+        start_hold_ms: float = 30.0,
+        end_hold_ms: float = 40.0,
+        force: bool = False,
+    ) -> dict[str, Any]:
+        self.events.append(("drag", (rx0, ry0, rx1, ry1)))
+        return {"dragged_rel": [[rx0, ry0], [rx1, ry1]]}
+
+    def describe(self) -> dict[str, Any]:
+        return {"backend": "dummy"}
+
+
+class TestBatchOps(unittest.TestCase):
+    def test_run_batch_ops_sequence(self) -> None:
+        be = _DummyBackend()
+        cfg = {
+            "buttons": dict(DEFAULT_BUTTONS),
+            "cost_bar_box_rel": [0.85, 0.79, 0.998, 0.85],
+            "px_per_tick": 5.0,
+            "bar_px_at_phase0": 0.0,
+            "hold_ms": 10.0,
+        }
+        ops = [
+            {"op": "click", "rx": 0.35, "ry": 0.41},
+            {"op": "sleep", "ms": 5},
+            {"op": "drag", "x0": 0.8, "y0": 0.2, "x1": 0.2, "y1": 0.5, "duration_ms": 10, "steps": 2},
+            {"op": "capture", "name": "final"},
+        ]
+        with tempfile.TemporaryDirectory() as td:
+            res = run_batch_ops(be, cfg, ops, save_dir=Path(td))
+            self.assertEqual(len(res), 4)
+            self.assertEqual([e[0] for e in be.events], ["click", "drag", "capture"])
+            self.assertTrue((Path(td) / "final_full.png").exists())
 
 
 if __name__ == "__main__":

@@ -397,6 +397,142 @@ def cmd_drag_observe(args: argparse.Namespace, cfg: dict[str, Any], be: GameBack
     )
 
 
+def run_batch_ops(
+    be: GameBackend,
+    cfg: dict[str, Any],
+    ops: list[dict[str, Any]],
+    save_dir: Path | None = None,
+    crops: list[tuple[str, list[float]]] | None = None,
+    save_full: bool = True,
+    force: bool = False,
+    dry_run: bool = False,
+) -> list[dict[str, Any]]:
+    """Execute a sequence of UI actions (click/drag/sleep/capture/step) in one invocation."""
+    results: list[dict[str, Any]] = []
+    crops = crops or []
+
+    for idx, spec in enumerate(ops):
+        op = str(spec.get("op", "")).lower()
+        entry: dict[str, Any] = {"index": idx, "op": op}
+
+        if op == "sleep":
+            ms = float(spec.get("ms", 100.0))
+            entry["ms"] = ms
+            if not dry_run:
+                precise_sleep_ms(ms)
+            results.append(entry)
+            continue
+
+        if op == "click":
+            if "button" in spec and spec["button"]:
+                btn = str(spec["button"])
+                if btn not in cfg["buttons"]:
+                    raise ValueError(f"Unknown button {btn!r} in op #{idx}")
+                rx, ry = cfg["buttons"][btn]
+                entry["button"] = btn
+            else:
+                rx, ry = float(spec["rx"]), float(spec["ry"])
+            hold_ms = float(spec.get("hold_ms", cfg["hold_ms"]))
+            entry["target_rel"] = [rx, ry]
+            if dry_run:
+                ok, hit = be.check_rel_point(rx, ry)
+                entry["overlay_ok"] = ok
+                entry["hit"] = hit
+            else:
+                entry["result"] = be.click_rel(rx, ry, hold_ms=hold_ms, force=force)
+            results.append(entry)
+            continue
+
+        if op == "drag":
+            rx0, ry0 = float(spec["x0"]), float(spec["y0"])
+            rx1, ry1 = float(spec["x1"]), float(spec["y1"])
+            entry["start_rel"] = [rx0, ry0]
+            entry["end_rel"] = [rx1, ry1]
+            if dry_run:
+                ok0, _ = be.check_rel_point(rx0, ry0)
+                ok1, _ = be.check_rel_point(rx1, ry1)
+                entry["overlay_ok"] = ok0 and ok1
+            else:
+                entry["result"] = be.drag_rel(
+                    rx0,
+                    ry0,
+                    rx1,
+                    ry1,
+                    duration_ms=float(spec.get("duration_ms", 320.0)),
+                    steps=int(spec.get("steps", 20)),
+                    start_hold_ms=float(spec.get("start_hold_ms", 30.0)),
+                    end_hold_ms=float(spec.get("end_hold_ms", 40.0)),
+                    force=force,
+                )
+            results.append(entry)
+            continue
+
+        if op == "capture":
+            name = str(spec.get("name", f"cap_{idx:02d}"))
+            entry["name"] = name
+            obs, _ = capture_bundle(be, cfg, save_dir, name, crops, save_full=save_full)
+            entry["observation"] = obs
+            results.append(entry)
+            continue
+
+        if op == "step":
+            prx, pry = cfg["buttons"]["pause_btn"]
+            wait_ms = float(spec.get("wait_ms", 30.0))
+            hold_ms = float(spec.get("hold_ms", cfg["hold_ms"]))
+            entry["wait_ms"] = wait_ms
+            if dry_run:
+                ok, hit = be.check_rel_point(prx, pry)
+                entry["overlay_ok"] = ok
+                entry["hit"] = hit
+            else:
+                be.click_rel(prx, pry, hold_ms=hold_ms, force=force)
+                precise_sleep_ms(wait_ms)
+                be.click_rel(prx, pry, hold_ms=hold_ms, force=force)
+            results.append(entry)
+            continue
+
+        raise ValueError(f"Unsupported batch op {op!r} at index {idx}")
+
+    return results
+
+
+def cmd_batch(args: argparse.Namespace, cfg: dict[str, Any], be: GameBackend) -> None:
+    if args.ops_file:
+        ops = json.loads(Path(args.ops_file).read_text(encoding="utf-8"))
+    elif args.ops:
+        ops = json.loads(args.ops)
+    else:
+        sys.exit("Specify either --ops-file PATH or --ops JSON_ARRAY")
+    if not isinstance(ops, list):
+        sys.exit("Batch ops must be a JSON array")
+
+    crops = [parse_named_crop(s) for s in (args.crop or [])]
+    save_dir = Path(args.save_dir) if args.save_dir else None
+    results = run_batch_ops(
+        be=be,
+        cfg=cfg,
+        ops=ops,
+        save_dir=save_dir,
+        crops=crops,
+        save_full=not args.no_full,
+        force=args.force,
+        dry_run=args.dry_run,
+    )
+    print(
+        json.dumps(
+            {
+                "action": "batch",
+                "backend": be.name,
+                "dry_run": args.dry_run,
+                "count": len(results),
+                "results": results,
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+    )
+
+
 def _add_common_obs_flags(p: argparse.ArgumentParser) -> None:
     p.add_argument("--save-dir", help="Directory to save before/after screenshots")
     p.add_argument("--crop", action="append", help="Relative crop [name=]x0,y0,x1,y1 (repeatable)")
@@ -461,6 +597,12 @@ def main() -> None:
     p_do.add_argument("--end-hold-ms", type=float, default=40.0)
     _add_common_obs_flags(p_do)
 
+    p_ba = sub.add_parser("batch", help="Execute a JSON sequence of click/drag/sleep/capture/step ops")
+    _add_backend_flags(p_ba)
+    p_ba.add_argument("--ops-file", help="Path to JSON file containing list of op objects")
+    p_ba.add_argument("--ops", help="Inline JSON array of op objects")
+    _add_common_obs_flags(p_ba)
+
     args = parser.parse_args()
     cfg = resolve_config(args)
     with open_backend(cfg, restore=bool(getattr(args, "restore", False))) as be:
@@ -470,6 +612,7 @@ def main() -> None:
             "pause-action": cmd_pause_action,
             "click-observe": cmd_click_observe,
             "drag-observe": cmd_drag_observe,
+            "batch": cmd_batch,
         }[args.cmd](args, cfg, be)
 
 
