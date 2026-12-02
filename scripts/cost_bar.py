@@ -1,15 +1,9 @@
-"""Read and calibrate the Arknights cost bar directly from the screen.
-
-Evolved from arknights-fk/scripts/cost_bar_screen.py:
-- Uses ak_window.py (client rect aware + process/title targeting)
-- Estimates px_per_tick automatically during --sample calibration
-- Saves visual debug overlays with --calib
-- Supports JSON profile load/save for consistent measurements across sessions
+"""Read and calibrate the Arknights cost bar from either Win32 or MuMu (nemu_ipc).
 
 Usage examples:
-  python scripts/cost_bar.py --profile knowledge/profiles/default.json
-  python scripts/cost_bar.py --sample 3 --save-profile knowledge/profiles/default.json
-  python scripts/cost_bar.py --calib tmp/cost_bar_calib.png
+  python scripts/cost_bar.py --profile knowledge/profiles/mumu-cn.json
+  python scripts/cost_bar.py --profile knowledge/profiles/mumu-cn.json --sample 4 --save-profile knowledge/profiles/mumu-cn.json
+  python scripts/cost_bar.py --profile knowledge/profiles/mumu-cn.json --calib tmp/cost_bar_calib.png
 """
 
 from __future__ import annotations
@@ -25,16 +19,10 @@ from typing import Any
 import numpy as np
 from PIL import Image, ImageDraw
 
-from ak_window import (
-    WindowInfo,
-    find_window,
-    grab_bbox,
-    load_profile,
-    rel_box_to_screen,
-    save_profile,
-)
+from ak_backend import GameBackend, crop_relative, open_backend
+from ak_window import load_profile, save_profile
 
-# Relative search box inside the active game rect: [x0, y0, x1, y1]
+# Relative search box inside the active game frame: [x0, y0, x1, y1]
 DEFAULT_BAR_BOX_REL = [0.85, 0.79, 0.998, 0.85]
 DEFAULT_PX_PER_TICK = 5.33
 
@@ -73,7 +61,6 @@ def estimate_px_per_tick(widths: list[int]) -> dict[str, Any]:
 
     diffs = [b - a for a, b in zip(uniq, uniq[1:]) if b - a > 0]
     counts = Counter(diffs)
-    # Smallest diffs that appear frequently correspond to 1-tick steps.
     min_diff = min(diffs)
     small_diffs = [d for d in diffs if d <= min_diff * 1.6]
     step_est = float(np.mean(small_diffs)) if small_diffs else float(min_diff)
@@ -122,18 +109,15 @@ def compute_tick_delta(
     }
 
 
-def read_cost_bar(
-    win: WindowInfo,
+def read_cost_bar_from_frame(
+    full_arr: np.ndarray,
     bar_box_rel: list[float] = DEFAULT_BAR_BOX_REL,
     px_per_tick: float = DEFAULT_PX_PER_TICK,
     bar_px_at_phase0: float = 0.0,
-    use_window_rect: bool = False,
     threshold: int = 190,
 ) -> dict[str, Any] | None:
-    rect = win.active_rect(use_window_rect=use_window_rect)
-    bbox = rel_box_to_screen(rect, bar_box_rel)
-    arr = grab_bbox(bbox)
-    m = measure_cost_bar_array(arr, threshold=threshold)
+    sub = crop_relative(full_arr, bar_box_rel)
+    m = measure_cost_bar_array(sub, threshold=threshold)
     if m is None:
         return None
     phase_est = (m["width"] - bar_px_at_phase0) / px_per_tick
@@ -142,31 +126,56 @@ def read_cost_bar(
         "phase_est": round(phase_est, 2),
         "left": m["left"],
         "row": m["row"],
-        "bbox": list(bbox),
+        "timestamp": round(time.time(), 3),
+    }
+
+
+def read_cost_bar(
+    be: GameBackend,
+    bar_box_rel: list[float] = DEFAULT_BAR_BOX_REL,
+    px_per_tick: float = DEFAULT_PX_PER_TICK,
+    bar_px_at_phase0: float = 0.0,
+    threshold: int = 190,
+) -> dict[str, Any] | None:
+    sub = be.capture_rel_box(bar_box_rel)
+    m = measure_cost_bar_array(sub, threshold=threshold)
+    if m is None:
+        return None
+    phase_est = (m["width"] - bar_px_at_phase0) / px_per_tick
+    return {
+        "width": m["width"],
+        "phase_est": round(phase_est, 2),
+        "left": m["left"],
+        "row": m["row"],
         "timestamp": round(time.time(), 3),
     }
 
 
 def save_calibration_overlay(
-    win: WindowInfo,
+    be: GameBackend,
     out_path: str | Path,
     bar_box_rel: list[float] = DEFAULT_BAR_BOX_REL,
-    use_window_rect: bool = False,
     threshold: int = 190,
 ) -> dict[str, Any]:
-    rect = win.active_rect(use_window_rect=use_window_rect)
-    wide_rel = [max(0.0, bar_box_rel[0] - 0.05), max(0.0, bar_box_rel[1] - 0.10), 1.0, min(1.0, bar_box_rel[3] + 0.04)]
-    wide_bbox = rel_box_to_screen(rect, wide_rel)
-    bar_bbox = rel_box_to_screen(rect, bar_box_rel)
-
-    wide_arr = grab_bbox(wide_bbox)
-    bar_arr = grab_bbox(bar_bbox)
+    full = be.capture_full()
+    h, w = full.shape[:2]
+    wide_rel = [
+        max(0.0, bar_box_rel[0] - 0.05),
+        max(0.0, bar_box_rel[1] - 0.10),
+        1.0,
+        min(1.0, bar_box_rel[3] + 0.04),
+    ]
+    wx0, wy0 = int(round(w * wide_rel[0])), int(round(h * wide_rel[1]))
+    wide_arr = crop_relative(full, wide_rel)
+    bar_arr = crop_relative(full, bar_box_rel)
     found = measure_cost_bar_array(bar_arr, threshold=threshold)
 
     img = Image.fromarray(wide_arr.astype(np.uint8))
     draw = ImageDraw.Draw(img)
-    ox, oy = wide_bbox[0], wide_bbox[1]
-    bx0, by0, bx1, by1 = bar_bbox[0] - ox, bar_bbox[1] - oy, bar_bbox[2] - ox, bar_bbox[3] - oy
+    bx0 = int(round(w * bar_box_rel[0])) - wx0
+    by0 = int(round(h * bar_box_rel[1])) - wy0
+    bx1 = int(round(w * bar_box_rel[2])) - wx0
+    by1 = int(round(h * bar_box_rel[3])) - wy0
     draw.rectangle([bx0, by0, bx1, by1], outline=(255, 220, 0), width=2)
 
     if found:
@@ -180,9 +189,8 @@ def save_calibration_overlay(
     img.save(out)
     return {
         "saved": str(out),
-        "active_rect": rect,
+        "backend": be.describe(),
         "bar_box_rel": bar_box_rel,
-        "bar_bbox": list(bar_bbox),
         "detected": found,
     }
 
@@ -191,9 +199,12 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--profile", help="Path to JSON calibration profile")
     parser.add_argument("--save-profile", help="Write calibration results back to JSON profile")
-    parser.add_argument("--title", default=None, help="Target window title prefix")
-    parser.add_argument("--process", default=None, help="Target process name (e.g. crosvm.exe)")
+    parser.add_argument("--backend", choices=["win32", "mumu"], default=None)
+    parser.add_argument("--title", default=None, help="Target window title prefix (win32)")
+    parser.add_argument("--process", default=None, help="Target process name (win32)")
     parser.add_argument("--use-window-rect", action="store_true")
+    parser.add_argument("--mumu-root", default=None)
+    parser.add_argument("--mumu-index", type=int, default=None)
     parser.add_argument("--px-per-tick", type=float, default=None)
     parser.add_argument("--phase0-px", type=float, default=None)
     parser.add_argument("--bar-box-rel", help="Override relative bar search box x0,y0,x1,y1")
@@ -203,9 +214,18 @@ def main() -> None:
     args = parser.parse_args()
 
     prof = load_profile(args.profile) if args.profile else {}
-    title = args.title or prof.get("window_title", "アークナイツ")
-    process = args.process or prof.get("process_name")
-    use_win_rect = args.use_window_rect or bool(prof.get("use_window_rect", False))
+    cfg = {
+        "backend": args.backend or prof.get("backend", "win32"),
+        "title": args.title or prof.get("window_title", "アークナイツ"),
+        "process": args.process or prof.get("process_name"),
+        "use_window_rect": args.use_window_rect or bool(prof.get("use_window_rect", False)),
+        "mumu_root": args.mumu_root or prof.get("mumu_root"),
+        "dll_path": prof.get("dll_path"),
+        "mumu_index": args.mumu_index if args.mumu_index is not None else int(prof.get("mumu_index", 0)),
+        "mumu_display_id": int(prof.get("mumu_display_id", 0)),
+        "mumu_flip_y": bool(prof.get("mumu_flip_y", True)),
+        "mumu_channel_order": prof.get("mumu_channel_order", "RGBA"),
+    }
     bar_box_rel = (
         [float(v) for v in args.bar_box_rel.split(",")]
         if args.bar_box_rel
@@ -214,60 +234,61 @@ def main() -> None:
     px_per_tick = args.px_per_tick or float(prof.get("px_per_tick", DEFAULT_PX_PER_TICK))
     phase0_px = args.phase0_px if args.phase0_px is not None else float(prof.get("bar_px_at_phase0", 0.0))
 
-    win = find_window(title_prefix=title, process_name=process)
+    with open_backend(cfg) as be:
+        if args.calib:
+            res = save_calibration_overlay(be, args.calib, bar_box_rel=bar_box_rel, threshold=args.threshold)
+            print(json.dumps(res, ensure_ascii=False, indent=2))
+            return
 
-    if args.calib:
-        res = save_calibration_overlay(
-            win,
-            args.calib,
+        if args.sample:
+            widths: list[int] = []
+            samples = 0
+            t0 = time.perf_counter()
+            while time.perf_counter() - t0 < args.sample:
+                m = measure_cost_bar_array(be.capture_rel_box(bar_box_rel), threshold=args.threshold)
+                samples += 1
+                if m:
+                    widths.append(m["width"])
+            est = estimate_px_per_tick(widths)
+            w, h = be.get_size()
+            est["samples_taken"] = samples
+            est["window_size"] = [w, h]
+            est["bar_box_rel"] = bar_box_rel
+            est["backend"] = be.name
+
+            if args.save_profile and est.get("px_per_tick_est"):
+                out_prof = dict(prof)
+                out_prof["backend"] = cfg["backend"]
+                if cfg["backend"] == "win32":
+                    out_prof.setdefault("window_title", cfg["title"])
+                    if cfg["process"]:
+                        out_prof["process_name"] = cfg["process"]
+                    out_prof["use_window_rect"] = cfg["use_window_rect"]
+                else:
+                    if cfg["mumu_root"]:
+                        out_prof["mumu_root"] = cfg["mumu_root"]
+                    out_prof["mumu_index"] = cfg["mumu_index"]
+                out_prof["cost_bar_box_rel"] = bar_box_rel
+                out_prof["px_per_tick"] = est["px_per_tick_est"]
+                if "width_min" in est:
+                    out_prof["bar_px_at_phase0"] = est["width_min"]
+                out_prof["calibrated_window_size"] = [w, h]
+                save_profile(args.save_profile, out_prof)
+                est["saved_profile"] = args.save_profile
+
+            print(json.dumps(est, ensure_ascii=False, indent=2))
+            return
+
+        reading = read_cost_bar(
+            be,
             bar_box_rel=bar_box_rel,
-            use_window_rect=use_win_rect,
+            px_per_tick=px_per_tick,
+            bar_px_at_phase0=phase0_px,
             threshold=args.threshold,
         )
-        print(json.dumps(res, ensure_ascii=False, indent=2))
-        return
-
-    if args.sample:
-        rect = win.active_rect(use_window_rect=use_win_rect)
-        bbox = rel_box_to_screen(rect, bar_box_rel)
-        widths: list[int] = []
-        t0 = time.perf_counter()
-        while time.perf_counter() - t0 < args.sample:
-            m = measure_cost_bar_array(grab_bbox(bbox), threshold=args.threshold)
-            if m:
-                widths.append(m["width"])
-        est = estimate_px_per_tick(widths)
-        est["window_size"] = [rect[2] - rect[0], rect[3] - rect[1]]
-        est["bar_box_rel"] = bar_box_rel
-
-        if args.save_profile and est.get("px_per_tick_est"):
-            out_prof = dict(prof)
-            out_prof.setdefault("window_title", title)
-            if process:
-                out_prof["process_name"] = process
-            out_prof["use_window_rect"] = use_win_rect
-            out_prof["cost_bar_box_rel"] = bar_box_rel
-            out_prof["px_per_tick"] = est["px_per_tick_est"]
-            if "width_min" in est:
-                out_prof["bar_px_at_phase0"] = est["width_min"]
-            out_prof["calibrated_window_size"] = est["window_size"]
-            save_profile(args.save_profile, out_prof)
-            est["saved_profile"] = args.save_profile
-
-        print(json.dumps(est, ensure_ascii=False, indent=2))
-        return
-
-    reading = read_cost_bar(
-        win,
-        bar_box_rel=bar_box_rel,
-        px_per_tick=px_per_tick,
-        bar_px_at_phase0=phase0_px,
-        use_window_rect=use_win_rect,
-        threshold=args.threshold,
-    )
-    if reading is None:
-        sys.exit("cost bar not found (not in battle, cost capped at 99, or window covered)")
-    print(json.dumps(reading, ensure_ascii=False, indent=2))
+        if reading is None:
+            sys.exit("cost bar not found (not in battle, cost capped at 99, or window covered)")
+        print(json.dumps(reading, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":

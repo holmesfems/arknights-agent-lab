@@ -1,6 +1,7 @@
 {
   "_comment": "Copy to knowledge/profiles/default.json and calibrate with `step_ctrl.py preview-ui` and `cost_bar.py --sample 4 --save-profile ...`",
   "profile_name": "gpg-default-16x9",
+  "backend": "win32",
   "window_title": "アークナイツ",
   "process_name": "crosvm.exe",
   "use_window_rect": false,

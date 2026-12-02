@@ -335,6 +335,66 @@ def click_screen(
     return {"clicked": [int(x), int(y)], "overlay_check": overlay_info}
 
 
+def interpolate_points(
+    x0: int, y0: int, x1: int, y1: int, steps: int = 20
+) -> list[tuple[int, int]]:
+    n = max(1, int(steps))
+    return [
+        (
+            int(round(x0 + (x1 - x0) * (i / n))),
+            int(round(y0 + (y1 - y0) * (i / n))),
+        )
+        for i in range(1, n + 1)
+    ]
+
+
+def drag_screen(
+    x0: int,
+    y0: int,
+    x1: int,
+    y1: int,
+    duration_ms: float = 320.0,
+    steps: int = 20,
+    start_hold_ms: float = 30.0,
+    end_hold_ms: float = 40.0,
+    target: WindowInfo | None = None,
+    verify_overlay: bool = True,
+) -> dict[str, Any]:
+    """Perform a smooth left-button drag from (x0, y0) to (x1, y1) via Win32 SendInput."""
+    if verify_overlay and target is not None:
+        for px, py in [(x0, y0), (x1, y1)]:
+            ok, hit = is_point_owned_by(px, py, target)
+            if not ok:
+                raise RuntimeError(
+                    f"Drag point ({px}, {py}) is covered by another window: "
+                    f"process={hit['process_name']!r}, title={hit['title']!r}"
+                )
+
+    move_flags = MOUSEEVENTF_MOVE | MOUSEEVENTF_ABSOLUTE | MOUSEEVENTF_VIRTUALDESK
+    nx0, ny0 = _to_virtual_abs(x0, y0)
+    _send_mouse_events([(nx0, ny0, move_flags), (nx0, ny0, move_flags | MOUSEEVENTF_LEFTDOWN)])
+    if start_hold_ms > 0:
+        precise_sleep_ms(start_hold_ms)
+
+    pts = interpolate_points(x0, y0, x1, y1, steps=steps)
+    step_ms = max(0.0, duration_ms / len(pts))
+    for px, py in pts:
+        nx, ny = _to_virtual_abs(px, py)
+        _send_mouse_events([(nx, ny, move_flags)])
+        if step_ms > 0:
+            precise_sleep_ms(step_ms)
+
+    if end_hold_ms > 0:
+        precise_sleep_ms(end_hold_ms)
+    nx1, ny1 = _to_virtual_abs(x1, y1)
+    _send_mouse_events([(nx1, ny1, move_flags | MOUSEEVENTF_LEFTUP)])
+    return {
+        "dragged": [[int(x0), int(y0)], [int(x1), int(y1)]],
+        "duration_ms": duration_ms,
+        "steps": len(pts),
+    }
+
+
 def tap_vk(vk_code: int, hold_ms: float = 20.0) -> None:
     down = (INPUT * 1)()
     down[0].type = INPUT_KEYBOARD

@@ -15,7 +15,10 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
-from ak_window import rel_box_to_screen, rel_to_screen
+from ak_backend import crop_relative
+from ak_mumu import decode_rgba_framebuffer
+from ak_recorder import record_loop
+from ak_window import interpolate_points, rel_box_to_screen, rel_to_screen
 from cost_bar import compute_tick_delta, estimate_px_per_tick, measure_cost_bar_array
 from fk_video import build_ticks_from_bar_widths, cmd_frame, cmd_sheet, cmd_timeline
 
@@ -25,6 +28,22 @@ class TestCoordinateHelpers(unittest.TestCase):
         rect = [100, 50, 1100, 650]  # 1000 x 600
         self.assertEqual(rel_to_screen(rect, 0.5, 0.25), (600, 200))
         self.assertEqual(rel_box_to_screen(rect, [0.1, 0.2, 0.9, 0.8]), (200, 170, 1000, 530))
+
+    def test_interpolate_points(self) -> None:
+        pts = interpolate_points(0, 100, 100, 200, steps=4)
+        self.assertEqual(pts, [(25, 125), (50, 150), (75, 175), (100, 200)])
+
+    def test_decode_rgba_framebuffer_and_crop(self) -> None:
+        # 2x2 RGBA where bottom row (row 1 in raw OpenGL order) is red and top row (row 0) is blue
+        raw = np.zeros((2, 2, 4), dtype=np.uint8)
+        raw[0, :, :] = [0, 0, 255, 255]  # bottom after flip_y=True
+        raw[1, :, :] = [255, 0, 0, 255]  # top after flip_y=True
+        rgb = decode_rgba_framebuffer(raw.tobytes(), width=2, height=2, flip_y=True, channel_order="RGBA")
+        self.assertEqual(rgb[0, 0].tolist(), [255, 0, 0])
+        self.assertEqual(rgb[1, 0].tolist(), [0, 0, 255])
+        top_half = crop_relative(rgb, [0.0, 0.0, 1.0, 0.5])
+        self.assertEqual(top_half.shape, (1, 2, 3))
+        self.assertEqual(top_half[0, 0].tolist(), [255, 0, 0])
 
 
 class TestCostBarMath(unittest.TestCase):
@@ -139,6 +158,34 @@ class TestFkVideoPipeline(unittest.TestCase):
             f_args.out = str(frame_path)
             cmd_frame(f_args)
             self.assertTrue(frame_path.exists())
+
+
+class TestRecorder(unittest.TestCase):
+    def test_record_loop_offline_synthetic(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            out_mp4 = Path(td) / "clip.mp4"
+            idx = {"n": 0}
+
+            def fake_cap() -> np.ndarray:
+                img = np.zeros((180, 320, 3), dtype=np.uint8)
+                w = 8 + (idx["n"] % 30) * 2
+                img[145:148, 275 : min(318, 275 + w)] = 240
+                idx["n"] += 1
+                return img
+
+            summary = record_loop(
+                capture_fn=fake_cap,
+                out_path=out_mp4,
+                fps=30.0,
+                duration_sec=0.25,
+                track_cost_bar=True,
+                bar_box_rel=[0.84, 0.78, 0.995, 0.86],
+            )
+            self.assertTrue(out_mp4.exists())
+            self.assertGreater(summary["written"], 2)
+            self.assertEqual(summary["dropped"], 0)
+            self.assertIsNone(summary["writer_error"])
+            self.assertTrue(Path(summary["frames_csv"]).exists())
 
 
 if __name__ == "__main__":

@@ -6,11 +6,14 @@
 
 | ファイル | 役割 |
 |---|---|
-| `ak_window.py` | 対象ウィンドウ検出（タイトル／プロセス名）・DPI Aware・最小化復元・オーバーレイ窓チェック (`WindowFromPoint`)・画面キャプチャ・Win32 `SendInput` クリック |
+| `ak_window.py` | Win32 バックエンド（Google Play Games 等）：ウィンドウ検出・DPI Aware・最小化復元・オーバーレイ窓チェック・画面キャプチャ・`SendInput` クリック |
+| `ak_mumu.py` | MuMu `nemu_ipc` バックエンド（`external_renderer_ipc.dll`）：共有メモリ経由の超高速フレームバッファ取得・低遅延タッチ入力（オーバーレイ窓・キーガイド非干渉） |
+| `ak_backend.py` | `win32` / `mumu` バックエンドを統一インターフェースで抽象化 |
 | `cost_bar.py` | 戦闘中コストバーのリアルタイム計測・`--sample` による `px_per_tick` 自動較正・`--calib` 可視化・プロファイル保存 |
-| `step_ctrl.py` | 原子ステップ操作（`step` / `pause-action` / `click-observe` / `preview-ui`）。操作前後のコストバー差分・スクショ・指定クロップを 1 コマンドで JSON 出力 |
-| `fk_video.py` | OBS 等の録画 `.mp4` からコストバー時計で全フレームをゲームティック化し、1 ティック（または N ティック）ごとのコンタクトシートを生成 |
-| `test_core.py` | 実機なしでコストバー検出・ティック換算・動画解析パイプラインを検証する単体テスト |
+| `step_ctrl.py` | 原子ステップ操作（`step` / `pause-action` / `click-observe` / `drag-observe` / `preview-ui`）。操作前後のコストバー差分・スクショ・指定クロップを 1 コマンドで JSON 出力 |
+| `ak_recorder.py` | OBS 不要の自前バックグラウンド録画（`nemu_ipc` / Win32 対応、2スレッド書き出し・`--duration` / `--stop-file` 制御・同時コストバー記録） |
+| `fk_video.py` | 録画 `.mp4`（`ak_recorder.py` / OBS）からコストバー時計で全フレームをゲームティック化し、1 ティック（または N ティック）ごとのコンタクトシートを生成 |
+| `test_core.py` | 実機なしでコストバー検出・ティック換算・動画解析・フレームバッファ変換を検証する単体テスト |
 
 ## セットアップ
 
