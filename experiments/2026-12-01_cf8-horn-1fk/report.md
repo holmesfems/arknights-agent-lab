@@ -5,7 +5,7 @@
 - **対象ステージ / キャラ**: CF-8「悪童への報い」 / ホルン
 - **クライアント環境**: Google Play Games (`crosvm.exe`) + Claude Computer Use + OBS 録画
 - **結果サマリ**: **成功（3FK → 1FK 達成・録画検証済み）**
-- **一次ソース**: 隣接リポジトリ `../arknights-fk/skills/arknights-fk/`
+- **一次ソース**: [`holmesfems/arknights-fk`](https://github.com/holmesfems/arknights-fk/tree/main/skills/arknights-fk)
 
 ---
 

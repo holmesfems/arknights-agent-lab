@@ -1,7 +1,7 @@
 # 先行知見サマリ（from `arknights-fk`）
 
-隣接リポジトリ [`arknights-fk`](../../arknights-fk) において、2026-12-01 に Claude との実験で検証・確認された実測知見を整理する。
-一次ソース・スクリプト本体は `../arknights-fk/skills/arknights-fk/` を参照。
+隣接リポジトリ [`holmesfems/arknights-fk`](https://github.com/holmesfems/arknights-fk) において、2026-12-01 に Claude との実験で検証・確認された実測知見を整理する。
+一次ソース・スクリプト本体は [`holmesfems/arknights-fk` (`skills/arknights-fk/`)](https://github.com/holmesfems/arknights-fk/tree/main/skills/arknights-fk) を参照。
 
 ---
 
