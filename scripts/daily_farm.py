@@ -263,9 +263,10 @@ class Ocr(Protocol):
 class WinOcr:
     """Batch OCR through Windows.Media.Ocr (scripts/win_ocr.ps1)."""
 
-    def __init__(self, script: Path = OCR_SCRIPT, timeout_s: float = 30.0) -> None:
+    def __init__(self, script: Path = OCR_SCRIPT, timeout_s: float = 30.0, lang: str = "") -> None:
         self.script = script
         self.timeout_s = timeout_s
+        self.lang = lang  # "" = user profile languages; e.g. "zh-Hans-CN"
 
     def read(self, images: Sequence[np.ndarray]) -> list[str]:
         with tempfile.TemporaryDirectory() as td:
@@ -275,7 +276,8 @@ class WinOcr:
                 cv2.imwrite(str(p), img)
                 paths.append(str(p.resolve()))
             proc = subprocess.run(
-                ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(self.script)],
+                ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(self.script)]
+                + (["-Lang", self.lang] if self.lang else []),
                 input="\n".join(paths),
                 capture_output=True,
                 text=True,

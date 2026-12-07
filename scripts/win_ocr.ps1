@@ -1,7 +1,9 @@
 # Windows built-in OCR (Windows.Media.Ocr) for a batch of image files.
 # Reads one image path per line from stdin, writes "<index>`t<text>" per line (UTF-8).
 # Uses the user's profile languages (e.g. ja); digits and "/" are recognised reliably.
-# Usage: Get-Content paths.txt | powershell -NoProfile -ExecutionPolicy Bypass -File win_ocr.ps1
+# Usage: Get-Content paths.txt | powershell -NoProfile -ExecutionPolicy Bypass -File win_ocr.ps1 [-Lang zh-Hans-CN]
+# -Lang picks an installed recognizer language (e.g. zh-Hans-CN for CN recruitment tags).
+param([string]$Lang = '')
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 Add-Type -AssemblyName System.Runtime.WindowsRuntime
 $null = [Windows.Storage.StorageFile, Windows.Storage, ContentType = WindowsRuntime]
@@ -18,7 +20,11 @@ function Wait-Op($op, [Type]$t) {
     $task.Result
 }
 
-$engine = [Windows.Media.Ocr.OcrEngine]::TryCreateFromUserProfileLanguages()
+if ($Lang) {
+    $null = [Windows.Globalization.Language, Windows.Globalization, ContentType = WindowsRuntime]
+    $engine = [Windows.Media.Ocr.OcrEngine]::TryCreateFromLanguage([Windows.Globalization.Language]::new($Lang))
+}
+else { $engine = [Windows.Media.Ocr.OcrEngine]::TryCreateFromUserProfileLanguages() }
 if ($null -eq $engine) { Write-Error "no OCR engine for user profile languages"; exit 3 }
 
 $paths = [Console]::In.ReadToEnd() -split "`r?`n" | Where-Object { $_.Trim() -ne '' }

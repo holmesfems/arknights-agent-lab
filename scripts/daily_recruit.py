@@ -1,0 +1,322 @@
+"""Daily public recruitment (公开招募) for the MuMu CN client (1600x900).
+
+1. Hire every finished slot (聘用候选人 -> SKIP -> tap through).
+2. For every empty slot: read the 5 tags (tag templates first, then zh-Hans OCR
+   snapped to the tag vocabulary), ask astesiabot (scripts/recruit_api.py) which
+   combinations guarantee ★4+, and
+   - pick the best guaranteed combination, or
+   - refresh the tags while 联络次数 lasts (free), or
+   - recruit with no tags.
+   Time is always 09:00:00 (hour ▼ once from 01 wraps to 09; verified on screen).
+3. A slot showing 高级资深干员 (possible ★6), or with a tag that cannot be read, is
+   left alone for the user.
+
+Never tapped: 立即招募 (uses 加急许可), 停止招募.
+Unknown screens -> stop (exit 2) with a screenshot.
+
+Usage:
+  python scripts/daily_recruit.py
+  python scripts/daily_recruit.py --no-refresh
+  python scripts/daily_recruit.py read-tags        # on the recruit setup screen
+"""
+
+from __future__ import annotations
+
+import argparse
+import difflib
+import json
+import re
+import sys
+import time
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any, Callable, Sequence
+
+import cv2
+import numpy as np
+
+SCRIPTS_DIR = Path(__file__).resolve().parent
+if str(SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS_DIR))
+
+from daily_base import ScreenRunner, find_all  # noqa: E402
+from daily_farm import REF_H, REF_W, TEMPLATE_DIR, NeedsAttention, ScreenDetector, WinOcr, load_cfg, ocr_crop  # noqa: E402
+
+TAGS_CN = (
+    "近卫干员 狙击干员 重装干员 医疗干员 辅助干员 术师干员 特种干员 先锋干员 近战位 远程位 新手 资深干员 "
+    "高级资深干员 治疗 支援 输出 群攻 减速 生存 防护 削弱 位移 控场 爆发 召唤 快速复活 费用回复 支援机械 元素"
+).split()
+TOP_TAG = "高级资深干员"  # possible ★6: left for the user
+
+TAP = {
+    "home_recruit": (1295, 640),
+    "back": (55, 48),
+    "center": (800, 450),  # gap between the slot cards on the list; also taps through the result
+    "skip": (1530, 55),
+    "hour_down": (562, 370),
+    "refresh": (1212, 510),
+    "refresh_ok": (1053, 618),
+    "confirm": (1222, 727),
+    "cancel": (1222, 808),
+}
+SLOT_OFFSETS = ((0, 0), (790, 0), (0, 347), (790, 347))
+SLOT_HIRE_TAP = (405, 477)  # slot 1; add the slot offset
+SLOT_START_TAP = (405, 380)
+TAG_BOXES = ((470, 450, 650, 508), (678, 450, 858, 508), (887, 450, 1067, 508), (470, 540, 650, 598), (678, 540, 858, 598))
+TAG_TEMPLATE_TH = 0.9
+TAG_OCR_VARIANTS = ((2, False), (3, False), (3, True), (2, True))
+MAX_REFRESH = 3
+
+
+# ----------------------------------------------------------------------------- pure helpers
+
+
+def snap_tag(text: str) -> str | None:
+    t = re.sub(r"\s+", "", text).replace("千", "干")
+    if not t:
+        return None
+    best = max(TAGS_CN, key=lambda v: difflib.SequenceMatcher(None, t, v).ratio())
+    return best if difflib.SequenceMatcher(None, t, best).ratio() >= 0.5 else None
+
+
+def parse_reply(reply: str) -> list[tuple[list[str], list[int]]]:
+    """astesiabot reply lines 'A+B ->★4,5' -> [(['A','B'], [4, 5]), ...] (operator lines are skipped)."""
+    out = []
+    for line in reply.splitlines():
+        m = re.match(r"^(.+?)\s*->\s*★([\d,]+)\s*$", line.strip())
+        if m:
+            out.append((m.group(1).split("+"), [int(x) for x in m.group(2).split(",")]))
+    return out
+
+
+def best_combo(combos: Sequence[tuple[list[str], list[int]]], min_star: int = 4) -> tuple[list[str], int] | None:
+    """Highest guaranteed star (>= min_star); ties -> fewer tags. ★1-only (robot) combos are ignored."""
+    cands = [(min(stars), -len(tags), tags) for tags, stars in combos if min(stars) >= min_star]
+    if not cands:
+        return None
+    star, _, tags = max(cands, key=lambda c: (c[0], c[1]))
+    return tags, star
+
+
+def query_combos(tags: Sequence[str]) -> list[tuple[list[str], list[int]]]:
+    from recruit_api import query_tags
+
+    return parse_reply(query_tags(list(tags)).get("reply", ""))
+
+
+def tag_selected(bgr: np.ndarray, box: tuple[int, int, int, int]) -> bool:
+    x0, y0, x1, y1 = box
+    reg = bgr[y0:y1, x0:x1].astype(int)
+    return float(((reg[..., 0] > 170) & (reg[..., 2] < 80)).mean()) > 0.4  # selected tags turn blue
+
+
+# ----------------------------------------------------------------------------- runner
+
+
+@dataclass
+class SlotReport:
+    slot: int
+    action: str = ""
+    tags: list[str | None] = field(default_factory=list)
+    chosen: list[str] = field(default_factory=list)
+    guaranteed: int | None = None
+    refreshes: int = 0
+    note: str = ""
+
+
+@dataclass
+class RecruitResult:
+    status: str = "ok"
+    reason: str = ""
+    hired: int = 0
+    slots: list[SlotReport] = field(default_factory=list)
+    notes: list[str] = field(default_factory=list)
+    screenshots: list[str] = field(default_factory=list)
+
+
+class DailyRecruit(ScreenRunner):
+    TAP = TAP
+
+    def __init__(self, be: Any, ocr: Any, detector: ScreenDetector, save_dir: Path | None = None,
+                 combos: Callable[[Sequence[str]], list] = query_combos, template_dir: Path = TEMPLATE_DIR, **kw: Any) -> None:
+        super().__init__(be, ocr, detector, save_dir, **kw)
+        self.combos = combos
+        meta = json.loads((template_dir / "templates.json").read_text(encoding="utf-8"))
+        self.rel = meta["search"]
+        self.rel_tpl = {n: cv2.imread(str(template_dir / f"{n}.png")) for n in ("slot_hire", "slot_start", "slot_running")}
+        idx = json.loads((template_dir / "recruit_tags" / "index.json").read_text(encoding="utf-8"))
+        self.tag_tpl = [(lab, cv2.imread(str(template_dir / "recruit_tags" / f))) for f, lab in idx.items()]
+        self.result = RecruitResult()
+
+    # -- reading
+    def slot_state(self, bgr: np.ndarray, i: int) -> str:
+        dx, dy = SLOT_OFFSETS[i]
+        for state in ("hire", "start", "running"):
+            x0, y0, x1, y1 = self.rel[f"slot_{state}"]
+            if find_all(bgr, self.rel_tpl[f"slot_{state}"], (x0 + dx - 20, y0 + dy - 20, x1 + dx + 20, y1 + dy + 20), 0.85):
+                return state
+        return "unknown"
+
+    def read_tags(self, bgr: np.ndarray) -> list[str | None]:
+        tags: list[str | None] = []
+        pending = []
+        for i, (x0, y0, x1, y1) in enumerate(TAG_BOXES):
+            reg = bgr[y0:y1, x0:x1]
+            best = max(((cv2.minMaxLoc(cv2.matchTemplate(reg, t, cv2.TM_CCOEFF_NORMED))[1], lab) for lab, t in self.tag_tpl
+                        if t.shape[0] <= reg.shape[0] and t.shape[1] <= reg.shape[1]), default=(0.0, None))
+            tags.append(best[1] if best[0] >= TAG_TEMPLATE_TH else None)
+            if tags[-1] is None:
+                pending.append(i)
+        if pending:
+            imgs = [ocr_crop(bgr, TAG_BOXES[i], s, bw) for i in pending for s, bw in TAG_OCR_VARIANTS]
+            texts = self.ocr.read(imgs)
+            n = len(TAG_OCR_VARIANTS)
+            for k, i in enumerate(pending):
+                votes = [snap_tag(t) for t in texts[k * n : (k + 1) * n]]
+                counts = {v: votes.count(v) for v in set(votes) if v}
+                if counts:
+                    lab, c = max(counts.items(), key=lambda kv: kv[1])
+                    if c >= 2:
+                        tags[i] = lab
+        return tags
+
+    # -- steps
+    def open_list(self) -> None:
+        scr, _ = self.wait_seen(["home", "recruit_list"], 10)
+        if scr == "home":
+            self.sleep(1.0)
+            self.tap_expect("home_recruit", ["recruit_list"], "home", timeout_s=8)
+        self.sleep(1.0)
+
+    def hire(self, i: int) -> None:
+        dx, dy = SLOT_OFFSETS[i]
+        self.tap(f"hire_{i + 1}", (SLOT_HIRE_TAP[0] + dx, SLOT_HIRE_TAP[1] + dy))
+        name, _ = self.wait_seen(["recruit_skip", "recruit_list"], 12)
+        if name == "recruit_skip":
+            self.tap("skip")
+            self.sleep(2.5)
+        for _ in range(6):  # operator splash; a new operator can need an extra tap
+            name, bgr = self.wait_seen(["recruit_list"], 2.5, optional=True)
+            if name:
+                break
+            self.tap("center")
+        else:
+            self.snapshot(bgr, f"hire_{i + 1}_stuck")
+            raise NeedsAttention(f"slot {i + 1}: did not return to the recruit list after hiring")
+        self.result.hired += 1
+
+    def start(self, i: int, refresh: bool) -> SlotReport:
+        rep = SlotReport(slot=i + 1)
+        dx, dy = SLOT_OFFSETS[i]
+        self.tap_expect(f"start_{i + 1}", ["recruit_setup"], "recruit_list", xy=(SLOT_START_TAP[0] + dx, SLOT_START_TAP[1] + dy))
+        self.sleep(1.0)
+        choice = None
+        while True:
+            bgr = self.frame()
+            tags = self.read_tags(bgr)
+            rep.tags = tags
+            self.log.append(f"slot {i + 1} tags {tags}")
+            unread = [k + 1 for k, t in enumerate(tags) if t is None]
+            if TOP_TAG in tags or unread:  # an unreadable tag could be 高级资深干员: never refresh it away
+                rep.action = "left_for_user"
+                rep.note = "高级资深干员 (possible ★6)" if TOP_TAG in tags else f"unreadable tag(s) at {unread}"
+                self.snapshot(bgr, f"slot{i + 1}_left_for_user")
+                self.tap("cancel")
+                self.wait_seen(["recruit_list"], 8)
+                return rep
+            known = [t for t in tags if t]
+            try:
+                choice = best_combo(self.combos(known)) if known else None
+            except Exception as e:  # noqa: BLE001  (network): no refresh on a guess
+                rep.note = f"recruit API failed: {type(e).__name__}"
+                choice = None
+                break
+            if choice or not refresh or rep.refreshes >= MAX_REFRESH or not self.seen(bgr, "recruit_refresh_on"):
+                break
+            name, _ = self.tap_expect("refresh", ["refresh_confirm"], "recruit_setup", optional=True)
+            if not name:
+                break
+            self.tap("refresh_ok")
+            self.wait_seen(["recruit_setup"], 8)
+            self.sleep(2.0)
+            rep.refreshes += 1
+        if choice:
+            tags_sel, star = choice
+            for t in tags_sel:
+                k = rep.tags.index(t)
+                self.tap(f"tag_{t}", ((TAG_BOXES[k][0] + TAG_BOXES[k][2]) // 2, (TAG_BOXES[k][1] + TAG_BOXES[k][3]) // 2))
+                self.sleep(0.6)
+            rep.chosen, rep.guaranteed = list(tags_sel), star
+        self.tap("hour_down")
+        self.sleep(0.8)
+        bgr = self.frame()
+        if not self.seen(bgr, "recruit_hour_09"):
+            self.snapshot(bgr, f"slot{i + 1}_time")
+            raise NeedsAttention(f"slot {i + 1}: time is not 09:00:00")
+        sel = [rep.tags[k] for k, box in enumerate(TAG_BOXES) if tag_selected(bgr, box)]
+        if sorted(t for t in sel if t) != sorted(rep.chosen):
+            self.snapshot(bgr, f"slot{i + 1}_tags")
+            raise NeedsAttention(f"slot {i + 1}: selected {sel}, wanted {rep.chosen}")
+        self.tap_expect("confirm", ["recruit_list"], "recruit_setup", timeout_s=6)
+        rep.action = "started"
+        self.sleep(1.0)
+        return rep
+
+    def run(self, refresh: bool = True, go_home: bool = True) -> RecruitResult:
+        r = self.result
+        try:
+            self.open_list()
+            for i in range(4):
+                bgr = self.frame()
+                if self.slot_state(bgr, i) == "hire":
+                    self.hire(i)
+            for i in range(4):
+                bgr = self.frame()
+                state = self.slot_state(bgr, i)
+                if state == "start":
+                    r.slots.append(self.start(i, refresh))
+                else:
+                    r.slots.append(SlotReport(slot=i + 1, action=state))
+            if go_home:
+                self.tap("back")
+                self.wait_seen(["home"], 10)
+        except NeedsAttention as e:
+            r.status, r.reason = "needs_attention", str(e)
+        return r
+
+
+def main() -> None:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--profile", default="knowledge/profiles/mumu-cn.json")
+    sub = p.add_subparsers(dest="cmd")
+    sub.add_parser("read-tags", help="Read the tags on the current recruit setup screen")
+    p.add_argument("--no-refresh", action="store_true", help="Do not use 联络次数 to refresh tags")
+    p.add_argument("--stay", action="store_true", help="Stay on the recruit list at the end")
+    p.add_argument("--save-dir", default=None)
+    args = p.parse_args()
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    from ak_backend import open_backend
+
+    save_dir = Path(args.save_dir) if args.save_dir else Path("tmp") / "daily_recruit" / time.strftime("%Y%m%d_%H%M%S")
+    try:
+        with open_backend(load_cfg(args.profile)) as be:
+            runner = DailyRecruit(be, WinOcr(lang="zh-Hans-CN"), ScreenDetector(), save_dir=save_dir)
+            if args.cmd == "read-tags":
+                tags = runner.read_tags(runner.frame())
+                print(json.dumps({"tags": tags, "combos": query_combos([t for t in tags if t])}, ensure_ascii=False))
+                sys.exit(0)
+            res = runner.run(refresh=not args.no_refresh, go_home=not args.stay)
+        out = {k: v for k, v in res.__dict__.items() if k != "slots"}
+        out["slots"] = [s.__dict__ for s in res.slots]
+        out["log"] = runner.log
+        print(json.dumps(out, ensure_ascii=False, indent=1))
+        code = 0 if res.status == "ok" else 2
+    except Exception as e:  # noqa: BLE001
+        print(json.dumps({"status": "error", "reason": f"{type(e).__name__}: {e}"}, ensure_ascii=False))
+        code = 1
+    sys.exit(code)
+
+
+if __name__ == "__main__":
+    main()

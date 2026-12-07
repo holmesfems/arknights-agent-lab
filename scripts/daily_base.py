@@ -210,7 +210,13 @@ class BaseResult:
     screenshots: list[str] = field(default_factory=list)
 
 
-class DailyBase:
+class ScreenRunner:
+    """Tap / capture / wait primitives shared by the daily_* runners.
+
+    Subclasses set TAP (named tap targets) and self.result (needs .screenshots)."""
+
+    TAP: dict[str, tuple[int, int]] = {}
+
     def __init__(
         self,
         be: Any,
@@ -220,18 +226,13 @@ class DailyBase:
         sleep: Callable[[float], None] = time.sleep,
         clock: Callable[[], float] = time.monotonic,
         poll_s: float = 0.7,
-        template_dir: Path = TEMPLATE_DIR,
     ) -> None:
         self.be, self.ocr, self.det = be, ocr, detector
         self.save_dir, self.sleep, self.clock, self.poll_s = save_dir, sleep, clock, poll_s
-        self.bar = {p.stem: cv2.imread(str(p)) for p in sorted((template_dir / "base_bar").glob("*.png"))}
-        self.tiles = {n: cv2.imread(str(template_dir / f"{n}.png")) for n in ("tile_trade", "tile_factory", "tile_reception")}
-        self.result = BaseResult()
         self.log: list[str] = []
 
-    # -- primitives
     def tap(self, key: str, xy: tuple[int, int] | None = None) -> None:
-        x, y = xy if xy is not None else TAP[key]
+        x, y = xy if xy is not None else self.TAP[key]
         self.log.append(f"tap {key} ({x},{y})")
         self.be.click_rel(x / REF_W, y / REF_H)
 
@@ -281,6 +282,18 @@ class DailyBase:
             return None, bgr
         self.snapshot(bgr, f"no_{'_'.join(expect)}")
         raise NeedsAttention(f"{key}: {list(expect)} did not appear")
+
+
+
+class DailyBase(ScreenRunner):
+    TAP = TAP
+
+    def __init__(self, be: Any, ocr: Ocr, detector: ScreenDetector, save_dir: Path | None = None,
+                 template_dir: Path = TEMPLATE_DIR, **kw: Any) -> None:
+        super().__init__(be, ocr, detector, save_dir, **kw)
+        self.bar = {p.stem: cv2.imread(str(p)) for p in sorted((template_dir / "base_bar").glob("*.png"))}
+        self.tiles = {n: cv2.imread(str(template_dir / f"{n}.png")) for n in ("tile_trade", "tile_factory", "tile_reception")}
+        self.result = BaseResult()
 
     def read(self, key: str, bgr: np.ndarray, parse: Callable[[str], Any], offset: tuple[int, int] = (0, 0)) -> Any:
         """OCR every variant of `key` and vote (gold decides where drones go: needs 2 agreeing reads)."""
