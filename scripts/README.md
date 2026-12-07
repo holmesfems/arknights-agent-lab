@@ -12,6 +12,10 @@
 | `cost_bar.py` | 戦闘中コストバーのリアルタイム計測・`--sample` による `px_per_tick` 自動較正・`--calib` 可視化・プロファイル保存 |
 | `step_ctrl.py` | 原子ステップ＆バッチ操作（`step` / `pause-action` / `click-observe` / `drag-observe` / `batch` / `preview-ui`）。複数操作＋前後コストバー差分・スクショを 1 コマンドで JSON 出力 |
 | `ak_recorder.py` | OBS 不要の自前バックグラウンド録画（`nemu_ipc` / Win32 対応、2スレッド書き出し・`--duration` / `--stop-file` 制御・同時コストバー記録） |
+| `daily_farm.py` | デイリー周回の代行（MuMu CN 1600×900）。前回のステージへ移り、理性を OCR で読んで「代理指挥+」の回数を合わせ、理性が尽きるまで出撃する。`--dry-run` / `--max-runs` / `detect` |
+| `daily_base.py` | 基建のデイリーメンテ（MuMu CN 1600×900）。待办事项の受け取り・队列轮换・干员休整、赤金の残量でドローンの行き先を決めて全投入、線索をフレンドへ送って受け取り、基建から出る。`read-gold` / `--skip-*` |
+| `win_ocr.ps1` | Windows 標準の OCR（Windows.Media.Ocr）で画像をまとめて読む。`daily_farm.py` / `daily_base.py` が使う（追加インストール不要） |
+| `templates/mumu-cn-1600x900/` | 画面判定用の UI の切り抜き（ボタンの文字など）と位置（`templates.json`） |
 | `recruit_api.py` | `astesiabot.com/recruitment/` へ公開求人タグ（日中英対応）を POST して確定組み合わせを照会 |
 | `fk_video.py` | 録画 `.mp4`（`ak_recorder.py` / OBS）からコストバー時計で全フレームをゲームティック化し、1 ティック（または N ティック）ごとのコンタクトシートを生成 |
 | `test_core.py` | 実機なしでコストバー検出・ティック換算・動画解析・フレームバッファ変換を検証する単体テスト |
@@ -44,6 +48,49 @@ pip install -r scripts/requirements.txt
    python scripts/step_ctrl.py step --profile knowledge/profiles/default.json --dry-run
    python scripts/step_ctrl.py step --profile knowledge/profiles/default.json --wait-ms 30 --save-dir tmp/step_test
    ```
+
+## デイリー周回の代行（`daily_farm.py`, MuMu CN）
+
+ホーム・終端・ステージ画面のどれかから始められる。結果は JSON で出る（終了コード 0 = 完了、2 = 要確認、1 = エラー）。
+
+```powershell
+# 画面の判定とスコア（何も押さない）。--ocr で理性・コストも読む
+python scripts/daily_farm.py detect --ocr
+# 回数を合わせるところまで（开始行动は押さない）
+python scripts/daily_farm.py --dry-run
+# 本番。理性を使い切ったらホームへ戻る
+python scripts/daily_farm.py
+python scripts/daily_farm.py --max-runs 5
+```
+
+流れ：ホーム → 終端 → 前往上一次作战 → 代理指挥がオンか確かめる → 回数のホイールを 1 段下げてコストの差から 1 回分の理性を求める → 回数 = min(10, 理性 ÷ 1 回分) に合わせる → 开始行动 → 出撃 → 結果 → くり返し → ホーム。
+
+- **开始行动を押す条件**：画面がステージ画面のまま（ホイールなどが開いていない）、読んだコストが「回数 × 1 回分」と一致し、かつ理性以下。どれかが読めない・合わないときは押さずに止まる
+- 理性・コストは切り抜き方を変えて何通りか OCR し、多数決で決める（Windows OCR は切り抜きによって読み落とす値が変わるため）。回数の数字（×1 など 1 文字）は OCR が読み落とすので読まず、コストから求める
+- 知らない画面（理性の回復画面、ポップアップなど）では何も押さずに止まり、スクショを `tmp/daily_farm/<日時>/` に残す
+- 戦闘の終わり際に出る「失误风险」の黄色い帯が 45 秒以上消えないときも止まる
+- 座標・切り抜きは 1600×900 の大陸版クライアント（2026-12-07 時点）で確かめたもの
+
+## 基建のデイリーメンテ（`daily_base.py`, MuMu CN）
+
+ホーム画面から始める（基建の中からだと赤金を読めないので、ドローンは飛ばす）。結果は JSON（終了コード 0 = 完了、2 = 要確認、1 = エラー）。
+
+```powershell
+python scripts/daily_base.py
+# 倉庫の赤金だけ読む（ホーム画面から）
+python scripts/daily_base.py read-gold
+# 部分だけ：ドローン・線索・队列轮换/干员休整を外す、最後に基建に残る
+python scripts/daily_base.py --skip-drones --skip-clues --skip-shift --stay
+```
+
+流れ：倉庫で赤金を読む → 基建 → 🔔 待办事项 → 可收获・订单交付・干员信赖・材料产出を受け取る（材料产出のダイアログは ✓）→ 队列轮换 → 干员休整 → 帯を閉じる（全施設が見える縮小表示になる）→ ドローン → 会客室の線索 → 首页 → 離脱の確認 ✓。
+
+- **ドローン**（ユーザーの方針）：赤金 ≥ 500 → 貿易所。注文ごとの「无人机协助 → 最多 → 确定」を、ドローンが尽きるか注文が 10/10 になるまでくり返す（1 注文およそ 70 機）。赤金 < 500 → 製造所の一覧から赤金を作っている所を探し、▶▶ → 最多 → 确定。赤金が読めないときはドローンを使わない
+- **線索**：快捷传递重复线索（重複分）→ 在庫が 6 以下になるまで手持ちの先頭をフレンドへ送る → 接收线索の全部收取 → 每日の線索を领取
+- 専精訓練は扱わない（素材を使うので、別の実験で個別に呼ぶ）。帯に残っていると notes に出る
+- 通信中の表示（「正在提交反馈至神经……」）でタップが消えることがある。押した画面がまだ出ているときだけ押し直し、別の画面なら止まる
+- 基建の数字の 0 は斜線つき（Ø）で、日本語 OCR は「の」と読むので 0 に直して読む
+- 大陸版はときどきタイトル画面へ戻される（再ログイン）。その場合は知らない画面として止まるので、开始唤醒 を押してからやり直す
 
 ## 安全設計
 

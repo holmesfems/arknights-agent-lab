@@ -51,9 +51,15 @@ arknights-agent-lab/
     ├── ak_recorder.py             # OBS 不要の自前 60fps バックグラウンド録画
     ├── cost_bar.py                # コストバー計測・自動較正（--sample / --calib）
     ├── step_ctrl.py               # 疑似ターン制の原子ステップ＆バッチ実行（step / pause-action / batch 等）
+    ├── daily_farm.py              # デイリー周回の代行（代理指挥+ の回数を理性から決めて出撃、理性ガード付き）
+    ├── daily_base.py              # 基建のデイリーメンテ（待办事项の受け取り・ドローン・線索・退出）
+    ├── win_ocr.ps1                # Windows 標準 OCR のバッチ読み取り（daily_farm.py / daily_base.py が使用）
+    ├── templates/                 # 画面判定用の UI 切り抜き（mumu-cn-1600x900/）
     ├── recruit_api.py             # 公開求人タグ照会ヘルパー（astesiabot.com/recruitment/）
     ├── fk_video.py                # 録画のコストバー時計解析・1F コンタクトシート生成
-    └── test_core.py               # オフライン単体テスト
+    ├── test_core.py               # オフライン単体テスト
+    ├── test_daily_farm.py         # daily_farm.py のオフラインテスト（疑似ゲームで流れと理性ガードを検証）
+    └── test_daily_base.py         # daily_base.py のオフラインテスト（疑似基建で流れと知らない画面での停止を検証）
 ```
 
 ## クイックスタート
