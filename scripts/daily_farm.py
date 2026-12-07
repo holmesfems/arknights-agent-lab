@@ -515,9 +515,15 @@ class DailyFarm:
         self.result.runs += target
         return True
 
-    def run(self, max_runs: int | None = None, dry_run: bool = False, go_home: bool = True) -> FarmResult:
+    def run(self, max_runs: int | None = None, dry_run: bool = False, go_home: bool = True,
+            entry: Callable[[], None] | None = None) -> FarmResult:
+        """`entry` (e.g. event_farm.EventStage.goto) opens the stage screen instead of 前往上一次作战."""
         try:
-            self.goto_stage()
+            if entry is None:
+                self.goto_stage()
+            else:
+                entry()
+                self.wait_for({"stage"}, timeout_s=10)
             self.ensure_auto_on()
             nums = self.read_numbers()
             if nums.sanity is None:

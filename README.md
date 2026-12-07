@@ -55,6 +55,10 @@ arknights-agent-lab/
     ├── daily_base.py              # 基建のデイリーメンテ（待办事项の受け取り・ドローン・線索・退出）
     ├── daily_recruit.py           # 公開求人のデイリー（聘用・タグを読んで確定の組み合わせ・9 時間で募集）
     ├── daily_shop.py              # 信用交易所のデイリー（信用の受け取り・左上から買って足りなくなったら止まる）
+    ├── daily_all.py               # デイリーを全部まとめて（剿灭 → 周回 → 基建 → 求人 → 信用交易所 → 任務）
+    ├── annihilation.py            # 剿灭作战（当期委托・全权委托のみ）
+    ├── event_farm.py              # 登録イベントの周回ステージ選び（ドロップ在庫が最少のステージ）
+    ├── daily_missions.py          # 任務の報酬の受け取り（日常・周常の收集全部）
     ├── win_ocr.ps1                # Windows 標準 OCR のバッチ読み取り（daily_*.py が使用、-Lang で言語指定）
     ├── templates/                 # 画面判定用の UI 切り抜き（mumu-cn-1600x900/）
     ├── recruit_api.py             # 公開求人タグ照会ヘルパー（astesiabot.com/recruitment/）
@@ -63,6 +67,9 @@ arknights-agent-lab/
     ├── test_daily_farm.py         # daily_farm.py のオフラインテスト（疑似ゲームで流れと理性ガードを検証）
     ├── test_daily_base.py         # daily_base.py のオフラインテスト（疑似基建で流れと知らない画面での停止を検証）
     ├── test_daily_recruit.py      # daily_recruit.py のオフラインテスト（タグの選び方・更新・★6 の枠を残す）
+    ├── test_daily_all.py          # daily_all.py / event_farm.py のオフラインテスト
+    ├── test_annihilation.py       # annihilation.py のオフラインテスト
+    ├── test_daily_missions.py     # daily_missions.py のオフラインテスト
     └── test_daily_shop.py         # daily_shop.py のオフラインテスト（売り切れ・信用不足で止まる・信用以外の値段で止まる）
 ```
 

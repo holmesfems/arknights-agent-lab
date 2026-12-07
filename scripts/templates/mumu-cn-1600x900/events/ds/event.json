@@ -1,0 +1,17 @@
+{
+ "name": "星星不愿入睡",
+ "code": "DS",
+ "battle_end": "2026-12-16T03:59:00+08:00",
+ "verified": "2026-12-07",
+ "route": [
+  {"tap": [1460, 230], "expect": "hub", "timeout": 25, "note": "home: top-right event banner"},
+  {"tap": [1320, 770], "expect": "map", "timeout": 15, "note": "hub: 美梦时间 (stage map)"}
+ ],
+ "hub": {"template": "hub.png", "box": [1195, 72, 1400, 102]},
+ "stages": {
+  "DS-6": {"drop": "酮凝集组"},
+  "DS-7": {"drop": "凝胶"},
+  "DS-8": {"drop": "类凝结核"}
+ },
+ "notes": "Last 3 drop stages (DS-ST-3 after DS-8 is a story stage). Part 2 (嬉闹惊梦) opens 2026-12-09 16:00 and has no farm stages in this config."
+}
