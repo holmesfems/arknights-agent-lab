@@ -1,4 +1,4 @@
-"""Daily public recruitment (公开招募) for the MuMu CN client (1600x900).
+"""Daily public recruitment (公开招募 / 公開求人) on MuMu (1600x900), CN or JP client (--region).
 
 1. Hire every finished slot (聘用候选人 -> SKIP -> tap through).
 2. For every empty slot: read the 5 tags (tag templates first, then zh-Hans OCR
@@ -8,8 +8,12 @@
    - refresh the tags while 联络次数 lasts (free), or
    - recruit with no tags.
    Time is always 09:00:00 (hour ▼ once from 01 wraps to 09; verified on screen).
-3. A slot showing 高级资深干员 (possible ★6), or with a tag that cannot be read, is
-   left alone for the user.
+3. A slot showing 高级资深干员 / 上級エリート (possible ★6), or with a tag that cannot
+   be read, is left alone for the user.
+
+The JP client has the same layout and tap positions as CN; only the tag words, the
+OCR language and the text templates (scripts/templates/mumu-jp-1600x900/) differ.
+astesiabot shortens JP class tags in its reply (先鋒タイプ -> 先鋒); they are mapped back.
 
 Never tapped: 立即招募 (uses 加急许可), 停止招募.
 Unknown screens -> stop (exit 2) with a screenshot.
@@ -18,6 +22,7 @@ Usage:
   python scripts/daily_recruit.py
   python scripts/daily_recruit.py --no-refresh
   python scripts/daily_recruit.py read-tags        # on the recruit setup screen
+  python scripts/daily_recruit.py --region jp
 """
 
 from __future__ import annotations
@@ -46,7 +51,35 @@ TAGS_CN = (
     "近卫干员 狙击干员 重装干员 医疗干员 辅助干员 术师干员 特种干员 先锋干员 近战位 远程位 新手 资深干员 "
     "高级资深干员 治疗 支援 输出 群攻 减速 生存 防护 削弱 位移 控场 爆发 召唤 快速复活 费用回复 支援机械 元素"
 ).split()
-TOP_TAG = "高级资深干员"  # possible ★6: left for the user
+TAGS_JP = (
+    "前衛タイプ 狙撃タイプ 重装タイプ 医療タイプ 補助タイプ 術師タイプ 特殊タイプ 先鋒タイプ 近距離 遠距離 初期 エリート "
+    "上級エリート 治療 支援 火力 範囲攻撃 減速 生存 防御 弱化 強制移動 牽制 爆発力 召喚 高速再配置 COST回復 ロボット 元素"
+).split()
+
+
+@dataclass(frozen=True)
+class Region:
+    name: str
+    tags: tuple[str, ...]  # the tag words as the screen shows them
+    top_tag: str  # possible ★6: left for the user
+    ocr_lang: str
+    template_dir: Path
+    api_strip: str = ""  # suffix astesiabot drops from tags in its reply
+    ocr_fixes: tuple[tuple[str, str], ...] = ()
+
+    def to_api(self, tag: str) -> str:
+        return tag.removesuffix(self.api_strip) if self.api_strip else tag
+
+    def from_api(self, name: str) -> str:
+        return next((t for t in self.tags if self.to_api(t) == name), name)
+
+
+REGIONS = {
+    "cn": Region("cn", tuple(TAGS_CN), "高级资深干员", "zh-Hans-CN", TEMPLATE_DIR, ocr_fixes=(("千", "干"),)),
+    "jp": Region("jp", tuple(TAGS_JP), "上級エリート", "ja-JP", SCRIPTS_DIR / "templates" / "mumu-jp-1600x900", api_strip="タイプ"),
+}
+CN = REGIONS["cn"]
+TOP_TAG = CN.top_tag
 
 TAP = {
     "home_recruit": (1295, 640),
@@ -64,6 +97,7 @@ SLOT_HIRE_TAP = (405, 477)  # slot 1; add the slot offset
 SLOT_START_TAP = (405, 380)
 TAG_BOXES = ((470, 450, 650, 508), (678, 450, 858, 508), (887, 450, 1067, 508), (470, 540, 650, 598), (678, 540, 858, 598))
 TAG_TEMPLATE_TH = 0.9
+TAG_TEMPLATE_MARGIN = 0.03  # best must beat the runner-up by this (JP 近距離 / 遠距離 score ~0.93 against each other)
 TAG_OCR_VARIANTS = ((2, False), (3, False), (3, True), (2, True))
 MAX_REFRESH = 3
 
@@ -71,12 +105,17 @@ MAX_REFRESH = 3
 # ----------------------------------------------------------------------------- pure helpers
 
 
-def snap_tag(text: str) -> str | None:
-    t = re.sub(r"\s+", "", text).replace("千", "干")
+def snap_tag(text: str, region: Region = CN) -> str | None:
+    t = re.sub(r"\s+", "", text)
+    for a, b in region.ocr_fixes:
+        t = t.replace(a, b)
     if not t:
         return None
-    best = max(TAGS_CN, key=lambda v: difflib.SequenceMatcher(None, t, v).ratio())
-    return best if difflib.SequenceMatcher(None, t, best).ratio() >= 0.5 else None
+    ranked = sorted(((difflib.SequenceMatcher(None, t, v).ratio(), v) for v in region.tags), reverse=True)
+    (r1, best), (r2, _) = ranked[0], ranked[1]
+    if r1 < 0.5 or r1 == r2:  # a tie (e.g. JP "距離" -> 近距離 / 遠距離) is not a reading
+        return None
+    return best
 
 
 def parse_reply(reply: str) -> list[tuple[list[str], list[int]]]:
@@ -98,10 +137,11 @@ def best_combo(combos: Sequence[tuple[list[str], list[int]]], min_star: int = 4)
     return tags, star
 
 
-def query_combos(tags: Sequence[str]) -> list[tuple[list[str], list[int]]]:
+def query_combos(tags: Sequence[str], region: Region = CN) -> list[tuple[list[str], list[int]]]:
     from recruit_api import query_tags
 
-    return parse_reply(query_tags(list(tags)).get("reply", ""))
+    combos = parse_reply(query_tags([region.to_api(t) for t in tags]).get("reply", ""))
+    return [([region.from_api(n) for n in names], stars) for names, stars in combos]
 
 
 def tag_selected(bgr: np.ndarray, box: tuple[int, int, int, int]) -> bool:
@@ -138,9 +178,12 @@ class DailyRecruit(ScreenRunner):
     TAP = TAP
 
     def __init__(self, be: Any, ocr: Any, detector: ScreenDetector, save_dir: Path | None = None,
-                 combos: Callable[[Sequence[str]], list] = query_combos, template_dir: Path = TEMPLATE_DIR, **kw: Any) -> None:
+                 combos: Callable[[Sequence[str]], list] | None = None, region: Region = CN,
+                 template_dir: Path | None = None, **kw: Any) -> None:
         super().__init__(be, ocr, detector, save_dir, **kw)
-        self.combos = combos
+        self.region = region
+        self.combos = combos or (lambda tags: query_combos(tags, region))
+        template_dir = template_dir or region.template_dir
         meta = json.loads((template_dir / "templates.json").read_text(encoding="utf-8"))
         self.rel = meta["search"]
         self.rel_tpl = {n: cv2.imread(str(template_dir / f"{n}.png")) for n in ("slot_hire", "slot_start", "slot_running")}
@@ -162,9 +205,10 @@ class DailyRecruit(ScreenRunner):
         pending = []
         for i, (x0, y0, x1, y1) in enumerate(TAG_BOXES):
             reg = bgr[y0:y1, x0:x1]
-            best = max(((cv2.minMaxLoc(cv2.matchTemplate(reg, t, cv2.TM_CCOEFF_NORMED))[1], lab) for lab, t in self.tag_tpl
-                        if t.shape[0] <= reg.shape[0] and t.shape[1] <= reg.shape[1]), default=(0.0, None))
-            tags.append(best[1] if best[0] >= TAG_TEMPLATE_TH else None)
+            ranked = sorted(((cv2.minMaxLoc(cv2.matchTemplate(reg, t, cv2.TM_CCOEFF_NORMED))[1], lab) for lab, t in self.tag_tpl
+                             if t.shape[0] <= reg.shape[0] and t.shape[1] <= reg.shape[1]), reverse=True) + [(0.0, None)] * 2
+            (s1, lab1), (s2, _) = ranked[0], ranked[1]
+            tags.append(lab1 if s1 >= TAG_TEMPLATE_TH and s1 - s2 >= TAG_TEMPLATE_MARGIN else None)
             if tags[-1] is None:
                 pending.append(i)
         if pending:
@@ -172,7 +216,7 @@ class DailyRecruit(ScreenRunner):
             texts = self.ocr.read(imgs)
             n = len(TAG_OCR_VARIANTS)
             for k, i in enumerate(pending):
-                votes = [snap_tag(t) for t in texts[k * n : (k + 1) * n]]
+                votes = [snap_tag(t, self.region) for t in texts[k * n : (k + 1) * n]]
                 counts = {v: votes.count(v) for v in set(votes) if v}
                 if counts:
                     lab, c = max(counts.items(), key=lambda kv: kv[1])
@@ -219,9 +263,10 @@ class DailyRecruit(ScreenRunner):
             rep.tags = tags
             self.log.append(f"slot {i + 1} tags {tags}")
             unread = [k + 1 for k, t in enumerate(tags) if t is None]
-            if TOP_TAG in tags or unread:  # an unreadable tag could be 高级资深干员: never refresh it away
+            top = self.region.top_tag
+            if top in tags or unread:  # an unreadable tag could be the ★6 tag: never refresh it away
                 rep.action = "left_for_user"
-                rep.note = "高级资深干员 (possible ★6)" if TOP_TAG in tags else f"unreadable tag(s) at {unread}"
+                rep.note = f"{top} (possible ★6)" if top in tags else f"unreadable tag(s) at {unread}"
                 self.snapshot(bgr, f"slot{i + 1}_left_for_user")
                 self.tap("cancel")
                 self.wait_seen(["recruit_list"], 8)
@@ -290,6 +335,7 @@ class DailyRecruit(ScreenRunner):
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--profile", default="knowledge/profiles/mumu-cn.json")
+    p.add_argument("--region", choices=sorted(REGIONS), default="cn", help="Game client: cn (大陆版) or jp (日本版)")
     sub = p.add_subparsers(dest="cmd")
     sub.add_parser("read-tags", help="Read the tags on the current recruit setup screen")
     p.add_argument("--no-refresh", action="store_true", help="Do not use 联络次数 to refresh tags")
@@ -303,10 +349,12 @@ def main() -> None:
     save_dir = Path(args.save_dir) if args.save_dir else Path("tmp") / "daily_recruit" / time.strftime("%Y%m%d_%H%M%S")
     try:
         with open_backend(load_cfg(args.profile)) as be:
-            runner = DailyRecruit(be, WinOcr(lang="zh-Hans-CN"), ScreenDetector(), save_dir=save_dir)
+            region = REGIONS[args.region]
+            runner = DailyRecruit(be, WinOcr(lang=region.ocr_lang), ScreenDetector(region.template_dir), save_dir=save_dir,
+                                  region=region)
             if args.cmd == "read-tags":
                 tags = runner.read_tags(runner.frame())
-                print(json.dumps({"tags": tags, "combos": query_combos([t for t in tags if t])}, ensure_ascii=False))
+                print(json.dumps({"tags": tags, "combos": query_combos([t for t in tags if t], region)}, ensure_ascii=False))
                 sys.exit(0)
             res = runner.run(refresh=not args.no_refresh, go_home=not args.stay)
         out = {k: v for k, v in res.__dict__.items() if k != "slots"}

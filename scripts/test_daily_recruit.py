@@ -3,6 +3,7 @@ full flow against a fake recruit screen (frames are built from the real UI templ
 
 from __future__ import annotations
 
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -17,23 +18,36 @@ if str(SCRIPTS_DIR) not in sys.path:
 
 import daily_recruit as drm
 from daily_farm import REF_H, REF_W, TEMPLATE_DIR, ScreenDetector
-from daily_recruit import SLOT_OFFSETS, TAG_BOXES, TAP, DailyRecruit, best_combo, parse_reply, snap_tag
+from daily_recruit import REGIONS, SLOT_OFFSETS, TAG_BOXES, TAP, DailyRecruit, best_combo, parse_reply, query_combos, snap_tag
 
-DET = ScreenDetector()
-REL = {n: cv2.imread(str(TEMPLATE_DIR / f"{n}.png")) for n in ("slot_hire", "slot_start", "slot_running")}
-_idx = __import__("json").loads((TEMPLATE_DIR / "recruit_tags" / "index.json").read_text(encoding="utf-8"))
-TAG_IMG = {lab: cv2.imread(str(TEMPLATE_DIR / "recruit_tags" / f)) for f, lab in _idx.items()}
-TAG_IMG["高级资深干员"] = np.random.default_rng(6).integers(0, 255, (42, 160, 3), dtype=np.uint8)  # not in the library
-REL_BOX = __import__("json").loads((TEMPLATE_DIR / "templates.json").read_text(encoding="utf-8"))["search"]
+JP = REGIONS["jp"]
+
+
+class Assets:
+    """The real UI templates of one client, used to draw the fake screens."""
+
+    def __init__(self, template_dir: Path, top_tag: str) -> None:
+        self.det = ScreenDetector(template_dir)
+        self.rel = {n: cv2.imread(str(template_dir / f"{n}.png")) for n in ("slot_hire", "slot_start", "slot_running")}
+        idx = json.loads((template_dir / "recruit_tags" / "index.json").read_text(encoding="utf-8"))
+        self.tag_img = {lab: cv2.imread(str(template_dir / "recruit_tags" / f)) for f, lab in idx.items()}
+        self.tag_img[top_tag] = np.random.default_rng(6).integers(0, 255, (42, 160, 3), dtype=np.uint8)  # not in the library
+        self.top_tag = top_tag
+        self.rel_box = json.loads((template_dir / "templates.json").read_text(encoding="utf-8"))["search"]
+
+
+CN_ASSETS = Assets(TEMPLATE_DIR, "高级资深干员")
+JP_ASSETS = Assets(JP.template_dir, JP.top_tag)
+DET = CN_ASSETS.det
 
 
 def canvas() -> np.ndarray:
     return np.full((REF_H, REF_W, 3), 60, dtype=np.uint8)
 
 
-def paste_box(bgr: np.ndarray, name: str) -> None:
-    x0, y0, x1, y1 = DET.boxes[name]
-    bgr[y0:y1, x0:x1] = DET.templates[name]
+def paste_box(bgr: np.ndarray, name: str, det: ScreenDetector = DET) -> None:
+    x0, y0, x1, y1 = det.boxes[name]
+    bgr[y0:y1, x0:x1] = det.templates[name]
 
 
 def near(xy: tuple[int, int], target: tuple[int, int], tol: int = 25) -> bool:
@@ -51,6 +65,12 @@ def fake_combos(tags: Sequence[str]) -> list:
     return parse_reply(reply)
 
 
+def fake_combos_jp(tags: Sequence[str]) -> list:
+    if "先鋒タイプ" in tags and "COST回復" in tags:
+        return [(["先鋒タイプ", "COST回復"], [5])]
+    return []
+
+
 class TestHelpers(unittest.TestCase):
     def test_snap(self) -> None:
         self.assertEqual(snap_tag("近卫千员"), "近卫干员")
@@ -58,6 +78,26 @@ class TestHelpers(unittest.TestCase):
         self.assertEqual(snap_tag("费用回"), "费用回复")
         self.assertIsNone(snap_tag(""))
         self.assertIsNone(snap_tag("ABC"))
+
+    def test_snap_jp(self) -> None:
+        self.assertEqual(snap_tag("先鋒タイフ", JP), "先鋒タイプ")
+        self.assertEqual(snap_tag("COST回復", JP), "COST回復")
+        self.assertEqual(snap_tag("上級エリ一ト", JP), "上級エリート")
+        self.assertEqual(snap_tag("遠距離", JP), "遠距離")
+        self.assertIsNone(snap_tag("距離", JP))  # 近距離 / 遠距離 tie
+
+    def test_query_combos_jp_maps_names(self) -> None:
+        import recruit_api
+
+        sent = []
+        orig = recruit_api.query_tags
+        recruit_api.query_tags = lambda tags: sent.append(tags) or {"reply": "先鋒+支援 ->★5\nズィマー\n上級エリート ->★6\nエクシア\n"}
+        try:
+            r = query_combos(["先鋒タイプ", "支援", "上級エリート"], JP)
+        finally:
+            recruit_api.query_tags = orig
+        self.assertEqual(sent, [["先鋒", "支援", "上級エリート"]])
+        self.assertEqual(r, [(["先鋒タイプ", "支援"], [5]), (["上級エリート"], [6])])
 
     def test_parse_reply(self) -> None:
         r = parse_reply("远程位+防护 ->★5\nビーズワクス\n防护+位移 ->★5\nクロワッサン\n位移 ->★4,5\nクロワッサン\n")
@@ -71,7 +111,9 @@ class TestHelpers(unittest.TestCase):
 
 
 class FakeRecruit:
-    def __init__(self, slots: Sequence[str], tag_sets: Sequence[Sequence[str | None]], refresh_left: int = 3, screen: str = "home"):
+    def __init__(self, slots: Sequence[str], tag_sets: Sequence[Sequence[str | None]], refresh_left: int = 3, screen: str = "home",
+                 assets: Assets = CN_ASSETS):
+        self.a = assets
         self.slots = list(slots)
         self.tag_sets = [list(t) for t in tag_sets]  # dealt in order: each slot opening / refresh takes the next set
         self.refresh_left = refresh_left
@@ -96,28 +138,28 @@ class FakeRecruit:
     def render(self) -> np.ndarray:
         s, bgr = self.screen, canvas()
         if s == "home":
-            paste_box(bgr, "home")
+            paste_box(bgr, "home", self.a.det)
         elif s == "list":
-            paste_box(bgr, "recruit_list")
+            paste_box(bgr, "recruit_list", self.a.det)
             for i, st in enumerate(self.slots):
                 dx, dy = SLOT_OFFSETS[i]
-                x0, y0, x1, y1 = REL_BOX[f"slot_{st}"]
-                bgr[y0 + dy : y1 + dy, x0 + dx : x1 + dx] = REL[f"slot_{st}"]
+                x0, y0, x1, y1 = self.a.rel_box[f"slot_{st}"]
+                bgr[y0 + dy : y1 + dy, x0 + dx : x1 + dx] = self.a.rel[f"slot_{st}"]
         elif s in ("setup", "refresh_confirm"):
-            paste_box(bgr, "recruit_setup")
+            paste_box(bgr, "recruit_setup", self.a.det)
             if self.refresh_left > 0:
-                paste_box(bgr, "recruit_refresh_on")
+                paste_box(bgr, "recruit_refresh_on", self.a.det)
             if self.hour == 9:
-                paste_box(bgr, "recruit_hour_09")
+                paste_box(bgr, "recruit_hour_09", self.a.det)
             for k, (x0, y0, x1, y1) in enumerate(TAG_BOXES):
                 if self.sel[k]:
                     bgr[y0:y1, x0:x1] = (255, 0, 0)
                 elif self.tags[k]:
-                    bgr[y0 + 8 : y1 - 8, x0 + 10 : x1 - 10] = TAG_IMG[self.tags[k]]
+                    bgr[y0 + 8 : y1 - 8, x0 + 10 : x1 - 10] = self.a.tag_img[self.tags[k]]
             if s == "refresh_confirm":
-                paste_box(bgr, "refresh_confirm")
+                paste_box(bgr, "refresh_confirm", self.a.det)
         elif s == "skip":
-            paste_box(bgr, "recruit_skip")
+            paste_box(bgr, "recruit_skip", self.a.det)
         return bgr
 
     def click_rel(self, rx: float, ry: float) -> None:
@@ -183,14 +225,15 @@ class FakeOcr:
         return [self.text] * len(images)
 
 
-def make(game: FakeRecruit, combos=fake_combos, ocr_text: str = "") -> DailyRecruit:
+def make(game: FakeRecruit, combos=fake_combos, ocr_text: str = "", region=REGIONS["cn"]) -> DailyRecruit:
     t = [0.0]
 
     def sleep(s: float) -> None:
         t[0] += s
 
-    r = DailyRecruit(game, FakeOcr(ocr_text), DET, combos=combos, sleep=sleep, clock=lambda: t[0], poll_s=0.5)
-    r.tag_tpl.append(("高级资深干员", TAG_IMG["高级资深干员"]))
+    r = DailyRecruit(game, FakeOcr(ocr_text), game.a.det, combos=combos, region=region,
+                     sleep=sleep, clock=lambda: t[0], poll_s=0.5)
+    r.tag_tpl.append((game.a.top_tag, game.a.tag_img[game.a.top_tag]))
     return r
 
 
@@ -274,6 +317,42 @@ class TestFlow(unittest.TestCase):
         res = make(g).run()
         self.assertEqual(res.status, "needs_attention")
         self.assertEqual(g.taps, [])
+
+
+class TestFlowJP(unittest.TestCase):
+    def test_hire_and_start(self) -> None:
+        g = FakeRecruit(["hire", "running", "running", "running"],
+                        [["近距離", "COST回復", "先鋒タイプ", "遠距離", "治療"]], assets=JP_ASSETS)
+        res = make(g, combos=fake_combos_jp, region=JP).run()
+        self.assertEqual(res.status, "ok", res.reason)
+        self.assertEqual(res.hired, 1)
+        self.assertEqual(res.slots[0].tags, ["近距離", "COST回復", "先鋒タイプ", "遠距離", "治療"])
+        self.assertEqual(g.started, [{"slot": 1, "hour": 9, "tags": ["COST回復", "先鋒タイプ"]}])
+        self.assertEqual(g.screen, "home")
+        self.assertEqual(g.unknown_taps, [])
+
+    def test_refresh_then_no_tags(self) -> None:
+        none5 = ["前衛タイプ", "医療タイプ", "術師タイプ", "先鋒タイプ", "火力"]
+        g = FakeRecruit(["start", "running", "running", "running"], [none5] * 4, assets=JP_ASSETS)
+        res = make(g, combos=fake_combos_jp, region=JP).run()
+        self.assertEqual(res.slots[0].refreshes, 3)
+        self.assertEqual(g.started, [{"slot": 1, "hour": 9, "tags": []}])
+
+    def test_top_tag_left_for_user(self) -> None:
+        g = FakeRecruit(["start", "running", "running", "running"],
+                        [["上級エリート", "COST回復", "先鋒タイプ", "遠距離", "治療"]], assets=JP_ASSETS)
+        res = make(g, combos=fake_combos_jp, region=JP).run()
+        self.assertEqual(res.slots[0].action, "left_for_user")
+        self.assertIn("上級エリート", res.slots[0].note)
+        self.assertEqual(g.started, [])
+
+    def test_ocr_fallback_jp(self) -> None:
+        g = FakeRecruit(["start", "running", "running", "running"],
+                        [[None, "COST回復", "近距離", "遠距離", "治療"]], assets=JP_ASSETS)
+        res = make(g, combos=fake_combos_jp, ocr_text="先鋒タイフ", region=JP).run()
+        self.assertEqual(res.slots[0].tags[0], "先鋒タイプ")
+        self.assertEqual(res.slots[0].chosen, ["先鋒タイプ", "COST回復"])
+        self.assertEqual(g.started, [{"slot": 1, "hour": 9, "tags": [None, "COST回復"]}])  # the fake only knows its pictures
 
 
 if __name__ == "__main__":
