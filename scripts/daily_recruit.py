@@ -191,7 +191,9 @@ class DailyRecruit(ScreenRunner):
     def hire(self, i: int) -> None:
         dx, dy = SLOT_OFFSETS[i]
         self.tap(f"hire_{i + 1}", (SLOT_HIRE_TAP[0] + dx, SLOT_HIRE_TAP[1] + dy))
-        name, _ = self.wait_seen(["recruit_skip", "recruit_list"], 12)
+        # Wait for SKIP only: right after the tap the recruit list is still shown, so
+        # accepting it here would count the hire before the animation even starts.
+        name, _ = self.wait_seen(["recruit_skip"], 12, optional=True)
         if name == "recruit_skip":
             self.tap("skip")
             self.sleep(2.5)

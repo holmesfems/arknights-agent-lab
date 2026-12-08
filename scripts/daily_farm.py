@@ -473,10 +473,12 @@ class DailyFarm:
             return False
 
         self.tap("stage_start")
-        scr, bgr = self.wait_for({"squad", "stage"}, timeout_s=15)
-        if scr != "squad":
-            self.snapshot(bgr, "no_squad_screen")
-            raise NeedsAttention("squad screen did not appear after 开始行动")
+        # Wait for the squad screen only: right after the tap the stage screen is still
+        # shown, so accepting "stage" here would stop on the first frame.
+        try:
+            self.wait_for({"squad"}, timeout_s=15)
+        except NeedsAttention as e:
+            raise NeedsAttention(f"squad screen did not appear after 开始行动 ({e})") from e
         self.tap("squad_start")
 
         t0 = self.clock()

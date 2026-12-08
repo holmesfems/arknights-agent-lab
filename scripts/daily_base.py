@@ -87,6 +87,8 @@ TAP = {
     "clue_receive_all": (1330, 857),
     "clue_daily_claim": (1005, 720),
     "clue_daily_close": (1237, 127),
+    "clue_quick_place": (1490, 818),
+    "clue_unlock": (850, 813),
     "nav_home_button": (335, 47),
     "nav_home_item": (115, 300),
     "leave_confirm": (1053, 618),
@@ -99,6 +101,10 @@ BAR_COLLECT = ("collect_products", "deliver_orders", "collect_trust", "collect_m
 BAR_POINTERS = ("fatigue", "clues", "mastery")  # only highlight a facility
 DRONE_ROW = (330, 585, REF_W, 650)
 CLUE_DAILY_BUTTON = (890, 695, 1125, 750)
+CLUE_QUICK_PLACE_BUTTON = (1395, 795, 1590, 845)  # orange while held clues fit empty board slots
+CLUE_UNLOCK_BUTTON = (760, 785, 1000, 840)  # grey 6/7 (mean ~143) -> white 7/7 (mean ~225)
+CLUE_UNLOCK_BRIGHT = 190
+CLUE_EXCHANGE_ORANGE = 0.08  # the orange "线索交流开启中" line replaces the button while it runs (~0.17)
 
 OCR_BOXES = {
     # rel. to the icon box; tight crops lose digits ("9" for 963), so only the wider ones
@@ -178,6 +184,18 @@ def find_all(bgr: np.ndarray, tpl: np.ndarray, region: tuple[int, int, int, int]
     return out
 
 
+def orange_ratio(bgr: np.ndarray, box: tuple[int, int, int, int]) -> float:
+    x0, y0, x1, y1 = box
+    hsv = cv2.cvtColor(bgr[y0:y1, x0:x1], cv2.COLOR_BGR2HSV)
+    h, sat, v = hsv[..., 0], hsv[..., 1], hsv[..., 2]
+    return float(((h > 5) & (h < 25) & (sat > 150) & (v > 180)).mean())
+
+
+def mean_brightness(bgr: np.ndarray, box: tuple[int, int, int, int]) -> float:
+    x0, y0, x1, y1 = box
+    return float(bgr[y0:y1, x0:x1].mean())
+
+
 def blue_ratio(bgr: np.ndarray, box: tuple[int, int, int, int]) -> float:
     x0, y0, x1, y1 = box
     reg = bgr[y0:y1, x0:x1].astype(int)
@@ -206,6 +224,9 @@ class BaseResult:
     clue_count_end: int | None = None
     clues_received: bool = False
     daily_clue: str = "not_tried"
+    clues_placed: bool = False
+    clue_exchange: str = "not_tried"  # started / running / not_ready / not_tried
+    bar_collected_after_drones: list[str] = field(default_factory=list)
     notes: list[str] = field(default_factory=list)
     screenshots: list[str] = field(default_factory=list)
 
@@ -353,18 +374,15 @@ class DailyBase(ScreenRunner):
         name, bgr = self.tap_expect("bell", ["todo_bar"], "base", optional=True)
         return bgr if name else None
 
-    def do_bar(self, shift: bool) -> None:
-        bgr = self.open_bar()
-        if bgr is None:
-            self.result.notes.append("待办事项 bar did not open")
-            return
+    def collect_bar(self, bgr: np.ndarray, collected: list[str]) -> np.ndarray | None:
+        """Tap every collect label of the open bar; returns the frame with the bar open (None: it closed)."""
         for _ in range(12):
             labels = self.bar_labels(bgr)
             todo = [n for n in BAR_COLLECT if n in labels]
             if not todo:
                 break
             self.tap(todo[0], labels[todo[0]])
-            self.result.bar_collected.append(todo[0])
+            collected.append(todo[0])
             self.sleep(2.0)
             bgr = self.frame()
             if self.seen(bgr, "item_dialog"):
@@ -374,7 +392,17 @@ class DailyBase(ScreenRunner):
             if not self.seen(bgr, "todo_bar"):
                 bgr = self.open_bar()
                 if bgr is None:
-                    return
+                    return None
+        return bgr
+
+    def do_bar(self, shift: bool) -> None:
+        bgr = self.open_bar()
+        if bgr is None:
+            self.result.notes.append("待办事项 bar did not open")
+            return
+        bgr = self.collect_bar(bgr, self.result.bar_collected)
+        if bgr is None:
+            return
         if shift:
             for name in ("rotate_queue", "rest"):
                 labels = self.bar_labels(bgr)
@@ -405,6 +433,17 @@ class DailyBase(ScreenRunner):
         if not any(tiles.values()):
             self.snapshot(bgr, "overview_no_tiles")
         return tiles
+
+    def collect_after_drones(self) -> None:
+        """Drones finish orders / products at once: collect them from the bar again."""
+        self.sleep(1.5)
+        bgr = self.open_bar()
+        if bgr is None:
+            self.result.notes.append("待办事项 bar did not open after the drones")
+            return
+        if self.collect_bar(bgr, self.result.bar_collected_after_drones) is not None:
+            self.tap("bar_blank")
+            self.sleep(1.5)
 
     def back_to_base(self) -> None:
         for _ in range(3):
@@ -473,16 +512,66 @@ class DailyBase(ScreenRunner):
             self.result.notes.append("no factory is producing 赤金")
         self.back_to_base()
 
-    def clues(self, tile: tuple[int, int]) -> None:
-        self.tap("tile_reception", tile)
-        self.sleep(2.5)
+    def open_clue_board(self) -> None:
         self.tap("room_panel_clue")
         self.wait_seen(["clue_board"], 10)
-        # give
+
+    def clues(self, tile: tuple[int, int]) -> None:
+        """Send duplicates (frees room) -> receive -> daily -> fill the board and unlock (线索交流)
+        -> send held clues down to CLUE_KEEP. The manual sends come after the board is filled
+        so a clue the board still needs is not sent to a friend."""
+        self.tap("tile_reception", tile)
+        self.sleep(2.5)
+        self.open_clue_board()
+        self.give_clues(manual=False)
+        # receive
+        name, _ = self.tap_expect("clue_receive_open", ["clue_receive"], "clue_board", optional=True)
+        if name:
+            self.tap("clue_receive_all")
+            self.result.clues_received = True
+            self.sleep(2.0)
+            self.tap("back")
+            self.sleep(2.0)
+            self.open_clue_board()
+        # daily
+        _, bgr = self.tap_expect("clue_daily_open", ["clue_daily"], "clue_board")
+        if blue_ratio(bgr, CLUE_DAILY_BUTTON) > 0.4:
+            self.tap("clue_daily_claim")
+            self.sleep(2.0)
+            self.result.daily_clue = "claimed"
+        else:
+            self.result.daily_clue = "nothing_to_claim"
+            self.tap("clue_daily_close")
+            self.sleep(1.0)
+        _, bgr = self.wait_seen(["clue_board"], 8)
+        self.place_and_unlock(bgr)
+        self.give_clues(manual=True)
+
+    def place_and_unlock(self, bgr: np.ndarray) -> None:
+        if orange_ratio(bgr, CLUE_QUICK_PLACE_BUTTON) > 0.4:
+            self.tap("clue_quick_place")
+            self.result.clues_placed = True
+            self.sleep(2.5)
+            bgr = self.frame()
+        if orange_ratio(bgr, CLUE_UNLOCK_BUTTON) > CLUE_EXCHANGE_ORANGE:
+            self.result.clue_exchange = "running"
+            return
+        if mean_brightness(bgr, CLUE_UNLOCK_BUTTON) < CLUE_UNLOCK_BRIGHT:
+            self.result.clue_exchange = "not_ready"
+            return
+        self.tap("clue_unlock")
+        _, bgr = self.wait_seen(["clue_exchange"], 10)
+        self.result.clue_exchange = "started"
+        self.sleep(1.0)
+        self.open_clue_board()
+
+    def give_clues(self, manual: bool) -> None:
+        """manual=False: only 快捷传递重复线索 (duplicates). manual=True: send the first held
+        clue until at most CLUE_KEEP are left."""
         self.tap_expect("clue_give_open", ["clue_give"], "clue_board")
         self.sleep(1.0)
         count = self.read_clue_count(self.frame())
-        for _ in range(5):
+        for _ in range(0 if manual else 5):
             self.tap("clue_quick_send")
             self.sleep(2.5)
             new = self.read_clue_count(self.frame())
@@ -491,7 +580,7 @@ class DailyBase(ScreenRunner):
             self.result.clues_quick_sent += count - new
             count = new
         sends = 0
-        while count is not None and count > CLUE_KEEP and sends < MAX_MANUAL_CLUE_SENDS:
+        while manual and count is not None and count > CLUE_KEEP and sends < MAX_MANUAL_CLUE_SENDS:
             self.tap("clue_first_held")
             self.sleep(1.0)
             self.tap("friend_send", (1500, FRIEND_SEND_Y[sends % len(FRIEND_SEND_Y)]))
@@ -504,27 +593,6 @@ class DailyBase(ScreenRunner):
             count = new
         self.result.clue_count_end = count
         self.tap_expect("clue_give_close", ["clue_board"], "clue_give")
-        # receive
-        name, _ = self.tap_expect("clue_receive_open", ["clue_receive"], "clue_board", optional=True)
-        if name:
-            self.tap("clue_receive_all")
-            self.result.clues_received = True
-            self.sleep(2.0)
-            self.tap("back")
-            self.sleep(2.0)
-            self.tap("room_panel_clue")
-            self.wait_seen(["clue_board"], 10)
-        # daily
-        _, bgr = self.tap_expect("clue_daily_open", ["clue_daily"], "clue_board")
-        if blue_ratio(bgr, CLUE_DAILY_BUTTON) > 0.4:
-            self.tap("clue_daily_claim")
-            self.sleep(2.0)
-            self.result.daily_clue = "claimed"
-        else:
-            self.result.daily_clue = "nothing_to_claim"
-            self.tap("clue_daily_close")
-            self.sleep(1.0)
-        self.wait_seen(["clue_board"], 8)
 
     def leave(self) -> None:
         self.tap("nav_home_button")
@@ -559,6 +627,8 @@ class DailyBase(ScreenRunner):
                         self.drones_factory(tiles["tile_factory"][0][1:], len(tiles["tile_factory"]))
                     else:
                         r.notes.append("factory tile not found")
+                if r.drones_after is not None and r.drones_before != r.drones_after:
+                    self.collect_after_drones()
                 if clues:
                     if r.drone_target:
                         tiles = self.overview()

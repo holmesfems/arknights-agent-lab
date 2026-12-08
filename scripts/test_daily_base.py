@@ -74,9 +74,12 @@ class FakeBase:
 
     def __init__(self, gold: int = 980, drones: int = 180, orders: int = 2, gold_factory: int | None = 1,
                  clues: int = 10, dupes: int = 1, daily: bool = True, screen: str = "home",
+                 board_missing: int = 0, board_fillable: int = 0, exchange: bool = False,
                  bar: Sequence[str] = ("collect_products", "deliver_orders", "collect_materials", "rotate_queue", "mastery")):
         self.gold, self.drones, self.orders, self.gold_factory = gold, drones, orders, gold_factory
         self.clues, self.dupes, self.daily = clues, dupes, daily
+        # board: slots still empty, how many of them held clues can fill; exchange already running
+        self.board_missing, self.board_fillable, self.exchange = board_missing, board_fillable, exchange
         self.screen = screen
         self.bar = list(bar)
         self.zoomed = False
@@ -129,6 +132,15 @@ class FakeBase:
                 paste_box(bgr, "gold_product")
         elif s == "clue_board":
             paste_box(bgr, "clue_board")
+            if self.board_fillable:
+                x0, y0, x1, y1 = dbm.CLUE_QUICK_PLACE_BUTTON
+                bgr[y0:y1, x0:x1] = (0, 110, 255)  # BGR orange
+            x0, y0, x1, y1 = dbm.CLUE_UNLOCK_BUTTON
+            bgr[y0:y1, x0:x1] = 225 if self.board_missing == 0 and not self.exchange else 143
+            if self.exchange:  # orange "线索交流开启中" line across the button area
+                bgr[y0 + 20:y0 + 32, x0:x1] = (0, 110, 255)
+        elif s == "reception_exchange":
+            paste_box(bgr, "clue_exchange")
         elif s == "clue_give":
             paste_box(bgr, "clue_give")
         elif s == "clue_receive":
@@ -230,6 +242,8 @@ class FakeBase:
             if self.dialog_max:
                 used = min(70, self.drones) if self.dialog_from == "trade_orders" else self.drones
                 self.drones -= used
+                if used and "deliver_orders" not in self.bar:  # drones finish orders / products at once
+                    self.bar.insert(0, "deliver_orders" if self.dialog_from == "trade_orders" else "collect_products")
                 if self.dialog_from == "trade_orders" and used == 70:
                     self.orders += 1
             self.screen = self.dialog_from
@@ -254,7 +268,19 @@ class FakeBase:
         elif near(xy, TAP["back"]):
             self.screen = "base"
 
+    def on_reception_exchange(self, xy):
+        self.on_reception_room(xy)
+
     def on_clue_board(self, xy):
+        if near(xy, TAP["clue_quick_place"]) and self.board_fillable:
+            self.board_missing -= self.board_fillable
+            self.clues -= self.board_fillable
+            self.board_fillable = 0
+            return
+        if near(xy, TAP["clue_unlock"], 60) and self.board_missing == 0 and not self.exchange:
+            self.exchange = True
+            self.screen = "reception_exchange"
+            return
         for key, scr in (("clue_give_open", "clue_give"), ("clue_receive_open", "clue_receive"), ("clue_daily_open", "clue_daily")):
             if near(xy, TAP[key]):
                 self.screen = scr
@@ -325,6 +351,8 @@ class TestFlow(unittest.TestCase):
         self.assertEqual(r.trade_assists, 3)  # 70 + 70 + 40
         self.assertEqual((r.drones_before, r.drones_after, g.drones), (180, 0, 0))
         self.assertEqual(r.bar_collected, ["collect_products", "deliver_orders", "collect_materials"])
+        self.assertEqual(r.bar_collected_after_drones, ["deliver_orders"])
+        self.assertNotIn("deliver_orders", g.bar)
         self.assertEqual(r.shift_done, ["rotate_queue", "rest"])
         self.assertIn("mastery", r.pointers_left)
         self.assertTrue(any("专精" in n for n in r.notes))
@@ -344,6 +372,7 @@ class TestFlow(unittest.TestCase):
         self.assertEqual(r.status, "ok", r.reason)
         self.assertEqual(r.drone_target, "factory")
         self.assertTrue(r.factory_assisted)
+        self.assertEqual(r.bar_collected_after_drones, ["collect_products"])
         self.assertEqual(g.drones, 0)
         self.assertEqual(g.orders, 2)  # trade post untouched
 
@@ -361,17 +390,49 @@ class TestFlow(unittest.TestCase):
         self.assertEqual(r.status, "ok", r.reason)
         self.assertIsNone(r.drone_target)
         self.assertEqual((g.drones, g.orders), (180, 2))
+        self.assertEqual(r.bar_collected_after_drones, [])
 
     def test_clues(self) -> None:
         g = FakeBase(clues=10, dupes=1, daily=True)
         r = make(g).run(drones=False)
         self.assertEqual(r.status, "ok", r.reason)
         self.assertEqual(r.clues_quick_sent, 1)
-        self.assertEqual(r.clues_manual_sent, 3)  # 9 -> 6
+        self.assertEqual(r.clues_manual_sent, 4)  # 10 - 1 dupe + 1 daily = 10 -> 6
         self.assertEqual(r.clue_count_end, dbm.CLUE_KEEP)
         self.assertTrue(g.received)
         self.assertEqual(r.daily_clue, "claimed")
-        self.assertEqual(g.clues, 7)
+        self.assertEqual(g.clues, 6)
+        self.assertEqual(r.clue_exchange, "started")  # empty board in the fake = 7/7
+        self.assertEqual(g.unknown_taps, [])
+
+    def test_board_filled_then_unlocked_before_sending(self) -> None:
+        g = FakeBase(clues=8, dupes=0, daily=False, board_missing=1, board_fillable=1)
+        runner = make(g)
+        r = runner.run(drones=False)
+        self.assertEqual(r.status, "ok", r.reason)
+        self.assertTrue(r.clues_placed)
+        self.assertEqual(r.clue_exchange, "started")
+        self.assertTrue(g.exchange)
+        order = [l for l in runner.log if l.startswith(("tap clue_quick_place", "tap clue_unlock", "tap friend_send"))]
+        self.assertEqual(order[:2], ["tap clue_quick_place (1490,818)", "tap clue_unlock (850,813)"])
+        self.assertEqual(r.clue_count_end, dbm.CLUE_KEEP)  # 8 - 1 placed = 7 -> 6
+        self.assertEqual(g.unknown_taps, [])
+
+    def test_board_not_full_is_not_unlocked(self) -> None:
+        g = FakeBase(clues=5, dupes=0, daily=False, board_missing=2, board_fillable=1)
+        runner = make(g)
+        r = runner.run(drones=False)
+        self.assertEqual(r.status, "ok", r.reason)
+        self.assertTrue(r.clues_placed)
+        self.assertEqual(r.clue_exchange, "not_ready")
+        self.assertFalse(g.exchange)
+        self.assertFalse(any(l.startswith("tap clue_unlock") for l in runner.log))
+
+    def test_exchange_already_running(self) -> None:
+        g = FakeBase(clues=5, dupes=0, daily=False, exchange=True)
+        r = make(g).run(drones=False)
+        self.assertEqual(r.status, "ok", r.reason)
+        self.assertEqual(r.clue_exchange, "running")
 
     def test_daily_already_claimed(self) -> None:
         g = FakeBase(clues=4, dupes=0, daily=False)
@@ -394,7 +455,7 @@ class TestFlow(unittest.TestCase):
         runner = make(g)
         r = runner.run(drones=False)
         self.assertEqual(r.status, "ok", r.reason)
-        self.assertTrue(any(l.startswith("retry clue_give_open") for l in runner.log))
+        self.assertTrue(any(l.startswith("retry clue_give_open") for l in runner.log))  # first board tap
         self.assertEqual(r.clue_count_end, dbm.CLUE_KEEP)
 
     def test_unknown_start_screen(self) -> None:
