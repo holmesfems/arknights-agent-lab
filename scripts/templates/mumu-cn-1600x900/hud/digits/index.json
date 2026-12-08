@@ -1,0 +1,171 @@
+{
+ "_comment": "Normalized 16x24 glyphs of HUD digits (cost / enemy count / life), averaged from 2026-12 MuMu CN battle screenshots. aspect = width/height of the raw glyph.",
+ "size": [
+  16,
+  24
+ ],
+ "glyphs": [
+  {
+   "file": "5_0.png",
+   "char": "5",
+   "aspect": 0.7,
+   "samples": 289
+  },
+  {
+   "file": "slash_0.png",
+   "char": "/",
+   "aspect": 0.6,
+   "samples": 223
+  },
+  {
+   "file": "bar_0.png",
+   "char": "|",
+   "aspect": 0.033,
+   "samples": 194
+  },
+  {
+   "file": "1_0.png",
+   "char": "1",
+   "aspect": 0.35,
+   "samples": 186
+  },
+  {
+   "file": "6_0.png",
+   "char": "6",
+   "aspect": 0.75,
+   "samples": 97
+  },
+  {
+   "file": "2_0.png",
+   "char": "2",
+   "aspect": 0.683,
+   "samples": 77
+  },
+  {
+   "file": "0_0.png",
+   "char": "0",
+   "aspect": 0.857,
+   "samples": 71
+  },
+  {
+   "file": "6_1.png",
+   "char": "6",
+   "aspect": 0.8,
+   "samples": 67
+  },
+  {
+   "file": "9_0.png",
+   "char": "9",
+   "aspect": 0.732,
+   "samples": 59
+  },
+  {
+   "file": "3_0.png",
+   "char": "3",
+   "aspect": 0.667,
+   "samples": 55
+  },
+  {
+   "file": "7_0.png",
+   "char": "7",
+   "aspect": 0.725,
+   "samples": 54
+  },
+  {
+   "file": "1_1.png",
+   "char": "1",
+   "aspect": 0.4,
+   "samples": 52
+  },
+  {
+   "file": "4_0.png",
+   "char": "4",
+   "aspect": 0.8,
+   "samples": 38
+  },
+  {
+   "file": "6_2.png",
+   "char": "6",
+   "aspect": 0.732,
+   "samples": 21
+  },
+  {
+   "file": "8_0.png",
+   "char": "8",
+   "aspect": 0.714,
+   "samples": 13
+  },
+  {
+   "file": "1_2.png",
+   "char": "1",
+   "aspect": 0.308,
+   "samples": 13
+  },
+  {
+   "file": "3_1.png",
+   "char": "3",
+   "aspect": 0.547,
+   "samples": 8
+  },
+  {
+   "file": "0_1.png",
+   "char": "0",
+   "aspect": 0.905,
+   "samples": 8
+  },
+  {
+   "file": "2_1.png",
+   "char": "2",
+   "aspect": 0.538,
+   "samples": 6
+  },
+  {
+   "file": "4_1.png",
+   "char": "4",
+   "aspect": 0.615,
+   "samples": 4
+  },
+  {
+   "file": "4_2.png",
+   "char": "4",
+   "aspect": 0.75,
+   "samples": 4
+  },
+  {
+   "file": "8_1.png",
+   "char": "8",
+   "aspect": 0.566,
+   "samples": 3
+  },
+  {
+   "file": "8_2.png",
+   "char": "8",
+   "aspect": 0.762,
+   "samples": 2
+  },
+  {
+   "file": "5_1.png",
+   "char": "5",
+   "aspect": 0.547,
+   "samples": 2
+  },
+  {
+   "file": "9_1.png",
+   "char": "9",
+   "aspect": 0.615,
+   "samples": 1
+  },
+  {
+   "file": "6_3.png",
+   "char": "6",
+   "aspect": 0.566,
+   "samples": 1
+  },
+  {
+   "file": "5_2.png",
+   "char": "5",
+   "aspect": 0.667,
+   "samples": 1
+  }
+ ]
+}

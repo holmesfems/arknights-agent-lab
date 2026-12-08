@@ -29,6 +29,13 @@
 
 ---
 
-## 4. 関連実験
+## 4. 再生できるタイムライン
+
+- うまくいった手順は `knowledge/stages/<STAGE-ID>.timeline.json` に残し、`scripts/timeline.py play` で再生する（書式は [scripts/README](../../scripts/README.md#タイムラインの再生timelinepy)）
+- 確かめた日付・環境・結果：
+
+---
+
+## 5. 関連実験
 
 - `experiments/YYYY-MM-DD_<slug>/report.md`
