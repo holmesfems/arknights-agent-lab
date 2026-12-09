@@ -1,0 +1,89 @@
+{
+ "before": 8.367,
+ "after": 10.121,
+ "after_team1": 10.001,
+ "after_team2": 10.24,
+ "gain_pct": 21.0,
+ "before_detail": {
+  "0": {
+   "lmd_per_h": 812.7,
+   "gold_use_per_h": 1.625,
+   "gold_supply_per_h": 1.167,
+   "record_sanity_per_h": 6.257,
+   "trade_eff": 0.87
+  }
+ },
+ "after_detail": {
+  "0": {
+   "lmd_per_h": 889.7,
+   "gold_use_per_h": 1.779,
+   "gold_supply_per_h": 1.608,
+   "record_sanity_per_h": 7.096,
+   "trade_eff": 1.05
+  },
+  "1": {
+   "lmd_per_h": 868.3,
+   "gold_use_per_h": 1.737,
+   "gold_supply_per_h": 1.417,
+   "record_sanity_per_h": 7.679,
+   "trade_eff": 1.0
+  }
+ },
+ "before_layout": {
+  "ctrl": [
+   "阿米娅",
+   "幽灵鲨",
+   "Mon3tr",
+   "芬",
+   "翎羽"
+  ],
+  "gold": [
+   "阿兰娜",
+   "米格鲁",
+   "石英"
+  ],
+  "rec1": [
+   "泡泡",
+   "卡缇",
+   "红豆"
+  ],
+  "rec2": [
+   "历阵锐枪芬",
+   "圣约送葬人",
+   "流星"
+  ],
+  "rec3": [
+   "缠丸",
+   "黑角",
+   "讯使"
+  ],
+  "rec4": [
+   "杰西卡",
+   "烈夏",
+   "松果"
+  ],
+  "trade": [
+   "慕斯",
+   "夜刀",
+   "深海色"
+  ],
+  "office": [
+   "地灵"
+  ],
+  "meet": [
+   "暗索",
+   "白雪"
+  ],
+  "pow1": [
+   "THRM-EX"
+  ],
+  "pow2": [
+   "PhonoR-0"
+  ],
+  "pow3": [
+   "炎熔"
+  ]
+ },
+ "card_note": "前＝変更前の実際の配置　どちらも同じ計算式での見積もり",
+ "note": "before = 2026-12-09 の实际の当前进驻（ピッカーの部屋バッジから読んだ）を1日中置いた場合。単位は理性/時。体力切れ（注意力涣散）は考えていない。"
+}

@@ -1,0 +1,2792 @@
+[
+{
+"op": "遥",
+"elite": 2,
+"lv": 60,
+"buff": "dorm_rec_all[028]",
+"name": "明星效应",
+"room": "dorm",
+"desc": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复+0.15（同种效果取最高）"
+},
+{
+"op": "遥",
+"elite": 2,
+"lv": 60,
+"buff": "hire_spd[012]",
+"name": "节目邀约",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+45%"
+},
+{
+"op": "圣聆初雪",
+"elite": 2,
+"lv": 70,
+"buff": "hire_spd_cost&char[001]",
+"name": "雪境归心",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+35%，心情每小时消耗-0.25，如果凛御银灰进驻在控制中枢，则人脉资源的联络速度额外+10%"
+},
+{
+"op": "忍冬",
+"elite": 2,
+"lv": 60,
+"buff": "meet_spd[1010]",
+"name": "线索搜集·β",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升20%"
+},
+{
+"op": "忍冬",
+"elite": 2,
+"lv": 60,
+"buff": "meet_spd&bd[100]",
+"name": "杀手的假期",
+"room": "meet",
+"desc": "进驻会客室时，当与铃兰进驻会客室一起工作时，线索搜集速度额外提升30%"
+},
+{
+"op": "凛御银灰",
+"elite": 2,
+"lv": 90,
+"buff": "control_tra_limit&spd3[000]",
+"name": "商业版图",
+"room": "ctrl",
+"desc": "进驻控制中枢时，每个存在3名谢拉格干员的贸易站，订单获取效率+10%"
+},
+{
+"op": "凛御银灰",
+"elite": 2,
+"lv": 90,
+"buff": "train_spd&profession2[112]",
+"name": "先驱者共识",
+"room": "train",
+"desc": "进驻训练室协助位时，先锋干员的专精技能训练速度+30%，如果本次训练专精技能至3级，则训练速度额外+50%"
+},
+{
+"op": "塔露拉",
+"elite": 2,
+"lv": 90,
+"buff": "train_spd_doubleProf[302]",
+"name": "剑与昔时",
+"room": "train",
+"desc": "进驻训练室协助位时，近卫与术师干员的专精技能训练速度+30%"
+},
+{
+"op": "塔露拉",
+"elite": 2,
+"lv": 90,
+"buff": "train_spd_branches[000]",
+"name": "火旁新事",
+"room": "train",
+"desc": "进驻训练室协助位时，如果训练位干员分支为本源近卫或本源术师，则专精技能训练速度额外+45%"
+},
+{
+"op": "斩业星熊",
+"elite": 2,
+"lv": 90,
+"buff": "control_train_spd[012]",
+"name": "下城人脉",
+"room": "ctrl",
+"desc": "进驻控制中枢时，如训练室有干员在进行技能专精，则该干员的专精技能训练速度+5%（同种效果取最高）"
+},
+{
+"op": "斩业星熊",
+"elite": 2,
+"lv": 90,
+"buff": "control_token_prod_spd3[000]",
+"name": "共事情谊",
+"room": "ctrl",
+"desc": "当与龙门近卫局干员进驻控制中枢一起工作时，所有制造站生产力+3%（同种效果取最高）"
+},
+{
+"op": "蕾缪安",
+"elite": 2,
+"lv": 90,
+"buff": "trade_ord_spd&multiPar[100]",
+"name": "相伴",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+20%；当与能天使在同一个贸易站时，订单获取效率额外+25%"
+},
+{
+"op": "维什戴尔",
+"elite": 2,
+"lv": 90,
+"buff": "control_meeting&ord[001]",
+"name": "同谋·β",
+"room": "ctrl",
+"desc": "进驻控制中枢时，当伊内丝入驻会客室时，会客室线索搜集速度+5%；当赫德雷入驻贸易站时，赫德雷所在贸易站订单上限+2"
+},
+{
+"op": "维什戴尔",
+"elite": 2,
+"lv": 90,
+"buff": "control_mp_expand_double[000]",
+"name": "巴别塔之帜",
+"room": "ctrl",
+"desc": "进驻控制中枢时，其他设施内处于工作状态的干员心情每小时恢复+0.1，当魔王进驻中枢时额外+0.1（与控制中枢加成有特殊比较规则）"
+},
+{
+"op": "焰狐龙梓兰",
+"elite": 2,
+"lv": 90,
+"buff": "control_hire_spd_all[000]",
+"name": "办公室年度人物",
+"room": "ctrl",
+"desc": "进驻控制中枢时，人力办公室联络速度+10%（同种效果取最高）"
+},
+{
+"op": "焰狐龙梓兰",
+"elite": 2,
+"lv": 90,
+"buff": "trade_ord_spd&limit_tag[000]",
+"name": "队长的自觉",
+"room": "trade",
+"desc": "进驻贸易站时，订单上限+3，且每有一个泡影国狩猎小队干员进驻贸易站，订单获取效率+20%"
+},
+{
+"op": "酒神",
+"elite": 2,
+"lv": 90,
+"buff": "manu_formula_spd&limit&cost[010]",
+"name": "戏中人",
+"room": "manu",
+"desc": "进驻制造站时，作战记录类配方的生产力+35%，心情每小时消耗-0.25"
+},
+{
+"op": "望",
+"elite": 2,
+"lv": 90,
+"buff": "control_prod_tra_spd[000]",
+"name": "权变",
+"room": "ctrl",
+"desc": "进驻控制中枢时，若外势大于等于实地，所有贸易站订单效率+7%；若实地大于外势，所有制造站生产力+2%（同种效果取最高）"
+},
+{
+"op": "望",
+"elite": 2,
+"lv": 90,
+"buff": "train_spd&level[000]",
+"name": "苦心孤诣",
+"room": "train",
+"desc": "进驻训练室协助位时，如果本次训练专精技能至3级，专精技能训练速度+70%"
+},
+{
+"op": "新约能天使",
+"elite": 2,
+"lv": 90,
+"buff": "dorm_rec_single_power[001]",
+"name": "圣城趣事通",
+"room": "dorm",
+"desc": "进驻宿舍时，使该宿舍内除自身以外心情未满的某个干员每小时恢复+0.55（同种效果取最高），如果目标是拉特兰干员，则恢复效果额外+0.45"
+},
+{
+"op": "新约能天使",
+"elite": 2,
+"lv": 90,
+"buff": "trade_ord_spd_par[001]",
+"name": "同城加急单",
+"room": "trade",
+"desc": "进驻贸易站时，同个贸易站中每有1名拉特兰干员，当前贸易站订单获取效率+15%"
+},
+{
+"op": "予愿安洁莉娜",
+"elite": 2,
+"lv": 90,
+"buff": "meet_spd_notOwned[004]",
+"name": "资深信使",
+"room": "meet",
+"desc": "进驻会客室时，更容易获得线索板上尚未拥有的线索"
+},
+{
+"op": "予愿安洁莉娜",
+"elite": 2,
+"lv": 90,
+"buff": "meet_spd&cost_condChar[002]",
+"name": "我自己的愿望",
+"room": "meet",
+"desc": "进驻会客室时，如果会客室内只有自身处于工作状态时，线索搜集速度提升50%，心情每小时消耗+2"
+},
+{
+"op": "电弧",
+"elite": 2,
+"lv": 81,
+"buff": "control_mp_cost[013]",
+"name": "点滴关照",
+"room": "ctrl",
+"desc": "进驻控制中枢时，控制中枢内所有干员的心情每小时恢复+0.05"
+},
+{
+"op": "电弧",
+"elite": 2,
+"lv": 81,
+"buff": "control_dorm_rec_tag[001]",
+"name": "无言的慈爱",
+"room": "ctrl",
+"desc": "进驻控制中枢时，所有宿舍内精英干员的心情每小时恢复+0.1（同种效果取最高）"
+},
+{
+"op": "三角初华",
+"elite": 2,
+"lv": 80,
+"buff": "control_dorm_bd[000]",
+"name": "偶像光环",
+"room": "ctrl",
+"desc": "进驻控制中枢时，宿舍内每有1名干员，热情值+1"
+},
+{
+"op": "三角初华",
+"elite": 2,
+"lv": 80,
+"buff": "control_dorm_rec2[000]",
+"name": "羁绊相生",
+"room": "ctrl",
+"desc": "进驻控制中枢时，所有宿舍内所有干员的心情每小时恢复+0.05（同种效果取最高）；当与丰川祥子一起进驻控制中枢时，丰川祥子的心情每小时恢复+0.1"
+},
+{
+"op": "八幡海铃",
+"elite": 2,
+"lv": 80,
+"buff": "control_hire_spd&bd[000]",
+"name": "可靠伙伴",
+"room": "ctrl",
+"desc": "进驻控制中枢时，热情值+10；人脉资源的联络速度+10%（同种效果取最高）"
+},
+{
+"op": "八幡海铃",
+"elite": 2,
+"lv": 80,
+"buff": "control_tra_limit&spd2[000]",
+"name": "家族认可",
+"room": "ctrl",
+"desc": "进驻控制中枢时，每个进驻在贸易站的叙拉古干员，订单获取效率+5%"
+},
+{
+"op": "古米",
+"elite": 2,
+"lv": 70,
+"buff": "trade_ord_spd&cost[000]",
+"name": "交际",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+30%，心情每小时消耗-0.25"
+},
+{
+"op": "古米",
+"elite": 2,
+"lv": 70,
+"buff": "dorm_rec_single&oneself[011]",
+"name": "烹饪",
+"room": "dorm",
+"desc": "进驻宿舍时，使该宿舍内除自身以外心情未满的某个干员每小时恢复+0.35（同种效果取最高）；同时自身心情每小时恢复+0.35"
+},
+{
+"op": "贝洛内",
+"elite": 2,
+"lv": 62,
+"buff": "trade_ord_spd_ext[021]",
+"name": "家族经营·β",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+30%；当伺夜在基建内时（不包含副手及活动室使用者），订单获取效率额外+10%"
+},
+{
+"op": "贝洛内",
+"elite": 2,
+"lv": 62,
+"buff": "trade_ord_limit&cost_P[020]",
+"name": "未偿还的债务",
+"room": "trade",
+"desc": "当与伺夜在同一个贸易站时，心情每小时消耗-0.1，订单上限+2"
+},
+{
+"op": "可露希尔",
+"elite": 2,
+"lv": 60,
+"buff": "control_mp_cost[014]",
+"name": "总工程师",
+"room": "ctrl",
+"desc": "进驻控制中枢时，控制中枢内所有干员的心情每小时恢复+0.05"
+},
+{
+"op": "可露希尔",
+"elite": 2,
+"lv": 60,
+"buff": "trade_ord_closure[000]",
+"name": "特别订单",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+10%，固定获取可露希尔特别订单（不视作违约订单）"
+},
+{
+"op": "赤刃明霄陈",
+"elite": 2,
+"lv": 60,
+"buff": "meet_spd_notOwned[003]",
+"name": "萍踪浪迹",
+"room": "meet",
+"desc": "进驻会客室时，更容易获得线索板上尚未拥有的线索"
+},
+{
+"op": "赤刃明霄陈",
+"elite": 2,
+"lv": 60,
+"buff": "meet_spd_bd[002]",
+"name": "扶危行侠",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升20%，同时每10点人间烟火额外提升1%"
+},
+{
+"op": "丰川祥子",
+"elite": 2,
+"lv": 60,
+"buff": "control_prod_bd_spd[010]",
+"name": "丰富工作经验",
+"room": "ctrl",
+"desc": "进驻控制中枢时，所有生产贵金属类配方的制造站生产力+1%，每有20点热情值，所有生产贵金属类配方的制造站生产力+1%"
+},
+{
+"op": "丰川祥子",
+"elite": 2,
+"lv": 60,
+"buff": "control_mp_cost&bd3[000]",
+"name": "生活的重压",
+"room": "ctrl",
+"desc": "进驻控制中枢时，热情值处于40点及以上时，自身心情每小时消耗+0.05"
+},
+{
+"op": "山",
+"elite": 2,
+"lv": 60,
+"buff": "hire_spd&clue2[230]",
+"name": "内幕",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+20%，每产生1次联络次数，增加黑钢国际线索的概率（工作时长和招募位影响概率）"
+},
+{
+"op": "山",
+"elite": 2,
+"lv": 60,
+"buff": "meet_flag[010]",
+"name": "哥伦比亚史",
+"room": "meet",
+"desc": "进驻会客室后，每当新搜集到的线索不是莱茵生命时，则额外增加莱茵生命线索的出现概率（工作时长影响概率）"
+},
+{
+"op": "莫菲丝",
+"elite": 2,
+"lv": 60,
+"buff": "trade_ord_spd&limit&bd[002]",
+"name": "去吧！卡尔顿们",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+25%，同时每有1层梦境，则订单获取效率额外+3%"
+},
+{
+"op": "真言",
+"elite": 2,
+"lv": 60,
+"buff": "trade_ord_spd&tag[010]",
+"name": "精英小队",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+25%，基建内（不包含副手及活动室）每有一间进驻精英干员的设施，订单获取效率额外+2%（最多10间）"
+},
+{
+"op": "纯烬艾雅法拉",
+"elite": 2,
+"lv": 60,
+"buff": "train_spd&profession3[181]",
+"name": "实战技巧：行医",
+"room": "train",
+"desc": "进驻训练室协助位时，医疗干员的专精技能训练速度+30%，如果训练位干员分支为行医，则训练速度额外+45%"
+},
+{
+"op": "纯烬艾雅法拉",
+"elite": 2,
+"lv": 60,
+"buff": "dorm_rec_all&profession[000]",
+"name": "火山温泉浴",
+"room": "dorm",
+"desc": "进驻宿舍时，基建内（不包含副手及活动室使用者）每名行医干员为该宿舍内所有干员心情每小时恢复速度+0.06（最多生效4名，且同种效果取最高）"
+},
+{
+"op": "Mon3tr",
+"elite": 2,
+"lv": 60,
+"buff": "control_mp_cost[012]",
+"name": "博识生手",
+"room": "ctrl",
+"desc": "进驻控制中枢时，控制中枢内所有干员的心情每小时恢复+0.05"
+},
+{
+"op": "Mon3tr",
+"elite": 2,
+"lv": 60,
+"buff": "control_prod_spd[1000]",
+"name": "最高权限",
+"room": "ctrl",
+"desc": "进驻控制中枢时，所有制造站生产力+2%（同种效果取最高）"
+},
+{
+"op": "缇缇",
+"elite": 2,
+"lv": 60,
+"buff": "workshop_formula_probability[128]",
+"name": "修旧如旧·β",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，副产品的产出概率提升80%"
+},
+{
+"op": "缇缇",
+"elite": 2,
+"lv": 60,
+"buff": "workshop_formula_cost3[600]",
+"name": "与历史对话",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，心情消耗为8的配方全部-4心情消耗"
+},
+{
+"op": "冻河",
+"elite": 2,
+"lv": 60,
+"buff": "trade_ord_spd&share[110]",
+"name": "“真有用？”",
+"room": "trade",
+"desc": "进驻贸易站时，贸易站内除自身以外每名处于工作状态的干员+20%订单获取效率"
+},
+{
+"op": "冻河",
+"elite": 2,
+"lv": 60,
+"buff": "dorm_rec_all&unfull[100]",
+"name": "微小的帮助",
+"room": "dorm",
+"desc": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复+0.1；同时该宿舍每有1名心情未满的干员，则恢复效果额外+0.01（同种效果取最高）"
+},
+{
+"op": "若叶睦",
+"elite": 2,
+"lv": 50,
+"buff": "control_mp_bd&trade[000]",
+"name": "演技的怪物",
+"room": "ctrl",
+"desc": "进驻控制中枢时，热情值+20；每有8点热情值，自身心情每小时消耗+0.01，所有贸易站订单效率+1%（同种效果取最高）"
+},
+{
+"op": "若叶睦",
+"elite": 2,
+"lv": 50,
+"buff": "control_mp_cost_reset[000]",
+"name": "互为半身",
+"room": "ctrl",
+"desc": "当与丰川祥子一起进驻控制中枢时，消除自身心情消耗的影响"
+},
+{
+"op": "银灰",
+"elite": 2,
+"lv": 30,
+"buff": "trade_ord_spd&limit[022]",
+"name": "喀兰之主",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+20%，且订单上限+4"
+},
+{
+"op": "阿米娅",
+"elite": 2,
+"lv": 20,
+"buff": "control_tra_spd[000]",
+"name": "合作协议",
+"room": "ctrl",
+"desc": "进驻控制中枢时，所有贸易站订单效率+7%（同种效果取最高）"
+},
+{
+"op": "阿米娅",
+"elite": 2,
+"lv": 20,
+"buff": "dorm_rec_all[010]",
+"name": "小提琴独奏",
+"room": "dorm",
+"desc": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复+0.15（同种效果取最高）"
+},
+{
+"op": "烛煌",
+"elite": 2,
+"lv": 1,
+"buff": "control_train_spd[011]",
+"name": "断金之交",
+"room": "ctrl",
+"desc": "进驻控制中枢时，如训练室有干员在进行技能专精，则该干员的专精技能训练速度+5%（同种效果取最高）"
+},
+{
+"op": "烛煌",
+"elite": 2,
+"lv": 1,
+"buff": "power_rec_spd[1022]",
+"name": "热能充能·γ",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+20%"
+},
+{
+"op": "煌",
+"elite": 1,
+"lv": 80,
+"buff": "power_rec_spd[001]",
+"name": "热能充能·α",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+10%"
+},
+{
+"op": "煌",
+"elite": 1,
+"lv": 80,
+"buff": "workshop_formula_probability[210]",
+"name": "斩铁裂钢",
+"room": "work",
+"desc": "进驻加工站加工基建材料时，副产品的产出概率提升80%"
+},
+{
+"op": "溯光星源",
+"elite": 1,
+"lv": 80,
+"buff": "manu_skill_limit[000]",
+"name": "勘探背包",
+"room": "manu",
+"desc": "进驻制造站时，当前制造站内每个莱茵科技类技能为自身+5的仓库上限容量"
+},
+{
+"op": "结城理",
+"elite": 1,
+"lv": 80,
+"buff": "control_prod_spd[999]",
+"name": "领袖魅力",
+"room": "ctrl",
+"desc": "进驻控制中枢时，所有制造站生产力+2%（同种效果取最高）"
+},
+{
+"op": "白面鸮",
+"elite": 1,
+"lv": 70,
+"buff": "manu_prod_spd[001]",
+"name": "莱茵科技·α",
+"room": "manu",
+"desc": "进驻制造站时，生产力+15%"
+},
+{
+"op": "珊比",
+"elite": 1,
+"lv": 68,
+"buff": "dorm_rec_oneself[002]",
+"name": "哪里都是兔子洞",
+"room": "dorm",
+"desc": "进驻宿舍时，自身心情每小时恢复+0.7"
+},
+{
+"op": "芬",
+"elite": 1,
+"lv": 55,
+"buff": "manu_prod_spd_addition[030]",
+"name": "急性子",
+"room": "manu",
+"desc": "进驻制造站后，生产力首小时+20%，此后每小时+1%，最终达到+25%"
+},
+{
+"op": "芬",
+"elite": 1,
+"lv": 55,
+"buff": "trade_ord_spd[001]",
+"name": "订单分发·β",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+30%"
+},
+{
+"op": "克洛丝",
+"elite": 1,
+"lv": 55,
+"buff": "manu_prod_spd_addition[040]",
+"name": "慢性子",
+"room": "manu",
+"desc": "进驻制造站后，生产力首小时+15%，此后每小时+2%，最终达到+25%"
+},
+{
+"op": "克洛丝",
+"elite": 1,
+"lv": 55,
+"buff": "dorm_rec_oneself[000]",
+"name": "独处",
+"room": "dorm",
+"desc": "进驻宿舍时，自身心情每小时恢复+0.7"
+},
+{
+"op": "芙蓉",
+"elite": 1,
+"lv": 55,
+"buff": "dorm_rec_single[010]",
+"name": "善解人意",
+"room": "dorm",
+"desc": "进驻宿舍时，使该宿舍内除自身以外心情未满的某个干员每小时恢复+0.55（同种效果取最高）"
+},
+{
+"op": "芙蓉",
+"elite": 1,
+"lv": 55,
+"buff": "workshop_formula_probability[100]",
+"name": "营养学",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，副产品的产出概率提升70%"
+},
+{
+"op": "祐天寺若麦",
+"elite": 1,
+"lv": 51,
+"buff": "control_meeting_spd&bd[000]",
+"name": "勤学苦练",
+"room": "ctrl",
+"desc": "进驻控制中枢时，热情值+10；会客室线索搜集速度提升+5%（同种效果取最高）"
+},
+{
+"op": "霍尔海雅",
+"elite": 1,
+"lv": 50,
+"buff": "meet_spd&cost_condChar[001]",
+"name": "“职业操守”·α",
+"room": "meet",
+"desc": "进驻会客室时，如果会客室内只有自身处于工作状态时，线索搜集速度提升15%，心情每小时消耗+1"
+},
+{
+"op": "锡人",
+"elite": 1,
+"lv": 50,
+"buff": "hire_spd_dorm&lv[000]",
+"name": "梅兰德侦探·α",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+5%，每间宿舍每级额外+1%人脉资源的联络速度"
+},
+{
+"op": "雷蛇",
+"elite": 1,
+"lv": 40,
+"buff": "power_rec_spd[014]",
+"name": "脉冲电弧·α",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+15%"
+},
+{
+"op": "炎熔",
+"elite": 1,
+"lv": 40,
+"buff": "power_rec_spd[001]",
+"name": "热能充能·α",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+10%"
+},
+{
+"op": "炎熔",
+"elite": 1,
+"lv": 40,
+"buff": "manu_formula_spd[210]",
+"name": "源石工艺·β",
+"room": "manu",
+"desc": "进驻制造站时，源石类配方的生产力+35%"
+},
+{
+"op": "暗索",
+"elite": 1,
+"lv": 10,
+"buff": "meet_spd[020]",
+"name": "线索搜集·β",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升20%"
+},
+{
+"op": "暗索",
+"elite": 1,
+"lv": 10,
+"buff": "trade_ord_limit&cost[000]",
+"name": "谈判",
+"room": "trade",
+"desc": "进驻贸易站时，订单上限+5，心情每小时消耗-0.25"
+},
+{
+"op": "怒潮凛冬",
+"elite": 1,
+"lv": 1,
+"buff": "manu_formula_spd&bd[000]",
+"name": "战阵领袖",
+"room": "manu",
+"desc": "进驻制造站时，作战记录类配方的生产力+30%"
+},
+{
+"op": "乌尔比安",
+"elite": 1,
+"lv": 1,
+"buff": "train_spd_doubleProf[201]",
+"name": "“问题应当准确”",
+"room": "train",
+"desc": "进驻训练室协助位时，近卫与辅助干员的专精技能训练速度+30%"
+},
+{
+"op": "妮芙",
+"elite": 1,
+"lv": 1,
+"buff": "dorm_rec_all[017]",
+"name": "静心仪式·α",
+"room": "dorm",
+"desc": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复+0.15（同种效果取最高）"
+},
+{
+"op": "蜜莓",
+"elite": 0,
+"lv": 50,
+"buff": "workshop_formula_probability[114]",
+"name": "草药学·α",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，副产品的产出概率提升75%"
+},
+{
+"op": "砾",
+"elite": 0,
+"lv": 45,
+"buff": "workshop_proc_probability[000]",
+"name": "专注·α",
+"room": "work",
+"desc": "进驻加工站加工任意类材料时，副产品的产出概率提升40%"
+},
+{
+"op": "泡普卡",
+"elite": 0,
+"lv": 40,
+"buff": "manu_prod_spd&limit&cost[010]",
+"name": "麻烦制造者",
+"room": "manu",
+"desc": "进驻制造站时，生产力+25%，仓库容量上限-12，心情每小时消耗+0.25"
+},
+{
+"op": "夜刀",
+"elite": 0,
+"lv": 30,
+"buff": "trade_ord_spd[001]",
+"name": "订单分发·β",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+30%"
+},
+{
+"op": "夜刀",
+"elite": 0,
+"lv": 30,
+"buff": "manu_prod_spd[000]",
+"name": "标准化·α",
+"room": "manu",
+"desc": "进驻制造站时，生产力+15%"
+},
+{
+"op": "黑角",
+"elite": 0,
+"lv": 30,
+"buff": "manu_prod_spd&limit[001]",
+"name": "仓库整备·β",
+"room": "manu",
+"desc": "进驻制造站时，仓库容量上限+10，生产力+10%"
+},
+{
+"op": "黑角",
+"elite": 0,
+"lv": 30,
+"buff": "trade_ord_spd&limit[000]",
+"name": "订单管理·α",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+10%，且订单上限+2"
+},
+{
+"op": "巡林者",
+"elite": 0,
+"lv": 30,
+"buff": "hire_spd[000]",
+"name": "人事管理·α",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+20%"
+},
+{
+"op": "巡林者",
+"elite": 0,
+"lv": 30,
+"buff": "workshop_proc_probability[021]",
+"name": "老当益壮",
+"room": "work",
+"desc": "进驻加工站加工任意类材料时，副产品的产出概率提升60%"
+},
+{
+"op": "杜林",
+"elite": 0,
+"lv": 30,
+"buff": "dorm_rec_all&oneself[001]",
+"name": "嗜睡",
+"room": "dorm",
+"desc": "进驻宿舍时，自身心情每小时恢复-0.1，该宿舍内所有干员的心情每小时恢复+0.25（同种效果取最高）"
+},
+{
+"op": "12F",
+"elite": 0,
+"lv": 30,
+"buff": "meet_spd[020]",
+"name": "线索搜集·β",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升20%"
+},
+{
+"op": "12F",
+"elite": 0,
+"lv": 30,
+"buff": "workshop_formula_probability[300]",
+"name": "特训记录",
+"room": "work",
+"desc": "进驻加工站加工芯片时，副产品的产出概率提升70%"
+},
+{
+"op": "CONFESS-47",
+"elite": 0,
+"lv": 30,
+"buff": "power_rec_spd[006]",
+"name": "充能中",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+10%"
+},
+{
+"op": "CONFESS-47",
+"elite": 0,
+"lv": 30,
+"buff": "power_rec_spd_ext&faction[000]",
+"name": "维护中",
+"room": "power",
+"desc": "进驻发电站时，如果其他拉特兰干员进驻在发电站，则无人机充能速度+5%"
+},
+{
+"op": "虎狼丸",
+"elite": 0,
+"lv": 30,
+"buff": "dorm_rec_all[999]",
+"name": "毛茸茸的抚慰",
+"room": "dorm",
+"desc": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复+0.1（同种效果取最高）"
+},
+{
+"op": "虎狼丸",
+"elite": 0,
+"lv": 30,
+"buff": "meet_spd&exchange[999]",
+"name": "虎狼丸的报恩",
+"room": "meet",
+"desc": "进驻会客室时，处于线索交流时线索搜集速度提升30%"
+},
+{
+"op": "阿消",
+"elite": 0,
+"lv": 20,
+"buff": "workshop_formula_probability[200]",
+"name": "工程学",
+"room": "work",
+"desc": "进驻加工站加工基建材料时，副产品的产出概率提升70%"
+},
+{
+"op": "卡缇",
+"elite": 0,
+"lv": 17,
+"buff": "manu_prod_spd&limit[000]",
+"name": "仓库整备·α",
+"room": "manu",
+"desc": "进驻制造站时，仓库容量上限+6，生产力+10%"
+},
+{
+"op": "伺夜",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd[032]",
+"name": "领袖外交",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升25%"
+},
+{
+"op": "推进之王",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_all[013]",
+"name": "领袖",
+"room": "dorm",
+"desc": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复+0.15（同种效果取最高）"
+},
+{
+"op": "艾丽妮",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd_doubleProf[000]",
+"name": "剑与手炮",
+"room": "train",
+"desc": "进驻训练室协助位时，近卫与狙击干员的专精技能训练速度+30%"
+},
+{
+"op": "仇白",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession3[160]",
+"name": "近卫专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，近卫干员的专精技能训练速度+30%"
+},
+{
+"op": "圣约送葬人",
+"elite": 0,
+"lv": 1,
+"buff": "manu_formula_spd[030]",
+"name": "公证所教习·α",
+"room": "manu",
+"desc": "进驻制造站时，作战记录类配方的生产力+20%"
+},
+{
+"op": "耀骑士临光",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd_tag[000]",
+"name": "骑士训练",
+"room": "train",
+"desc": "进驻训练室协助位时，基建内（不包含副手及活动室使用者）每名骑士干员为当前干员的专精技能训练速度+5%（最多生效5名）"
+},
+{
+"op": "号角",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_cost3[112]",
+"name": "军事工程学",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，心情消耗为4的配方全部-1心情消耗"
+},
+{
+"op": "泥岩",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_cost4[000]",
+"name": "执著",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，相应配方的心情消耗恒定为2"
+},
+{
+"op": "瑕光",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_free[000]",
+"name": "精打细算",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，减免龙门币消耗"
+},
+{
+"op": "信仰搅拌机",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd[011]",
+"name": "泡茶高手",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升15%"
+},
+{
+"op": "菲亚梅塔",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_recExcludeOther[000]",
+"name": "自律",
+"room": "dorm",
+"desc": "进驻宿舍时，自身心情每小时恢复+2，同时无法获得其他来源提供的心情恢复效果"
+},
+{
+"op": "菲亚梅塔",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_exchangeAp[000]",
+"name": "患难之交",
+"room": "dorm",
+"desc": "进驻宿舍时，如果自身为满心情，则与当前宿舍前一位进驻的干员互换心情"
+},
+{
+"op": "提丰",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd&sami[000]",
+"name": "冰原游弋",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升10%，与其他萨米干员进驻会客室一起工作时，线索搜集速度额外提升5%，自身心情每小时消耗+0.5"
+},
+{
+"op": "艾雅法拉",
+"elite": 0,
+"lv": 1,
+"buff": "manu_formula_spd[213]",
+"name": "火山学家",
+"room": "manu",
+"desc": "进驻制造站时，源石类配方的生产力+35%"
+},
+{
+"op": "维伊",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd_doubleProf[301]",
+"name": "“我不懂啊”",
+"room": "train",
+"desc": "进驻训练室协助位时，术师与近卫干员的专精技能训练速度+30%"
+},
+{
+"op": "凯尔希",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_proc_probability[040]",
+"name": "未知技术",
+"room": "work",
+"desc": "进驻加工站加工任意类材料时，副产品的产出概率提升70%"
+},
+{
+"op": "淬羽赫默",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd[032]",
+"name": "不停歇的电话",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+40%"
+},
+{
+"op": "铃兰",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession[060]",
+"name": "辅助专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，辅助干员的专精技能训练速度+30%"
+},
+{
+"op": "麦哲伦",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_proc_probability[011]",
+"name": "多功能测绘仪",
+"room": "work",
+"desc": "进驻加工站加工任意类材料时，副产品的产出概率提升50%"
+},
+{
+"op": "魔王",
+"elite": 0,
+"lv": 1,
+"buff": "control_mp_cost_double[000]",
+"name": "魔王传承",
+"room": "ctrl",
+"desc": "当与阿米娅一起进驻控制中枢时，自身和阿米娅心情每小时恢复+0.05"
+},
+{
+"op": "歌蕾蒂娅",
+"elite": 0,
+"lv": 1,
+"buff": "control_mp_aegir1[000]",
+"name": "潮汐守望",
+"room": "ctrl",
+"desc": "进驻控制中枢时，每有1个深海猎人干员进驻在宿舍以外的设施，则自身心情每小时消耗+0.5；反之则自身心情每小时恢复+0.5，如果进驻在宿舍内的深海猎人干员为满心情，则额外+0.5"
+},
+{
+"op": "歌蕾蒂娅",
+"elite": 0,
+"lv": 1,
+"buff": "control_mp_aegir2[000]",
+"name": "集群狩猎·α",
+"room": "ctrl",
+"desc": "进驻控制中枢时，控制中枢内所有干员的心情每小时恢复+0.05；基建内（不包含副手及活动室使用者）深海猎人干员获得特殊加成（与部分技能有特殊叠加规则）"
+},
+{
+"op": "国度",
+"elite": 0,
+"lv": 1,
+"buff": "recycle_spd&cost[100]",
+"name": "无差别回收",
+"room": "RECYCLE",
+"desc": "进驻回收站时，材料转化效率+20%，心情每小时消耗-0.1"
+},
+{
+"op": "国度",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd[018]",
+"name": "人造物之畏",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+15%"
+},
+{
+"op": "老鲤",
+"elite": 0,
+"lv": 1,
+"buff": "control_allCost_condChar[000]",
+"name": "浮生得闲",
+"room": "ctrl",
+"desc": "当与阿进驻控制中枢一起工作时，控制中枢内所有干员心情每小时恢复+0.25"
+},
+{
+"op": "弑君者",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[031]",
+"name": "獠牙的技艺",
+"room": "work",
+"desc": "进驻加工站加工技巧概要时，副产品的产出概率提升75%"
+},
+{
+"op": "引星棘刺",
+"elite": 0,
+"lv": 1,
+"buff": "manu_formula_spd[102]",
+"name": "金属工艺·α",
+"room": "manu",
+"desc": "进驻制造站时，贵金属类配方的生产力+30%"
+},
+{
+"op": "德克萨斯",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd&cost_P[000]",
+"name": "恩怨",
+"room": "trade",
+"desc": "当与拉普兰德在同一个贸易站时，心情每小时消耗+0.3，订单获取效率+65%"
+},
+{
+"op": "渡桥",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_wt&cost[003]",
+"name": "懂行",
+"room": "trade",
+"desc": "进驻贸易站时，小幅提升当前贸易站高品质贵金属订单的出现概率（工作时长影响概率），心情每小时消耗-0.25"
+},
+{
+"op": "格拉尼",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession[010]",
+"name": "先锋专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，先锋干员的专精技能训练速度+30%"
+},
+{
+"op": "红隼",
+"elite": 0,
+"lv": 1,
+"buff": "control_dorm_rec[001]",
+"name": "战纹",
+"room": "ctrl",
+"desc": "进驻控制中枢时，所有宿舍内所有干员的心情每小时恢复+0.05（同种效果取最高）"
+},
+{
+"op": "嘉辛塔",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_wt&cost[004]",
+"name": "千金的眼光",
+"room": "trade",
+"desc": "进驻贸易站时，小幅提升当前贸易站高品质贵金属订单的出现概率（工作时长影响概率），心情每小时消耗-0.25"
+},
+{
+"op": "极境",
+"elite": 0,
+"lv": 1,
+"buff": "meet_team[060]",
+"name": "通讯员",
+"room": "meet",
+"desc": "进驻会客室时，更容易获得罗德岛制药线索（工作时长影响概率）"
+},
+{
+"op": "历阵锐枪芬",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd[1000]",
+"name": "标准化·α",
+"room": "manu",
+"desc": "进驻制造站时，生产力+15%"
+},
+{
+"op": "青枳",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[221]",
+"name": "突发好运",
+"room": "work",
+"desc": "进驻加工站加工基建材料时，副产品的产出概率提升75%"
+},
+{
+"op": "松桐",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd[1000]",
+"name": "线索搜集·α",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升10%"
+},
+{
+"op": "万顷",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_proc_probability[032]",
+"name": "天师府工艺",
+"room": "work",
+"desc": "进驻加工站加工任意类材料时，副产品的产出概率提升65%"
+},
+{
+"op": "寻澜",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd&sami[100]",
+"name": "人情练达",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升10%，与其他黑钢国际干员进驻会客室一起工作时，线索搜集速度额外提升15%，自身心情每小时消耗+0.5"
+},
+{
+"op": "夜半",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession2[010]",
+"name": "先锋专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，先锋干员的专精技能训练速度+30%"
+},
+{
+"op": "野鬃",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd[002]",
+"name": "红松骑士团·α",
+"room": "manu",
+"desc": "进驻制造站时，生产力+15%"
+},
+{
+"op": "奥达",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd&cost_condChar[001]",
+"name": "“职业操守”·α",
+"room": "meet",
+"desc": "进驻会客室时，如果会客室内只有自身处于工作状态时，线索搜集速度提升15%，心情每小时消耗+1"
+},
+{
+"op": "奥尔佳",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd&sami[200]",
+"name": "外交禀赋",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升10%"
+},
+{
+"op": "摆渡人",
+"elite": 0,
+"lv": 1,
+"buff": "control_meeting&mp_cost[000]",
+"name": "英雄的骄傲·α",
+"room": "ctrl",
+"desc": "进驻控制中枢时，基建内（不包含副手及活动室使用者）每有1名米诺斯干员，会客室线索搜集速度+4%（最多+20%，同种效果取最高）；当与萨尔贡干员进驻控制中枢一起工作时，自身心情每小时消耗+0.02"
+},
+{
+"op": "暴行",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[000]",
+"name": "技巧理论",
+"room": "work",
+"desc": "进驻加工站加工技巧概要时，副产品的产出概率提升70%"
+},
+{
+"op": "鞭刃",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession[020]",
+"name": "近卫专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，近卫干员的专精技能训练速度+30%"
+},
+{
+"op": "达格达",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession3[150]",
+"name": "近卫专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，近卫干员的专精技能训练速度+30%"
+},
+{
+"op": "铎铃",
+"elite": 0,
+"lv": 1,
+"buff": "trade_cost&bd2[000]",
+"name": "跋山涉水",
+"room": "trade",
+"desc": "进驻贸易站时，贸易站内全体干员每小时心情消耗-0.1，每有10点人间烟火，则额外-0.01"
+},
+{
+"op": "芙兰卡",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession[020]",
+"name": "近卫专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，近卫干员的专精技能训练速度+30%"
+},
+{
+"op": "芙兰卡",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd&team[000]",
+"name": "线索搜集·α",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升10%"
+},
+{
+"op": "哈蒂娅",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession2[321]",
+"name": "近卫专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，近卫干员的专精技能训练速度+30%"
+},
+{
+"op": "海沫",
+"elite": 0,
+"lv": 1,
+"buff": "manu_skill_change[000]",
+"name": "意识兼容",
+"room": "manu",
+"desc": "进驻制造站时，当前制造站内所有莱茵科技类、红松骑士团类技能也全都视作标准化类技能"
+},
+{
+"op": "拉普兰德",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_limit&cost_P[000]",
+"name": "醉翁之意·α",
+"room": "trade",
+"desc": "当与德克萨斯在同一个贸易站时，心情每小时消耗-0.1，订单上限+2"
+},
+{
+"op": "雷狼龙S空爆",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd_doubleProf3[000]",
+"name": "兴之所至·α",
+"room": "train",
+"desc": "进驻训练室协助位时，近卫与狙击干员的专精技能训练速度+30%"
+},
+{
+"op": "烈夏",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession[020]",
+"name": "近卫专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，近卫干员的专精技能训练速度+30%"
+},
+{
+"op": "聆音",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_single[033]",
+"name": "恩典颂歌",
+"room": "dorm",
+"desc": "进驻宿舍时，使该宿舍内除自身以外心情未满的某个干员每小时恢复+0.7（同种效果取最高）"
+},
+{
+"op": "聆音",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession[1020]",
+"name": "近卫专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，近卫干员的专精技能训练速度+30%"
+},
+{
+"op": "龙舌兰",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_long[000]",
+"name": "投资·α",
+"room": "trade",
+"desc": "进驻贸易站后，如果下笔赤金订单交付数大于3（违约订单不视作赤金订单），则其龙门币收益+250，心情每小时消耗-0.25"
+},
+{
+"op": "摩根",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_toone[000]",
+"name": "头号陪练",
+"room": "dorm",
+"desc": "进驻宿舍时，推进之王对该宿舍中格拉斯哥帮干员恢复效果额外+0.3"
+},
+{
+"op": "星极",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd&team[000]",
+"name": "线索搜集·α",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升10%"
+},
+{
+"op": "幽灵鲨",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_oneself[000]",
+"name": "独处",
+"room": "dorm",
+"desc": "进驻宿舍时，自身心情每小时恢复+0.7"
+},
+{
+"op": "铸铁",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession2[020]",
+"name": "近卫专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，近卫干员的专精技能训练速度+30%"
+},
+{
+"op": "暴雨",
+"elite": 0,
+"lv": 1,
+"buff": "control_mp_cost[006]",
+"name": "护卫",
+"room": "ctrl",
+"desc": "进驻控制中枢时，控制中枢内所有干员的心情每小时恢复+0.05"
+},
+{
+"op": "暴雨",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession2[030]",
+"name": "重装专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，重装干员的专精技能训练速度+30%"
+},
+{
+"op": "菲莱",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd[005]",
+"name": "灵河充能·α",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+10%"
+},
+{
+"op": "火哨",
+"elite": 0,
+"lv": 1,
+"buff": "trade_cost[000]",
+"name": "暖场",
+"room": "trade",
+"desc": "进驻贸易站时，贸易站内干员心情每小时消耗-0.1"
+},
+{
+"op": "火神",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd&limit&cost[000]",
+"name": "工匠精神·α",
+"room": "manu",
+"desc": "进驻制造站时，生产力-5%，仓库容量上限+16，心情每小时消耗-0.15"
+},
+{
+"op": "镜匠",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[1111]",
+"name": "制镜基本功·α",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，副产品的产出概率提升75%"
+},
+{
+"op": "裂响",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_oneself[040]",
+"name": "难得休憩",
+"room": "dorm",
+"desc": "进驻宿舍时，自身心情每小时恢复+0.55"
+},
+{
+"op": "深律",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd_cost[101]",
+"name": "宫廷礼仪",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+10%，心情每小时消耗-0.25"
+},
+{
+"op": "深巡",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd_ext[000]",
+"name": "对陆接洽代表·α",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+25%；当乌尔比安在基建内时（不包含副手及活动室使用者），订单获取效率额外+5%"
+},
+{
+"op": "响石",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_all&lv[000]",
+"name": "睡前必听故事",
+"room": "dorm",
+"desc": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复+0.15（同种效果取最高）"
+},
+{
+"op": "洋灰",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd[000]",
+"name": "标准化·α",
+"room": "manu",
+"desc": "进驻制造站时，生产力+15%"
+},
+{
+"op": "折桠",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_cost5[100]",
+"name": "铁匠天赋",
+"room": "work",
+"desc": "进驻加工站加工异铁组材料时，心情消耗为2的配方全部-1心情消耗"
+},
+{
+"op": "埃癸斯",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd_P2[999]",
+"name": "机械工学",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+15%，如果结城理进驻在制造站，则无人机充能速度额外+5%"
+},
+{
+"op": "承曦格雷伊",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_drone[000]",
+"name": "巡线框架",
+"room": "power",
+"desc": "进驻发电站时，每10架无人机上限+1%无人机充能速度（最多+25%）"
+},
+{
+"op": "吉星",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd&share[001]",
+"name": "勤俭经营·α",
+"room": "trade",
+"desc": "进驻贸易站时，贸易站内除自身以外每名处于工作状态的干员+10%订单获取效率"
+},
+{
+"op": "矩",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_cost2[110]",
+"name": "大匠之心·α",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，副产品的产出概率提升60%，同时心情消耗为8以上的配方全部-2心情消耗"
+},
+{
+"op": "罗兰",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_all[015]",
+"name": "面面俱到",
+"room": "dorm",
+"desc": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复+0.15（同种效果取最高）"
+},
+{
+"op": "玫拉",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession2[040]",
+"name": "狙击专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，狙击干员的专精技能训练速度+30%"
+},
+{
+"op": "守林人",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd[000]",
+"name": "线索搜集·α",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升10%"
+},
+{
+"op": "水灯心",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd_cost[220]",
+"name": "永不停歇·α",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+30%，心情每小时消耗+1"
+},
+{
+"op": "天空盒",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[1110]",
+"name": "过度发挥",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，副产品的产出概率提升75%"
+},
+{
+"op": "雪猎",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd&limit&cost[101]",
+"name": "虔信",
+"room": "manu",
+"desc": "进驻制造站时，生产力+20%，心情每小时消耗+0.25"
+},
+{
+"op": "隐现",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd&clue[110]",
+"name": "交游广阔",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+30%，同时每个招募位（不包含初始招募位）额外+5%会客室线索搜集速度"
+},
+{
+"op": "阿罗玛",
+"elite": 0,
+"lv": 1,
+"buff": "manu_formula_spd&cost[001]",
+"name": "净味香氛",
+"room": "manu",
+"desc": "进驻制造站时，贵金属类配方的生产力+25%，心情每小时消耗+0.25"
+},
+{
+"op": "戴菲恩",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd&clue2[260]",
+"name": "旧识新交",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+20%，每产生1次联络次数，增加格拉斯哥帮线索的概率（工作时长和招募位影响概率）"
+},
+{
+"op": "复奏",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd&cost_condChar[020]",
+"name": "专业经理·α",
+"room": "meet",
+"desc": "进驻会客室时，如果会客室内只有自身处于工作状态时，线索搜集速度提升15%，心情每小时消耗+1"
+},
+{
+"op": "寒檀",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_single_power[000]",
+"name": "降生于冰寒",
+"room": "dorm",
+"desc": "进驻宿舍时，使该宿舍内除自身以外心情未满的某个干员每小时恢复+0.55（同种效果取最高），如果目标是萨米干员，则恢复效果额外+0.45"
+},
+{
+"op": "和弦",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_oneself[000]",
+"name": "独处",
+"room": "dorm",
+"desc": "进驻宿舍时，自身心情每小时恢复+0.7"
+},
+{
+"op": "莱恩哈特",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[220]",
+"name": "结构力学",
+"room": "work",
+"desc": "进驻加工站加工基建材料时，副产品的产出概率提升75%"
+},
+{
+"op": "洛洛",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_proc_probability[031]",
+"name": "舍弃的赘余",
+"room": "work",
+"desc": "进驻加工站加工任意类材料时，副产品的产出概率提升65%"
+},
+{
+"op": "蜜蜡",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession[050]",
+"name": "术师专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，术师干员的专精技能训练速度+30%"
+},
+{
+"op": "时隙",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[301]",
+"name": "被忽视的天赋",
+"room": "work",
+"desc": "进驻加工站加工芯片时，副产品的产出概率提升70%"
+},
+{
+"op": "特克诺",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_cost5[000]",
+"name": "熟极而流",
+"room": "work",
+"desc": "进驻加工站加工晶体类材料时，全部心情消耗-1"
+},
+{
+"op": "特米米",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_single_P[001]",
+"name": "烤肉大师",
+"room": "dorm",
+"desc": "进驻宿舍时，使该宿舍内除自身以外心情未满的某个干员每小时恢复+0.55（同种效果取最高），如果目标是嘉维尔，则恢复效果额外+0.45"
+},
+{
+"op": "雪绒",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd_cost&clue[001]",
+"name": "救援队·外界联络",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+30%"
+},
+{
+"op": "炎狱炎熔",
+"elite": 0,
+"lv": 1,
+"buff": "control_mp_cost&faction[900]",
+"name": "异格者",
+"room": "ctrl",
+"desc": "进驻控制中枢时，控制中枢内每个异格干员可使控制中枢内所有干员的心情每小时恢复+0.05"
+},
+{
+"op": "耶拉",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd&team[000]",
+"name": "线索搜集·α",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升10%"
+},
+{
+"op": "折光",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_wt&cost[002]",
+"name": "鉴定师的眼光",
+"room": "trade",
+"desc": "进驻贸易站时，小幅提升当前贸易站高品质贵金属订单的出现概率（工作时长影响概率），心情每小时消耗-0.25"
+},
+{
+"op": "初旬",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd_cost[240]",
+"name": "社会化训练·α",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+30%，心情每小时消耗+1"
+},
+{
+"op": "刺玫",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_all[023]",
+"name": "芬芳疗养·α",
+"room": "dorm",
+"desc": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复+0.15（同种效果取最高）"
+},
+{
+"op": "风絮",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd[000]",
+"name": "订单分发·α",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+20%"
+},
+{
+"op": "瑰盐",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_limit&trade&lv[001]",
+"name": "钱不我待",
+"room": "trade",
+"desc": "进驻贸易站时，当前贸易站每级+1个订单上限"
+},
+{
+"op": "录武官",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession3[184]",
+"name": "医疗专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，医疗干员的专精技能训练速度+30%"
+},
+{
+"op": "明椒",
+"elite": 0,
+"lv": 1,
+"buff": "control_tra_spd[020]",
+"name": "朝气蓬勃",
+"room": "ctrl",
+"desc": "进驻控制中枢时，所有贸易站订单效率+7%（同种效果取最高）"
+},
+{
+"op": "明椒",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_wt&cost[000]",
+"name": "裁缝·α",
+"room": "trade",
+"desc": "进驻贸易站时，小幅提升当前贸易站高品质贵金属订单的出现概率（工作时长影响概率），心情每小时消耗-0.25"
+},
+{
+"op": "莎草",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession3[182]",
+"name": "医疗专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，医疗干员的专精技能训练速度+30%"
+},
+{
+"op": "微风",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd&team[000]",
+"name": "线索搜集·α",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升10%"
+},
+{
+"op": "乌啾",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd&clue[120]",
+"name": "“号外！”",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+30%，同时每个招募位（不包含初始招募位）额外+5%会客室线索搜集速度"
+},
+{
+"op": "锡兰",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[129]",
+"name": "学者",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，副产品的产出概率提升80%"
+},
+{
+"op": "絮雨",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd_bd_n1_n1[100]",
+"name": "巡游",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+20%，同时每个招募位（不包含初始招募位）+10点记忆碎片"
+},
+{
+"op": "亚叶",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[111]",
+"name": "毒理学·α",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，副产品的产出概率提升75%"
+},
+{
+"op": "濯尘芙蓉",
+"elite": 0,
+"lv": 1,
+"buff": "control_mp_cost&faction[900]",
+"name": "异格者",
+"room": "ctrl",
+"desc": "进驻控制中枢时，控制中枢内每个异格干员可使控制中枢内所有干员的心情每小时恢复+0.05"
+},
+{
+"op": "阿兰娜",
+"elite": 0,
+"lv": 1,
+"buff": "manu_token_prod_spd[000]",
+"name": "机械精通·α",
+"room": "manu",
+"desc": "进驻制造站时，每有1台作业平台进驻发电站，贵金属类配方的生产力+5%"
+},
+{
+"op": "伯塔尼",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_cost3[001]",
+"name": "宣传阵线",
+"room": "work",
+"desc": "进驻加工站加工技巧概要时，心情消耗为2的配方全部-1心情消耗"
+},
+{
+"op": "但书",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_law[000]",
+"name": "合同法",
+"room": "trade",
+"desc": "进驻贸易站时，如果下笔赤金订单交付数小于4，则视为违约订单"
+},
+{
+"op": "但书",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_against[000]",
+"name": "违约索赔·α",
+"room": "trade",
+"desc": "进驻贸易站时，如果下笔赤金订单是违约订单，则赤金交付数额外+1"
+},
+{
+"op": "德·托莱多",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd_cost[113]",
+"name": "拉拢听众",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+20%，心情每小时消耗-0.25"
+},
+{
+"op": "海蒂",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd[000]",
+"name": "订单分发·α",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+20%"
+},
+{
+"op": "海霓",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd[025]",
+"name": "穹顶物流管理·α",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+15%"
+},
+{
+"op": "衡沙",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd&limit[034]",
+"name": "订单分发·α",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+20%"
+},
+{
+"op": "凯瑟琳",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_proc_probability&ext[000]",
+"name": "工效模范·α",
+"room": "work",
+"desc": "进驻加工站加工任意类材料时，副产品的产出概率提升50%"
+},
+{
+"op": "掠风",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[115]",
+"name": "必修课程",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，副产品的产出概率提升75%"
+},
+{
+"op": "夏栎",
+"elite": 0,
+"lv": 1,
+"buff": "meet_team[070]",
+"name": "风声",
+"room": "meet",
+"desc": "进驻会客室时，更容易获得格拉斯哥帮线索（工作时长影响概率）"
+},
+{
+"op": "小满",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_single[1010]",
+"name": "善解人意",
+"room": "dorm",
+"desc": "进驻宿舍时，使该宿舍内除自身以外心情未满的某个干员每小时恢复+0.55（同种效果取最高）"
+},
+{
+"op": "撷英调香师",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_all[029]",
+"name": "沉静心灵",
+"room": "dorm",
+"desc": "进驻宿舍时，该宿舍内所有干员的心情每小时恢复+0.15（同种效果取最高）"
+},
+{
+"op": "岳羽由加莉",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd_cost[999]",
+"name": "独立调查",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+30%，心情每小时消耗-0.25"
+},
+{
+"op": "裁度",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd&limit&cost[100]",
+"name": "量体裁衣",
+"room": "manu",
+"desc": "进驻制造站时，生产力+20%，心情每小时消耗+0.25"
+},
+{
+"op": "风丸",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd[010]",
+"name": "化影",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升15%"
+},
+{
+"op": "槐琥",
+"elite": 0,
+"lv": 1,
+"buff": "manu_cost_all[000]",
+"name": "团队精神",
+"room": "manu",
+"desc": "进驻制造站时，消除当前制造站内所有干员自身心情消耗的影响"
+},
+{
+"op": "见行者",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd&cost[000]",
+"name": "线索搜集·α",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升10%"
+},
+{
+"op": "卡夫卡",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_wt&cost[001]",
+"name": "手工艺品·α",
+"room": "trade",
+"desc": "进驻贸易站时，小幅提升当前贸易站高品质贵金属订单的出现概率（工作时长影响概率），心情每小时消耗-0.25"
+},
+{
+"op": "空构",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd&addition[000]",
+"name": "技术交流·α",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度首小时+10%，此后每小时+1%，最终达到+15%"
+},
+{
+"op": "空构",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd&cost[010]",
+"name": "外卖水果挞",
+"room": "power",
+"desc": "进驻发电站时，心情每小时消耗-0.3"
+},
+{
+"op": "旅骨",
+"elite": 0,
+"lv": 1,
+"buff": "recycle_spd&cost[000]",
+"name": "拾荒者",
+"room": "RECYCLE",
+"desc": "进驻回收站时，材料转化效率+20%"
+},
+{
+"op": "狮蝎",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession[080]",
+"name": "特种专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，特种干员的专精技能训练速度+30%"
+},
+{
+"op": "杏仁",
+"elite": 0,
+"lv": 1,
+"buff": "manu_formula_spd&cost[000]",
+"name": "小奇思",
+"room": "manu",
+"desc": "进驻制造站时，贵金属类配方的生产力+25%，心情每小时消耗+0.25"
+},
+{
+"op": "冬时",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd&manu[000]",
+"name": "科学改造",
+"room": "manu",
+"desc": "进驻制造站时，当前制造站内其他干员提供的生产力全部归零（不包含根据设施数量提供加成的生产力），每个当前制造站内干员为当前制造站仓库容量上限+5"
+},
+{
+"op": "豆苗",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd[003]",
+"name": "磐蟹·豆豆",
+"room": "manu",
+"desc": "进驻制造站时，生产力+15%"
+},
+{
+"op": "红豆",
+"elite": 0,
+"lv": 1,
+"buff": "manu_formula_spd[010]",
+"name": "作战指导录像",
+"room": "manu",
+"desc": "进驻制造站时，作战记录类配方的生产力+30%"
+},
+{
+"op": "清道夫",
+"elite": 0,
+"lv": 1,
+"buff": "control_mp_cost[001]",
+"name": "S.W.E.E.P.",
+"room": "ctrl",
+"desc": "进驻控制中枢时，控制中枢内所有干员的心情每小时恢复+0.05"
+},
+{
+"op": "桃金娘",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_limit&cost[000]",
+"name": "谈判",
+"room": "trade",
+"desc": "进驻贸易站时，订单上限+5，心情每小时消耗-0.25"
+},
+{
+"op": "讯使",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd&limit[020]",
+"name": "喀兰贸易·α",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+15%，且订单上限+2"
+},
+{
+"op": "艾丝黛尔",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_proc_probability[020]",
+"name": "专注·β",
+"room": "work",
+"desc": "进驻加工站加工任意类材料时，副产品的产出概率提升60%"
+},
+{
+"op": "缠丸",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[000]",
+"name": "技巧理论",
+"room": "work",
+"desc": "进驻加工站加工技巧概要时，副产品的产出概率提升70%"
+},
+{
+"op": "骋风",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd&clue[000]",
+"name": "广交义友",
+"room": "meet",
+"desc": "进驻会客室时，每个招募位（不包含初始招募位）提升5%线索搜集速度"
+},
+{
+"op": "杜宾",
+"elite": 0,
+"lv": 1,
+"buff": "control_mp_cost[000]",
+"name": "左膀右臂",
+"room": "ctrl",
+"desc": "进驻控制中枢时，控制中枢内所有干员的心情每小时恢复+0.05"
+},
+{
+"op": "芳汀",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_dorm[000]",
+"name": "“物尽其用”",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，宿舍内每有1名心情4以下的干员，副产品的产出概率提升5%"
+},
+{
+"op": "杰克",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_single&oneself[000]",
+"name": "活泼",
+"room": "dorm",
+"desc": "进驻宿舍时，使该宿舍内除自身以外心情未满的某个干员每小时恢复+0.2（同种效果取最高）；同时自身心情每小时恢复+0.4"
+},
+{
+"op": "刻刀",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[300]",
+"name": "特训记录",
+"room": "work",
+"desc": "进驻加工站加工芯片时，副产品的产出概率提升70%"
+},
+{
+"op": "猎蜂",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession[020]",
+"name": "近卫专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，近卫干员的专精技能训练速度+30%"
+},
+{
+"op": "慕斯",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd[001]",
+"name": "订单分发·β",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+30%"
+},
+{
+"op": "石英",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd[000]",
+"name": "标准化·α",
+"room": "manu",
+"desc": "进驻制造站时，生产力+15%"
+},
+{
+"op": "霜叶",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_oneself[000]",
+"name": "独处",
+"room": "dorm",
+"desc": "进驻宿舍时，自身心情每小时恢复+0.7"
+},
+{
+"op": "休谟斯",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_proc_probability[013]",
+"name": "修修还能用",
+"room": "work",
+"desc": "进驻加工站加工任意类材料时，副产品的产出概率提升50%"
+},
+{
+"op": "宴",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd[020]",
+"name": "心理学",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+40%"
+},
+{
+"op": "坚雷",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession[030]",
+"name": "重装专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，重装干员的专精技能训练速度+30%"
+},
+{
+"op": "角峰",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd&limit[020]",
+"name": "喀兰贸易·α",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+15%，且订单上限+2"
+},
+{
+"op": "露托",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_cost3[100]",
+"name": "一丝不苟",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，心情消耗为2的配方全部-1心情消耗"
+},
+{
+"op": "泡泡",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_limit&cost[010]",
+"name": "囤积者",
+"room": "manu",
+"desc": "进驻制造站时，仓库容量上限+10，心情每小时消耗-0.25"
+},
+{
+"op": "蛇屠箱",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd&limit[001]",
+"name": "仓库整备·β",
+"room": "manu",
+"desc": "进驻制造站时，仓库容量上限+10，生产力+10%"
+},
+{
+"op": "安比尔",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_all&oneself[000]",
+"name": "慵懒",
+"room": "dorm",
+"desc": "进驻宿舍时，自身心情每小时恢复-0.1，该宿舍内所有干员的心情每小时恢复+0.2（同种效果取最高）"
+},
+{
+"op": "白雪",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd[020]",
+"name": "线索搜集·β",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升20%"
+},
+{
+"op": "红云",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_limit&cost[0000]",
+"name": "拾荒者",
+"room": "manu",
+"desc": "进驻制造站时，仓库容量上限+8，心情每小时消耗-0.25"
+},
+{
+"op": "杰西卡",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd[010]",
+"name": "标准化·β",
+"room": "manu",
+"desc": "进驻制造站时，生产力+25%"
+},
+{
+"op": "流星",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd[000]",
+"name": "标准化·α",
+"room": "manu",
+"desc": "进驻制造站时，生产力+15%"
+},
+{
+"op": "梅",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd[0020]",
+"name": "线索搜集·β",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升20%"
+},
+{
+"op": "铅踝",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd_reduce[000]",
+"name": "模糊视线",
+"room": "manu",
+"desc": "进驻制造站时，生产力+30%，自身每有4点心情落差，生产力-5%"
+},
+{
+"op": "松果",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[200]",
+"name": "工程学",
+"room": "work",
+"desc": "进驻加工站加工基建材料时，副产品的产出概率提升70%"
+},
+{
+"op": "酸糖",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd[031]",
+"name": "B-girl",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+40%"
+},
+{
+"op": "跃跃",
+"elite": 0,
+"lv": 1,
+"buff": "meet_spd&team[000]",
+"name": "线索搜集·α",
+"room": "meet",
+"desc": "进驻会客室时，线索搜集速度提升10%"
+},
+{
+"op": "布丁",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd[010]",
+"name": "设备维护",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+15%"
+},
+{
+"op": "格雷伊",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd[020]",
+"name": "静电场",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+20%"
+},
+{
+"op": "卡达",
+"elite": 0,
+"lv": 1,
+"buff": "manu_formula_cost[000]",
+"name": "Vlog",
+"room": "manu",
+"desc": "进驻制造站时，生产作战记录类配方时，心情每小时消耗-0.25"
+},
+{
+"op": "深靛",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_single_P[002]",
+"name": "毒剂师之友",
+"room": "dorm",
+"desc": "进驻宿舍时，使该宿舍内心情未满的某个干员每小时恢复+0.55（同种效果取最高），如果目标是蓝毒，则恢复效果额外+0.45"
+},
+{
+"op": "深靛",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd[002]",
+"name": "光能充能·α",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+10%"
+},
+{
+"op": "协律",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd[008]",
+"name": "澎湃紊流",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+10%"
+},
+{
+"op": "夜烟",
+"elite": 0,
+"lv": 1,
+"buff": "manu_formula_spd[100]",
+"name": "金属工艺·α",
+"room": "manu",
+"desc": "进驻制造站时，贵金属类配方的生产力+30%"
+},
+{
+"op": "远山",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd&limit[010]",
+"name": "供应管理",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+25%，且订单上限+1"
+},
+{
+"op": "褐果",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd[000]",
+"name": "标准化·α",
+"room": "manu",
+"desc": "进驻制造站时，生产力+15%"
+},
+{
+"op": "嘉维尔",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[110]",
+"name": "药理学·α",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，副产品的产出概率提升75%"
+},
+{
+"op": "末药",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[110]",
+"name": "药理学·α",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，副产品的产出概率提升75%"
+},
+{
+"op": "清流",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd[011]",
+"name": "清洁能源",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+15%"
+},
+{
+"op": "苏苏洛",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession[070]",
+"name": "医疗专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，医疗干员的专精技能训练速度+30%"
+},
+{
+"op": "调香师",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[110]",
+"name": "药理学·α",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，副产品的产出概率提升75%"
+},
+{
+"op": "波登可",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_single[010]",
+"name": "善解人意",
+"room": "dorm",
+"desc": "进驻宿舍时，使该宿舍内除自身以外心情未满的某个干员每小时恢复+0.55（同种效果取最高）"
+},
+{
+"op": "地灵",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd_cost[010]",
+"name": "天灾信使·α",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+30%"
+},
+{
+"op": "罗比菈塔",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[200]",
+"name": "工程学",
+"room": "work",
+"desc": "进驻加工站加工基建材料时，副产品的产出概率提升70%"
+},
+{
+"op": "深海色",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd[000]",
+"name": "订单分发·α",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+20%"
+},
+{
+"op": "子月",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_oneself[001]",
+"name": "幼狼情性",
+"room": "dorm",
+"desc": "进驻宿舍时，自身心情每小时恢复+0.7"
+},
+{
+"op": "维荻",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_cost3[101]",
+"name": "谨慎加工",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，心情消耗为2的配方全部-1心情消耗"
+},
+{
+"op": "伊桑",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd[030]",
+"name": "WRITER",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+40%"
+},
+{
+"op": "云迹",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_formula_probability[102]",
+"name": "气流传动",
+"room": "work",
+"desc": "进驻加工站加工精英材料时，副产品的产出概率提升70%"
+},
+{
+"op": "翎羽",
+"elite": 0,
+"lv": 1,
+"buff": "train_spd&profession[010]",
+"name": "先锋专精·α",
+"room": "train",
+"desc": "进驻训练室协助位时，先锋干员的专精技能训练速度+30%"
+},
+{
+"op": "香草",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd[010]",
+"name": "标准化·β",
+"room": "manu",
+"desc": "进驻制造站时，生产力+25%"
+},
+{
+"op": "玫兰莎",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd&limit[010]",
+"name": "供应管理",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+25%，且订单上限+1"
+},
+{
+"op": "月见夜",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd&cost[000]",
+"name": "交际",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+30%，心情每小时消耗-0.25"
+},
+{
+"op": "斑点",
+"elite": 0,
+"lv": 1,
+"buff": "workshop_proc_probability[010]",
+"name": "能工巧匠",
+"room": "work",
+"desc": "进驻加工站加工任意类材料时，副产品的产出概率提升50%"
+},
+{
+"op": "米格鲁",
+"elite": 0,
+"lv": 1,
+"buff": "manu_prod_spd&limit[000]",
+"name": "仓库整备·α",
+"room": "manu",
+"desc": "进驻制造站时，仓库容量上限+6，生产力+10%"
+},
+{
+"op": "安德切尔",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd[000]",
+"name": "订单分发·α",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+20%"
+},
+{
+"op": "空爆",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_spd&cost[000]",
+"name": "交际",
+"room": "trade",
+"desc": "进驻贸易站时，订单获取效率+30%，心情每小时消耗-0.25"
+},
+{
+"op": "史都华德",
+"elite": 0,
+"lv": 1,
+"buff": "trade_ord_limit&cost[000]",
+"name": "谈判",
+"room": "trade",
+"desc": "进驻贸易站时，订单上限+5，心情每小时消耗-0.25"
+},
+{
+"op": "安赛尔",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_single[010]",
+"name": "善解人意",
+"room": "dorm",
+"desc": "进驻宿舍时，使该宿舍内除自身以外心情未满的某个干员每小时恢复+0.55（同种效果取最高）"
+},
+{
+"op": "梓兰",
+"elite": 0,
+"lv": 1,
+"buff": "hire_spd[020]",
+"name": "心理学",
+"room": "hire",
+"desc": "进驻人力办公室时，人脉资源的联络速度+40%"
+},
+{
+"op": "罗德岛隐秘队",
+"elite": 0,
+"lv": 1,
+"buff": "dorm_rec_single&tag[000]",
+"name": "狩猎好帮手",
+"room": "dorm",
+"desc": "进驻宿舍时，使该宿舍内除自身以外心情未满的某个干员每小时恢复+0.55（同种效果取最高），如果目标是怪物猎人小队成员和泡影国狩猎小队，则恢复效果额外+0.45"
+},
+{
+"op": "Friston-3",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd[000]",
+"name": "备用能源",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+10%"
+},
+{
+"op": "正义骑士号",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd[000]",
+"name": "备用能源",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+10%"
+},
+{
+"op": "GALLUS²",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd[0010]",
+"name": "鸡电工程",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+10%"
+},
+{
+"op": "Lancet-2",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd[000]",
+"name": "备用能源",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+10%"
+},
+{
+"op": "PhonoR-0",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd[004]",
+"name": "挽歌充能·α",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+10%"
+},
+{
+"op": "THRM-EX",
+"elite": 0,
+"lv": 1,
+"buff": "power_rec_spd[000]",
+"name": "备用能源",
+"room": "power",
+"desc": "进驻发电站时，无人机充能速度+10%"
+}
+]
