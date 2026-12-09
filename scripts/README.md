@@ -10,7 +10,9 @@
 | `ak_mumu.py` | MuMu `nemu_ipc` バックエンド（`external_renderer_ipc.dll`）：共有メモリ経由の超高速フレームバッファ取得・低遅延タッチ入力（オーバーレイ窓・キーガイド非干渉） |
 | `ak_backend.py` | `win32` / `mumu` バックエンドを統一インターフェースで抽象化 |
 | `cost_bar.py` | 戦闘中コストバーのリアルタイム計測・`--sample` による `px_per_tick` 自動較正・`--calib` 可視化・プロファイル保存 |
-| `step_ctrl.py` | 原子ステップ＆バッチ操作（`step` / `pause-action` / `click-observe` / `drag-observe` / `batch` / `preview-ui`）。複数操作＋前後コストバー差分・スクショを 1 コマンドで JSON 出力 |
+| `step_ctrl.py` | 原子ステップ＆バッチ操作（`step` / `pause-action` / `click-observe` / `drag-observe` / `wait-until` / `batch` / `preview-ui`）。複数操作＋前後コストバー差分・画面の数字（`state`）・必要なときだけのスクショを 1 コマンドで JSON 出力 |
+| `state_detect.py` | 戦闘画面を数字の JSON にする（場面・倍速・コスト・撃破数・耐久・残り配置数・待機欄の札）。テンプレート照合だけで 1 枚 5 ms 前後 |
+| `timeline.py` | ティック基準のタイムライン（配置・スキル・撤退）を再生し、計画からずれたら止まって状態を返す |
 | `ak_recorder.py` | OBS 不要の自前バックグラウンド録画（`nemu_ipc` / Win32 対応、2スレッド書き出し・`--duration` / `--stop-file` 制御・同時コストバー記録） |
 | `daily_farm.py` | デイリー周回の代行（MuMu CN 1600×900）。前回のステージへ移り、理性を OCR で読んで「代理指挥+」の回数を合わせ、理性が尽きるまで出撃する。`--dry-run` / `--max-runs` / `detect` |
 | `daily_base.py` | 基建のデイリーメンテ（MuMu CN 1600×900）。待办事项の受け取り・队列轮换・干员休整、赤金の残量でドローンの行き先を決めて全投入、線索をフレンドへ送って受け取り、基建から出る。`read-gold` / `--skip-*` |
@@ -25,7 +27,103 @@
 | `templates/mumu-jp-1600x900/` | 日本版の公開求人の切り抜き（画面の文字・タグ）。位置は大陸版と同じ |
 | `recruit_api.py` | `astesiabot.com/recruitment/` へ公開求人タグ（日中英対応）を POST して確定組み合わせを照会 |
 | `fk_video.py` | 録画 `.mp4`（`ak_recorder.py` / OBS）からコストバー時計で全フレームをゲームティック化し、1 ティック（または N ティック）ごとのコンタクトシートを生成 |
-| `test_core.py` | 実機なしでコストバー検出・ティック換算・動画解析・フレームバッファ変換を検証する単体テスト |
+| `test_core.py` | 実機なしでコストバー検出・ティック換算・動画解析・フレームバッファ変換・画面の数字・wait-until・タイムラインを検証する単体テスト（代表スクショは `testdata/state/`） |
+| `templates/mumu-cn-1600x900/hud/` | `state_detect.py` の照合用：一時停止ボタン（▶ / ‖）・倍速（1X / 2X / >>>）・札のコストアイコン・HUD の数字（`digits/`） |
+
+## トークンを減らす道具
+
+考え方と運用ルールは [knowledge/agent-operation.md](../knowledge/agent-operation.md)。
+
+### 画面の数字（`state_detect.py`）
+
+```powershell
+# 保存したスクショを読む
+python scripts/state_detect.py tmp/battle/m10.png
+# いまの画面を読む（何も押さない）
+python scripts/state_detect.py --profile knowledge/profiles/mumu-cn.json live
+```
+
+```json
+{"scene": "battle_paused", "speed": "1x", "cost": 30, "enemies": [0, 65], "life": 3, "deploy_left": 8,
+ "cards": [{"x": 85, "ready": true}, {"x": 219, "ready": true}]}
+```
+
+- `scene`：`battle_running`（‖）／ `battle_paused`（▶）／ `other`（戦闘の HUD が無い：結果画面・メニュー）／ `black`（ロード中）
+- `speed`：`1x` ／ `2x` ／ `slow`（札を選んでいるスロー）
+- `cost`：コストの数字。`enemies`：[撃破数, 総数]。`life`：耐久。`deploy_left`：剩余可放置角色
+- `cards`：待機欄の札（左から）。`x` は札の中心（1600×900 の px）、`ready` は今置けるか（コストの数字が白＝置ける、灰色＝コスト不足か再配置中）。札を選んでいる間（`slow`）は全体が暗くなるので `ready` は `null`、選んだ札は持ち上がるので一覧から抜ける。札のコストの値は読まない（編成で決まっているので）
+- 読めなかった値は `null`（推測しない）。座標はプロファイルの `hud`（基準 1600×900、違う大きさの画面は縮小・拡大してから読む）
+- 2026-12 の MuMu CN の戦闘スクショ 223 枚で、Windows OCR が読めた値（コスト 114 枚・撃破数 142 枚）とすべて一致
+- **まだ無いもの**：スキルが溜まったアイコン（配置中のオペレーター）。今は `wait-until` の `region_changed` で代わりに見る
+
+### 条件で自動ポーズ（`step_ctrl.py wait-until`）
+
+一時停止中の戦闘から始め、再開 → 条件がそろったら一時停止 → 状態の JSON を返す。条件は複数書けて、どれか 1 つで止まる（OR）。
+
+```powershell
+python scripts/step_ctrl.py --profile knowledge/profiles/mumu-cn.json wait-until --until "cost>=12"
+python scripts/step_ctrl.py --profile knowledge/profiles/mumu-cn.json wait-until --until "ticks>=90" --until "killed>=5"
+# 範囲に敵が入ったら止める＋待っている間の変化を 1 枚に
+python scripts/step_ctrl.py --profile knowledge/profiles/mumu-cn.json wait-until `
+  --crop lane=0.05,0.2,0.4,0.5 --until region_changed=lane --until "ticks>=600" `
+  --sheet lane --sheet-every 15 --save-dir tmp/w1
+```
+
+| 条件 | 意味 |
+|---|---|
+| `cost>=N` | コストの数字 |
+| `ticks>=T` | 再開してからのティック（コストバー時計。1 コスト = 30 ティック） |
+| `killed>=N` | 撃破数（`enemies>=N` も同じ） |
+| `life<N` / `deploy_left<=N` / `ready_cards>=N` | 耐久・残り配置数・置ける札の数 |
+| `region_changed=<切り抜き名>[:しきい値]` | 切り抜きの画素が開始時から変わった（平均の差、既定 12） |
+| `scene!=battle_running` など | 場面 |
+
+```json
+{"stopped_by": "cost>=12", "ticks_elapsed": 61.3, "ticks_at_stop": 60.1, "overshoot_ticks": 1.2,
+ "polls": 412, "at_stop": {"cost": 12, "killed": 3}, "after": {"state": {...}, "files": {...}}}
+```
+
+- 必ず止まる保険：`--timeout-ms`（既定 30 秒）、戦闘の HUD が消えた（クリア・失敗・ダイアログ）。HUD が消えたときは一時停止ボタンを押さない
+- `overshoot_ticks` は条件を見てから一時停止が効くまでに進んだ分（2X では数ティック）。ぴったり止めたいところは 1X にしておく
+- コストが 99 で止まっているとバーが読めず、`ticks` は進まない（`bar_gaps` に数が出る）
+- `batch` の op にも使える：`{"op": "wait_until", "until": ["cost>=12"], "timeout_ms": 20000}`。自分の条件以外（時間切れなど）で止まったら、そこで batch を打ち切る（`continue_on_timeout: true` で続ける）
+
+### 観測の軽量化（`step_ctrl.py` 全体）
+
+- 返り値には毎回 `state`（上の数字）が入る。画像は `--save-dir` を付けたときだけ、要るぶんだけ保存する
+- **全画面**：既定（auto）は、場面が変わったとき・戦闘以外の画面のときだけ。`--full` で必ず、`--no-full` で保存しない
+- **切り抜き**：`--crop name=x0,y0,x1,y1`。戦闘中で `--crop` が無いときはプロファイルの `default_crops`（MuMu CN は盤面 `field`）
+- **前の画像は保存しない**：`step` / `pause-action` などは操作の後だけ保存する（前回の「後」と同じなので）。両方要るときは `--save-before`
+- **変化がなければ画像なし**：操作の前後で画素がほとんど変わらない（平均の差 < `--diff-threshold`、既定 0.8）ときは `"changed": false` だけ返す。`--always-save` で無効
+- **縮小**：大きい画像は `--scale`（プロファイルの `obs_scale`、既定 0.5）で縮めて保存する。返り値の `files` に保存したパスと大きさ
+
+### タイムラインの再生（`timeline.py`）
+
+LLM はいつ・誰を・どこに・どの向き・スキルを JSON に書くだけ。実行はスクリプトがコストバー時計で行い、計画からずれた（条件が来ない、`expect` が合わない、札が置けない、戦闘が終わった）ところで止まって状態を返す。
+
+```json
+{
+  "stage": "DS-2",
+  "ref_size": [1600, 900],
+  "events": [
+    {"tick": 0, "op": "deploy", "name": "Lemuen", "card": 3, "tile": [820, 430], "dir": "right"},
+    {"at": "cost>=20", "op": "skill", "name": "Lemuen", "unit": [820, 400], "skill": [1010, 520]},
+    {"tick": 900, "op": "retreat", "unit": [820, 400], "retreat": [700, 330], "expect": ["killed>=10"]}
+  ]
+}
+```
+
+```powershell
+python scripts/timeline.py check plan.json
+python scripts/timeline.py --profile knowledge/profiles/mumu-cn.json play plan.json --dry-run
+python scripts/timeline.py --profile knowledge/profiles/mumu-cn.json play plan.json
+```
+
+- きっかけは `tick`（再生を始めてからのティック）か `at`（wait-until の条件）のどちらか 1 つ。`expect` はきっかけの後に成り立っているべき条件
+- `op`：`deploy`（札 → マスへドラッグ → 向きへスワイプ。一時停止中にできる）、`skill` / `retreat`（再開→ユニットをタップ→一時停止 → ボタン。スキルは再開したときに発動）、`click`、`pause_click`、`speed`
+- `card` は待機欄の左からの番号か `{"x": px}`。`tile` は**札を選んだ後の傾いた視点**での座標（[ui-and-controls.md](../knowledge/ui-and-controls.md)）
+- 終了コード 0 = 最後まで、2 = ずれて停止（`deviation` に理由）。うまくいったタイムラインは `knowledge/stages/<stage>.timeline.json` に残す
+- `--dry-run` はクリックせず、ファイルと札の数だけ確かめる（待ちと `expect` は飛ばす）
 
 ## セットアップ
 

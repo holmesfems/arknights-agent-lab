@@ -1,0 +1,288 @@
+"""Replay a battle timeline written by the agent (issue #4: plan once, execute without the LLM).
+
+The agent writes the plan (when / who / where / direction / skill) as JSON; this script plays
+it with the cost-bar clock (step_ctrl.wait-until) and stops as soon as the battle departs from
+the plan, returning the state as numbers so the agent only has to think at that point.
+
+Timeline file (JSON):
+  {
+    "stage": "CF-8",
+    "ref_size": [1600, 900],              # pixel coordinates below are in this frame size
+    "start": ["cost>=0"],                 # optional checks before the first event
+    "events": [
+      {"tick": 0,   "op": "deploy", "name": "Lemuen", "card": 3, "tile": [820, 430], "dir": "right"},
+      {"at": "cost>=20", "op": "skill", "name": "Lemuen", "unit": [820, 400], "skill": [1010, 520]},
+      {"tick": 900, "op": "retreat", "unit": [820, 400], "retreat": [700, 330], "expect": ["killed>=10"]},
+      {"tick": 950, "op": "click", "at_px": [800, 450]},
+      {"tick": 960, "op": "speed"}
+    ]
+  }
+
+Events run in order. The trigger is "tick" (ticks since the replay started, on the cost-bar clock)
+or "at" (any wait-until condition, e.g. "cost>=20", "killed>=12"). "expect" lists conditions that
+must hold once the trigger fired (numbers from state_detect: cost, killed, life, deploy_left,
+ready_cards, scene==...). "card" is the index among the deploy cards found left to right, or
+{"x": px}; the card must read ready. Deploying works while paused: the card is dragged to "tile"
+(read the tile in the tilted view shown while a card is selected) and then swiped toward "dir".
+
+Usage:
+  python scripts/timeline.py --profile knowledge/profiles/mumu-cn.json play knowledge/stages/cf-8.timeline.json
+  python scripts/timeline.py --profile knowledge/profiles/mumu-cn.json play plan.json --dry-run
+  python scripts/timeline.py check plan.json
+Exit code: 0 = all events played, 2 = stopped on a deviation (see "deviation"), 1 = error.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+from typing import Any, Callable
+
+from ak_backend import GameBackend, open_backend
+from ak_window import precise_sleep_ms
+from state_detect import detect_state
+from step_ctrl import (
+    ObsOptions,
+    TickCounter,
+    parse_condition,
+    read_bar,
+    resolve_config,
+    run_wait_until,
+)
+
+OPS = {"deploy", "skill", "retreat", "click", "speed", "pause_click"}
+DIRS = {"right": (1, 0), "left": (-1, 0), "up": (0, -1), "down": (0, 1)}
+SWIPE_PX = 160  # direction swipe length in the reference frame
+
+
+def validate(tl: dict[str, Any]) -> list[str]:
+    errs: list[str] = []
+    evs = tl.get("events")
+    if not isinstance(evs, list) or not evs:
+        return ["'events' must be a non-empty list"]
+    last_tick = -1.0
+    for i, ev in enumerate(evs):
+        where = f"event #{i}"
+        op = ev.get("op")
+        if op not in OPS:
+            errs.append(f"{where}: op must be one of {sorted(OPS)}")
+        if ("tick" in ev) == ("at" in ev):
+            errs.append(f"{where}: give exactly one of 'tick' or 'at'")
+        if "tick" in ev:
+            if float(ev["tick"]) < last_tick:
+                errs.append(f"{where}: ticks must not go backwards ({ev['tick']} < {last_tick})")
+            last_tick = float(ev["tick"])
+        for c in ([ev["at"]] if "at" in ev else []) + list(ev.get("expect", [])):
+            try:
+                parse_condition(c)
+            except ValueError as e:
+                errs.append(f"{where}: {e}")
+        need = {"deploy": ["card", "tile", "dir"], "skill": ["unit", "skill"], "retreat": ["unit", "retreat"], "click": ["at_px"]}
+        for k in need.get(op, []):
+            if k not in ev:
+                errs.append(f"{where}: {op} needs '{k}'")
+        if op == "deploy" and ev.get("dir") not in DIRS:
+            errs.append(f"{where}: dir must be one of {sorted(DIRS)}")
+    for c in tl.get("start", []):
+        try:
+            parse_condition(c)
+        except ValueError as e:
+            errs.append(f"start: {e}")
+    return errs
+
+
+def condition_values(state: dict[str, Any]) -> dict[str, Any]:
+    v: dict[str, Any] = {k: state.get(k) for k in ("scene", "cost", "life", "deploy_left")}
+    if state.get("enemies"):
+        v["killed"] = state["enemies"][0]
+    cards = state.get("cards")
+    if cards is not None:
+        known = [c["ready"] for c in cards if c.get("ready") is not None]
+        v["ready_cards"] = sum(known) if known else None
+    return v
+
+
+def failed_checks(conds: list[str], state: dict[str, Any]) -> list[str]:
+    vals = condition_values(state)
+    return [c for c in conds if not parse_condition(c).check(vals)]
+
+
+class Player:
+    def __init__(self, be: GameBackend, cfg: dict[str, Any], tl: dict[str, Any], dry_run: bool = False,
+                 event_timeout_ms: float = 60000.0, settle_ms: float = 90.0,
+                 reader: Callable[[Any], dict[str, Any]] | None = None) -> None:
+        """`reader(frame) -> state with "bar_width"` replaces the screen reading (tests)."""
+        self.be, self.cfg, self.tl, self.dry_run = be, cfg, tl, dry_run
+        self.reader = reader
+        self.ref_w, self.ref_h = tl.get("ref_size", [1600, 900])
+        self.event_timeout_ms = event_timeout_ms
+        self.settle_ms = settle_ms
+        self.ticks = 0.0
+        self.log: list[dict[str, Any]] = []
+
+    # -- helpers
+    def rel(self, px: list[float]) -> tuple[float, float]:
+        return px[0] / self.ref_w, px[1] / self.ref_h
+
+    def state(self) -> dict[str, Any]:
+        arr = self.be.capture_full()
+        if self.reader is not None:
+            st = dict(self.reader(arr))
+            st["_bar_width"] = st.pop("bar_width", None)
+            return st
+        bar = read_bar(arr, self.cfg)
+        st = detect_state(arr, self.cfg.get("profile"), cost_bar=bar)
+        st["_bar_width"] = bar["width"] if bar else None
+        return st
+
+    def click(self, px: list[float]) -> None:
+        rx, ry = self.rel(px)
+        self.be.click_rel(rx, ry, hold_ms=self.cfg["hold_ms"])
+
+    def drag(self, a: list[float], b: list[float], duration_ms: float = 350.0) -> None:
+        (x0, y0), (x1, y1) = self.rel(a), self.rel(b)
+        self.be.drag_rel(x0, y0, x1, y1, duration_ms=duration_ms)
+
+    def pause_click(self, px: list[float]) -> None:
+        """Resume -> click (a deployed unit cannot be selected while paused) -> pause."""
+        prx, pry = self.cfg["buttons"]["pause_btn"]
+        self.be.click_rel(prx, pry, hold_ms=self.cfg["hold_ms"])
+        precise_sleep_ms(25.0)
+        self.click(px)
+        precise_sleep_ms(25.0)
+        self.be.click_rel(prx, pry, hold_ms=self.cfg["hold_ms"])
+
+    # -- ops (all start and end paused)
+    def do_op(self, ev: dict[str, Any], st: dict[str, Any]) -> str | None:
+        op = ev["op"]
+        if op == "deploy":
+            cards = st.get("cards") or []
+            spec = ev["card"]
+            if isinstance(spec, dict):
+                card = min(cards, key=lambda c: abs(c["x"] - spec["x"]), default=None)
+                if card is not None and abs(card["x"] - spec["x"]) > 60:
+                    card = None
+            else:
+                card = cards[int(spec)] if 0 <= int(spec) < len(cards) else None
+            if card is None:
+                return f"card {spec} not found ({len(cards)} cards)"
+            if card.get("ready") is False and not self.dry_run:
+                return f"card {spec} is not ready (cost {st.get('cost')})"
+            card_px = [card["x"], 800.0 * self.ref_h / 900.0]
+            tile = ev["tile"]
+            dx, dy = DIRS[ev["dir"]]
+            if not self.dry_run:
+                self.drag(card_px, tile)
+                precise_sleep_ms(200.0)
+                self.drag(tile, [tile[0] + dx * SWIPE_PX, tile[1] + dy * SWIPE_PX], duration_ms=250.0)
+            return None
+        if op == "skill":
+            if not self.dry_run:
+                self.pause_click(ev["unit"])
+                precise_sleep_ms(120.0)
+                self.click(ev["skill"])  # reserved while paused; fires when the game resumes
+            return None
+        if op == "retreat":
+            if not self.dry_run:
+                self.pause_click(ev["unit"])
+                precise_sleep_ms(120.0)
+                self.click(ev["retreat"])
+            return None
+        if op == "click":
+            if not self.dry_run:
+                self.click(ev["at_px"])
+            return None
+        if op == "pause_click":
+            if not self.dry_run:
+                self.pause_click(ev["at_px"])
+            return None
+        if op == "speed":
+            if not self.dry_run:
+                rx, ry = self.cfg["buttons"]["speed_btn"]
+                self.be.click_rel(rx, ry, hold_ms=self.cfg["hold_ms"])
+            return None
+        return f"unknown op {op}"
+
+    def play(self) -> dict[str, Any]:
+        st = self.state()
+        if st.get("scene") != "battle_paused":
+            return self.result("deviation", f"start: game must be paused in battle (scene={st.get('scene')})", st)
+        bad = failed_checks(self.tl.get("start", []), st)
+        if bad:
+            return self.result("deviation", f"start: {bad} do not hold", st)
+
+        for i, ev in enumerate(self.tl["events"]):
+            # 1. trigger
+            if "tick" in ev:
+                remaining = float(ev["tick"]) - self.ticks
+                cond = f"ticks>={remaining:.1f}" if remaining > 0.5 else None
+            else:
+                cond = ev["at"]
+            if cond is not None and not self.dry_run:
+                w = run_wait_until(
+                    self.be, self.cfg, [parse_condition(cond)], timeout_ms=float(ev.get("timeout_ms", self.event_timeout_ms)),
+                    opts=ObsOptions(with_state=self.reader is None), settle_ms=self.settle_ms, reader=self.reader,
+                )
+                self.ticks += float(w.get("ticks_elapsed") or 0.0)
+                st = self.state()
+                if w.get("stopped_by") != cond:
+                    return self.result("deviation", f"event #{i}: waiting for {cond} ended by {w.get('stopped_by')}", st, w)
+            # 2. expectations (a dry run stays at the start, so they cannot be judged)
+            bad = [] if self.dry_run else failed_checks(list(ev.get("expect", [])), st)
+            if bad:
+                return self.result("deviation", f"event #{i}: expected {bad}", st)
+            # 3. action (paused); keep the cost-bar clock running across it
+            tc = TickCounter(self.cfg["px_per_tick"], self.cfg["bar_px_at_phase0"])
+            tc.update(st.get("_bar_width"))
+            err = self.do_op(ev, st)
+            if err:
+                return self.result("deviation", f"event #{i}: {err}", st)
+            precise_sleep_ms(0.0 if self.dry_run else self.settle_ms)
+            st = self.state()
+            self.ticks += tc.update(st.get("_bar_width"))
+            self.log.append({"event": i, "op": ev["op"], "name": ev.get("name"), "tick": round(self.ticks, 1),
+                             "cost": st.get("cost"), "killed": (st.get("enemies") or [None])[0]})
+        return self.result("done", None, st)
+
+    def result(self, status: str, reason: str | None, st: dict[str, Any], wait: dict[str, Any] | None = None) -> dict[str, Any]:
+        st = {k: v for k, v in st.items() if not k.startswith("_")}
+        out: dict[str, Any] = {"status": status, "stage": self.tl.get("stage"), "ticks": round(self.ticks, 1),
+                               "played": self.log, "state": st}
+        if reason:
+            out["deviation" if status == "deviation" else "error"] = reason
+        if wait is not None:
+            out["wait"] = {k: wait.get(k) for k in ("stopped_by", "ticks_elapsed", "at_stop")}
+        if self.dry_run:
+            out["dry_run"] = True
+        return out
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--profile", help="Profile JSON")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    p_chk = sub.add_parser("check", help="Validate a timeline file (no game needed)")
+    p_chk.add_argument("timeline")
+    p_play = sub.add_parser("play", help="Replay a timeline; stops on the first deviation")
+    p_play.add_argument("timeline")
+    p_play.add_argument("--dry-run", action="store_true", help="Read the screen and check cards/expectations, never click")
+    p_play.add_argument("--event-timeout-ms", type=float, default=60000.0)
+    args = ap.parse_args()
+
+    tl = json.loads(Path(args.timeline).read_text(encoding="utf-8"))
+    errs = validate(tl)
+    if args.cmd == "check" or errs:
+        print(json.dumps({"ok": not errs, "errors": errs, "events": len(tl.get("events") or [])}, ensure_ascii=False, indent=2))
+        return 1 if errs else 0
+
+    cfg = resolve_config(argparse.Namespace(profile=args.profile))
+    with open_backend(cfg) as be:
+        res = Player(be, cfg, tl, dry_run=args.dry_run, event_timeout_ms=args.event_timeout_ms).play()
+    print(json.dumps(res, ensure_ascii=False, indent=2))
+    return {"done": 0, "deviation": 2}.get(res["status"], 1)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

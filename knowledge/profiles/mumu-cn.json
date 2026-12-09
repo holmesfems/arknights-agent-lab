@@ -16,6 +16,26 @@
     "pause_btn": [0.945, 0.065],
     "speed_btn": [0.875, 0.065],
     "manual_btn": [0.805, 0.065],
-    "unstuck_spot": [0.500, 0.025]
+    "unstuck_spot": [0.5, 0.025]
+  },
+  "obs_scale": 0.5,
+  "default_crops": {
+    "_comment": "Saved in battle when no --crop is given (step_ctrl). field = the map without the top HUD and the card strip.",
+    "field": [0.0, 0.07, 1.0, 0.83]
+  },
+  "hud": {
+    "_comment": "state_detect.py: pixel boxes in ref_size (frames are scaled to it). Checked on MuMu CN 1600x900, 2026-12-08.",
+    "template_dir": "scripts/templates/mumu-cn-1600x900/hud",
+    "ref_size": [1600, 900],
+    "boxes": {
+      "pause_btn": [1478, 28, 1548, 98],
+      "speed_btn": [1340, 25, 1435, 100],
+      "cost_digits": [1495, 612, 1600, 672],
+      "enemy_digits": [640, 14, 800, 52],
+      "life_digits": [900, 10, 990, 56],
+      "deploy_left_digits": [1545, 688, 1600, 718],
+      "card_icon_band": [0, 730, 1600, 762],
+      "card_digit_rows": [755, 777]
+    }
   }
 }
