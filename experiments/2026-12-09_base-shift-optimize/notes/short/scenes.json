@@ -1,0 +1,55 @@
+[
+  {
+    "title": ["AIに基地シフトを", "まるごと任せてみた"],
+    "sub": "アークナイツ × Claude Code",
+    "dur": 3.5,
+    "video": {"file": "rec1_roster.mp4", "start": 2, "speed": 1.0},
+    "bottom": {"kind": "steps", "items": ["① 手持ちを画面から読む", "② 基地シフトを最適化", "③ 実際に基地へ反映"]}
+  },
+  {
+    "title": ["① 手持ちを読む"],
+    "sub": "編成画面を最後までスクロールして読み取り",
+    "dur": 10.0,
+    "video": {"file": "rec1_roster.mp4", "start": 148, "speed": 7.0},
+    "bottom": {"kind": "roster"}
+  },
+  {
+    "title": ["② 最適化"],
+    "sub": "いま解放済みのスキルだけで組む",
+    "dur": 5.0,
+    "video": {"file": "rec2_base.mp4", "start": 12, "speed": 1.0},
+    "bottom": {"kind": "skills", "head": "計算の材料", "rows": [["基地スキル（解放済み）", "310個"], ["施設 × 2班", "24部屋"], ["組み合わせ探索", "120秒"], ["評価", "理性換算/時"]]}
+  },
+  {
+    "title": ["② 最適化", "班1"],
+    "dur": 5.0,
+    "video": {"file": "rec2_base.mp4", "start": 17, "speed": 1.0},
+    "bottom": {"kind": "shift", "shift": 0, "head": "班1（24時間）", "highlight": "trade", "note": "テキサス＋ラップランドで受注効率+65%"}
+  },
+  {
+    "title": ["② 最適化", "班2"],
+    "dur": 4.5,
+    "video": {"file": "rec2_base.mp4", "start": 22, "speed": 1.0},
+    "bottom": {"kind": "shift", "shift": 1, "head": "班2（24時間）"}
+  },
+  {
+    "title": ["③ 基地に反映"],
+    "sub": "交代の列を全部屋ぶん書き換え",
+    "dur": 12.0,
+    "video": {"file": "rec2_base.mp4", "start": 5008, "speed": 6.5},
+    "bottom": {"kind": "apply"}
+  },
+  {
+    "title": ["結果"],
+    "dur": 6.0,
+    "video": {"file": "rec2_base.mp4", "start": 6378, "speed": 1.0},
+    "bottom": {"kind": "result"}
+  },
+  {
+    "title": ["読む → 考える → 動かす"],
+    "sub": "ぜんぶAIエージェントが操作",
+    "dur": 3.5,
+    "video": {"file": "rec2_base.mp4", "start": 6386, "speed": 1.0},
+    "bottom": {"kind": "cta"}
+  }
+]

@@ -1,0 +1,874 @@
+[
+ {
+  "scenario": "德克萨斯+拉普兰德を片方の班に",
+  "id": "texlap",
+  "value": 10.1208,
+  "value_after_beam": 9.8225,
+  "dorm": [],
+  "rounds": 301,
+  "shifts": [
+   [
+    {
+     "room": "trade",
+     "members": [
+      "德克萨斯",
+      "拉普兰德",
+      "冻河"
+     ],
+     "value": 3.2028
+    },
+    {
+     "room": "gold",
+     "members": [
+      "夜烟",
+      "引星棘刺",
+      "杏仁"
+     ],
+     "value": 2.895
+    },
+    {
+     "room": "rec1",
+     "members": [
+      "酒神",
+      "圣约送葬人",
+      "洋灰"
+     ],
+     "value": 2.0093
+    },
+    {
+     "room": "rec2",
+     "members": [
+      "豆苗",
+      "米格鲁",
+      "褐果"
+     ],
+     "value": 1.6648
+    },
+    {
+     "room": "rec3",
+     "members": [
+      "铅踝",
+      "卡缇",
+      "裁度"
+     ],
+     "value": 1.7567
+    },
+    {
+     "room": "rec4",
+     "members": [
+      "蛇屠箱",
+      "流星",
+      "野鬃"
+     ],
+     "value": 1.6648
+    },
+    {
+     "room": "pow1",
+     "members": [
+      "承曦格雷伊"
+     ],
+     "value": 0.0003
+    },
+    {
+     "room": "pow2",
+     "members": [
+      "烛煌"
+     ],
+     "value": 0.0002
+    },
+    {
+     "room": "pow3",
+     "members": [
+      "格雷伊"
+     ],
+     "value": 0.0002
+    },
+    {
+     "room": "ctrl",
+     "members": [
+      "Mon3tr",
+      "丰川祥子",
+      "若叶睦",
+      "三角初华",
+      "电弧"
+     ],
+     "value": 0.006
+    },
+    {
+     "room": "meet",
+     "members": [
+      "伺夜",
+      "赤刃明霄陈"
+     ],
+     "value": 0.0005
+    },
+    {
+     "room": "office",
+     "members": [
+      "遥"
+     ],
+     "value": 0.0005
+    }
+   ],
+   [
+    {
+     "room": "trade",
+     "members": [
+      "古米",
+      "贝洛内",
+      "慕斯"
+     ],
+     "value": 3.1258
+    },
+    {
+     "room": "gold",
+     "members": [
+      "阿罗玛",
+      "阿兰娜",
+      "泡普卡"
+     ],
+     "value": 2.55
+    },
+    {
+     "room": "rec1",
+     "members": [
+      "雪猎",
+      "怒潮凛冬",
+      "黑角"
+     ],
+     "value": 1.8945
+    },
+    {
+     "room": "rec2",
+     "members": [
+      "历阵锐枪芬",
+      "芬",
+      "石英"
+     ],
+     "value": 1.8325
+    },
+    {
+     "room": "rec3",
+     "members": [
+      "白面鸮",
+      "香草",
+      "克洛丝"
+     ],
+     "value": 1.9427
+    },
+    {
+     "room": "rec4",
+     "members": [
+      "杰西卡",
+      "夜刀",
+      "红豆"
+     ],
+     "value": 2.0093
+    },
+    {
+     "room": "pow1",
+     "members": [
+      "CONFESS-47"
+     ],
+     "value": 0.0001
+    },
+    {
+     "room": "pow2",
+     "members": [
+      "Lancet-2"
+     ],
+     "value": 0.0001
+    },
+    {
+     "room": "pow3",
+     "members": [
+      "THRM-EX"
+     ],
+     "value": 0.0001
+    },
+    {
+     "room": "ctrl",
+     "members": [
+      "结城理",
+      "暴雨",
+      "清道夫",
+      "可露希尔",
+      "维什戴尔"
+     ],
+     "value": 0.007
+    },
+    {
+     "room": "meet",
+     "members": [
+      "忍冬",
+      "铃兰"
+     ],
+     "value": 0.0005
+    },
+    {
+     "room": "office",
+     "members": [
+      "宴"
+     ],
+     "value": 0.0004
+    }
+   ]
+  ],
+  "room_value_calls": 104200,
+  "has_start": false
+ },
+ {
+  "scenario": "德克+拉普の班に维什戴尔（体力対策）、texlap の結果から詰める",
+  "id": "final",
+  "value": 10.1208,
+  "value_after_beam": 10.1208,
+  "dorm": [],
+  "rounds": 311,
+  "shifts": [
+   [
+    {
+     "room": "trade",
+     "members": [
+      "德克萨斯",
+      "拉普兰德",
+      "冻河"
+     ],
+     "value": 3.2028
+    },
+    {
+     "room": "gold",
+     "members": [
+      "夜烟",
+      "引星棘刺",
+      "阿罗玛"
+     ],
+     "value": 2.895
+    },
+    {
+     "room": "rec1",
+     "members": [
+      "酒神",
+      "圣约送葬人",
+      "洋灰"
+     ],
+     "value": 2.0093
+    },
+    {
+     "room": "rec2",
+     "members": [
+      "豆苗",
+      "卡缇",
+      "褐果"
+     ],
+     "value": 1.6648
+    },
+    {
+     "room": "rec3",
+     "members": [
+      "铅踝",
+      "米格鲁",
+      "裁度"
+     ],
+     "value": 1.7567
+    },
+    {
+     "room": "rec4",
+     "members": [
+      "蛇屠箱",
+      "流星",
+      "野鬃"
+     ],
+     "value": 1.6648
+    },
+    {
+     "room": "pow1",
+     "members": [
+      "承曦格雷伊"
+     ],
+     "value": 0.0003
+    },
+    {
+     "room": "pow2",
+     "members": [
+      "烛煌"
+     ],
+     "value": 0.0002
+    },
+    {
+     "room": "pow3",
+     "members": [
+      "格雷伊"
+     ],
+     "value": 0.0002
+    },
+    {
+     "room": "ctrl",
+     "members": [
+      "维什戴尔",
+      "Mon3tr",
+      "丰川祥子",
+      "若叶睦",
+      "三角初华"
+     ],
+     "value": 0.006
+    },
+    {
+     "room": "meet",
+     "members": [
+      "伺夜",
+      "赤刃明霄陈"
+     ],
+     "value": 0.0005
+    },
+    {
+     "room": "office",
+     "members": [
+      "遥"
+     ],
+     "value": 0.0005
+    }
+   ],
+   [
+    {
+     "room": "trade",
+     "members": [
+      "古米",
+      "贝洛内",
+      "慕斯"
+     ],
+     "value": 3.1258
+    },
+    {
+     "room": "gold",
+     "members": [
+      "杏仁",
+      "阿兰娜",
+      "香草"
+     ],
+     "value": 2.55
+    },
+    {
+     "room": "rec1",
+     "members": [
+      "雪猎",
+      "怒潮凛冬",
+      "黑角"
+     ],
+     "value": 1.8945
+    },
+    {
+     "room": "rec2",
+     "members": [
+      "历阵锐枪芬",
+      "芬",
+      "石英"
+     ],
+     "value": 1.8325
+    },
+    {
+     "room": "rec3",
+     "members": [
+      "白面鸮",
+      "泡普卡",
+      "克洛丝"
+     ],
+     "value": 1.9427
+    },
+    {
+     "room": "rec4",
+     "members": [
+      "杰西卡",
+      "夜刀",
+      "红豆"
+     ],
+     "value": 2.0093
+    },
+    {
+     "room": "pow1",
+     "members": [
+      "CONFESS-47"
+     ],
+     "value": 0.0001
+    },
+    {
+     "room": "pow2",
+     "members": [
+      "Lancet-2"
+     ],
+     "value": 0.0001
+    },
+    {
+     "room": "pow3",
+     "members": [
+      "THRM-EX"
+     ],
+     "value": 0.0001
+    },
+    {
+     "room": "ctrl",
+     "members": [
+      "结城理",
+      "暴雨",
+      "清道夫",
+      "可露希尔",
+      "电弧"
+     ],
+     "value": 0.007
+    },
+    {
+     "room": "meet",
+     "members": [
+      "忍冬",
+      "铃兰"
+     ],
+     "value": 0.0005
+    },
+    {
+     "room": "office",
+     "members": [
+      "宴"
+     ],
+     "value": 0.0004
+    }
+   ]
+  ],
+  "room_value_calls": 83165,
+  "has_start": true
+ },
+ {
+  "scenario": "制約なし（全部探索）",
+  "id": "free",
+  "value": 10.0524,
+  "value_after_beam": 9.8225,
+  "dorm": [],
+  "rounds": 285,
+  "shifts": [
+   [
+    {
+     "room": "trade",
+     "members": [
+      "月见夜",
+      "冻河",
+      "贝洛内"
+     ],
+     "value": 3.2798
+    },
+    {
+     "room": "gold",
+     "members": [
+      "杰西卡",
+      "引星棘刺",
+      "夜烟"
+     ],
+     "value": 2.895
+    },
+    {
+     "room": "rec1",
+     "members": [
+      "酒神",
+      "怒潮凛冬",
+      "红豆"
+     ],
+     "value": 2.2963
+    },
+    {
+     "room": "rec2",
+     "members": [
+      "泡普卡",
+      "克洛丝",
+      "圣约送葬人"
+     ],
+     "value": 2.0001
+    },
+    {
+     "room": "rec3",
+     "members": [
+      "雪猎",
+      "裁度",
+      "铅踝"
+     ],
+     "value": 1.8715
+    },
+    {
+     "room": "rec4",
+     "members": [
+      "白面鸮",
+      "芬",
+      "历阵锐枪芬"
+     ],
+     "value": 1.8325
+    },
+    {
+     "room": "pow1",
+     "members": [
+      "承曦格雷伊"
+     ],
+     "value": 0.0003
+    },
+    {
+     "room": "pow2",
+     "members": [
+      "烛煌"
+     ],
+     "value": 0.0002
+    },
+    {
+     "room": "pow3",
+     "members": [
+      "格雷伊"
+     ],
+     "value": 0.0002
+    },
+    {
+     "room": "ctrl",
+     "members": [
+      "丰川祥子",
+      "Mon3tr",
+      "若叶睦",
+      "三角初华",
+      "暴雨"
+     ],
+     "value": 0.006
+    },
+    {
+     "room": "meet",
+     "members": [
+      "忍冬",
+      "铃兰"
+     ],
+     "value": 0.0005
+    },
+    {
+     "room": "office",
+     "members": [
+      "遥"
+     ],
+     "value": 0.0005
+    }
+   ],
+   [
+    {
+     "room": "trade",
+     "members": [
+      "德克萨斯",
+      "拉普兰德",
+      "古米"
+     ],
+     "value": 3.0488
+    },
+    {
+     "room": "gold",
+     "members": [
+      "香草",
+      "阿罗玛",
+      "杏仁"
+     ],
+     "value": 2.7
+    },
+    {
+     "room": "rec1",
+     "members": [
+      "野鬃",
+      "洋灰",
+      "豆苗"
+     ],
+     "value": 1.7222
+    },
+    {
+     "room": "rec2",
+     "members": [
+      "石英",
+      "流星",
+      "褐果"
+     ],
+     "value": 1.7222
+    },
+    {
+     "room": "rec3",
+     "members": [
+      "夜刀",
+      "蛇屠箱",
+      "卡缇"
+     ],
+     "value": 1.6074
+    },
+    {
+     "room": "rec4",
+     "members": [
+      "米格鲁",
+      "黑角",
+      "阿兰娜"
+     ],
+     "value": 1.4352
+    },
+    {
+     "room": "pow1",
+     "members": [
+      "雷蛇"
+     ],
+     "value": 0.0001
+    },
+    {
+     "room": "pow2",
+     "members": [
+      "国度"
+     ],
+     "value": 0.0001
+    },
+    {
+     "room": "pow3",
+     "members": [
+      "埃癸斯"
+     ],
+     "value": 0.0001
+    },
+    {
+     "room": "ctrl",
+     "members": [
+      "结城理",
+      "杜宾",
+      "歌蕾蒂娅",
+      "可露希尔",
+      "维什戴尔"
+     ],
+     "value": 0.007
+    },
+    {
+     "room": "meet",
+     "members": [
+      "伺夜",
+      "赤刃明霄陈"
+     ],
+     "value": 0.0005
+    },
+    {
+     "room": "office",
+     "members": [
+      "淬羽赫默"
+     ],
+     "value": 0.0004
+    }
+   ]
+  ],
+  "room_value_calls": 111589,
+  "has_start": false
+ },
+ {
+  "scenario": "德克+拉普＋中枢に八幡海铃・维什戴尔（体力対策）",
+  "id": "texlap_vis",
+  "value": 10.0522,
+  "value_after_beam": 9.8226,
+  "dorm": [],
+  "rounds": 324,
+  "shifts": [
+   [
+    {
+     "room": "trade",
+     "members": [
+      "德克萨斯",
+      "拉普兰德",
+      "贝洛内"
+     ],
+     "value": 3.3568
+    },
+    {
+     "room": "gold",
+     "members": [
+      "杰西卡",
+      "引星棘刺",
+      "夜烟"
+     ],
+     "value": 2.85
+    },
+    {
+     "room": "rec1",
+     "members": [
+      "酒神",
+      "怒潮凛冬",
+      "红豆"
+     ],
+     "value": 2.2963
+    },
+    {
+     "room": "rec2",
+     "members": [
+      "泡普卡",
+      "克洛丝",
+      "圣约送葬人"
+     ],
+     "value": 2.0001
+    },
+    {
+     "room": "rec3",
+     "members": [
+      "雪猎",
+      "裁度",
+      "铅踝"
+     ],
+     "value": 1.8715
+    },
+    {
+     "room": "rec4",
+     "members": [
+      "白面鸮",
+      "芬",
+      "历阵锐枪芬"
+     ],
+     "value": 1.8325
+    },
+    {
+     "room": "pow1",
+     "members": [
+      "承曦格雷伊"
+     ],
+     "value": 0.0003
+    },
+    {
+     "room": "pow2",
+     "members": [
+      "烛煌"
+     ],
+     "value": 0.0002
+    },
+    {
+     "room": "pow3",
+     "members": [
+      "格雷伊"
+     ],
+     "value": 0.0002
+    },
+    {
+     "room": "ctrl",
+     "members": [
+      "八幡海铃",
+      "维什戴尔",
+      "结城理",
+      "杜宾",
+      "歌蕾蒂娅"
+     ],
+     "value": 0.0065
+    },
+    {
+     "room": "meet",
+     "members": [
+      "忍冬",
+      "铃兰"
+     ],
+     "value": 0.0005
+    },
+    {
+     "room": "office",
+     "members": [
+      "遥"
+     ],
+     "value": 0.0005
+    }
+   ],
+   [
+    {
+     "room": "trade",
+     "members": [
+      "月见夜",
+      "冻河",
+      "古米"
+     ],
+     "value": 3.1258
+    },
+    {
+     "room": "gold",
+     "members": [
+      "香草",
+      "阿罗玛",
+      "杏仁"
+     ],
+     "value": 2.745
+    },
+    {
+     "room": "rec1",
+     "members": [
+      "野鬃",
+      "洋灰",
+      "豆苗"
+     ],
+     "value": 1.7222
+    },
+    {
+     "room": "rec2",
+     "members": [
+      "石英",
+      "流星",
+      "褐果"
+     ],
+     "value": 1.7222
+    },
+    {
+     "room": "rec3",
+     "members": [
+      "夜刀",
+      "蛇屠箱",
+      "卡缇"
+     ],
+     "value": 1.6074
+    },
+    {
+     "room": "rec4",
+     "members": [
+      "米格鲁",
+      "黑角",
+      "阿兰娜"
+     ],
+     "value": 1.4352
+    },
+    {
+     "room": "pow1",
+     "members": [
+      "雷蛇"
+     ],
+     "value": 0.0001
+    },
+    {
+     "room": "pow2",
+     "members": [
+      "国度"
+     ],
+     "value": 0.0001
+    },
+    {
+     "room": "pow3",
+     "members": [
+      "埃癸斯"
+     ],
+     "value": 0.0001
+    },
+    {
+     "room": "ctrl",
+     "members": [
+      "丰川祥子",
+      "Mon3tr",
+      "若叶睦",
+      "三角初华",
+      "清道夫"
+     ],
+     "value": 0.006
+    },
+    {
+     "room": "meet",
+     "members": [
+      "伺夜",
+      "赤刃明霄陈"
+     ],
+     "value": 0.0005
+    },
+    {
+     "room": "office",
+     "members": [
+      "淬羽赫默"
+     ],
+     "value": 0.0004
+    }
+   ]
+  ],
+  "room_value_calls": 88283,
+  "has_start": false
+ }
+]
