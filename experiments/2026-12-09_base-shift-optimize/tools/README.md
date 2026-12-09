@@ -1,6 +1,7 @@
 # tools（実験で使った使い捨てのスクリプト）
 
 スクラッチで書いたものをそのまま残した。`scripts/` に入れる前の下書き。
+ピッカー・队列の書き込み・⇌ は `scripts/base_queue.py` に正式に入れた（こちらは記録として残す）。
 
 - `ak.py` — タップ・ドラッグ・撮影（`shot OUT [scale] | tap X Y | drag X1 Y1 X2 Y2 [ms] | seq "a; b"`）。`tmp/promo/actions.log` に時刻を残す（動画の秒合わせに使う）
 - `ocr_boxes.ps1` / `ocrb.py` — Windows.Media.Ocr の単語の箱つき OCR
