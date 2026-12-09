@@ -128,6 +128,8 @@ class FakeGame:
         self.battle_frames = 0
         self.runs = 0
         self.taps: list[tuple[int, int]] = []
+        # taps of 开始行动 the game ignores (as it sometimes does on MuMu)
+        self.swallow = {"stage_start": 0, "squad_start": 0}
 
     # backend interface -------------------------------------------------
     def get_size(self) -> tuple[int, int]:
@@ -170,11 +172,17 @@ class FakeGame:
             elif (x, y) == TAP["stage_auto_toggle"]:
                 self.auto = not self.auto
             elif (x, y) == TAP["stage_start"]:
-                self.screen = "squad" if self.count * self.per_run <= self.sanity else "restore"
+                if self.swallow["stage_start"] > 0:
+                    self.swallow["stage_start"] -= 1
+                else:
+                    self.screen = "squad" if self.count * self.per_run <= self.sanity else "restore"
             elif (x, y) == TAP["nav_home_button"]:
                 self.screen = "quicknav"
         elif s == "squad" and (x, y) == TAP["squad_start"]:
-            self.screen, self.battle_frames = "battle", 5
+            if self.swallow["squad_start"] > 0:
+                self.swallow["squad_start"] -= 1
+            else:
+                self.screen, self.battle_frames = "battle", 5
         elif s == "result" and (x, y) == TAP["result_continue"]:
             self.screen = "stage"
         elif s == "quicknav" and (x, y) == TAP["nav_home_item"]:
@@ -261,6 +269,41 @@ class TestFlow(unittest.TestCase):
         self.assertEqual(res.status, "needs_attention")
         self.assertEqual(g.screen, "restore")
         self.assertEqual(g.taps[-1], TAP["stage_start"])  # nothing tapped after the dialog appeared
+
+    def test_swallowed_squad_start_is_retried(self) -> None:
+        g = FakeGame(sanity=204, count=9)
+        g.swallow["squad_start"] = 2
+        res = make_farm(g).run()
+        self.assertEqual(res.status, "ok", res.reason)
+        self.assertEqual(g.runs, 9)
+        self.assertEqual(g.taps.count(TAP["squad_start"]), 3)
+        self.assertEqual(g.taps.count(TAP["stage_start"]), 1)
+
+    def test_squad_start_gives_up(self) -> None:
+        g = FakeGame(sanity=204, count=9)
+        g.swallow["squad_start"] = 99
+        res = make_farm(g).run()
+        self.assertEqual(res.status, "needs_attention")
+        self.assertIn("squad 开始行动", res.reason)
+        self.assertEqual(g.taps.count(TAP["squad_start"]), dfm.START_TAPS)
+        self.assertEqual(g.runs, 0)
+
+    def test_swallowed_stage_start_is_retried(self) -> None:
+        g = FakeGame(sanity=204, count=9)
+        g.swallow["stage_start"] = 1
+        res = make_farm(g).run()
+        self.assertEqual(res.status, "ok", res.reason)
+        self.assertEqual(g.runs, 9)
+        self.assertEqual(g.taps.count(TAP["stage_start"]), 2)
+
+    def test_stage_start_gives_up(self) -> None:
+        g = FakeGame(sanity=204, count=9)
+        g.swallow["stage_start"] = 99
+        res = make_farm(g).run()
+        self.assertEqual(res.status, "needs_attention")
+        self.assertIn("stage 开始行动", res.reason)
+        self.assertEqual(g.taps.count(TAP["stage_start"]), dfm.START_TAPS)
+        self.assertNotIn(TAP["squad_start"], g.taps)
 
     def test_unknown_start_screen(self) -> None:
         g = FakeGame(screen="restore")
