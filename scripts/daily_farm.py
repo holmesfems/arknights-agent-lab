@@ -182,25 +182,40 @@ class ScreenDetector:
     def __init__(self, template_dir: Path = TEMPLATE_DIR, threshold: float = MATCH_THRESHOLD) -> None:
         meta = json.loads((template_dir / "templates.json").read_text(encoding="utf-8"))
         self.boxes: dict[str, list[int]] = meta["boxes"]
+        # Optional wider search areas for UI that moves (e.g. the base's bell drops below an
+        # EMERGENCY banner). Default: the box plus MATCH_MARGIN.
+        self.search_area: dict[str, list[int]] = meta.get("search_area", {})
         self.templates = {n: cv2.imread(str(template_dir / f"{n}.png")) for n in self.boxes}
         self.threshold = threshold
 
-    def score(self, bgr: np.ndarray, name: str) -> float:
-        x0, y0, x1, y1 = self.boxes[name]
+    def _match(self, bgr: np.ndarray, name: str) -> tuple[float, tuple[int, int] | None]:
+        """(score, centre of the best match in reference px)."""
         tpl = self.templates[name]
-        sx0, sy0 = max(0, x0 - MATCH_MARGIN), max(0, y0 - MATCH_MARGIN)
-        sx1, sy1 = min(REF_W, x1 + MATCH_MARGIN), min(REF_H, y1 + MATCH_MARGIN)
+        if name in self.search_area:
+            sx0, sy0, sx1, sy1 = self.search_area[name]
+        else:
+            x0, y0, x1, y1 = self.boxes[name]
+            sx0, sy0, sx1, sy1 = x0 - MATCH_MARGIN, y0 - MATCH_MARGIN, x1 + MATCH_MARGIN, y1 + MATCH_MARGIN
+        sx0, sy0, sx1, sy1 = max(0, sx0), max(0, sy0), min(REF_W, sx1), min(REF_H, sy1)
         region = bgr[sy0:sy1, sx0:sx1]
         if region.shape[0] < tpl.shape[0] or region.shape[1] < tpl.shape[1]:
-            return 0.0
+            return 0.0, None
         res = np.nan_to_num(cv2.matchTemplate(region, tpl, cv2.TM_CCOEFF_NORMED))
         _, best, _, (bx, by) = cv2.minMaxLoc(res)
         th, tw = tpl.shape[:2]
         patch_mean = float(region[by : by + th, bx : bx + tw].mean())
         tpl_mean = float(tpl.mean()) or 1.0
         if patch_mean / tpl_mean < MIN_BRIGHTNESS_RATIO:
-            return 0.0  # same shapes but dimmed: a transition or an overlay is on top
-        return float(best)
+            return 0.0, None  # same shapes but dimmed: a transition or an overlay is on top
+        return float(best), (sx0 + bx + tw // 2, sy0 + by + th // 2)
+
+    def score(self, bgr: np.ndarray, name: str) -> float:
+        return self._match(bgr, name)[0]
+
+    def locate(self, bgr: np.ndarray, name: str) -> tuple[int, int] | None:
+        """Centre of `name` in reference px when it is on screen, else None."""
+        best, xy = self._match(bgr, name)
+        return xy if best >= THRESHOLD_OVERRIDE.get(name, self.threshold) else None
 
     def scores(self, bgr: np.ndarray) -> dict[str, float]:
         return {n: round(self.score(bgr, n), 3) for n in SCREEN_ORDER if n in self.boxes}

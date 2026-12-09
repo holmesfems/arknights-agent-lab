@@ -371,7 +371,9 @@ class DailyBase(ScreenRunner):
             self.sleep(2.0)  # arrival toasts
 
     def open_bar(self) -> np.ndarray | None:
-        name, bgr = self.tap_expect("bell", ["todo_bar"], "base", optional=True)
+        # The bell drops below the EMERGENCY banner when one is shown: tap where it is.
+        xy = self.det.locate(self.frame(), "base")
+        name, bgr = self.tap_expect("bell", ["todo_bar"], "base", xy=xy, optional=True)
         return bgr if name else None
 
     def collect_bar(self, bgr: np.ndarray, collected: list[str]) -> np.ndarray | None:
@@ -515,6 +517,12 @@ class DailyBase(ScreenRunner):
     def open_clue_board(self) -> None:
         self.tap("room_panel_clue")
         self.wait_seen(["clue_board"], 10)
+        # When a 线索交流 has just ended, a "本次线索交流活动" summary (visitors / credit) opens
+        # over the board a moment later; tapping outside it does nothing, ＜ closes it.
+        name, _ = self.wait_seen(["clue_result"], 2.5, optional=True)
+        if name:
+            self.tap("back")
+            self.wait_seen(["clue_board"], 10)
 
     def clues(self, tile: tuple[int, int]) -> None:
         """Send duplicates (frees room) -> receive -> daily -> fill the board and unlock (线索交流)
