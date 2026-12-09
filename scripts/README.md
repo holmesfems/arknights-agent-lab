@@ -16,13 +16,15 @@
 | `ak_recorder.py` | OBS 不要の自前バックグラウンド録画（`nemu_ipc` / Win32 対応、2スレッド書き出し・`--duration` / `--stop-file` 制御・同時コストバー記録） |
 | `daily_farm.py` | デイリー周回の代行（MuMu CN 1600×900）。前回のステージへ移り、理性を OCR で読んで「代理指挥+」の回数を合わせ、理性が尽きるまで出撃する。`--dry-run` / `--max-runs` / `detect` |
 | `daily_base.py` | 基建のデイリーメンテ（MuMu CN 1600×900）。待办事项の受け取り・队列轮换・干员休整、赤金の残量でドローンの行き先を決めて全投入、線索をフレンドへ送って受け取り、基建から出る。`read-gold` / `--skip-*` |
+| `base_queue.py` | 基建の队列（进驻总览 → 编辑队列, MuMu CN 1600×900）。計画（plan.json）から各部屋の队列1・2 を書き込む。ピッカーでは兵種で絞って名前を OCR で探し、選ぶたびに左のパネルの名前で確かめる。`pick` / `set-queue` / `apply` / `activate-q1` / `check` |
+| `data/cn_operator_class.json` | 大陸版のオペレーター名 → 兵種（ArknightsGameData zh_CN の character_table から。ピッカーの兵種フィルタと名前の照合に使う） |
 | `daily_recruit.py` | 公開求人のデイリー（MuMu 1600×900、大陸版・`--region jp` で日本版）。終わった枠を聘用し、空いた枠はタグを読んで astesiabot で★4以上の確定を探し、無ければ联络次数でタグを更新、9 時間で募集する。`read-tags` / `--no-refresh` |
 | `daily_shop.py` | 信用交易所のデイリー（MuMu CN 1600×900）。信用を受け取り、左上から順に売り切れ以外を買って、信用が足りなくなったら止まる。`--claim-only` |
 | `daily_all.py` | デイリーを全部まとめて（MuMu CN）。剿灭 → 理智の周回（イベント）→ 基建 → 公開求人 → 信用交易所 → 任務。`--skip` |
 | `annihilation.py` | 剿灭作战（当期委托のみ・全权委托のみ）を 1800 / 代理卡 / 理智が尽きるまで |
 | `event_farm.py` | 登録したイベントの周回ステージのうち、ドロップの在庫が一番少ないステージを開く（`daily_farm.py` が周回） |
 | `daily_missions.py` | 任務の報酬の受け取り（MuMu CN 1600×900）。日常任务・周常任务のタブで收集全部 → ✓ |
-| `win_ocr.ps1` | Windows 標準の OCR（Windows.Media.Ocr）で画像をまとめて読む。`-Lang`（例 `zh-Hans-CN`）で言語を指定できる。`daily_*.py` が使う（追加インストール不要） |
+| `win_ocr.ps1` | Windows 標準の OCR（Windows.Media.Ocr）で画像をまとめて読む。`-Lang`（例 `zh-Hans-CN`）で言語を指定できる。`-Lines` で行ごとの y 位置つき（何枚かを積んだ 1 枚を読むとき）。`daily_*.py` が使う（追加インストール不要） |
 | `templates/mumu-cn-1600x900/` | 画面判定用の UI の切り抜き（ボタンの文字など）と位置（`templates.json`） |
 | `templates/mumu-jp-1600x900/` | 日本版の公開求人の切り抜き（画面の文字・タグ）。位置は大陸版と同じ |
 | `recruit_api.py` | `astesiabot.com/recruitment/` へ公開求人タグ（日中英対応）を POST して確定組み合わせを照会 |
@@ -197,6 +199,31 @@ python scripts/daily_base.py --skip-drones --skip-clues --skip-shift --stay
 - 通信中の表示（「正在提交反馈至神经……」）でタップが消えることがある。押した画面がまだ出ているときだけ押し直し、別の画面なら止まる
 - 基建の数字の 0 は斜線つき（Ø）で、日本語 OCR は「の」と読むので 0 に直して読む
 - 大陸版はときどきタイトル画面へ戻される（再ログイン）。その場合は知らない画面として止まるので、开始唤醒 を押してからやり直す
+
+## 基建の队列（`base_queue.py`, MuMu CN）
+
+基地シフトの計画（各部屋 × 2 班）を、进驻总览の编辑队列にそのまま書き込む。結果は JSON（終了コード 0 = 完了、2 = 要確認、1 = エラー）。
+
+```powershell
+# 编辑队列を開いた状態で（どの部屋からでもよい）
+python scripts/base_queue.py apply experiments/2026-12-09_base-shift-optimize/notes/plan.json
+python scripts/base_queue.py apply plan.json --only trade,office
+# 全部屋で队列1 の ⇌ を押す（队列轮换が飛ばした部屋の手当て）
+python scripts/base_queue.py activate-q1
+# 各部屋の队列の数と、队列1 が進駐中か（読むだけ）
+python scripts/base_queue.py check
+# ピッカーを開いた状態で名前を選ぶ（--confirm で确认まで）／今の部屋の队列2 だけ
+python scripts/base_queue.py pick 德克萨斯 拉普兰德 冻河
+python scripts/base_queue.py set-queue 2 古米 贝洛内 慕斯
+```
+
+plan.json は `{"shifts": [{部屋id: [名前…]}, {…}], "room_numbers": {部屋id: 房间N}}`。`room_numbers` を省くと 153 の並び（ctrl 1・meet 2・rec1 3・gold 4・rec2–4 5–7・trade 8・pow1–3 9–11・office 12）。
+
+ピッカーでの探し方：清空选择 → 欲しい名前を兵種ごとに分け、职业で兵種を絞る（1 兵種 2〜3 画面）→ カードの名前を 4 通りに読み（積んだ 1 枚・1 枚ずつ・広め・前に「名称：」を描いたもの）、その兵種の中だけで照合 → タップしたら左のパネルの名前で確かめ、違えばもう一度タップして外す → 休息中・工作中は並びの最後なので最後のページも見る。読めなかったカードは、最後のページ、それでも足りなければ全ページで、タップしてパネルの名前で確かめる → 兵種を ALL に戻す。
+
+- 全員が見つかったときだけ 确认 を押す。足りなければピッカーを開いたまま止まり（終了コード 2）、`--save-dir`（既定 `tmp/base_queue/<時刻>/`）にスクショを残す
+- 队列は消さない（队列3 がある部屋は `check` で分かる）
+- 1 部屋（3 人 × 2 队列）でおよそ 1.5〜2.5 分。読めないカードのタップ確認が多いと延びる
 
 ## 公開求人のデイリー（`daily_recruit.py`, MuMu CN / JP）
 

@@ -1,9 +1,10 @@
-# Windows built-in OCR (Windows.Media.Ocr) for a batch of image files.
+﻿# Windows built-in OCR (Windows.Media.Ocr) for a batch of image files.
 # Reads one image path per line from stdin, writes "<index>`t<text>" per line (UTF-8).
 # Uses the user's profile languages (e.g. ja); digits and "/" are recognised reliably.
 # Usage: Get-Content paths.txt | powershell -NoProfile -ExecutionPolicy Bypass -File win_ocr.ps1 [-Lang zh-Hans-CN]
 # -Lang picks an installed recognizer language (e.g. zh-Hans-CN for CN recruitment tags).
-param([string]$Lang = '')
+# -Lines writes one row per recognised line instead: "<index>`t<top y>`t<bottom y>`t<text>" (several names stacked on one sheet).
+param([string]$Lang = '', [switch]$Lines)
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 Add-Type -AssemblyName System.Runtime.WindowsRuntime
 $null = [Windows.Storage.StorageFile, Windows.Storage, ContentType = WindowsRuntime]
@@ -38,9 +39,17 @@ foreach ($p in $paths) {
         $b = Wait-Op ($d.GetSoftwareBitmapAsync()) ([Windows.Graphics.Imaging.SoftwareBitmap])
         $r = Wait-Op ($engine.RecognizeAsync($b)) ([Windows.Media.Ocr.OcrResult])
         $text = ($r.Text -replace "[`r`n`t]", ' ')
+        if ($Lines) {
+            foreach ($ln in $r.Lines) {
+                $ys = @($ln.Words | ForEach-Object { $_.BoundingRect.Y })
+                $ye = @($ln.Words | ForEach-Object { $_.BoundingRect.Y + $_.BoundingRect.Height })
+                $t = (@($ln.Words | ForEach-Object { $_.Text }) -join '')
+                "$i`t$([int](($ys | Measure-Object -Minimum).Minimum))`t$([int](($ye | Measure-Object -Maximum).Maximum))`t$t"
+            }
+        }
         $s.Dispose()
     }
     catch { $text = '' }
-    "$i`t$text"
+    if (-not $Lines) { "$i`t$text" }
     $i++
 }
