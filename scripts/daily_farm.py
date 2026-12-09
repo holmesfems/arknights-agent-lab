@@ -48,6 +48,12 @@ THRESHOLD_OVERRIDE = {"home": 0.92}
 # TM_CCOEFF_NORMED ignores brightness; dimmed transition frames would match.
 MIN_BRIGHTNESS_RATIO = 0.8
 MATCH_MARGIN = 40
+# 开始行动 taps the game swallows now and then (2026-12-09: the squad screen just stayed).
+# Retry only while the same screen is still showing, after long enough that a slow
+# "正在提交反馈至神经…" submit would have moved on.
+START_TAPS = 3
+STAGE_START_WAIT_S = 10.0
+SQUAD_START_WAIT_S = 10.0
 
 # Tap targets (px in the 1600x900 reference frame). Verified 2026-12-07.
 TAP = {
@@ -410,6 +416,30 @@ class DailyFarm:
             raise NeedsAttention(f"cannot start from screen {scr}")
         return bgr
 
+    def press_stage_start(self) -> None:
+        """Tap the stage's 开始行动 and wait for the squad screen. Retried only while the
+        stage screen is still showing (anything else, e.g. the sanity-restore dialog,
+        stops without another tap). Right after the tap the stage screen is still shown,
+        so only "squad" counts as arrival."""
+        for i in range(START_TAPS):
+            self.tap("stage_start")
+            t0 = self.clock()
+            while True:
+                bgr = self.frame()
+                scr = self.det.classify(bgr)
+                if scr == "squad":
+                    return
+                if self.clock() - t0 > STAGE_START_WAIT_S:
+                    break
+                self.sleep(self.poll_s)
+            if scr != "stage":
+                self.snapshot(bgr, f"timeout_{scr}")
+                raise NeedsAttention(f"squad screen did not appear after 开始行动, screen is {scr}")
+            if i + 1 < START_TAPS:
+                self.log.append(f"retry stage_start ({i + 1})")
+        self.snapshot(bgr, "stage_start_ignored")
+        raise NeedsAttention(f"stage 开始行动 did not register after {START_TAPS} taps")
+
     def go_home(self) -> None:
         self.tap("nav_home_button")
         self.wait_for({"quicknav"}, timeout_s=10)
@@ -487,22 +517,24 @@ class DailyFarm:
             self.result.sorties.append(entry)
             return False
 
-        self.tap("stage_start")
-        # Wait for the squad screen only: right after the tap the stage screen is still
-        # shown, so accepting "stage" here would stop on the first frame.
-        try:
-            self.wait_for({"squad"}, timeout_s=15)
-        except NeedsAttention as e:
-            raise NeedsAttention(f"squad screen did not appear after 开始行动 ({e})") from e
+        self.press_stage_start()
         self.tap("squad_start")
 
         t0 = self.clock()
+        last_tap, squad_taps = t0, 1
         banner_since: float | None = None
         while True:
             bgr = self.frame()
             scr = self.det.classify(bgr)
             if scr == "result":
                 break
+            if scr == "squad" and self.clock() - last_tap > SQUAD_START_WAIT_S:
+                if squad_taps >= START_TAPS:
+                    self.snapshot(bgr, "squad_start_ignored")
+                    raise NeedsAttention(f"squad 开始行动 did not register after {squad_taps} taps")
+                self.log.append(f"retry squad_start ({squad_taps})")
+                self.tap("squad_start")
+                last_tap, squad_taps = self.clock(), squad_taps + 1
             if scr == "battle" and warn_banner_ratio(bgr) > 0.4:
                 banner_since = banner_since if banner_since is not None else self.clock()
                 if self.clock() - banner_since > self.banner_limit_s:
