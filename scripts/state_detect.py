@@ -8,7 +8,8 @@ Reads, without OCR and in a few milliseconds per frame:
   enemies      [killed, total]  (top centre "12/65")
   life         remaining life points (the red number next to the tower icon)
   deploy_left  "剩余可放置角色: N"
-  cards        deploy cards in the bottom strip: [{"x": centre px, "ready": bool}] (left to right)
+  cards        deploy cards in the bottom strip: [{"x": cost icon px, "ready": bool}] (left to right);
+               with --roster also "name", "score", "margin", "sure" (squad_roster.py)
 
 Digits are matched against small glyph templates (templates/<profile>/hud/digits) after the
 frame is scaled to the reference size (1600x900). Coordinates live in the profile's "hud"
@@ -17,6 +18,7 @@ section; the defaults below are the MuMu CN 1600x900 client (checked 2026-12-08)
 Usage:
   python scripts/state_detect.py tmp/battle/m10.png [more.png ...]
   python scripts/state_detect.py --profile knowledge/profiles/mumu-cn.json live
+  python scripts/state_detect.py --roster tmp/roster/roster.json live   # + who is on each card
 """
 
 from __future__ import annotations
@@ -341,9 +343,11 @@ def detect_state(
 
 
 def main() -> None:
+    sys.stdout.reconfigure(encoding="utf-8")  # card names are Chinese; the Windows console default is cp932
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--profile", help="Profile JSON (hud section, and backend for 'live')")
     ap.add_argument("--no-cards", action="store_true")
+    ap.add_argument("--roster", help="roster.json from squad_roster.py read: add each card's name")
     ap.add_argument("images", nargs="+", help="Image paths, or 'live' to capture the game now")
     args = ap.parse_args()
 
@@ -352,6 +356,17 @@ def main() -> None:
         prof = json.loads(Path(args.profile).read_text(encoding="utf-8"))
 
     results: dict[str, Any] = {}
+    roster = None
+    if args.roster and not args.no_cards:
+        from squad_roster import Roster, name_cards
+
+        roster = Roster.load(args.roster)
+
+    def with_names(state: dict[str, Any], rgb: np.ndarray) -> dict[str, Any]:
+        if roster is not None and state.get("cards"):
+            state["cards"] = name_cards(rgb, state["cards"], roster)
+        return state
+
     if args.images == ["live"]:
         from ak_window import load_profile
         from cost_bar import DEFAULT_BAR_BOX_REL, DEFAULT_PX_PER_TICK, read_cost_bar_from_frame
@@ -367,14 +382,15 @@ def main() -> None:
             px_per_tick=float(prof.get("px_per_tick", DEFAULT_PX_PER_TICK)),
             bar_px_at_phase0=float(prof.get("bar_px_at_phase0", 0.0)),
         )
-        results["live"] = detect_state(arr, prof, cost_bar=bar, with_cards=not args.no_cards)
+        results["live"] = with_names(detect_state(arr, prof, cost_bar=bar, with_cards=not args.no_cards), arr)
     else:
         for p in args.images:
             bgr = cv2.imdecode(np.fromfile(p, np.uint8), cv2.IMREAD_COLOR)
             if bgr is None:
                 results[p] = {"error": "cannot read image"}
                 continue
-            results[p] = detect_state(cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB), prof, with_cards=not args.no_cards)
+            rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
+            results[p] = with_names(detect_state(rgb, prof, with_cards=not args.no_cards), rgb)
     print(json.dumps(results if len(results) > 1 else next(iter(results.values())), ensure_ascii=False, indent=1))
 
 
