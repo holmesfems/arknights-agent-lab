@@ -12,6 +12,7 @@
 | `cost_bar.py` | 戦闘中コストバーのリアルタイム計測・`--sample` による `px_per_tick` 自動較正・`--calib` 可視化・プロファイル保存 |
 | `step_ctrl.py` | 原子ステップ＆バッチ操作（`step` / `pause-action` / `click-observe` / `drag-observe` / `wait-until` / `batch` / `preview-ui`）。複数操作＋前後コストバー差分・画面の数字（`state`）・必要なときだけのスクショを 1 コマンドで JSON 出力 |
 | `state_detect.py` | 戦闘画面を数字の JSON にする（場面・倍速・コスト・撃破数・耐久・残り配置数・待機欄の札）。テンプレート照合だけで 1 枚 5 ms 前後 |
+| `squad_roster.py` | 出撃欄の札が誰か（MuMu CN 1600×900）。編成画面で名前を OCR で読んで絵を切り抜き（`read` → `roster.json`）、戦闘中は札をその十数枚とだけテンプレート照合する（`cards`、`state_detect.py --roster`）。札 12 枚で 0.3 秒前後 |
 | `timeline.py` | ティック基準のタイムライン（配置・スキル・撤退）を再生し、計画からずれたら止まって状態を返す |
 | `ak_recorder.py` | OBS 不要の自前バックグラウンド録画（`nemu_ipc` / Win32 対応、2スレッド書き出し・`--duration` / `--stop-file` 制御・同時コストバー記録） |
 | `daily_farm.py` | デイリー周回の代行（MuMu CN 1600×900）。前回のステージへ移り、理性を OCR で読んで「代理指挥+」の回数を合わせ、理性が尽きるまで出撃する。`--dry-run` / `--max-runs` / `detect` |
@@ -29,6 +30,7 @@
 | `templates/mumu-jp-1600x900/` | 日本版の公開求人の切り抜き（画面の文字・タグ）。位置は大陸版と同じ |
 | `recruit_api.py` | `astesiabot.com/recruitment/` へ公開求人タグ（日中英対応）を POST して確定組み合わせを照会 |
 | `fk_video.py` | 録画 `.mp4`（`ak_recorder.py` / OBS）からコストバー時計で全フレームをゲームティック化し、1 ティック（または N ティック）ごとのコンタクトシートを生成 |
+| `test_squad_roster.py` | `squad_roster.py` の単体テスト（編成画面 2 種と戦闘の出撃欄 2 種の実スクショ、`testdata/squad_roster/`） |
 | `test_core.py` | 実機なしでコストバー検出・ティック換算・動画解析・フレームバッファ変換・画面の数字・wait-until・タイムラインを検証する単体テスト（代表スクショは `testdata/state/`） |
 | `templates/mumu-cn-1600x900/hud/` | `state_detect.py` の照合用：一時停止ボタン（▶ / ‖）・倍速（1X / 2X / >>>）・札のコストアイコン・HUD の数字（`digits/`） |
 
@@ -53,10 +55,31 @@ python scripts/state_detect.py --profile knowledge/profiles/mumu-cn.json live
 - `scene`：`battle_running`（‖）／ `battle_paused`（▶）／ `other`（戦闘の HUD が無い：結果画面・メニュー）／ `black`（ロード中）
 - `speed`：`1x` ／ `2x` ／ `slow`（札を選んでいるスロー）
 - `cost`：コストの数字。`enemies`：[撃破数, 総数]。`life`：耐久。`deploy_left`：剩余可放置角色
-- `cards`：待機欄の札（左から）。`x` は札の中心（1600×900 の px）、`ready` は今置けるか（コストの数字が白＝置ける、灰色＝コスト不足か再配置中）。札を選んでいる間（`slow`）は全体が暗くなるので `ready` は `null`、選んだ札は持ち上がるので一覧から抜ける。札のコストの値は読まない（編成で決まっているので）
+- `cards`：待機欄の札（左から）。`x` は札の右上のコストアイコンの位置（1600×900 の px。札の左端から 85 px）、`ready` は今置けるか（コストの数字が白＝置ける、灰色＝コスト不足か再配置中）。札を選んでいる間（`slow`）は全体が暗くなるので `ready` は `null`、選んだ札は持ち上がるので一覧から抜ける。札のコストの値は読まない（編成で決まっているので）
 - 読めなかった値は `null`（推測しない）。座標はプロファイルの `hud`（基準 1600×900、違う大きさの画面は縮小・拡大してから読む）
 - 2026-12 の MuMu CN の戦闘スクショ 223 枚で、Windows OCR が読めた値（コスト 114 枚・撃破数 142 枚）とすべて一致
 - **まだ無いもの**：スキルが溜まったアイコン（配置中のオペレーター）。今は `wait-until` の `region_changed` で代わりに見る
+
+### 札が誰か（`squad_roster.py`）
+
+戦闘の前に編成画面（编队、または开始行动のあとの出撃前の画面）で一度だけ名簿を作り、戦闘中はその名簿と照合する。
+
+```powershell
+# 編成画面を開いた状態で（保存したスクショなら --image）
+python scripts/squad_roster.py read --out tmp/roster
+# 戦闘中: 札に名前を付ける
+python scripts/state_detect.py --profile knowledge/profiles/mumu-cn.json --roster tmp/roster/roster.json live
+```
+
+```json
+{"x": 85, "ready": true, "name": "忍冬", "score": 0.63, "margin": 0.139, "sure": true}
+```
+
+- 名前：枠の下の名前を Windows OCR（`zh-Hans-CN`）で数通りに読み、`data/cn_operator_class.json` の名前のうち、読みと一続きで重なる文字が一番多いものにする（先頭の字が欠けた「能天使」より「新约能天使」）。空の助战枠は名前が付かないので名簿に入らない
+- 照合：札の兵種・コストのアイコンより下の帯を、名簿の絵の中から倍率を変えて探す（`TM_CCOEFF_NORMED`）。明るさを打ち消すので、コスト不足・再配置中で暗い札も明るい札と同じに当たる
+- `score` は一番合った名簿の絵との相関、`margin` は 2 番目の名前との差。`sure` は `score>=0.6` かつ `margin>=0.05`。`sure` が `false` の札は名前を当てにしない
+- 2026-12-10 の 17-2 演習（12 人）で、出撃前の画面・编队のどちらの名簿でも、暗い札・明るい札とも 12/12（最小の差 0.08）
+- 同じオペレーターが 2 枚（召喚物など）や、編成にいない札（助战・増援）は未確認
 
 ### 条件で自動ポーズ（`step_ctrl.py wait-until`）
 
