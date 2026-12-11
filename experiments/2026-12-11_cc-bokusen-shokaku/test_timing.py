@@ -77,6 +77,21 @@ class TimingTests(unittest.TestCase):
         for b in (246.9, None, 260.0):   # 260: too far past, a misread
             self.assertFalse(r.matches(dict(state(0), bar=b), c))
 
+    def test_skill_ready_detector(self):
+        from play import skill_ready, SKILL_LABEL_BOX
+        x0, y0, x1, y1 = SKILL_LABEL_BOX
+        f = np.full((900, 1600, 3), 40, dtype=np.uint8)
+        self.assertFalse(skill_ready(f))                       # dark "SP 0/55" plate
+        f[y0 + 8:y1 - 8, x0 + 10:x1 - 10] = (190, 235, 60)   # lime READY plate (RGB)
+        self.assertTrue(skill_ready(f))
+
+    def test_skill_ready_condition(self):
+        r = Runner.__new__(Runner)
+        c = dict(skill_ready=True)
+        self.assertTrue(r.matches(dict(state(0), skill_ready=True), c))
+        for v in (False, None):
+            self.assertFalse(r.matches(dict(state(0), skill_ready=v), c))
+
     def test_clock_card_by_index(self):
         st = dict(state(0), cards=[{"x": 190}, {"x": 336}])
         self.assertEqual(Runner.card_x_of(st, {"card": 0}), 190)
