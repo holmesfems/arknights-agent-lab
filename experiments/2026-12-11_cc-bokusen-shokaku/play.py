@@ -28,6 +28,21 @@ CLOSE_PANEL_XY = (1550, 250)
 SPEED_MULT = {"paused": 0.0, "slow": 0.2, "1x": 1.0, "2x": 2.0}
 CARD_RIGHT_X = 1546   # cost-icon x of the rightmost deploy card
 CARD_PITCH = 145.5    # distance between neighbouring cards
+# The label under the skill button in the unit panel: a lime-green "READY" plate when the skill can
+# be used, a dark plate with "笞｡ SP/max" otherwise (frames from the OBS recording of Run 50).
+SKILL_LABEL_BOX = (970, 552, 1115, 600)   # x0, y0, x1, y1
+SKILL_READY_MIN = 0.3                      # share of lime pixels: READY ~0.44-0.47; not ready up to ~0.2 (lightning icon, effects)
+
+
+def skill_ready(frame) -> bool:
+    """True when the open unit panel shows READY on the skill button (frame is RGB, 1600x900)."""
+    x0, y0, x1, y1 = SKILL_LABEL_BOX
+    lab = frame[y0:y1, x0:x1].astype("int16")
+    r, g, b = lab[..., 0], lab[..., 1], lab[..., 2]
+    # The plate is yellow-green: live capture (201, 235, 70), OBS (190, 235, 60). Red is close to green,
+    # so test brightness and low blue rather than a green lead (Run 51 missed every READY that way).
+    lime = (g > 170) & (r > 100) & (b < 120) & (g >= r)
+    return float(lime.mean()) >= SKILL_READY_MIN
 
 
 def load_plan(path: Path) -> dict[str, Any]:
@@ -168,6 +183,8 @@ class Runner:
                 st["bar"] = round(v, 2) if v == v else None
             except Exception:
                 st["bar"] = None
+        if "skill_ready" in condition:
+            st["skill_ready"] = skill_ready(frame)
         return st
 
     def matches(self, st, condition):
@@ -175,6 +192,10 @@ class Runner:
         values = {"cost": st.get("cost"), "deploy_left": st.get("deploy_left"),
                   "enemies": en[0] if isinstance(en, list) and len(en) == 2 else None}
         for key, target in condition.items():
+            if key == "skill_ready":
+                if st.get("skill_ready") is not True:
+                    return False
+                continue
             if key == "bar":
                 b = st.get("bar")
                 ge = float(target["ge"])
@@ -208,7 +229,7 @@ class Runner:
         return blue.mean(axis=1).max() > .15
 
     def wait_condition(self, step, condition, selected=False):
-        if not condition or not condition.keys() <= {"cost", "enemies", "deploy_left", "timer", "bar"}:
+        if not condition or not condition.keys() <= {"cost", "enemies", "deploy_left", "timer", "bar", "skill_ready"}:
             raise ValueError(f"invalid condition {condition}")
         if "timer" in condition and not {"le", "drop"} & condition["timer"].keys():
             raise ValueError("timer condition needs le or drop (and card, card_x or cost)")
@@ -368,6 +389,26 @@ class Runner:
         x, y = int(step["x"]), int(step["y"])
         sx, sy = int(step.get("skill_x", SKILL_XY[0])), int(step.get("skill_y", SKILL_XY[1]))
         wait_budget_ms = int(step.get("wait_ready_ms", 2000))
+        if wait_budget_ms > 0 and not step.get("legacy_ready_wait"):
+            # Keep the unit selected (the game runs at 0.2x while its panel is open) and press the skill
+            # the moment the panel shows READY. Before, an unready skill was retried every 600 ms by
+            # closing the panel, running, and selecting again.
+            wait_step = {"x": x, "y": y, "stable_frames": 1,
+                         "timeout": wait_budget_ms / 1000 / SPEED_MULT["slow"] + 3}
+            st, err = self.wait_condition(wait_step, {"skill_ready": True}, selected=True)
+            ready_wait = dict(self.wait_log)
+            if err is None:
+                self.tap(sx, sy)
+                time.sleep(0.3)
+                after = self.state()
+                self.wait_log = ready_wait
+                if after.get("speed") == "1x":
+                    return after, True
+            print(f"  [wait skill] {step.get('id')} not pressed while selected ({err}); falling back", flush=True)
+            if st.get("scene") == "battle_paused":
+                self.tap(*CLOSE_PANEL_XY)
+                time.sleep(0.25)
+            wait_budget_ms = 0   # the fallback below still tries once
         waited_ms = 0
         max_attempts = max(10, wait_budget_ms // 600 + 3)
         for attempt in range(max_attempts):
