@@ -18,12 +18,16 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import cv2
 from ak_backend import open_backend
 import state_detect
+import card_timer
+import gauge
 
 PAUSE_XY = (1512, 58)
 SKILL_XY = (1036, 486)
 RETREAT_XY = (755, 285)
 CLOSE_PANEL_XY = (1550, 250)
 SPEED_MULT = {"paused": 0.0, "slow": 0.2, "1x": 1.0, "2x": 2.0}
+CARD_RIGHT_X = 1546   # cost-icon x of the rightmost deploy card
+CARD_PITCH = 145.5    # distance between neighbouring cards
 
 
 def load_plan(path: Path) -> dict[str, Any]:
@@ -38,6 +42,12 @@ def load_plan(path: Path) -> dict[str, Any]:
 
 
 class Runner:
+    # Game clock: a deploy card's redeploy countdown, logged after every step
+    # (plan "clock": {"card": index from the left, "offset": s}).
+    # clock_offset is added to every timer target (our full redeploy time minus the video's).
+    clock: dict[str, Any] | None = None
+    clock_offset = 0.0
+
     def __init__(self, profile_path: Path, out_dir: Path):
         self.cfg = json.loads(profile_path.read_text(encoding="utf-8"))
         self.be = open_backend(self.cfg)
@@ -122,12 +132,65 @@ class Runner:
         self.game_t += (ms / 1000.0) * speed_mult
         return self.state()
 
+    def timer_target(self, cond: dict[str, Any]) -> float:
+        return float(cond["le"]) + self.clock_offset
+
     @staticmethod
-    def matches(st, condition):
+    def card_x_of(st: dict[str, Any], spec: dict[str, Any]) -> int | None:
+        """x of the clock card: spec["card"] is its index from the left (cards are right-aligned, so
+        their x shifts when the hand grows or shrinks; a negative index counts from the right, which
+        stays put while 0-cost cards come and go on the left); spec["card_x"] pins a fixed x instead."""
+        if "card_x" in spec:
+            return int(spec["card_x"])
+        i = int(spec.get("card", 0))
+        if i < 0:
+            # Right-aligned hand with a fixed pitch: no need to detect every card (a highlighted card
+            # was missed in Run 37, which shifted the index onto the wrong card).
+            return round(CARD_RIGHT_X - (-i - 1) * CARD_PITCH)
+        cards = st.get("cards") or []
+        return int(cards[i]["x"]) if i < len(cards) else None
+
+    def read_clock(self, st: dict[str, Any], frame, spec: dict[str, Any]) -> float | None:
+        # spec["cost"]: find the card by its cost label (template timer_digits/cost_<cost>.png);
+        # robust to cards coming and going on either side.
+        x = card_timer.find_card(frame, str(spec["cost"])) if "cost" in spec else self.card_x_of(st, spec)
+        return card_timer.read_timer(frame, x) if x is not None else None
+
+    def add_timer(self, st: dict[str, Any], frame, condition: dict[str, Any]) -> dict[str, Any]:
+        """Put the countdown of the condition's card into st["timer"] (None if unreadable)."""
+        if "timer" in condition:
+            st["timer"] = self.read_clock(st, frame, condition["timer"])
+        if "bar" in condition:
+            # The red bar at the top: the stage's own clock (38 s fill, 2 s drain per cycle). Enemy
+            # spawns follow it, so it is the steadiest clock for "when the frogs arrive".
+            try:
+                v = float(gauge.read_fill(frame, int(condition["bar"]["cycle"])))
+                st["bar"] = round(v, 2) if v == v else None
+            except Exception:
+                st["bar"] = None
+        return st
+
+    def matches(self, st, condition):
         en = st.get("enemies")
         values = {"cost": st.get("cost"), "deploy_left": st.get("deploy_left"),
                   "enemies": en[0] if isinstance(en, list) and len(en) == 2 else None}
         for key, target in condition.items():
+            if key == "bar":
+                b = st.get("bar")
+                ge = float(target["ge"])
+                if not isinstance(b, float) or b < ge or b > ge + float(target.get("window", 6)):
+                    return False
+                continue
+            if key == "timer":
+                t = st.get("timer")
+                if t is None and target.get("ready"):
+                    continue   # waiting for a card to come off cooldown: no countdown left = ready
+                le = self.timer_target(target)
+                # Far below the target is a misread (a 100+ countdown does not fit the ring and reads
+                # as e.g. "1.0"), not a real arrival: a running countdown is seen just below the target.
+                if not isinstance(t, float) or t > le or t < le - float(target.get("window", 8)):
+                    return False
+                continue
             actual = values[key]
             if not isinstance(actual, int):
                 return False
@@ -145,8 +208,10 @@ class Runner:
         return blue.mean(axis=1).max() > .15
 
     def wait_condition(self, step, condition, selected=False):
-        if not condition or not condition.keys() <= {"cost", "enemies", "deploy_left"}:
+        if not condition or not condition.keys() <= {"cost", "enemies", "deploy_left", "timer", "bar"}:
             raise ValueError(f"invalid condition {condition}")
+        if "timer" in condition and not {"le", "drop"} & condition["timer"].keys():
+            raise ValueError("timer condition needs le or drop (and card, card_x or cost)")
         timeout = float(step.get("timeout", 35))
         minimum = int(step.get("min_ms", 0))/1000
         stable = int(step.get("stable_frames", 2 if selected else 1))
@@ -158,15 +223,24 @@ class Runner:
                 return before, "selection requires a paused battle"
             self.select_unit(int(step["x"]), int(step["y"]))
         frame = self.frame()
-        st = self.state(frame)
+        st = self.add_timer(self.state(frame), frame, condition)
         if st.get("scene") != "battle_paused" or st.get("life") == 0:
             return st, "wait requires a paused battle"
         if selected and not self.panel_visible(frame):
             return st, "unit panel not detected"
+        timer_before = st.get("timer")
+        if "timer" in condition and "le" not in condition["timer"]:
+            # Relative wait: "drop" game seconds from now, read on the clock card. For timings tied to
+            # the previous action (a unit must leave ~2 s after it was deployed), not to the wave.
+            if not isinstance(timer_before, float):
+                return st, "clock unreadable for a relative wait"
+            le = timer_before - float(condition["timer"]["drop"]) - self.clock_offset
+            condition = {**condition, "timer": {**condition["timer"], "le": round(le, 2)}}
         start = time.monotonic()
         # An event may already have happened while the panel was opening.
         hits = 0
         running = False
+        last_raw_bar = st.get("bar")
         reason = "condition timeout"
         while time.monotonic()-start < timeout:
             elapsed = time.monotonic()-start
@@ -189,7 +263,19 @@ class Runner:
                     start = time.monotonic()
             time.sleep(.035 if selected else .08)
             frame = self.frame()
-            st = state_detect.detect_state(frame, self.cfg, with_cards=False)
+            prev_timer = st.get("timer")
+            st = self.add_timer(state_detect.detect_state(frame, self.cfg, with_cards="timer" in condition),
+                                frame, condition)
+            # The bar drains for 2 s at the end of each cycle, sweeping back through every value: only
+            # a filling (non-decreasing) reading counts.
+            raw_bar = st.get("bar")
+            if isinstance(last_raw_bar, float) and isinstance(raw_bar, float) and raw_bar < last_raw_bar - 0.3:
+                st["bar"] = None
+            if isinstance(raw_bar, float):
+                last_raw_bar = raw_bar
+            # A countdown cannot drop seconds between two polls: treat such a jump as a misread.
+            if isinstance(prev_timer, float) and isinstance(st.get("timer"), float) and st["timer"] < prev_timer - 2:
+                st["timer"] = None
         elapsed = time.monotonic()-start if running else 0
         if running:
             if st.get("scene") == "battle_running":
@@ -197,9 +283,15 @@ class Runner:
                 time.sleep(.3)
             self.game_t += elapsed * (.2 if selected else 2 if st.get("speed") == "2x" else 1)
         frame = self.frame()
-        st = self.state(frame)
+        st = self.add_timer(self.state(frame), frame, condition)
         self.wait_log = {"waited": round(elapsed, 3), "condition": condition,
                          "observed": {k: st.get(k) for k in condition}}
+        if "timer" in condition:
+            target = self.timer_target(condition["timer"])
+            self.wait_log["timer_target"] = round(target, 2)
+            if not running and isinstance(timer_before, float) and self.matches(st, condition):
+                # Already past the target when the wait began: we are this many game seconds late.
+                self.wait_log["late_s"] = round(target - timer_before, 2)
         if st.get("scene") != "battle_paused" or st.get("life") == 0:
             reason = reason or "pause not confirmed"
         elif selected and not self.panel_visible(frame):
@@ -221,6 +313,12 @@ class Runner:
     def do_deploy(self, step: dict[str, Any]) -> tuple[dict[str, Any], bool]:
         before = self.state()
         cx = int(step["card_x"])
+        if "card_cost" in step:
+            # Find the card by its cost label: a fixed x picks the wrong card when the hand changes
+            # (Run 40 deployed another card in Bagpipe's place after Silver Ash's card came back).
+            found = card_timer.find_card(self.frame(), str(step["card_cost"]))
+            if found is not None:
+                cx = found
         tx, ty = int(step["tx"]), int(step["ty"])
         drag_ms = int(step.get("drag_ms", 600))
         direction = step.get("dir", "none")
@@ -318,7 +416,16 @@ class Runner:
             return warns, f"battle failed or exited (scene={st.get('scene')}, life={st.get('life')})"
         exp = step.get("expect") or {}
         if "deploy_left" in exp and st.get("deploy_left") != exp["deploy_left"]:
-            return warns, f"deploy_left expected {exp['deploy_left']}, got {st.get('deploy_left')}"
+            # unlucky_deploy: someone died before this point (Runs 47/48: Tragodia or Silver Ash before
+            # Kal'tsit's S3); the plan cannot go on, so let autoloop retry instead of stopping for a person.
+            tag = "unlucky: " if exp.get("unlucky_deploy") else ""
+            return warns, f"{tag}deploy_left expected {exp['deploy_left']}, got {st.get('deploy_left')}"
+        if "abort_below_enemies" in exp:
+            # A known bad branch (enemies slipping out of Mantra's S3 at 438 s go home; waiting does not
+            # help): stop early so the caller can retry the battle instead of playing a lost run out.
+            en = st.get("enemies")
+            if isinstance(en, list) and len(en) == 2 and en[0] < exp["abort_below_enemies"]:
+                return warns, f"unlucky: enemies {en[0]} < {exp['abort_below_enemies']}"
         if "min_enemies" in exp:
             en = st.get("enemies")
             if not (isinstance(en, list) and len(en) == 2 and en[0] >= exp["min_enemies"]):
@@ -376,8 +483,12 @@ class Runner:
             if not wait_error:
                 st = self.run_ms(ms, speed)
         elif op == "until":
-            condition = {k: step[k] for k in ("cost", "enemies", "deploy_left") if k in step}
+            condition = {k: step[k] for k in ("cost", "enemies", "deploy_left", "timer", "bar") if k in step}
             st, wait_error = self.wait_condition(step, condition)
+            if wait_error == "condition timeout" and step.get("on_timeout") == "warn":
+                # Go on anyway (e.g. retreat even if the enemy was not killed), but say so.
+                wait_error = None
+                self.wait_log["timed_out"] = True
         elif op in ("deploy", "device"):
             if op == "device" and "expect_deploy_drop" not in step:
                 step = {**step, "expect_deploy_drop": False}
@@ -398,12 +509,22 @@ class Runner:
         if step.get("shot"):
             self.shot(str(step["shot"]))
         warns, err = self.check_assertions(step, st)
+        late = self.wait_log.get("late_s")
+        if isinstance(late, float) and late > float(step.get("late_warn_s", 0.3)):
+            warns.append(f"already {late:.1f} s past the timer target")
+        if self.wait_log.get("timed_out"):
+            warns.append(f"wait timed out, went on: {self.wait_log.get('observed')}")
         err = wait_error or err
         if not deploy_ok and err is None:
             err = f"deploy/device did not take effect (cost={st.get('cost')}, deploy_left={st.get('deploy_left')})"
         if not skill_ok and err is None:
             err = f"skill failed to activate at ({step.get('x')},{step.get('y')})"
+        if self.clock is not None:
+            frame = self.frame()
+            clock = self.read_clock(self.state(frame), frame, self.clock)
         clean = {k: v for k, v in st.items() if k != "cards"}
+        if self.clock is not None:
+            clean["clock"] = clock
         clean.update(self.wait_log)
         clean["id"] = step["id"]
         clean["op"] = op
@@ -449,6 +570,10 @@ def main() -> int:
     plan = load_plan(args.plan)
     steps: list[dict[str, Any]] = plan["steps"]
     runner = Runner(ROOT / "knowledge/profiles/mumu-cn.json", args.out)
+    clock = plan.get("clock")
+    if clock:
+        runner.clock = {k: clock[k] for k in ("card", "card_x") if k in clock} or {"card": 0}
+        runner.clock_offset = float(clock.get("offset", 0.0))
     try:
         if args.start:
             st = runner.start_battle("start")

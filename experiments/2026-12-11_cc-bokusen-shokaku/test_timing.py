@@ -53,10 +53,84 @@ class TimingTests(unittest.TestCase):
             self.assertGreaterEqual(row[2]+.25,video)
 
     def test_and(self):
+        r = Runner.__new__(Runner)
         c = dict(enemies=27, cost=35, deploy_left=0)
-        self.assertTrue(Runner.matches(state(0),c))
+        self.assertTrue(r.matches(state(0),c))
         for s in [state(None), state(1), dict(state(0),cost=34),dict(state(0),enemies=None)]:
-            self.assertFalse(Runner.matches(s,c))
+            self.assertFalse(r.matches(s,c))
+
+    def test_timer_condition(self):
+        r = Runner.__new__(Runner)
+        c = dict(timer=dict(card_x=91, le=42.0))
+        self.assertTrue(r.matches(dict(state(0),timer=42.0),c))
+        self.assertTrue(r.matches(dict(state(0),timer=41.5),c))
+        for t in (42.1, None, 1.0):   # 1.0: a misread far below the target
+            self.assertFalse(r.matches(dict(state(0),timer=t),c))
+        r.clock_offset = 0.5   # our countdown starts 0.5 s higher than the video's
+        self.assertTrue(r.matches(dict(state(0),timer=42.5),c))
+
+    def test_bar_condition(self):
+        r = Runner.__new__(Runner)
+        c = dict(bar=dict(cycle=6, ge=247.0))
+        for b in (247.0, 247.4):
+            self.assertTrue(r.matches(dict(state(0), bar=b), c))
+        for b in (246.9, None, 260.0):   # 260: too far past, a misread
+            self.assertFalse(r.matches(dict(state(0), bar=b), c))
+
+    def test_clock_card_by_index(self):
+        st = dict(state(0), cards=[{"x": 190}, {"x": 336}])
+        self.assertEqual(Runner.card_x_of(st, {"card": 0}), 190)
+        self.assertEqual(Runner.card_x_of(st, {"card": 1}), 336)
+        self.assertIsNone(Runner.card_x_of(st, {"card": 2}))
+        # From the right the x comes from the fixed layout, whatever was detected.
+        self.assertEqual(Runner.card_x_of(st, {"card": -1}), 1546)
+        self.assertEqual(Runner.card_x_of(st, {"card": -4}), 1110)
+        self.assertEqual(Runner.card_x_of(st, {"card_x": 91}), 91)
+
+    def run_timer_wait(self, before, sequence, spec=None):
+        """until timer<=42.0 with the countdown reading `before` while paused, then `sequence` while running."""
+        spec = spec or dict(card_x=91, le=42.0)
+        r = Runner.__new__(Runner)
+        r.game_t, r.alerts, r.log_rows, r.cfg, r.out_dir = 0, [], [], {}, BASE
+        r.tap, r.frame, r.shot = Mock(), Mock(), Mock()
+        r.state = Mock(side_effect=[state(0), state(0)])
+        timers = [before] + list(sequence) + [sequence[-1] if sequence else before]
+        with patch("play.card_timer.read_timer", side_effect=timers), \
+             patch("play.state_detect.detect_state", side_effect=[state(0, False)] * len(sequence)), \
+             patch("play.time.sleep"), patch("play.time.monotonic", side_effect=np.arange(0, 5, .01)):
+            return r.execute_step(dict(id="t", op="until", timer=spec, timeout=2)), r
+
+    def test_timer_wait_relative(self):
+        # drop 1.6 from a first reading of 20.8: stops at 19.2, not at the first reading below 20.8.
+        (row, err), r = self.run_timer_wait(20.8, [20.4, 19.6, 19.1], dict(card_x=91, drop=1.6))
+        self.assertIsNone(err)
+        self.assertEqual(row["timer_target"], 19.2)
+        self.assertEqual(row["observed"]["timer"], 19.1)
+
+    def test_timer_wait_runs_until_target(self):
+        (row, err), r = self.run_timer_wait(45.0, [44.1, 43.0, 42.0])
+        self.assertIsNone(err)
+        self.assertEqual(row["timer_target"], 42.0)
+        self.assertNotIn("late_s", row)
+        self.assertEqual(r.tap.call_args_list[0].args, PAUSE_XY)
+
+    def test_until_timeout_warn(self):
+        r = Runner.__new__(Runner)
+        r.game_t, r.alerts, r.log_rows, r.cfg, r.out_dir = 0, [], [], {}, BASE
+        r.tap, r.frame, r.shot = Mock(), Mock(), Mock()
+        r.state = Mock(side_effect=[state(0), state(0)])
+        with patch("play.state_detect.detect_state", return_value=state(0, False)), \
+             patch("play.time.sleep"), patch("play.time.monotonic", side_effect=np.arange(0, 5, .01)):
+            row, err = r.execute_step(dict(id="t", op="until", enemies=43, timeout=.5, on_timeout="warn"))
+        self.assertIsNone(err)
+        self.assertIn("timed out", row["warns"][0])
+
+    def test_timer_wait_reports_late(self):
+        (row, err), r = self.run_timer_wait(40.5, [])
+        self.assertIsNone(err)
+        self.assertEqual(row["late_s"], 1.5)
+        self.assertIn("past the timer target", row["warns"][0])
+        r.tap.assert_not_called()
 
     def simulate(self, op, initial, sequence, final, after, timeout=2):
         r = Runner.__new__(Runner)
