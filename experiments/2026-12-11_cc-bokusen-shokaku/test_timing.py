@@ -1,11 +1,15 @@
 """Offline tests. No emulator input or capture."""
 import json
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from types import SimpleNamespace
 from unittest.mock import Mock, patch
 import numpy as np
+import cv2
 
 from gauge import BASE, lookup, read_fill
-from play import Runner, PAUSE_XY, SKILL_XY, RETREAT_XY
+from play import Runner, PAUSE_XY, SKILL_XY, RETREAT_XY, archive_seven
 
 
 def state(slots, paused=True):
@@ -14,6 +18,136 @@ def state(slots, paused=True):
 
 
 class TimingTests(unittest.TestCase):
+    def test_signed_cost_while_waiting(self):
+        runner = Runner.__new__(Runner)
+        runner.cfg = {}
+        for negative in (True, False):
+            frame = np.zeros((900, 1600, 3), dtype=np.uint8)
+            if negative:
+                frame[642:646, 1521:1538] = 255
+            for cards in (False, True):
+                with patch("play.state_detect.detect_state", return_value={"cost": 5}):
+                    result = runner.read_battle_state(frame, with_cards=cards)
+                    self.assertEqual(result["cost"], -5 if negative else 5)
+                    self.assertEqual(runner.matches(result, {"cost": 3}), not negative)
+
+    def test_trace_matches_attempt(self):
+        with TemporaryDirectory() as tmp:
+            args = SimpleNamespace(start=True, retry=False, from_id=None, to_id=None, out=Path(tmp))
+            rows = []
+            for i, key in enumerate(["trace_approach", "trace_fish"]):
+                cv2.imwrite(str(args.out / (key + ".jpg")), np.full((450,800,3), i*255, np.uint8))
+                rows.append(dict(game_t=138.36 + i*3, checkpoint=key))
+            archive_seven(dict(name="870-jp-seven-opening"), args, rows)
+            path = next(args.out.glob("attempts/*/[0-9]*.json"))
+            sheet = cv2.imread(str(path.parent/json.loads(path.read_text())["trace"]))
+            self.assertEqual(sheet.shape, (285,670,3))
+            self.assertLess(sheet[50,75,0], sheet[50,410,0])
+
+    def test_seven_attempts(self):
+        with TemporaryDirectory() as tmp:
+            args = SimpleNamespace(start=False, retry=True, from_id=None, to_id=None, out=Path(tmp))
+            plan = dict(name="870-jp-seven-opening", steps=[dict(id="test",ms=100)])
+            rows = [dict(id="test",enemies=[22,57])]
+            archive_seven({},args,rows)
+            self.assertFalse((args.out/"attempts").exists())
+            archive_seven(plan,args,rows)
+            args.retry, args.from_id = False, "test"
+            archive_seven(plan,args,rows)
+            plan["steps"][0]["ms"] += 10
+            archive_seven(plan,args,rows)
+            self.assertEqual(len(list(args.out.glob("attempts/*/plan.json"))),2)
+            saved = [json.loads(p.read_text()) for p in args.out.glob("attempts/*/[0-9]*.json")]
+            self.assertCountEqual([v["mode"] for v in saved], ["resume","retry","resume"])
+
+    @patch("play.time.sleep")
+    def test_delayed_pause(self, _sleep):
+        for delayed in (True, False):
+            r = Runner.__new__(Runner)
+            r.game_t, r.alerts, r.log_rows, r.out_dir = 0, [], [], BASE
+            r.state = Mock(side_effect=[state(3,False), state(3,not delayed), state(3)])
+            r.tap, r.shot = Mock(), Mock()
+            result, err = r.execute_step(dict(op="run", ms=450, id="lag"))
+            self.assertEqual(result["scene"], "battle_paused")
+            self.assertEqual(r.tap.call_count, 3 if delayed else 2)
+            self.assertEqual(bool(err), delayed)
+
+    @patch("play.time.sleep")
+    def test_slow_retreat(self, _sleep):
+        for opened, stayed in [(False, False), (True, False), (True, True)]:
+            r = Runner.__new__(Runner)
+            r.state = Mock(side_effect=[state(3), state(4)])
+            r.select_unit = Mock(return_value=state(3))
+            r.frame, r.tap, r.shot = Mock(), Mock(), Mock()
+            r.panel_visible = Mock(side_effect=[opened, stayed])
+            r.run_ms = Mock(return_value=state(3))
+            r.game_t, r.alerts, r.log_rows, r.out_dir = 0, [], [], BASE
+            result, err = r.execute_step(dict(op="retreat", x=1054, y=254, selected_ms=800, id="bait"))
+            self.assertEqual(err is None, stayed)
+            self.assertEqual(result["selected_ms"], 800 if opened else 0)
+            if opened:
+                r.run_ms.assert_called_once_with(800, .2)
+            else:
+                r.run_ms.assert_not_called()
+            if stayed:
+                r.tap.assert_called_once_with(*RETREAT_XY)
+            else:
+                r.tap.assert_not_called()
+            self.assertEqual(result["deploy_left"], 4 if stayed else 3)
+
+    @patch("play.state_detect.detect_state")
+    def test_borrowed_cost(self, detect):
+        r = Runner.__new__(Runner)
+        r.cfg = {}
+        frame = np.zeros((900,1600,3), dtype=np.uint8)
+        for start, end, raw, value in [(0,0,5,5), (642,646,5,-5), (642,646,35,35),
+                                       (642,646,None,None), (625,663,4,4)]:
+            frame[start:end,1514:1540] = 245
+            detect.return_value = dict(cost=raw)
+            self.assertEqual(r.state(frame)["cost"], value)
+        frame[:] = 0
+        frame[642:646,1519:1546] = 240
+        detect.return_value = dict(cost=1)
+        self.assertEqual(r.state(frame)["cost"], -1)
+
+    @patch("play.time.sleep")
+    def test_terrain_token_is_consumed_once(self, _sleep):
+        for remaining in (3, 4, 5, 6, 0):
+            r = Runner.__new__(Runner)
+            r.state = Mock(side_effect=[dict(state(3), cards=[{}]*n) for n in (5, remaining)])
+            r.drag = Mock()
+            _, ok = r.do_deploy(dict(card_x=1380, tx=1033, ty=209,
+                                     expect_deploy_drop=False, expect_hand_drop=True))
+            self.assertEqual(ok, remaining == 4)
+            r.drag.assert_called_once()
+
+    @patch("play.time.sleep")
+    def test_stone_cooldown(self, _sleep):
+        for color, expected in [((125, 27, 21), True), ((220, 220, 220), False),
+                                ((25, 50, 70), False), ((0, 0, 0), False)]:
+            with self.subTest(color=color):
+                r = Runner.__new__(Runner)
+                r.state = Mock(return_value=state(6))
+                f = np.zeros((900, 1600, 3), dtype=np.uint8)
+                f[790:865, 893:983] = color
+                r.frame = Mock(side_effect=[np.zeros_like(f), f])
+                r.drag = Mock()
+                _, ok = r.do_deploy(dict(card_x=938, tx=752, ty=437,
+                                         expect_deploy_drop=False, expect_stone_cooldown=True))
+                self.assertEqual(ok, expected)
+                r.drag.assert_called_once()
+
+    def test_stone_already_cooling(self):
+        r = Runner.__new__(Runner)
+        r.state = Mock(return_value=state(6))
+        f = np.zeros((900, 1600, 3), dtype=np.uint8)
+        f[790:865, 893:983] = (125, 27, 21)
+        r.frame = Mock(return_value=f)
+        r.drag = Mock()
+        _, ok = r.do_deploy(dict(card_x=938, tx=752, ty=437, expect_stone_cooldown=True))
+        self.assertFalse(ok)
+        r.drag.assert_not_called()
+
     def test_live_cursor(self):
         f = np.zeros((720,1280,3), dtype=np.uint8)
         self.assertTrue(np.isnan(read_fill(f,2)))

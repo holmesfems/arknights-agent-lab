@@ -1,5 +1,5 @@
 """Light screen recorder for the CC run: 4 fps, 800x450 mp4 + a log of time/state.
-python rec.py OUT.mp4      (stops when tmp/cc/rec.stop exists)
+python rec.py OUT.mp4 [FPS]      (stops when tmp/cc/rec.stop exists)
 """
 import json, sys, time
 from pathlib import Path
@@ -9,12 +9,14 @@ import cv2
 from ak_backend import open_backend
 import state_detect
 
+FPS = int(sys.argv[2]) if len(sys.argv) > 2 else 4
+if not 1 <= FPS <= 30:
+    raise ValueError("FPS must be 1 to 30")
 cfg = json.load(open(ROOT / "knowledge/profiles/mumu-cn.json", encoding="utf-8"))
 be = open_backend(cfg)
 out = sys.argv[1]
 stop = ROOT / "tmp/cc/rec.stop"
 stop.unlink(missing_ok=True)
-FPS = 4
 vw = cv2.VideoWriter(out, cv2.VideoWriter_fourcc(*"mp4v"), FPS, (800, 450))
 log = open(out + ".log", "w", encoding="utf-8")
 t0 = time.time(); n = 0

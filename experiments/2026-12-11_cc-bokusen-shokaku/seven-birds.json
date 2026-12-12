@@ -1,0 +1,263 @@
+{
+  "name": "870-jp-seven-birds",
+  "steps": [
+    {
+      "id": "closure",
+      "op": "deploy",
+      "card_x": 1088,
+      "tx": 630,
+      "ty": 463,
+      "dir": "up",
+      "expect": {
+        "deploy_left": 8
+      }
+    },
+    {
+      "id": "center",
+      "op": "device",
+      "card_x": 493,
+      "tx": 665,
+      "ty": 245,
+      "dir": "none"
+    },
+    {
+      "id": "charge",
+      "op": "run",
+      "ms": 145
+    },
+    {
+      "id": "closure_s2",
+      "op": "skill",
+      "x": 515,
+      "y": 423
+    },
+    {
+      "id": "income",
+      "op": "run",
+      "ms": 450
+    },
+    {
+      "id": "pipe_dp",
+      "op": "until",
+      "cost": 6,
+      "timeout": 14
+    },
+    {
+      "id": "pipe",
+      "op": "deploy",
+      "card_x": 920,
+      "tx": 762,
+      "ty": 246,
+      "dir": "up",
+      "expect": {
+        "deploy_left": 7
+      }
+    },
+    {
+      "id": "refund",
+      "op": "run",
+      "ms": 350
+    },
+    {
+      "id": "withdraw_pipe",
+      "op": "retreat",
+      "x": 641,
+      "y": 190,
+      "expect": {
+        "deploy_left": 8
+      }
+    },
+    {
+      "id": "ines",
+      "op": "deploy",
+      "card_x": 628,
+      "tx": 762,
+      "ty": 246,
+      "dir": "down",
+      "expect": {
+        "deploy_left": 7
+      }
+    },
+    {
+      "id": "charge_ines",
+      "op": "run",
+      "ms": 8320
+    },
+    {
+      "id": "ines_s2",
+      "op": "skill",
+      "x": 650,
+      "y": 193
+    },
+    {
+      "id": "wang_dp",
+      "op": "until",
+      "cost": 15,
+      "timeout": 20
+    },
+    {
+      "id": "wang",
+      "op": "deploy",
+      "card_x": 1380,
+      "tx": 563,
+      "ty": 321,
+      "dir": "right",
+      "expect": {
+        "deploy_left": 6
+      }
+    },
+    {
+      "id": "recover",
+      "op": "run",
+      "ms": 145
+    },
+    {
+      "id": "stone",
+      "op": "device",
+      "card_x": 783,
+      "tx": 1420,
+      "ty": 638,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    },
+    {
+      "id": "income2",
+      "op": "run",
+      "ms": 3200
+    },
+    {
+      "id": "trago_dp",
+      "op": "until",
+      "cost": 10,
+      "timeout": 8
+    },
+    {
+      "id": "trago",
+      "op": "deploy",
+      "card_x": 1230,
+      "tx": 845,
+      "ty": 295,
+      "dir": "right",
+      "expect": {
+        "deploy_left": 5
+      }
+    },
+    {
+      "id": "wait2",
+      "op": "run",
+      "ms": 2800
+    },
+    {
+      "id": "extra",
+      "op": "run",
+      "ms": 840
+    },
+    {
+      "id": "stone2",
+      "op": "device",
+      "card_x": 925,
+      "tx": 1420,
+      "ty": 638,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    },
+    {
+      "id": "gap3",
+      "op": "run",
+      "ms": 4050
+    },
+    {
+      "id": "stone3",
+      "op": "device",
+      "card_x": 925,
+      "tx": 1420,
+      "ty": 638,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    },
+    {
+      "id": "gap4",
+      "op": "run",
+      "ms": 2590
+    },
+    {
+      "id": "trago_s3",
+      "op": "skill",
+      "x": 748,
+      "y": 249,
+      "wait_ready_ms": 2500
+    },
+    {
+      "id": "wait4",
+      "op": "run",
+      "ms": 1410
+    },
+    {
+      "id": "stone4",
+      "op": "device",
+      "card_x": 925,
+      "tx": 1420,
+      "ty": 638,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    },
+    {
+      "id": "gap5",
+      "op": "run",
+      "ms": 4030
+    },
+    {
+      "id": "withdraw_closure",
+      "op": "retreat",
+      "x": 515,
+      "y": 423,
+      "expect": {
+        "deploy_left": 6
+      }
+    },
+    {
+      "id": "stone5",
+      "op": "device",
+      "card_x": 782,
+      "tx": 1360,
+      "ty": 425,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    },
+    {
+      "id": "gap6",
+      "op": "run",
+      "ms": 4050
+    },
+    {
+      "id": "stone6",
+      "op": "device",
+      "card_x": 782,
+      "tx": 1360,
+      "ty": 425,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    },
+    {
+      "id": "blast",
+      "op": "run",
+      "ms": 1270
+    },
+    {
+      "id": "ines_again",
+      "op": "skill",
+      "x": 650,
+      "y": 193,
+      "wait_ready_ms": 1100
+    },
+    {
+      "id": "post_birds",
+      "op": "run",
+      "ms": 2180,
+      "expect": {
+        "abort_below_enemies": 6,
+        "deploy_left": 6
+      }
+    }
+  ]
+}

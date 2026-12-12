@@ -1,0 +1,360 @@
+{
+  "name": "870-jp-five-ice",
+  "steps": [
+    {
+      "id": "initial",
+      "op": "run",
+      "ms": 130
+    },
+    {
+      "card_x": 1054,
+      "dir": "up",
+      "expect": {
+        "deploy_left": 4
+      },
+      "id": "closure",
+      "op": "deploy",
+      "tx": 630,
+      "ty": 463
+    },
+    {
+      "card_x": 55,
+      "dir": "none",
+      "id": "center",
+      "op": "device",
+      "tx": 665,
+      "ty": 245
+    },
+    {
+      "id": "charge",
+      "ms": 145,
+      "op": "run"
+    },
+    {
+      "id": "closure_s2",
+      "op": "skill",
+      "x": 515,
+      "y": 423
+    },
+    {
+      "id": "income",
+      "ms": 450,
+      "op": "run"
+    },
+    {
+      "op": "deploy",
+      "id": "silver_open",
+      "tx": 762,
+      "ty": 240,
+      "dir": "down",
+      "card_x": 1002,
+      "expect": {
+        "deploy_left": 3
+      }
+    },
+    {
+      "op": "device",
+      "id": "shadow",
+      "card_x": 66,
+      "tx": 744,
+      "ty": 464,
+      "dir": "up"
+    },
+    {
+      "op": "run",
+      "ms": 350,
+      "id": "shadow_land",
+      "shot": "trace_shadow"
+    },
+    {
+      "op": "run",
+      "ms": 550,
+      "id": "settle"
+    },
+    {
+      "op": "skill",
+      "id": "silver3",
+      "x": 650,
+      "y": 193,
+      "wait_ready_ms": 2100
+    },
+    {
+      "op": "run",
+      "ms": 550,
+      "id": "swap",
+      "shot": "trace_silver_open"
+    },
+    {
+      "op": "until",
+      "id": "wang_dp",
+      "cost": 15,
+      "timeout": 12
+    },
+    {
+      "card_x": 1265,
+      "dir": "right",
+      "expect": {
+        "deploy_left": 2
+      },
+      "id": "wang",
+      "op": "deploy",
+      "tx": 563,
+      "ty": 321
+    },
+    {
+      "id": "recover",
+      "ms": 145,
+      "op": "run"
+    },
+    {
+      "id": "income2",
+      "ms": 1740,
+      "op": "run"
+    },
+    {
+      "cost": 10,
+      "id": "trago_dp",
+      "op": "until",
+      "timeout": 8
+    },
+    {
+      "card_x": 1111,
+      "dir": "right",
+      "expect": {
+        "deploy_left": 1
+      },
+      "id": "trago",
+      "op": "deploy",
+      "tx": 845,
+      "ty": 295
+    },
+    {
+      "id": "gain",
+      "ms": 1770,
+      "op": "run",
+      "sync": {
+        "cycle": 0,
+        "range": [
+          7,
+          19.95
+        ],
+        "target": 20.57
+      }
+    },
+    {
+      "card_x": 63,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "id": "stone",
+      "op": "device",
+      "tx": 1420,
+      "ty": 638
+    },
+    {
+      "id": "after_print",
+      "ms": 1550,
+      "op": "run"
+    },
+    {
+      "expect": {
+        "deploy_left": 1
+      },
+      "id": "reset_center",
+      "op": "withdraw_token",
+      "x": 539,
+      "y": 189
+    },
+    {
+      "id": "wait2",
+      "ms": 2490,
+      "op": "run"
+    },
+    {
+      "card_x": 63,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "id": "stone2",
+      "op": "device",
+      "tx": 1420,
+      "ty": 638
+    },
+    {
+      "id": "gap3",
+      "ms": 4050,
+      "op": "run"
+    },
+    {
+      "card_x": 63,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "id": "stone3",
+      "op": "device",
+      "tx": 1420,
+      "ty": 638
+    },
+    {
+      "id": "gap4",
+      "ms": 4050,
+      "op": "run"
+    },
+    {
+      "card_x": 63,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "id": "stone4",
+      "op": "device",
+      "tx": 1420,
+      "ty": 638
+    },
+    {
+      "id": "before_trago",
+      "ms": 1800,
+      "op": "run"
+    },
+    {
+      "id": "trago_s3",
+      "op": "skill",
+      "wait_ready_ms": 2500,
+      "x": 748,
+      "y": 249
+    },
+    {
+      "id": "gap5",
+      "ms": 2260,
+      "op": "run"
+    },
+    {
+      "card_x": 63,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "id": "stone5",
+      "op": "device",
+      "tx": 1360,
+      "ty": 425
+    },
+    {
+      "id": "gap6",
+      "ms": 4050,
+      "op": "run"
+    },
+    {
+      "card_x": 63,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "id": "stone6",
+      "op": "device",
+      "tx": 1360,
+      "ty": 425
+    },
+    {
+      "id": "blast",
+      "ms": 5150,
+      "op": "run"
+    },
+    {
+      "op": "deploy",
+      "id": "mu_first",
+      "card_x": 940,
+      "tx": 652,
+      "ty": 312,
+      "dir": "right",
+      "expect": {
+        "deploy_left": 0
+      }
+    },
+    {
+      "op": "run",
+      "id": "to50",
+      "ms": 3910,
+      "shot": "trace_mu_first"
+    },
+    {
+      "id": "horse_start",
+      "op": "device",
+      "tx": 1145,
+      "ty": 401,
+      "dir": "none",
+      "card_x": 195,
+      "expect_stone_cooldown": true
+    },
+    {
+      "op": "run",
+      "ms": 5270,
+      "id": "charge_mu"
+    },
+    {
+      "op": "skill",
+      "id": "mu3_early",
+      "x": 517,
+      "y": 246,
+      "wait_ready_ms": 1500
+    },
+    {
+      "op": "run",
+      "id": "sync59",
+      "ms": 3400,
+      "sync": {
+        "cycle": 1,
+        "range": [
+          53,
+          58.9
+        ],
+        "target": 59
+      }
+    },
+    {
+      "op": "retreat",
+      "id": "bye_silver",
+      "x": 650,
+      "y": 193,
+      "expect": {
+        "deploy_left": 1
+      }
+    },
+    {
+      "op": "run",
+      "ms": 250,
+      "id": "hand_update"
+    },
+    {
+      "op": "deploy",
+      "id": "mantra",
+      "tx": 647,
+      "ty": 389,
+      "card_x": 340,
+      "dir": "right",
+      "expect": {
+        "deploy_left": 0
+      }
+    },
+    {
+      "op": "run",
+      "id": "wind",
+      "ms": 9230
+    },
+    {
+      "op": "skill",
+      "id": "mantra_early",
+      "x": 517,
+      "y": 337,
+      "wait_ready_ms": 1500
+    },
+    {
+      "op": "run",
+      "id": "to71",
+      "ms": 2510
+    },
+    {
+      "op": "skill",
+      "id": "closure_again",
+      "x": 515,
+      "y": 423,
+      "wait_ready_ms": 2000
+    },
+    {
+      "op": "run",
+      "id": "see72",
+      "ms": 1100
+    }
+  ]
+}

@@ -6,6 +6,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import sys
 import time
@@ -94,7 +95,19 @@ class Runner:
     def state(self, f=None) -> dict[str, Any]:
         if f is None:
             f = self.frame()
-        return state_detect.detect_state(f, self.cfg)
+        return self.read_battle_state(f, with_cards=True)
+
+    def read_battle_state(self, f, *, with_cards):
+        result = state_detect.detect_state(f, self.cfg, with_cards=with_cards)
+        # Closure can borrow DP. The digit OCR filters out the short minus sign.
+        cost = result.get("cost")
+        if isinstance(cost, int) and 0 < cost < 10 and f.shape[:2] == (900, 1600):
+            # Narrow digit 1 shifts the minus ~5 px right. Sample the
+            # intersection of the sign positions for 1 and 2..5.
+            strip = f[633:655, 1521:1538, :3].min(axis=2) > 175
+            if (strip[7:15].mean(axis=1) > .85).sum() >= 2 and strip[:5].mean() < .15 and strip[-5:].mean() < .15:
+                result["cost"] = -cost
+        return result
 
     def shot(self, name: str, f=None, scale: float = 0.5) -> dict[str, Any]:
         if f is None:
@@ -145,7 +158,12 @@ class Runner:
         self.tap(*PAUSE_XY)
         time.sleep(0.3)
         self.game_t += (ms / 1000.0) * speed_mult
-        return self.state()
+        st = self.state()
+        if st.get("scene") == "battle_running":
+            # A delayed pause overlay can appear after the first capture.
+            time.sleep(.2)
+            st = self.state()
+        return st
 
     def timer_target(self, cond: dict[str, Any]) -> float:
         return float(cond["le"]) + self.clock_offset
@@ -285,7 +303,7 @@ class Runner:
             time.sleep(.035 if selected else .08)
             frame = self.frame()
             prev_timer = st.get("timer")
-            st = self.add_timer(state_detect.detect_state(frame, self.cfg, with_cards="timer" in condition),
+            st = self.add_timer(self.read_battle_state(frame, with_cards="timer" in condition),
                                 frame, condition)
             # The bar drains for 2 s at the end of each cycle, sweeping back through every value: only
             # a filling (non-decreasing) reading counts.
@@ -348,6 +366,14 @@ class Runner:
         expect_cost_drop = bool(step.get("expect_cost_drop", False))
         select_first = bool(step.get("select_first", False))
 
+        def stone_cooling():
+            roi = self.frame()[790:865, cx-45:cx+45].astype("int16")
+            red = (roi[:, :, 0] > roi[:, :, 1] + 35) & (roi[:, :, 0] > roi[:, :, 2] + 35)
+            return red.mean() > 0.35
+
+        if step.get("expect_stone_cooldown") and stone_cooling():
+            return before, False
+
         for attempt in range(2):
             if select_first:
                 self.tap(cx, 820)
@@ -364,6 +390,17 @@ class Runner:
                 self.drag(sx, sy, sx + dx, sy + dy, ms=250)
                 time.sleep(0.35)
             after = self.state()
+            if step.get("expect_hand_drop"):
+                # Single-use terrain cards cost zero even when in debt.
+                # Repeating the gesture could deploy the neighbouring card.
+                n = len(before.get("cards", []))
+                if not n or len(after.get("cards", [])) != n - 1 or not after.get("cards"):
+                    return after, False
+            if step.get("expect_stone_cooldown"):
+                # Debt and the contract surcharge make the DP change ambiguous.
+                # A used stone has a red overlay for 4 s. Never retry blindly.
+                if not stone_cooling():
+                    return after, False
             ok = True
             if expect_drop:
                 b_dl, a_dl = before.get("deploy_left"), after.get("deploy_left")
@@ -436,6 +473,28 @@ class Runner:
         before = self.state()
         x, y = int(step["x"]), int(step["y"])
         rx, ry = int(step.get("retreat_x", RETREAT_XY[0])), int(step.get("retreat_y", RETREAT_XY[1]))
+        if "selected_ms" in step:
+            ms = int(step["selected_ms"])
+            if ms <= 0:
+                raise ValueError("selected_ms must be positive")
+            self.wait_log = {"selected_ms": 0, "retreat_confirmed": False}
+            st = self.select_unit(x, y)
+            if st.get("scene") != "battle_paused" or not self.panel_visible(self.frame()):
+                return st
+            st = self.run_ms(ms, SPEED_MULT["slow"])
+            self.wait_log["selected_ms"] = ms
+            # Never retry a timed withdrawal on a potentially empty tile.
+            if st.get("scene") != "battle_paused" or not self.panel_visible(self.frame()):
+                return st
+            self.shot("selected_" + step["id"])
+            self.tap(rx, ry)
+            time.sleep(.35)
+            after = self.state()
+            slots = before.get("deploy_left")
+            self.wait_log["retreat_confirmed"] = (
+                isinstance(slots, int) and after.get("deploy_left") == slots + 1
+                and after.get("scene") == "battle_paused")
+            return after
         for attempt in range(2):
             st = self.select_unit(x, y)
             if st.get("speed") != "1x":
@@ -523,6 +582,11 @@ class Runner:
                     self.wait_log = {"gauge_s": round(at, 3), "adjusted_ms": ms}
             if not wait_error:
                 st = self.run_ms(ms, speed)
+                if st.get("scene") == "battle_running":
+                    self.tap(*PAUSE_XY)
+                    time.sleep(.35)
+                    st = self.state()
+                    wait_error = "pause delayed, replay timing no longer reliable"
         elif op == "until":
             condition = {k: step[k] for k in ("cost", "enemies", "deploy_left", "timer", "bar") if k in step}
             st, wait_error = self.wait_condition(step, condition)
@@ -538,6 +602,24 @@ class Runner:
             st, skill_ok = self.do_skill(step)
         elif op == "retreat":
             st = self.do_retreat(step)
+            if self.wait_log.get("retreat_confirmed") is False:
+                wait_error = "timed retreat unconfirmed"
+        elif op == "withdraw_token":
+            # A free summon does not change the operator slot count. Do not retry
+            # on an empty tile: it can select another unit as the camera shifts.
+            before = self.state()
+            st = self.select_unit(int(step["x"]), int(step["y"]))
+            if st.get("scene") != "battle_paused" or not self.panel_visible(self.frame()):
+                wait_error = "summon panel not open"
+            else:
+                self.shot("selected_" + step["id"])
+                self.tap(*RETREAT_XY)
+                time.sleep(.35)
+                frame = self.frame()
+                st = self.state(frame)
+                if (st.get("scene") != "battle_paused" or self.panel_visible(frame)
+                        or st.get("deploy_left") != before.get("deploy_left")):
+                    wait_error = "summon dismissal unconfirmed"
         elif op == "tap":
             self.tap(int(step["x"]), int(step["y"]))
             time.sleep(0.3)
@@ -570,6 +652,8 @@ class Runner:
         clean["id"] = step["id"]
         clean["op"] = op
         clean["game_t"] = round(self.game_t, 2)
+        if step.get("shot"):
+            clean["checkpoint"] = str(step["shot"])
         if warns:
             shot_name = f"warn_{step['id']}"
             self.shot(shot_name)
@@ -596,6 +680,38 @@ class Runner:
             })
         self.log_rows.append(clean)
         return clean, err
+
+
+def archive_seven(plan, args, rows):
+    """Keep separate attempts. Finishing a partial plan never means victory."""
+    if plan.get("name") not in {"870-jp-seven-opening", "870-jp-five-ice"} or not rows:
+        return
+    payload = json.dumps(plan, sort_keys=True, ensure_ascii=False).encode()
+    folder = args.out / "attempts" / hashlib.sha256(payload).hexdigest()[:16]
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "plan.json").write_bytes(payload)
+    entry = dict(mode="start" if args.start else "retry" if args.retry else "resume",
+                 from_id=args.from_id, to_id=args.to_id, rows=rows)
+    stamp = time.time_ns()
+    # Keep the pre-stamp, post-stamp and exit crops together for each attempt.
+    panels = []
+    for row in rows:
+        key = row.get("checkpoint", "")
+        if not key.startswith("trace_") or not key.isidentifier():
+            continue
+        path = args.out / f"{key}.jpg"
+        frame = cv2.imread(str(path)) if path.exists() else None
+        if frame is None or frame.shape[:2] != (450, 800):
+            continue
+        crop = frame[:285, 245:580].copy()
+        cv2.putText(crop, f"{row['game_t']:.2f}s {key[6:]}", (6, 277),
+                    cv2.FONT_HERSHEY_SIMPLEX, .5, (0, 255, 255), 1)
+        panels.append(crop)
+    if panels:
+        entry["trace"] = f"{stamp}.jpg"
+        cv2.imwrite(str(folder / entry["trace"]), cv2.hconcat(panels))
+    (folder / f"{stamp}.json").write_text(
+        json.dumps(entry, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def main() -> int:
@@ -654,6 +770,7 @@ def main() -> int:
         return 0
     finally:
         runner.close()
+        archive_seven(plan, args, runner.log_rows)
 
 
 if __name__ == "__main__":
