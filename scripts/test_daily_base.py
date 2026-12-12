@@ -343,6 +343,15 @@ def make(game: FakeBase) -> DailyBase:
 
 
 class TestFlow(unittest.TestCase):
+    def test_trade_tile_first_tap_lost(self) -> None:
+        g = FakeBase(screen="base", drones=70, orders=2)
+        g.zoomed = True
+        g.swallow = {"base": 1}
+        runner = make(g)
+        runner.drones_trade(TILE_POS["tile_trade"][0])
+        self.assertEqual(runner.result.trade_assists, 1)
+        self.assertEqual(g.unknown_taps, [])
+
     def test_full_run_trade(self) -> None:
         g = FakeBase(gold=980, drones=180, orders=2)
         r = make(g).run()

@@ -122,6 +122,7 @@ class FakeRecruit:
         self.tags: list[str | None] = []
         self.sel = [False] * 5
         self.hour = 1
+        self.ignore_hour_taps = 0
         self.splash_taps = 0
         self.started: list[dict] = []
         self.hired = 0
@@ -151,6 +152,8 @@ class FakeRecruit:
                 paste_box(bgr, "recruit_refresh_on", self.a.det)
             if self.hour == 9:
                 paste_box(bgr, "recruit_hour_09", self.a.det)
+            elif self.hour == 1 and "recruit_hour_01" in self.a.det.templates:
+                paste_box(bgr, "recruit_hour_01", self.a.det)
             for k, (x0, y0, x1, y1) in enumerate(TAG_BOXES):
                 if self.sel[k]:
                     bgr[y0:y1, x0:x1] = (255, 0, 0)
@@ -197,6 +200,9 @@ class FakeRecruit:
                     self.sel[k] = not self.sel[k]
                     return
             if near(xy, TAP["hour_down"]):
+                if self.ignore_hour_taps:
+                    self.ignore_hour_taps -= 1
+                    return
                 self.hour = 9 if self.hour == 1 else self.hour - 1
             elif near(xy, TAP["refresh"]) and self.refresh_left > 0:
                 self.screen = "refresh_confirm"
@@ -241,6 +247,21 @@ NONE5 = ["近卫干员", "医疗干员", "群攻", "治疗", "生存"]  # no ★
 
 
 class TestFlow(unittest.TestCase):
+    def test_hour_tap_retried_only_from_one(self) -> None:
+        g = FakeRecruit(["start", "running", "running", "running"], [NONE5])
+        g.ignore_hour_taps = 1
+        res = make(g).run(refresh=False)
+        self.assertEqual(res.status, "ok", res.reason)
+        self.assertEqual(g.started, [{"slot": 1, "hour": 9, "tags": []}])
+
+    def test_hour_taps_bounded_without_confirm(self) -> None:
+        g = FakeRecruit(["start", "running", "running", "running"], [NONE5])
+        g.ignore_hour_taps = 5
+        res = make(g).run(refresh=False)
+        self.assertEqual(res.status, "needs_attention")
+        self.assertEqual(g.ignore_hour_taps, 2)
+        self.assertEqual(g.started, [])
+
     def test_hire_and_start(self) -> None:
         g = FakeRecruit(["hire", "start", "running", "start"],
                         [["远程位", "防护", "近战位", "群攻", "治疗"], ["位移", "近卫干员", "生存", "医疗干员", "新手"],

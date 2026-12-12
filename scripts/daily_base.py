@@ -374,7 +374,11 @@ class DailyBase(ScreenRunner):
         # The bell drops below the EMERGENCY banner when one is shown: tap where it is.
         xy = self.det.locate(self.frame(), "base")
         name, bgr = self.tap_expect("bell", ["todo_bar"], "base", xy=xy, optional=True)
-        return bgr if name else None
+        if not name:
+            return None
+        # The bar header can appear before its moving labels settle.
+        self.sleep(0.6)
+        return self.frame()
 
     def collect_bar(self, bgr: np.ndarray, collected: list[str]) -> np.ndarray | None:
         """Tap every collect label of the open bar; returns the frame with the bar open (None: it closed)."""
@@ -421,7 +425,7 @@ class DailyBase(ScreenRunner):
 
     def overview(self) -> dict[str, list[tuple[float, int, int]]]:
         """Open + close the bar (zooms the base out to show every facility), then find tiles."""
-        name, _ = self.wait_seen(["base", "todo_bar"], 15)  # the bell is highlighted while the bar is open
+        name, _ = self.wait_seen(["todo_bar", "base"], 15)  # the bell can also match with the bar open
         if name == "todo_bar" or self.open_bar() is not None:
             self.tap("bar_blank")
             self.sleep(1.5)
@@ -462,8 +466,7 @@ class DailyBase(ScreenRunner):
         self.sleep(3.0)
 
     def drones_trade(self, tile: tuple[int, int]) -> None:
-        self.tap("tile_trade", tile)
-        self.wait_seen(["trade_post"], 10)
+        self.tap_expect("tile_trade", ["trade_post"], "base", xy=tile)
         self.sleep(1.0)
         self.tap_expect("room_panel_trade", ["trade_orders"], "trade_post")
         drones = None

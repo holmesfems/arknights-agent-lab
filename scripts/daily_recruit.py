@@ -294,9 +294,18 @@ class DailyRecruit(ScreenRunner):
                 self.tap(f"tag_{t}", ((TAG_BOXES[k][0] + TAG_BOXES[k][2]) // 2, (TAG_BOXES[k][1] + TAG_BOXES[k][3]) // 2))
                 self.sleep(0.6)
             rep.chosen, rep.guaranteed = list(tags_sel), star
-        self.tap("hour_down")
-        self.sleep(0.8)
-        bgr = self.frame()
+        # A refresh toast can swallow the tap. A second decrement from 09
+        # would select 08, so retry only on a positively identified 01.
+        for attempt in range(3):
+            if attempt and not ("recruit_hour_01" in self.det.templates
+                                and self.seen(bgr, "recruit_setup")
+                                and self.seen(bgr, "recruit_hour_01")):
+                break
+            self.tap("hour_down")
+            self.sleep(0.8)
+            ready, bgr = self.wait_seen(["recruit_hour_09"], 1.5, optional=True)
+            if ready:
+                break
         if not self.seen(bgr, "recruit_hour_09"):
             self.snapshot(bgr, f"slot{i + 1}_time")
             raise NeedsAttention(f"slot {i + 1}: time is not 09:00:00")
