@@ -1,0 +1,2960 @@
+{
+ "source_sha256": "e3c230118309de210ea2247f38168e93450737c0ec0cfbfdab0e01f6c1e9dd8c",
+ "speed": 0.5,
+ "tiles": [
+  [
+   4,
+   -1,
+   "end",
+   "NONE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   0,
+   0,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Fortune"
+  ],
+  [
+   1,
+   0,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Empty"
+  ],
+  [
+   2,
+   0,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Empty"
+  ],
+  [
+   3,
+   0,
+   "road",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   4,
+   0,
+   "road",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   5,
+   0,
+   "road",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   6,
+   0,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Empty"
+  ],
+  [
+   7,
+   0,
+   "road",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   8,
+   0,
+   "road",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   9,
+   0,
+   "floor",
+   "NONE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   10,
+   0,
+   "start",
+   "NONE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   0,
+   1,
+   "telout",
+   "NONE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   1,
+   1,
+   "wall",
+   "RANGED",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   2,
+   1,
+   "wall",
+   "RANGED",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   3,
+   1,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Empty"
+  ],
+  [
+   4,
+   1,
+   "wall",
+   "RANGED",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   5,
+   1,
+   "wall",
+   "RANGED",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   6,
+   1,
+   "fence_bound",
+   "MELEE",
+   "LOWLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   7,
+   1,
+   "road",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   8,
+   1,
+   "wall",
+   "RANGED",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   9,
+   1,
+   "wall",
+   "RANGED",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   0,
+   2,
+   "fence_bound",
+   "MELEE",
+   "LOWLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   1,
+   2,
+   "wall",
+   "RANGED",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   2,
+   2,
+   "wall",
+   "RANGED",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   3,
+   2,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Empty"
+  ],
+  [
+   4,
+   2,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Empty"
+  ],
+  [
+   5,
+   2,
+   "wall",
+   "RANGED",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   6,
+   2,
+   "wall",
+   "RANGED",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   7,
+   2,
+   "road",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   8,
+   2,
+   "wall",
+   "RANGED",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   9,
+   2,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Empty"
+  ],
+  [
+   10,
+   2,
+   "start",
+   "NONE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   0,
+   3,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Empty"
+  ],
+  [
+   1,
+   3,
+   "hole",
+   "NONE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   2,
+   3,
+   "wall",
+   "RANGED",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   3,
+   3,
+   "road",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   4,
+   3,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Empty"
+  ],
+  [
+   5,
+   3,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Empty"
+  ],
+  [
+   6,
+   3,
+   "floor",
+   "NONE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   7,
+   3,
+   "road",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   8,
+   3,
+   "wall",
+   "RANGED",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   9,
+   3,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Empty"
+  ],
+  [
+   0,
+   4,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Highland"
+  ],
+  [
+   1,
+   4,
+   "hole",
+   "NONE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   2,
+   4,
+   "wall",
+   "RANGED",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   6,
+   4,
+   "floor",
+   "NONE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   7,
+   4,
+   "road",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   8,
+   4,
+   "flystart",
+   "NONE",
+   "HIGHLAND",
+   "FLY_ONLY",
+   null
+  ],
+  [
+   9,
+   4,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Empty"
+  ],
+  [
+   10,
+   4,
+   "telin",
+   "NONE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   0,
+   5,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Fortune"
+  ],
+  [
+   1,
+   5,
+   "hole",
+   "NONE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   2,
+   5,
+   "road",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   3,
+   5,
+   "end",
+   "NONE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   5,
+   5,
+   "start",
+   "NONE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   6,
+   5,
+   "floor",
+   "NONE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   7,
+   5,
+   "road",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   8,
+   5,
+   "road",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   null
+  ],
+  [
+   9,
+   5,
+   "character",
+   "MELEE",
+   "LOWLAND",
+   "ALL",
+   "Empty"
+  ]
+ ],
+ "routes": [
+  {
+   "mode": "WALK",
+   "start": [
+    5,
+    5
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      6,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      6,
+      3
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      5,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    5,
+    5
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      6,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      6,
+      3
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      5,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    5,
+    5
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      6,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      6,
+      3
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      5,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    5,
+    5
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      6,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      6,
+      3
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      5,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    2
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      2
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      3
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     10.0
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      7,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    2
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      2
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      4
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     10.0
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      7,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    2
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      2
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      5
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     10.0
+    ],
+    [
+     "MOVE",
+     [
+      7,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "FLY",
+   "start": [
+    9,
+    4
+   ],
+   "end": [
+    3,
+    5
+   ],
+   "steps": [
+    [
+     "WAIT_FOR_SECONDS",
+     32.5
+    ],
+    [
+     "MOVE",
+     [
+      10,
+      4
+     ]
+    ],
+    [
+     "DISAPPEAR",
+     0.0
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     3.0
+    ],
+    [
+     "APPEAR_AT_POS",
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      0,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      1,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      2,
+      0
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      2,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "FLY",
+   "start": [
+    9,
+    3
+   ],
+   "end": [
+    3,
+    5
+   ],
+   "steps": [
+    [
+     "WAIT_FOR_SECONDS",
+     33.5
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      4
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      10,
+      4
+     ]
+    ],
+    [
+     "DISAPPEAR",
+     0.0
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     3.0
+    ],
+    [
+     "APPEAR_AT_POS",
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      0,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      1,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      2,
+      0
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      2,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "FLY",
+   "start": [
+    9,
+    5
+   ],
+   "end": [
+    3,
+    5
+   ],
+   "steps": [
+    [
+     "WAIT_FOR_SECONDS",
+     36.0
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      4
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      10,
+      4
+     ]
+    ],
+    [
+     "DISAPPEAR",
+     0.0
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     3.0
+    ],
+    [
+     "APPEAR_AT_POS",
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      0,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      1,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      2,
+      0
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      2,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    0
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      6,
+      0
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     80.0
+    ],
+    [
+     "MOVE",
+     [
+      4,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    5,
+    5
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      6,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      6,
+      3
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      5,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    5,
+    5
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      6,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      6,
+      3
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      5,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    5,
+    5
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      6,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      6,
+      3
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      5,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    2
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      2
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      3
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     10.0
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      7,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    2
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      2
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      4
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     10.0
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      7,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    2
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      2
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      5
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     10.0
+    ],
+    [
+     "MOVE",
+     [
+      7,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "FLY",
+   "start": [
+    8,
+    4
+   ],
+   "end": [
+    3,
+    5
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      4
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     11.0
+    ],
+    [
+     "MOVE",
+     [
+      10,
+      4
+     ]
+    ],
+    [
+     "DISAPPEAR",
+     0.0
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     5.5
+    ],
+    [
+     "APPEAR_AT_POS",
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      0,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      1,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      2,
+      0
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      2,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "FLY",
+   "start": [
+    8,
+    4
+   ],
+   "end": [
+    3,
+    5
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      8,
+      3
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      3
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     11.0
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      4
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      10,
+      4
+     ]
+    ],
+    [
+     "DISAPPEAR",
+     0.0
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     5.0
+    ],
+    [
+     "APPEAR_AT_POS",
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      0,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      1,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      2,
+      0
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      2,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "FLY",
+   "start": [
+    8,
+    4
+   ],
+   "end": [
+    3,
+    5
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      8,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      5
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     11.0
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      4
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      10,
+      4
+     ]
+    ],
+    [
+     "DISAPPEAR",
+     0.0
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     5.0
+    ],
+    [
+     "APPEAR_AT_POS",
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      0,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      1,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      2,
+      0
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      2,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    5,
+    5
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      6,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      6,
+      3
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      5,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    5,
+    5
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      6,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      6,
+      3
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      5,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    0
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": []
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    0
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      6,
+      0
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     80.0
+    ],
+    [
+     "MOVE",
+     [
+      4,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    0
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      0
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     10.0
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    0
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      0
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     10.0
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    2
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      2
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     5.0
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      4
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      10,
+      4
+     ]
+    ],
+    [
+     "DISAPPEAR",
+     0.0
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     1.0
+    ],
+    [
+     "APPEAR_AT_POS",
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      4,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    5,
+    5
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      6,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      6,
+      3
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      5,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    5,
+    5
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      6,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      6,
+      3
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      5,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    2
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      2
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      3
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     15.0
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      7,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    2
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      2
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      4
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     15.0
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      7,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    2
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      2
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      5
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     15.0
+    ],
+    [
+     "MOVE",
+     [
+      7,
+      5
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    0
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": []
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    5,
+    5
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      6,
+      5
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      6,
+      3
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      5,
+      3
+     ]
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    0
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      0
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     10.0
+    ]
+   ]
+  },
+  {
+   "mode": "WALK",
+   "start": [
+    10,
+    2
+   ],
+   "end": [
+    4,
+    -1
+   ],
+   "steps": [
+    [
+     "MOVE",
+     [
+      9,
+      2
+     ]
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     5.0
+    ],
+    [
+     "MOVE",
+     [
+      9,
+      4
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      10,
+      4
+     ]
+    ],
+    [
+     "DISAPPEAR",
+     0.0
+    ],
+    [
+     "WAIT_FOR_SECONDS",
+     1.0
+    ],
+    [
+     "APPEAR_AT_POS",
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     "MOVE",
+     [
+      4,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "spawns": [
+  {
+   "t": 0.0,
+   "route": 7,
+   "enemy": "enemy_10169_tjgtsz_2",
+   "origin": "thief1"
+  },
+  {
+   "t": 0.0,
+   "route": 8,
+   "enemy": "enemy_10169_tjgtsz_2",
+   "origin": "thief1"
+  },
+  {
+   "t": 0.0,
+   "route": 9,
+   "enemy": "enemy_10169_tjgtsz_2",
+   "origin": "thief1"
+  },
+  {
+   "t": 5.0,
+   "route": 0,
+   "enemy": "enemy_1123_spsbr_2",
+   "origin": "base"
+  },
+  {
+   "t": 14.0,
+   "route": 0,
+   "enemy": "enemy_1123_spsbr_2",
+   "origin": "base"
+  },
+  {
+   "t": 23.0,
+   "route": 0,
+   "enemy": "enemy_1123_spsbr_2",
+   "origin": "base"
+  },
+  {
+   "t": 30.0,
+   "route": 3,
+   "enemy": "enemy_10166_tjgdlb",
+   "origin": "base"
+  },
+  {
+   "t": 30.0,
+   "route": 6,
+   "enemy": "enemy_10167_tjgsfj_2",
+   "origin": "base"
+  },
+  {
+   "t": 30.0,
+   "route": 10,
+   "enemy": "enemy_10166_tjgdlb",
+   "origin": "bashan"
+  },
+  {
+   "t": 33.0,
+   "route": 5,
+   "enemy": "enemy_10167_tjgsfj_2",
+   "origin": "base"
+  },
+  {
+   "t": 36.0,
+   "route": 1,
+   "enemy": "enemy_1123_spsbr_2",
+   "origin": "base"
+  },
+  {
+   "t": 36.0,
+   "route": 4,
+   "enemy": "enemy_10167_tjgsfj_2",
+   "origin": "base"
+  },
+  {
+   "t": 53.0,
+   "route": 1,
+   "enemy": "enemy_1123_spsbr_2",
+   "origin": "base"
+  },
+  {
+   "t": 53.0,
+   "route": 3,
+   "enemy": "enemy_10166_tjgdlb",
+   "origin": "base"
+  },
+  {
+   "t": 70.0,
+   "route": 1,
+   "enemy": "enemy_1123_spsbr_2",
+   "origin": "base"
+  },
+  {
+   "t": 75.0,
+   "route": 2,
+   "enemy": "enemy_1123_spsbr_2",
+   "origin": "base"
+  },
+  {
+   "t": 76.0,
+   "route": 3,
+   "enemy": "enemy_10166_tjgdlb",
+   "origin": "base"
+  },
+  {
+   "t": 94.0,
+   "route": 2,
+   "enemy": "enemy_1123_spsbr_2",
+   "origin": "base"
+  },
+  {
+   "t": 102.0,
+   "route": 20,
+   "enemy": "enemy_10168_tjgly",
+   "origin": "base"
+  },
+  {
+   "t": 102.0,
+   "route": 22,
+   "enemy": "enemy_10168_tjgly",
+   "origin": "fish"
+  },
+  {
+   "t": 109.0,
+   "route": 17,
+   "enemy": "enemy_10169_tjgtsz_2",
+   "origin": "base"
+  },
+  {
+   "t": 110.0,
+   "route": 18,
+   "enemy": "enemy_10169_tjgtsz_2",
+   "origin": "base"
+  },
+  {
+   "t": 111.0,
+   "route": 12,
+   "enemy": "enemy_10166_tjgdlb",
+   "origin": "base"
+  },
+  {
+   "t": 111.0,
+   "route": 19,
+   "enemy": "enemy_10169_tjgtsz_2",
+   "origin": "thief2"
+  },
+  {
+   "t": 124.0,
+   "route": 16,
+   "enemy": "enemy_10167_tjgsfj_2",
+   "origin": "base"
+  },
+  {
+   "t": 127.0,
+   "route": 15,
+   "enemy": "enemy_10167_tjgsfj_2",
+   "origin": "base"
+  },
+  {
+   "t": 127.0,
+   "route": 22,
+   "enemy": "enemy_10168_tjgly",
+   "origin": "fish"
+  },
+  {
+   "t": 128.0,
+   "route": 12,
+   "enemy": "enemy_10166_tjgdlb",
+   "origin": "base"
+  },
+  {
+   "t": 129.0,
+   "route": 23,
+   "enemy": "enemy_10166_tjgdlb",
+   "origin": "bashan"
+  },
+  {
+   "t": 130.0,
+   "route": 14,
+   "enemy": "enemy_10167_tjgsfj_2",
+   "origin": "base"
+  },
+  {
+   "t": 134.0,
+   "route": 20,
+   "enemy": "enemy_10168_tjgly",
+   "origin": "base"
+  },
+  {
+   "t": 134.0,
+   "route": 24,
+   "enemy": "enemy_10058_cjfrog",
+   "origin": "frog"
+  },
+  {
+   "t": 138.0,
+   "route": 11,
+   "enemy": "enemy_1123_spsbr_2",
+   "origin": "base"
+  },
+  {
+   "t": 145.0,
+   "route": 12,
+   "enemy": "enemy_10166_tjgdlb",
+   "origin": "base"
+  },
+  {
+   "t": 152.0,
+   "route": 22,
+   "enemy": "enemy_10168_tjgly",
+   "origin": "fish"
+  },
+  {
+   "t": 161.0,
+   "route": 13,
+   "enemy": "enemy_10166_tjgdlb",
+   "origin": "base"
+  },
+  {
+   "t": 166.0,
+   "route": 11,
+   "enemy": "enemy_1123_spsbr_2",
+   "origin": "base"
+  },
+  {
+   "t": 169.5,
+   "route": 21,
+   "enemy": "enemy_10168_tjgly",
+   "origin": "base"
+  },
+  {
+   "t": 177.0,
+   "route": 22,
+   "enemy": "enemy_10168_tjgly",
+   "origin": "fish"
+  },
+  {
+   "t": 180.0,
+   "route": 13,
+   "enemy": "enemy_10166_tjgdlb",
+   "origin": "base"
+  },
+  {
+   "t": 184.0,
+   "route": 25,
+   "enemy": "enemy_10058_cjfrog",
+   "origin": "frog"
+  },
+  {
+   "t": 184.0,
+   "route": 26,
+   "enemy": "enemy_10058_cjfrog",
+   "origin": "frog"
+  },
+  {
+   "t": 194.0,
+   "route": 17,
+   "enemy": "enemy_10169_tjgtsz_2",
+   "origin": "base"
+  },
+  {
+   "t": 195.0,
+   "route": 18,
+   "enemy": "enemy_10169_tjgtsz_2",
+   "origin": "base"
+  },
+  {
+   "t": 196.0,
+   "route": 19,
+   "enemy": "enemy_10169_tjgtsz_2",
+   "origin": "thief2"
+  },
+  {
+   "t": 202.0,
+   "route": 22,
+   "enemy": "enemy_10168_tjgly",
+   "origin": "fish"
+  },
+  {
+   "t": 206.0,
+   "route": 28,
+   "enemy": "enemy_10166_tjgdlb",
+   "origin": "base"
+  },
+  {
+   "t": 207.0,
+   "route": 31,
+   "enemy": "enemy_10167_tjgsfj_2",
+   "origin": "base"
+  },
+  {
+   "t": 210.0,
+   "route": 30,
+   "enemy": "enemy_10167_tjgsfj_2",
+   "origin": "base"
+  },
+  {
+   "t": 212.0,
+   "route": 32,
+   "enemy": "enemy_10168_tjgly",
+   "origin": "fish"
+  },
+  {
+   "t": 212.0,
+   "route": 33,
+   "enemy": "enemy_10168_tjgly",
+   "origin": "base"
+  },
+  {
+   "t": 213.0,
+   "route": 29,
+   "enemy": "enemy_10167_tjgsfj_2",
+   "origin": "base"
+  },
+  {
+   "t": 225.0,
+   "route": 27,
+   "enemy": "enemy_1123_spsbr_2",
+   "origin": "base"
+  },
+  {
+   "t": 241.0,
+   "route": 28,
+   "enemy": "enemy_10166_tjgdlb",
+   "origin": "base"
+  },
+  {
+   "t": 243.0,
+   "route": 34,
+   "enemy": "enemy_10058_cjfrog",
+   "origin": "frog"
+  },
+  {
+   "t": 243.0,
+   "route": 35,
+   "enemy": "enemy_10058_cjfrog",
+   "origin": "frog"
+  },
+  {
+   "t": 245.0,
+   "route": 27,
+   "enemy": "enemy_1123_spsbr_2",
+   "origin": "base"
+  }
+ ],
+ "enemies": {
+  "enemy_3012_tjgcb": {
+   "name": "餉事",
+   "base": {
+    "max_hp": 3000,
+    "atk": 100,
+    "def": 50,
+    "magic_resistance": 0.0,
+    "ep_damage_resistance": 0.0,
+    "ep_resistance": 0.0,
+    "move_speed": 1.0,
+    "attack_speed": 100.0,
+    "base_attack_time": 3.0,
+    "mass_level": 0,
+    "range_radius": 0.0,
+    "hp_recovery_per_sec": 0.0,
+    "life_point_reduce": 0
+   }
+  },
+  "enemy_10164_tjgxb": {
+   "name": "操戈",
+   "base": {
+    "max_hp": 3500,
+    "atk": 300,
+    "def": 180,
+    "magic_resistance": 5.0,
+    "ep_damage_resistance": 0.0,
+    "ep_resistance": 0.0,
+    "move_speed": 1.0,
+    "attack_speed": 100.0,
+    "base_attack_time": 3.0,
+    "mass_level": 1,
+    "range_radius": 0.0,
+    "hp_recovery_per_sec": 0.0,
+    "life_point_reduce": 1
+   }
+  },
+  "enemy_10167_tjgsfj_2": {
+   "name": "挟潮・来",
+   "base": {
+    "max_hp": 10000,
+    "atk": 300,
+    "def": 100,
+    "magic_resistance": 50.0,
+    "ep_damage_resistance": 0.0,
+    "ep_resistance": 0.0,
+    "move_speed": 0.5,
+    "attack_speed": 100.0,
+    "base_attack_time": 4.5,
+    "mass_level": 1,
+    "range_radius": 2.0,
+    "hp_recovery_per_sec": 0.0,
+    "life_point_reduce": 1
+   }
+  },
+  "enemy_10168_tjgly": {
+   "name": "浪裏玄跳",
+   "base": {
+    "max_hp": 29000,
+    "atk": 550,
+    "def": 0,
+    "magic_resistance": 0.0,
+    "ep_damage_resistance": 0.0,
+    "ep_resistance": 0.0,
+    "move_speed": 1.2,
+    "attack_speed": 100.0,
+    "base_attack_time": 2.5,
+    "mass_level": 1,
+    "range_radius": 0.0,
+    "hp_recovery_per_sec": 0.0,
+    "life_point_reduce": 1
+   }
+  },
+  "enemy_1123_spsbr_2": {
+   "name": "真面目な「クヒツム」",
+   "base": {
+    "max_hp": 3500,
+    "atk": 330,
+    "def": 150,
+    "magic_resistance": 10.0,
+    "ep_damage_resistance": 0.0,
+    "ep_resistance": 0.0,
+    "move_speed": 1.2,
+    "attack_speed": 100.0,
+    "base_attack_time": 2.0,
+    "mass_level": 1,
+    "range_radius": 0.0,
+    "hp_recovery_per_sec": 0.0,
+    "life_point_reduce": 1
+   }
+  },
+  "enemy_10169_tjgtsz_2": {
+   "name": "雲中墨賊・蝕",
+   "base": {
+    "max_hp": 12000,
+    "atk": 550,
+    "def": 550,
+    "magic_resistance": 10.0,
+    "ep_damage_resistance": 0.0,
+    "ep_resistance": 0.0,
+    "move_speed": 1.3,
+    "attack_speed": 100.0,
+    "base_attack_time": 4.0,
+    "mass_level": 0,
+    "range_radius": 1.4,
+    "hp_recovery_per_sec": 0.0,
+    "life_point_reduce": 1
+   }
+  },
+  "enemy_10058_cjfrog": {
+   "name": "旺財",
+   "base": {
+    "max_hp": 15000,
+    "atk": 1200,
+    "def": 700,
+    "magic_resistance": 20.0,
+    "ep_damage_resistance": 0.0,
+    "ep_resistance": 0.0,
+    "move_speed": 0.7,
+    "attack_speed": 100.0,
+    "base_attack_time": 3.0,
+    "mass_level": 4,
+    "range_radius": 2.5,
+    "hp_recovery_per_sec": 0.0,
+    "life_point_reduce": 1
+   }
+  },
+  "enemy_10166_tjgdlb": {
+   "name": "抜山",
+   "base": {
+    "max_hp": 16000,
+    "atk": 800,
+    "def": 1300,
+    "magic_resistance": 5.0,
+    "ep_damage_resistance": 0.0,
+    "ep_resistance": 0.0,
+    "move_speed": 0.7,
+    "attack_speed": 100.0,
+    "base_attack_time": 3.8,
+    "mass_level": 3,
+    "range_radius": 0.0,
+    "hp_recovery_per_sec": 0.0,
+    "life_point_reduce": 1
+   }
+  }
+ },
+ "roster": {
+  "イネス": {
+   "level": 90,
+   "potential": 1,
+   "tile": "MELEE",
+   "job": "先鋒",
+   "block": 1,
+   "cd": 35.0,
+   "base_cost": 11,
+   "grid": "◎■■",
+   "skills": [
+    [
+     0.0,
+     "◎■■",
+     3,
+     3
+    ],
+    [
+     12.0,
+     "・■■・\n◎■■■\n・■■・",
+     15,
+     20
+    ],
+    [
+     16.0,
+     "◎■■",
+     0,
+     0
+    ]
+   ]
+  },
+  "トラゴーディア": {
+   "level": 90,
+   "potential": 1,
+   "tile": "RANGED",
+   "job": "補助",
+   "block": 1,
+   "cd": 70.0,
+   "base_cost": 16,
+   "grid": "■■■■\n■◎■■\n■■■■",
+   "skills": [
+    [
+     -1.0,
+     "■■■■\n■◎■■\n■■■■",
+     2,
+     2
+    ],
+    [
+     -1.0,
+     "■■■■\n■◎■■\n■■■■",
+     0,
+     25
+    ],
+    [
+     30.0,
+     "■■■■・\n■■■■■\n■◎■■■\n■■■■■\n■■■■・",
+     30,
+     40
+    ]
+   ]
+  },
+  "クロージャ": {
+   "level": 90,
+   "potential": 1,
+   "tile": "RANGED",
+   "job": "先鋒",
+   "block": 1,
+   "cd": 70.0,
+   "base_cost": 15,
+   "grid": "■■■■\n◎■■■\n■■■■",
+   "skills": [
+    [
+     8.0,
+     "■■■■\n◎■■■\n■■■■",
+     1,
+     8
+    ],
+    [
+     30.0,
+     "■■■■\n◎■■■\n■■■■",
+     34,
+     40
+    ],
+    [
+     30.0,
+     "■■■■\n◎■■■\n■■■■",
+     23,
+     30
+    ]
+   ]
+  },
+  "凛御シルバーアッシュ": {
+   "level": 90,
+   "potential": 1,
+   "tile": "MELEE",
+   "job": "先鋒",
+   "block": 2,
+   "cd": 70.0,
+   "base_cost": 13,
+   "grid": "◎■",
+   "skills": [
+    [
+     -1.0,
+     "◎■",
+     19,
+     29
+    ],
+    [
+     0.0,
+     "■・・・\n■■・・\n■■■・\n◎■■■\n■■■・\n■■・・\n■・・・",
+     9,
+     17
+    ],
+    [
+     48.0,
+     "■■■・\n◎■■■\n■■■・",
+     46,
+     55
+    ]
+   ]
+  },
+  "テキサス": {
+   "level": 50,
+   "potential": 1,
+   "tile": "MELEE",
+   "job": "先鋒",
+   "block": 2,
+   "cd": 70.0,
+   "base_cost": 13,
+   "grid": "◎■",
+   "skills": [
+    [
+     0.0,
+     "◎■",
+     20,
+     35
+    ],
+    [
+     0.0,
+     "・・■・・\n・■■■・\n■■◎■■\n・■■■・\n・・■・・",
+     30,
+     40
+    ]
+   ]
+  },
+  "ミュルジス": {
+   "level": 90,
+   "potential": 1,
+   "tile": "RANGED",
+   "job": "先鋒",
+   "block": 1,
+   "cd": 70.0,
+   "base_cost": 15,
+   "grid": "■■■■\n◎■■■\n■■■■",
+   "skills": [
+    [
+     15.0,
+     "■■■■\n◎■■■\n■■■■",
+     8,
+     28
+    ],
+    [
+     15.0,
+     "■■■■\n◎■■■\n■■■■",
+     18,
+     35
+    ],
+    [
+     15.0,
+     "■■■■\n◎■■■\n■■■■",
+     18,
+     35
+    ]
+   ]
+  },
+  "マントラ": {
+   "level": 90,
+   "potential": 1,
+   "tile": "RANGED",
+   "job": "術師",
+   "block": 1,
+   "cd": 70.0,
+   "base_cost": 21,
+   "grid": "■■■・\n◎■■■\n■■■・",
+   "skills": [
+    [
+     -1.0,
+     "■■■・\n◎■■■\n■■■・",
+     0,
+     2
+    ],
+    [
+     25.0,
+     "■■■・\n◎■■■\n■■■・",
+     18,
+     25
+    ],
+    [
+     40.0,
+     "・■■■\n■■■■\n◎■■■\n■■■■\n・■■■",
+     31,
+     40
+    ]
+   ]
+  },
+  "マゼラン": {
+   "level": 90,
+   "potential": 1,
+   "tile": "RANGED",
+   "job": "補助",
+   "block": 1,
+   "cd": 70.0,
+   "base_cost": 12,
+   "grid": "■■■・\n◎■■■\n■■■・",
+   "skills": [
+    [
+     15.0,
+     "■■■・\n◎■■■\n■■■・",
+     20,
+     30
+    ],
+    [
+     15.0,
+     "■■■・\n◎■■■\n■■■・",
+     25,
+     38
+    ],
+    [
+     15.0,
+     "■■■・\n◎■■■\n■■■・",
+     25,
+     38
+    ]
+   ]
+  },
+  "バグパイプ": {
+   "level": 90,
+   "potential": 1,
+   "tile": "MELEE",
+   "job": "先鋒",
+   "block": 1,
+   "cd": 70.0,
+   "base_cost": 13,
+   "grid": "◎■",
+   "skills": [
+    [
+     35.0,
+     "◎■",
+     15,
+     35
+    ],
+    [
+     0.0,
+     "◎■",
+     0,
+     4
+    ],
+    [
+     20.0,
+     "◎■",
+     25,
+     40
+    ]
+   ]
+  },
+  "ズィマー": {
+   "level": 50,
+   "potential": 1,
+   "tile": "MELEE",
+   "job": "先鋒",
+   "block": 2,
+   "cd": 70.0,
+   "base_cost": 13,
+   "grid": "◎■",
+   "skills": [
+    [
+     0.0,
+     "◎■",
+     20,
+     35
+    ],
+    [
+     10.0,
+     "◎■",
+     20,
+     35
+    ]
+   ]
+  },
+  "Lancet-2": {
+   "level": 30,
+   "potential": 1,
+   "tile": "RANGED",
+   "job": "医療",
+   "block": 1,
+   "cd": 200.0,
+   "base_cost": 3,
+   "grid": "■■■・\n◎■■■\n■■■・",
+   "skills": []
+  },
+  "ウァン": {
+   "level": 90,
+   "potential": 6,
+   "tile": "RANGED",
+   "job": "特殊",
+   "block": 1,
+   "cd": 70.0,
+   "base_cost": 10,
+   "grid": "■■■■\n◎■■■\n■■■■",
+   "skills": [
+    [
+     -1.0,
+     "■■■■\n◎■■■\n■■■■",
+     0,
+     16
+    ],
+    [
+     -1.0,
+     "■■■■\n◎■■■\n■■■■",
+     0,
+     15
+    ],
+    [
+     -1.0,
+     "■■■■■\n■■■■■\n◎■■■■\n■■■■■\n■■■■■",
+     38,
+     50
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"limit": "Nominal geometry only. No kills, automatic blocks or damage. SP is conditional. Swimming needs swims or swim query. DP anchors are observations.", "result": {"mid-run": {"pos": [5, 0], "area": [[5, 0], [6, 0], [7, 0]], "allowed": true, "ground_ids": [31], "enemies": [28, 31, 34], "allies": [], "errors": []}}}

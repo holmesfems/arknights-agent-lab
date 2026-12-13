@@ -1,0 +1,395 @@
+{
+ "contract": "five",
+ "loadout": {
+  "クロージャ": 2,
+  "イネス": 2,
+  "トラゴーディア": 3,
+  "凛御シルバーアッシュ": 3,
+  "マントラ": 3,
+  "ミュルジス": 3,
+  "ウァン": 2,
+  "バグパイプ": 3
+ },
+ "events": [
+  {
+   "t": 0.13,
+   "op": "deploy",
+   "name": "クロージャ",
+   "cost": 14,
+   "facing": "up",
+   "pos": [
+    2,
+    3
+   ]
+  },
+  {
+   "t": 0.13,
+   "op": "device",
+   "pos": [
+    2,
+    0
+   ],
+   "value": "Center",
+   "cost": 0
+  },
+  {
+   "t": 0.39,
+   "op": "skill",
+   "name": "クロージャ",
+   "slot": 2
+  },
+  {
+   "t": 0.83,
+   "op": "deploy",
+   "name": "イネス",
+   "cost": 8,
+   "facing": "down",
+   "pos": [
+    3,
+    0
+   ]
+  },
+  {
+   "t": 12.5,
+   "op": "skill",
+   "name": "イネス",
+   "slot": 2
+  },
+  {
+   "t": 14.89,
+   "op": "deploy",
+   "name": "ウァン",
+   "cost": 20,
+   "facing": "right",
+   "pos": [
+    1,
+    1
+   ]
+  },
+  {
+   "t": 18.79,
+   "op": "deploy",
+   "name": "トラゴーディア",
+   "cost": 15,
+   "facing": "right",
+   "pos": [
+    4,
+    1
+   ]
+  },
+  {
+   "t": 20.56,
+   "op": "device",
+   "pos": [
+    9,
+    5
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 22.22,
+   "op": "device",
+   "pos": [
+    2,
+    0
+   ],
+   "value": "ResetCenter",
+   "cost": 0
+  },
+  {
+   "t": 24.71,
+   "op": "device",
+   "pos": [
+    9,
+    5
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 28.76,
+   "op": "device",
+   "pos": [
+    9,
+    5
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 32.81,
+   "op": "device",
+   "pos": [
+    9,
+    5
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 34.72,
+   "op": "skill",
+   "name": "トラゴーディア",
+   "slot": 3
+  },
+  {
+   "t": 36.98,
+   "op": "device",
+   "pos": [
+    9,
+    3
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 41.03,
+   "op": "device",
+   "pos": [
+    9,
+    3
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 46.29,
+   "op": "skill",
+   "name": "イネス",
+   "slot": 2
+  },
+  {
+   "t": 50.24,
+   "op": "device",
+   "pos": [
+    7,
+    2
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 55.86,
+   "op": "deploy",
+   "name": "凛御シルバーアッシュ",
+   "cost": 11,
+   "facing": "right",
+   "pos": [
+    0,
+    3
+   ]
+  },
+  {
+   "t": 56.41,
+   "op": "skill",
+   "name": "凛御シルバーアッシュ",
+   "slot": 3
+  },
+  {
+   "t": 61.56,
+   "op": "retreat",
+   "name": "凛御シルバーアッシュ"
+  },
+  {
+   "t": 61.96,
+   "op": "deploy",
+   "name": "マントラ",
+   "cost": 3,
+   "facing": "right",
+   "pos": [
+    2,
+    1
+   ]
+  },
+  {
+   "t": 71.21,
+   "op": "skill",
+   "name": "マントラ",
+   "slot": 3
+  },
+  {
+   "t": 71.32,
+   "op": "skill",
+   "name": "クロージャ",
+   "slot": 2
+  },
+  {
+   "t": 78.76,
+   "op": "skill",
+   "name": "イネス",
+   "slot": 2
+  },
+  {
+   "t": 84.06,
+   "op": "device",
+   "pos": [
+    0,
+    4
+   ],
+   "value": "Knife",
+   "cost": 20
+  },
+  {
+   "t": 88.75,
+   "op": "device",
+   "pos": [
+    6,
+    0
+   ],
+   "value": "Highland",
+   "cost": 0
+  },
+  {
+   "t": 101.89,
+   "op": "device",
+   "pos": [
+    0,
+    0
+   ],
+   "value": "Knife",
+   "cost": 20
+  },
+  {
+   "t": 103.53,
+   "op": "device",
+   "pos": [
+    3,
+    1
+   ],
+   "value": "Fortune",
+   "cost": 0
+  },
+  {
+   "t": 107.29,
+   "op": "device",
+   "pos": [
+    7,
+    3
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 108.03,
+   "op": "skill",
+   "name": "トラゴーディア",
+   "slot": 3
+  },
+  {
+   "t": 108.14,
+   "op": "retreat",
+   "name": "イネス"
+  },
+  {
+   "t": 111.15,
+   "op": "deploy",
+   "name": "ミュルジス",
+   "cost": 9,
+   "facing": "right",
+   "pos": [
+    2,
+    2
+   ]
+  },
+  {
+   "t": 113.75,
+   "op": "device",
+   "pos": [
+    9,
+    5
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 113.75,
+   "op": "device",
+   "pos": [
+    5,
+    2
+   ],
+   "value": "Clone",
+   "cost": 0,
+   "facing": "left"
+  },
+  {
+   "t": 119.68,
+   "op": "device",
+   "pos": [
+    9,
+    5
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 122.46,
+   "op": "skill",
+   "name": "ミュルジス",
+   "slot": 3
+  },
+  {
+   "t": 123.97,
+   "op": "device",
+   "pos": [
+    9,
+    5
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 128.02,
+   "op": "device",
+   "pos": [
+    9,
+    3
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 132.07,
+   "op": "device",
+   "pos": [
+    9,
+    3
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 136.12,
+   "op": "device",
+   "pos": [
+    9,
+    3
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 140.17,
+   "op": "device",
+   "pos": [
+    6,
+    1
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 143.08,
+   "op": "skill",
+   "name": "クロージャ",
+   "slot": 2
+  },
+  {
+   "t": 152.24,
+   "op": "skill",
+   "name": "マントラ",
+   "slot": 3
+  }
+ ]
+}

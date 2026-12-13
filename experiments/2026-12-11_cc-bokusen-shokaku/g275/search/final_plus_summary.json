@@ -1,0 +1,404 @@
+{
+ "bridge": {
+  "C": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.5,
+   "median": 156.7,
+   "high": 156.7,
+   "kills": 22.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "product": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.5,
+   "median": 156.7,
+   "high": 156.7,
+   "kills": 22.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "double": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.5,
+   "median": 156.7,
+   "high": 156.7,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "swim": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.5,
+   "median": 156.7,
+   "high": 156.7,
+   "kills": 22.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "splash": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.5,
+   "median": 156.7,
+   "high": 156.7,
+   "kills": 22.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "fuse": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.3,
+   "median": 156.4,
+   "high": 156.6,
+   "kills": 22.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "seal": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.5,
+   "median": 159.4,
+   "high": 161.6,
+   "kills": 22.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "30hz": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.4333333,
+   "median": 156.6666667,
+   "high": 156.6666667,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "C+j": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.4,
+   "median": 156.625,
+   "high": 156.7,
+   "kills": 22.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "product+j": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.4,
+   "median": 156.625,
+   "high": 156.7,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "double+j": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.6,
+   "median": 156.7,
+   "high": 156.7,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  }
+ },
+ "net": {
+  "C": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 153.6,
+   "median": 153.8,
+   "high": 159.2,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "product": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 153.6,
+   "median": 153.8,
+   "high": 159.2,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "double": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 155.9,
+   "median": 156.1,
+   "high": 159.6,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "swim": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 153.6,
+   "median": 153.8,
+   "high": 159.2,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "splash": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 153.6,
+   "median": 153.8,
+   "high": 159.2,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "fuse": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 153.6,
+   "median": 153.8,
+   "high": 156.5,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "seal": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 159.0,
+   "median": 159.3,
+   "high": 161.6,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "30hz": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 144.0666667,
+   "median": 144.4333333,
+   "high": 158.8666667,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "C+j": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 144.1,
+   "median": 144.55,
+   "high": 158.7,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "product+j": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 144.1,
+   "median": 144.55,
+   "high": 156.3,
+   "kills": 20.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "double+j": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 144.3,
+   "median": 156.1,
+   "high": 160.2,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  }
+ },
+ "west": {
+  "C": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.65,
+   "median": 159.4,
+   "high": 159.6,
+   "kills": 19.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "product": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.65,
+   "median": 159.4,
+   "high": 159.6,
+   "kills": 19.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "double": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 149.3,
+   "median": 151.6,
+   "high": 160.5,
+   "kills": 19.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "swim": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.65,
+   "median": 159.4,
+   "high": 159.6,
+   "kills": 19.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "splash": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.65,
+   "median": 156.65,
+   "high": 156.65,
+   "kills": 19.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "fuse": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 158.0,
+   "median": 159.3,
+   "high": 159.5,
+   "kills": 19.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "seal": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 158.0,
+   "median": 158.0,
+   "high": 161.2,
+   "kills": 19.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "30hz": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 158.0,
+   "median": 159.3,
+   "high": 159.4333333,
+   "kills": 19.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "C+j": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.65,
+   "median": 159.49781695000001,
+   "high": 159.6,
+   "kills": 19.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "product+j": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.65,
+   "median": 159.25,
+   "high": 159.5,
+   "kills": 19.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "double+j": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 149.4,
+   "median": 151.2,
+   "high": 161.9,
+   "kills": 19.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  }
+ }
+}

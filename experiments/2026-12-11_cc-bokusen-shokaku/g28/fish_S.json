@@ -1,0 +1,11 @@
+{
+  "version": "S",
+  "origins": 13,
+  "cases": 363,
+  "stuck": 93,
+  "permanent": 0,
+  "static": 0,
+  "pairs": 156,
+  "order_changes": 0,
+  "examples": []
+}

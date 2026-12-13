@@ -1,0 +1,57 @@
+test_AT4_no_permanent_hidden_fish (__main__.Fish.test_AT4_no_permanent_hidden_fish)
+Spec gap: Q waits forever when a hidden fish has no candidate (e.g. (4,2) with Fortune ... ok
+test_AT1_recorded_inputs_replay_without_invalid (__main__.Replay.test_AT1_recorded_inputs_replay_without_invalid)
+A human performed these inputs; any INVALID is a falsified prediction. ... FAIL
+test_AT2_water8_shadow_survives_to_copy (__main__.Replay.test_AT2_water8_shadow_survives_to_copy)
+W8-10: all three 挟潮・来 are paralysed near the right cage; the 122.33 s Copy succeeded. ... ok
+test_AT3_mantra_s3_ready_at_94s (__main__.Replay.test_AT3_mantra_s3_ready_at_94s)
+A01/A03/A05/A04: Mantra S3 cast at ~94.4 s in the recordings is INVALID (insufficient SP) ... FAIL
+test_AT5_live_candidate_tolerates_human_lateness (__main__.Robust.test_AT5_live_candidate_tolerates_human_lateness)
+A plan proposed for live play must survive a uniform 0.2 s reaction delay. ... FAIL
+test_AT6_tick_rate_does_not_move_defence_by_more_than_5s (__main__.Robust.test_AT6_tick_rate_does_not_move_defence_by_more_than_5s)
+Numerical stability: first-leak time at 10 Hz vs 20 Hz within 5 s. ... FAIL
+
+======================================================================
+FAIL: test_AT1_recorded_inputs_replay_without_invalid (__main__.Replay.test_AT1_recorded_inputs_replay_without_invalid)
+A human performed these inputs; any INVALID is a falsified prediction.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "claude_review_g275_out\accept_g3.py", line 29, in test_AT1_recorded_inputs_replay_without_invalid
+    self.assertFalse(bad,bad)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^
+AssertionError: {'seven23': [{'t': 138.36, 'reason': 'insufficient DP', 'action': {'t': 138.36, 'op': 'device', 'pos': [3, 0], 'value': 'Stone', 'cost': 2}}], 'D02': []} is not false : {'seven23': [{'t': 138.36, 'reason': 'insufficient DP', 'action': {'t': 138.36, 'op': 'device', 'pos': [3, 0], 'value': 'Stone', 'cost': 2}}], 'D02': []}
+
+======================================================================
+FAIL: test_AT3_mantra_s3_ready_at_94s (__main__.Replay.test_AT3_mantra_s3_ready_at_94s)
+A01/A03/A05/A04: Mantra S3 cast at ~94.4 s in the recordings is INVALID (insufficient SP)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "claude_review_g275_out\accept_g3.py", line 46, in test_AT3_mantra_s3_ready_at_94s
+    self.assertFalse(bad,bad)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^
+AssertionError: [('A01', 94.46), ('A03', 94.46), ('A05', 94.38), ('A04', 94.34)] is not false : [('A01', 94.46), ('A03', 94.46), ('A05', 94.38), ('A04', 94.34)]
+
+======================================================================
+FAIL: test_AT5_live_candidate_tolerates_human_lateness (__main__.Robust.test_AT5_live_candidate_tolerates_human_lateness)
+A plan proposed for live play must survive a uniform 0.2 s reaction delay.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "claude_review_g275_out\accept_g3.py", line 71, in test_AT5_live_candidate_tolerates_human_lateness
+    self.assertTrue(r['valid'],r['errors'][:1])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : [{'t': 89.04, 'reason': 'glyph unavailable', 'action': {'t': 89.04, 'op': 'device', 'pos': [6, 0], 'value': 'Highland', 'cost': 0}}]
+
+======================================================================
+FAIL: test_AT6_tick_rate_does_not_move_defence_by_more_than_5s (__main__.Robust.test_AT6_tick_rate_does_not_move_defence_by_more_than_5s)
+Numerical stability: first-leak time at 10 Hz vs 20 Hz within 5 s.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "claude_review_g275_out\accept_g3.py", line 78, in test_AT6_tick_rate_does_not_move_defence_by_more_than_5s
+    self.assertTrue(all(d) and abs(d[0]-d[1])<=5,d)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : [None, None]
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.721s
+
+FAILED (failures=4)

@@ -1,0 +1,1730 @@
+[
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.5,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.27133,
+     0.23287,
+     0.41567
+    ],
+    "wall": true,
+    "errors": 1
+   },
+   "D02": {
+    "loss": [
+     0.27133,
+     0.23287,
+     0.26867
+    ],
+    "wall": true,
+    "errors": 1
+   }
+  },
+  "score": 0.28212
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.45,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.27467,
+     0.23234,
+     0.41233
+    ],
+    "wall": true,
+    "errors": 1
+   },
+   "D02": {
+    "loss": [
+     0.27467,
+     0.23234,
+     0.272
+    ],
+    "wall": true,
+    "errors": 1
+   }
+  },
+  "score": 0.28306
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.5,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.27333,
+     0.23364,
+     0.42
+    ],
+    "wall": true,
+    "errors": 1
+   },
+   "D02": {
+    "loss": [
+     0.27333,
+     0.23364,
+     0.265
+    ],
+    "wall": true,
+    "errors": 1
+   }
+  },
+  "score": 0.28316
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.45,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.27667,
+     0.23304,
+     0.41667
+    ],
+    "wall": true,
+    "errors": 1
+   },
+   "D02": {
+    "loss": [
+     0.27667,
+     0.23304,
+     0.26833
+    ],
+    "wall": true,
+    "errors": 1
+   }
+  },
+  "score": 0.28407
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.45,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.283,
+     0.23124,
+     0.404
+    ],
+    "wall": true,
+    "errors": 1
+   },
+   "D02": {
+    "loss": [
+     0.283,
+     0.23128,
+     0.28067
+    ],
+    "wall": true,
+    "errors": 1
+   }
+  },
+  "score": 0.28553
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.45,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.28067,
+     0.23417,
+     0.4
+    ],
+    "wall": true,
+    "errors": 1
+   },
+   "D02": {
+    "loss": [
+     0.28033,
+     0.23417,
+     0.285
+    ],
+    "wall": true,
+    "errors": 1
+   }
+  },
+  "score": 0.28572
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.45,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.28567,
+     0.24378,
+     0.395
+    ],
+    "wall": true,
+    "errors": 1
+   },
+   "D02": {
+    "loss": [
+     0.28567,
+     0.24378,
+     0.29
+    ],
+    "wall": true,
+    "errors": 1
+   }
+  },
+  "score": 0.29065
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.45,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.28367,
+     0.25187,
+     0.39067
+    ],
+    "wall": true,
+    "errors": 1
+   },
+   "D02": {
+    "loss": [
+     0.28367,
+     0.25154,
+     0.29367
+    ],
+    "wall": true,
+    "errors": 1
+   }
+  },
+  "score": 0.29251
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.35,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.29967,
+     0.23133,
+     1.50039
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.29967,
+     0.21833,
+     1.49548
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.67414
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.35,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.30167,
+     0.239,
+     1.50415
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.30167,
+     0.239,
+     1.50415
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.68161
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.35,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.30533,
+     0.243,
+     1.50017
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.30533,
+     0.243,
+     1.50017
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.68283
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.35,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.29967,
+     0.25567,
+     1.51081
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.29967,
+     0.25533,
+     1.51039
+    ],
+    "wall": true,
+    "errors": 1
+   }
+  },
+  "score": 0.68859
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.35,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.308,
+     0.26367,
+     1.50923
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.308,
+     0.26367,
+     1.50923
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.69363
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.35,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.30567,
+     0.28067,
+     1.51098
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.30533,
+     0.28067,
+     1.51098
+    ],
+    "wall": true,
+    "errors": 1
+   }
+  },
+  "score": 0.69905
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.35,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.31067,
+     0.28567,
+     1.50879
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.31067,
+     0.28567,
+     1.50879
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.70171
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.35,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.315,
+     0.29,
+     1.5082
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.315,
+     0.28967,
+     1.5082
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.70434
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.35,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.30867,
+     0.302,
+     1.51037
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.30867,
+     0.30233,
+     1.51037
+    ],
+    "wall": true,
+    "errors": 1
+   }
+  },
+  "score": 0.70707
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.5,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.27733,
+     0.2332,
+     0.41567
+    ],
+    "wall": true,
+    "errors": 1
+   },
+   "D02": {
+    "loss": [
+     0.277,
+     0.23287,
+     3
+    ],
+    "wall": true,
+    "errors": 2
+   }
+  },
+  "score": 0.73935
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.45,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.28033,
+     0.23234,
+     0.41233
+    ],
+    "wall": true,
+    "errors": 1
+   },
+   "D02": {
+    "loss": [
+     0.28033,
+     0.23234,
+     3
+    ],
+    "wall": true,
+    "errors": 2
+   }
+  },
+  "score": 0.73961
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.45,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.29,
+     0.25187,
+     0.39067
+    ],
+    "wall": true,
+    "errors": 1
+   },
+   "D02": {
+    "loss": [
+     0.29,
+     0.25154,
+     3
+    ],
+    "wall": true,
+    "errors": 2
+   }
+  },
+  "score": 0.74568
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.5,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.26833,
+     0.2496,
+     1.02467
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.27133,
+     0.2353,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.84154
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.5,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.27033,
+     0.23552,
+     1.04133
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.27033,
+     0.2356,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.84219
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.5,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.262,
+     0.24927,
+     1.03133
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.262,
+     0.2496,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.84237
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.5,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.26833,
+     0.23464,
+     1.05
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.26833,
+     0.23464,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.84266
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.5,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.26367,
+     0.25881,
+     1.01667
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.26367,
+     0.25881,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.8436
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.45,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.27467,
+     0.23464,
+     1.05
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.27467,
+     0.23464,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.84477
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.5,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.262,
+     0.27802,
+     1.0
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.262,
+     0.27802,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.84667
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.6,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.25233,
+     0.31559,
+     0.95067
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.252,
+     0.31559,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.8477
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.6,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.25367,
+     0.31559,
+     0.95067
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.25367,
+     0.31559,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.8482
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.6,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.25167,
+     0.32531,
+     0.93833
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.25167,
+     0.32531,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.84871
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.6,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.25667,
+     0.33637,
+     0.93067
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.25667,
+     0.33637,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.85279
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.6,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.25467,
+     0.34776,
+     0.91733
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.25467,
+     0.34791,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.85372
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.6,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.25667,
+     0.3672,
+     0.89333
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.25667,
+     0.3672,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.85684
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.6,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.263,
+     0.38572,
+     0.875
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.25967,
+     0.36877,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.85869
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.6,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.263,
+     0.3542,
+     0.91933
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.263,
+     0.35453,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.85901
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.6,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.26067,
+     0.36892,
+     0.896
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.26067,
+     0.36892,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.8592
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.7,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.27867,
+     0.39407,
+     0.846
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.27567,
+     0.37634,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.86179
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.7,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.27267,
+     0.38743,
+     0.85833
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.27267,
+     0.38743,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.86309
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.7,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.27667,
+     0.38971,
+     0.854
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.27667,
+     0.38971,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.86446
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.7,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.27967,
+     0.38778,
+     0.86433
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.288,
+     0.38954,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.86822
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.7,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.285,
+     0.38572,
+     0.86833
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.285,
+     0.38572,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.8683
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.7,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.285,
+     0.3919,
+     0.856
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.285,
+     0.39223,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.86835
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.7,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.285,
+     0.38572,
+     0.875
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.285,
+     0.38572,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.86941
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.8,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.285,
+     0.38572,
+     0.875
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.285,
+     0.38572,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.86941
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.8,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.285,
+     0.38572,
+     0.86833
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.294,
+     0.38726,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.87005
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.25,
+   "trap_radius": 0.8,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.295,
+     0.38743,
+     0.85833
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.299,
+     0.38813,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.87131
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.8,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.29767,
+     0.38778,
+     0.86433
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.29767,
+     0.38778,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.87254
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.7,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.29767,
+     0.38778,
+     0.871
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.29767,
+     0.38778,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.87365
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.8,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.308,
+     0.38971,
+     0.854
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.311,
+     0.39025,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.87549
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.3,
+   "trap_radius": 0.8,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.29767,
+     0.38778,
+     0.871
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.307,
+     0.38954,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.8755
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.7,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.304,
+     0.39223,
+     0.869
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.313,
+     0.39407,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.87872
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.8,
+   "stone_delay": 1.25
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.32233,
+     0.39223,
+     0.85567
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.326,
+     0.39297,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.88153
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.8,
+   "stone_delay": 1.15
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.32233,
+     0.3919,
+     0.86933
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.32267,
+     0.39223,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.88308
+ },
+ {
+  "spec": {
+   "stage": {
+    "local_repath": true
+   },
+   "windup": 0.5,
+   "gate_delay": 0.4,
+   "trap_radius": 0.8,
+   "stone_delay": 1.35
+  },
+  "results": {
+   "water8": {
+    "loss": [
+     0.33267,
+     0.39407,
+     0.846
+    ],
+    "wall": true,
+    "errors": 0
+   },
+   "D02": {
+    "loss": [
+     0.333,
+     0.39426,
+     3
+    ],
+    "wall": true,
+    "errors": 0
+   }
+  },
+  "score": 0.88333
+ }
+]

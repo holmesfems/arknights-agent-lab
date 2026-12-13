@@ -1,0 +1,107 @@
+.F.F........EF.............................F......F......FFF..F...................................................................................
+======================================================================
+ERROR: test_score_is_censored_at_until (review_goal2_out.test_goal2_acceptance.Robustness.test_score_is_censored_at_until)
+Documented behaviour: a plan surviving to `until` reports defense == until.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\review_goal2_out\test_goal2_acceptance.py", line 96, in test_score_is_censored_at_until
+    a = simulate(tp, until=175)["metrics"]["defense"]
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+FAIL: test_cage_capacity (__main__.Research.test_cage_capacity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g28\check.py", line 77, in test_cage_capacity
+    self.assertEqual(len(u["caught"]),6)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+AssertionError: 7 != 6
+
+======================================================================
+FAIL: test_main_and_extra_fish (__main__.Research.test_main_and_extra_fish)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g28\check.py", line 46, in test_main_and_extra_fish
+    self.assertFalse(b.victory())
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_valid_plan_stays_valid_under_plausible_hypotheses (g25_accept.suite.<locals>.Strict.test_valid_plan_stays_valid_under_plausible_hypotheses)
+A plan ranked as valid must not become invalid when one uncertain stage
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g25_accept.py", line 16, in check
+    original(self)
+    ~~~~~~~~^^^^^^
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\review_goal2_out\test_goal2_acceptance.py", line 80, in test_valid_plan_stays_valid_under_plausible_hypotheses
+    self.assertTrue(r["valid"], (mdl, r["errors"][:1]))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : ({'paired_slow': 0.2}, [{'t': 122.33, 'reason': 'no free clone', 'action': {'t': 122.33, 'op': 'device', 'pos': [5, 2], 'value': 'Copy', 'cost': 0, 'facing': 'left'}}])
+
+======================================================================
+FAIL: test_steal_and_staggered_absorption (test_bstage.StageTest.test_steal_and_staggered_absorption)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\test_bstage.py", line 144, in test_steal_and_staggered_absorption
+    self.assertEqual(len(s.tick(21, [*soldiers, target], [])), 3)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 4 != 3
+
+======================================================================
+FAIL: test_stack_sensitivity (test_g25_early.Opening.test_stack_sensitivity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\test_g25_early.py", line 64, in test_stack_sensitivity
+    self.assertEqual(kills(2), 3)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 5 != 3
+
+======================================================================
+FAIL: test_timeout_then_defeat (test_g25_main.Outcomes.test_timeout_then_defeat)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\test_g25_main.py", line 24, in test_timeout_then_defeat
+    self.assertEqual((a["outcome"],b["outcome"]),("TIMEOUT","DEFEAT"))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: ('INVALID', 'INVALID') != ('TIMEOUT', 'DEFEAT')
+
+First differing element 0:
+'INVALID'
+'TIMEOUT'
+
+- ('INVALID', 'INVALID')
++ ('TIMEOUT', 'DEFEAT')
+
+======================================================================
+FAIL: test_arrival_and_paralysis (test_g25_mech.Contact.test_arrival_and_paralysis)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\test_g25_mech.py", line 56, in test_arrival_and_paralysis
+    self.assertEqual(e["para"], 0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+AssertionError: 1 != 0
+
+======================================================================
+FAIL: test_attack_after_contact_and_path_release (test_g25_mech.Contact.test_attack_after_contact_and_path_release)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\test_g25_mech.py", line 33, in test_attack_after_contact_and_path_release
+    self.assertIsNone(e["block"])
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: '山@6,0' is not None
+
+======================================================================
+FAIL: test_retreat_does_not_redirect_a_coin (test_g25_mech.Contact.test_retreat_does_not_redirect_a_coin)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\test_g25_mech.py", line 107, in test_retreat_does_not_redirect_a_coin
+    self.assertEqual(e["coins"], 0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+AssertionError: 1 != 0
+
+----------------------------------------------------------------------
+Ran 146 tests in 9.341s
+
+FAILED (failures=9, errors=1)

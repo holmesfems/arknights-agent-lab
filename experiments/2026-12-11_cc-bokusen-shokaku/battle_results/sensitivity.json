@@ -1,0 +1,3808 @@
+{
+ "water8_5": {
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 113.75,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 113.75,
+     "op": "device",
+     "pos": [
+      9,
+      5
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   },
+   "through": 113.75
+  },
+  "diagnosis": {
+   "errors": [
+    {
+     "t": 113.75,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 119.68,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 119.68,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "kills_155": 22,
+   "kills_165": 24,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 45238.01,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.755
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 57138.46,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.475
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 63461.33,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 3
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.72,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 155.4,
+    "id": 72,
+    "name": "浪裏玄跳",
+    "hp": 46438.4,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 152.0,
+     "name": "水影"
+    },
+    {
+     "t": 155.0,
+     "name": "トラゴーディア"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "クロージャ": 32.8,
+     "ミュルジス": 5.87,
+     "トラゴーディア": 6000
+    },
+    "34": {}
+   },
+   "through_155": {
+    "マントラ": 130086,
+    "トラゴーディア": 133648,
+    "イネス": 4287
+   }
+  }
+ },
+ "water8_reduced_5": {
+  "strict": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "defeat",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 174.6,
+   "score": {
+    "kills": 23,
+    "defense": 174.6,
+    "life": 0,
+    "cause": {
+     "t": 174.6,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 28120.5,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "min_dp": -5,
+    "min_slots": 0,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "マントラ",
+     "指揮センター",
+     "イネス"
+    ]
+   }
+  },
+  "diagnosis": {
+   "errors": [],
+   "kills_155": 23,
+   "kills_165": 23,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 38515.6,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.935
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "72": {
+     "hp": 30570.11,
+     "max_hp": 72500,
+     "pos": [
+      4.38,
+      3.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 59023.69,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.559
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 69303.02,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 1
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.72,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 174.6,
+    "id": 19,
+    "name": "浪裏玄跳",
+    "hp": 28120.5,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 152.0,
+     "name": "水影"
+    },
+    {
+     "t": 155.0,
+     "name": "トラゴーディア"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "水影": 140.87,
+     "ミュルジス": 17.61,
+     "クロージャ": 38.5
+    },
+    "34": {}
+   },
+   "through_155": {
+    "マントラ": 136084,
+    "トラゴーディア": 145437,
+    "イネス": 4287
+   }
+  }
+ },
+ "water8_15": {
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 113.75,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 113.75,
+     "op": "device",
+     "pos": [
+      9,
+      5
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   },
+   "through": 113.75
+  },
+  "diagnosis": {
+   "errors": [
+    {
+     "t": 113.75,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 119.68,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 119.68,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "kills_155": 23,
+   "kills_165": 24,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 41257.03,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      0.249
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": "イネス",
+     "nerve": 0,
+     "paralysis": 1
+    },
+    "74": {
+     "hp": 47072.38,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      0.135
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 51329.89,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.527
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 63461.33,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 3
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.68,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 160.6,
+    "id": 74,
+    "name": "浪裏玄跳",
+    "hp": 40106.8,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 135.6666667,
+     "name": "水影"
+    },
+    {
+     "t": 153.5333333,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 160.9333333,
+     "name": "イネス"
+    },
+    {
+     "t": 168.1333333,
+     "name": "クロージャ"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "クロージャ": 32.8,
+     "ミュルジス": 5.87,
+     "トラゴーディア": 6000
+    },
+    "34": {
+     "マントラ": 1768.2
+    }
+   },
+   "through_155": {
+    "マントラ": 134708,
+    "トラゴーディア": 133212,
+    "イネス": 4501
+   }
+  }
+ },
+ "water8_reduced_15": {
+  "strict": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "defeat",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 173.9333333,
+   "score": {
+    "kills": 23,
+    "defense": 173.9333333,
+    "life": 0,
+    "cause": {
+     "t": 173.9333333,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 40619.4,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "min_dp": -5,
+    "min_slots": 0,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "マントラ",
+     "指揮センター"
+    ]
+   }
+  },
+  "diagnosis": {
+   "errors": [],
+   "kills_155": 22,
+   "kills_165": 23,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 43457.95,
+     "max_hp": 72500,
+     "pos": [
+      5.26,
+      3.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    },
+    "74": {
+     "hp": 31899.73,
+     "max_hp": 72500,
+     "pos": [
+      4.3,
+      3.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 61944.38,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.639
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 69303.02,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 1
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.68,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 173.9333333,
+    "id": 19,
+    "name": "浪裏玄跳",
+    "hp": 40619.4,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 151.9333333,
+     "name": "水影"
+    },
+    {
+     "t": 154.9333333,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 172.9333333,
+     "name": "イネス"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "水影": 140.87,
+     "ミュルジス": 17.61,
+     "クロージャ": 38.5
+    },
+    "34": {}
+   },
+   "through_155": {
+    "マントラ": 126631,
+    "トラゴーディア": 144168,
+    "イネス": 4501
+   }
+  }
+ },
+ "water8_30": {
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 113.75,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 113.75,
+     "op": "device",
+     "pos": [
+      9,
+      5
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   },
+   "through": 113.75
+  },
+  "diagnosis": {
+   "errors": [
+    {
+     "t": 113.75,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 119.68,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 119.68,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "kills_155": 23,
+   "kills_165": 24,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 46506.24,
+     "max_hp": 72500,
+     "pos": [
+      4.0,
+      -0.49
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 270.0,
+     "paralysis": 2
+    },
+    "74": {
+     "hp": 46882.45,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      1.085
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 67.5,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 60091.95,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.542
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 63461.33,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 3
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.68,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 156.7333333,
+    "id": 19,
+    "name": "浪裏玄跳",
+    "hp": 46056.6,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 151.9,
+     "name": "水影"
+    },
+    {
+     "t": 154.9,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 170.3666667,
+     "name": "イネス"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "クロージャ": 32.8,
+     "ミュルジス": 5.87,
+     "トラゴーディア": 6000
+    },
+    "34": {}
+   },
+   "through_155": {
+    "マントラ": 132788,
+    "トラゴーディア": 133438,
+    "イネス": 4657
+   }
+  }
+ },
+ "water8_reduced_30": {
+  "strict": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "defeat",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 172.6333333,
+   "score": {
+    "kills": 22,
+    "defense": 172.6333333,
+    "life": 0,
+    "cause": {
+     "t": 172.6333333,
+     "id": 26,
+     "name": "浪裏玄跳",
+     "hp": 51257.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "min_dp": -5,
+    "min_slots": 0,
+    "alive": [
+     "ウァン",
+     "マントラ"
+    ]
+   }
+  },
+  "diagnosis": {
+   "errors": [],
+   "kills_155": 21,
+   "kills_165": 22,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 44198.91,
+     "max_hp": 72500,
+     "pos": [
+      5.08,
+      3.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    },
+    "74": {
+     "hp": 31719.86,
+     "max_hp": 72500,
+     "pos": [
+      3.458,
+      3.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 62095.74,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.542
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 69443.89,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 1
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.68,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 172.6333333,
+    "id": 26,
+    "name": "浪裏玄跳",
+    "hp": 51257.6,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 138.8,
+     "name": "水影"
+    },
+    {
+     "t": 153.5,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 167.7333333,
+     "name": "イネス"
+    },
+    {
+     "t": 168.1,
+     "name": "クロージャ"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "ミュルジス": 17.61,
+     "クロージャ": 38.5
+    },
+    "34": {}
+   },
+   "through_155": {
+    "マントラ": 120626,
+    "トラゴーディア": 143960,
+    "イネス": 4657
+   }
+  }
+ },
+ "B_5": {
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 113.75,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 113.75,
+     "op": "device",
+     "pos": [
+      9,
+      5
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   },
+   "through": 113.75
+  },
+  "diagnosis": {
+   "errors": [
+    {
+     "t": 113.75,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 119.68,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 119.68,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "kills_155": 22,
+   "kills_165": 24,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 45238.01,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.62
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 57138.46,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.376
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 63461.33,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 3
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.72,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 155.4,
+    "id": 72,
+    "name": "浪裏玄跳",
+    "hp": 46438.4,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 152.0,
+     "name": "水影"
+    },
+    {
+     "t": 155.0,
+     "name": "トラゴーディア"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "クロージャ": 32.8,
+     "ミュルジス": 5.87,
+     "トラゴーディア": 6000
+    },
+    "34": {}
+   },
+   "through_155": {
+    "マントラ": 130086,
+    "トラゴーディア": 133648,
+    "イネス": 4287
+   }
+  }
+ },
+ "B_reduced_5": {
+  "strict": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "defeat",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 167.6,
+   "score": {
+    "kills": 23,
+    "defense": 167.6,
+    "life": 0,
+    "cause": {
+     "t": 167.6,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 29464.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "min_dp": -5,
+    "min_slots": 0,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "マントラ",
+     "指揮センター"
+    ]
+   }
+  },
+  "diagnosis": {
+   "errors": [],
+   "kills_155": 23,
+   "kills_165": 23,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 38515.6,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.8
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "72": {
+     "hp": 30570.11,
+     "max_hp": 72500,
+     "pos": [
+      4.38,
+      3.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 59167.49,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.376
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 69303.02,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 1
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.72,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 167.6,
+    "id": 19,
+    "name": "浪裏玄跳",
+    "hp": 29464.3,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 152.0,
+     "name": "水影"
+    },
+    {
+     "t": 155.0,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 166.6,
+     "name": "イネス"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "水影": 140.87,
+     "ミュルジス": 17.61,
+     "クロージャ": 38.5
+    },
+    "34": {}
+   },
+   "through_155": {
+    "マントラ": 136084,
+    "トラゴーディア": 145437,
+    "イネス": 4287
+   }
+  }
+ },
+ "B_15": {
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 113.75,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 113.75,
+     "op": "device",
+     "pos": [
+      9,
+      5
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   },
+   "through": 113.75
+  },
+  "diagnosis": {
+   "errors": [
+    {
+     "t": 113.75,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 119.68,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 119.68,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "kills_155": 23,
+   "kills_165": 24,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 41257.03,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      0.249
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": "イネス",
+     "nerve": 0,
+     "paralysis": 1
+    },
+    "74": {
+     "hp": 47072.38,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      0.135
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 51329.89,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.416
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 63461.33,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 3
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.68,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 161.4666667,
+    "id": 74,
+    "name": "浪裏玄跳",
+    "hp": 39751.9,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 135.6666667,
+     "name": "水影"
+    },
+    {
+     "t": 153.5333333,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 160.9333333,
+     "name": "イネス"
+    },
+    {
+     "t": 168.1333333,
+     "name": "クロージャ"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "クロージャ": 32.8,
+     "ミュルジス": 5.87,
+     "トラゴーディア": 6000
+    },
+    "34": {
+     "マントラ": 5130.94
+    }
+   },
+   "through_155": {
+    "マントラ": 134708,
+    "トラゴーディア": 133212,
+    "イネス": 4501
+   }
+  }
+ },
+ "B_reduced_15": {
+  "strict": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "defeat",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 170.1333333,
+   "score": {
+    "kills": 23,
+    "defense": 170.1333333,
+    "life": 0,
+    "cause": {
+     "t": 170.1333333,
+     "id": 74,
+     "name": "浪裏玄跳",
+     "hp": 22417.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "min_dp": -5,
+    "min_slots": 0,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "マントラ",
+     "指揮センター"
+    ]
+   }
+  },
+  "diagnosis": {
+   "errors": [],
+   "kills_155": 22,
+   "kills_165": 23,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 43457.95,
+     "max_hp": 72500,
+     "pos": [
+      5.26,
+      3.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    },
+    "74": {
+     "hp": 31899.73,
+     "max_hp": 72500,
+     "pos": [
+      4.3,
+      3.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 62095.74,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.416
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 69303.02,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 1
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.68,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 170.1333333,
+    "id": 74,
+    "name": "浪裏玄跳",
+    "hp": 22417.2,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 151.9333333,
+     "name": "水影"
+    },
+    {
+     "t": 154.9333333,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 166.4666667,
+     "name": "イネス"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "水影": 140.87,
+     "ミュルジス": 17.61,
+     "クロージャ": 38.5
+    },
+    "34": {}
+   },
+   "through_155": {
+    "マントラ": 126631,
+    "トラゴーディア": 144168,
+    "イネス": 4501
+   }
+  }
+ },
+ "B_30": {
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 113.75,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 113.75,
+     "op": "device",
+     "pos": [
+      9,
+      5
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   },
+   "through": 113.75
+  },
+  "diagnosis": {
+   "errors": [
+    {
+     "t": 113.75,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 119.68,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 119.68,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "kills_155": 23,
+   "kills_165": 24,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 46506.24,
+     "max_hp": 72500,
+     "pos": [
+      4.0,
+      -0.291
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 270.0,
+     "paralysis": 2
+    },
+    "74": {
+     "hp": 46882.45,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      0.946
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 67.5,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 60091.95,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.425
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 63461.33,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 3
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.68,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 162.5666667,
+    "id": 19,
+    "name": "浪裏玄跳",
+    "hp": 41171.0,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 151.9,
+     "name": "水影"
+    },
+    {
+     "t": 154.9,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 162.8666667,
+     "name": "イネス"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "クロージャ": 32.8,
+     "ミュルジス": 5.87,
+     "トラゴーディア": 6000
+    },
+    "34": {
+     "クロージャ": 82.0,
+     "マントラ": 1326.15
+    }
+   },
+   "through_155": {
+    "マントラ": 132788,
+    "トラゴーディア": 133438,
+    "イネス": 4657
+   }
+  }
+ },
+ "B_reduced_30": {
+  "strict": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "defeat",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 168.8,
+   "score": {
+    "kills": 22,
+    "defense": 168.8,
+    "life": 0,
+    "cause": {
+     "t": 168.8,
+     "id": 74,
+     "name": "浪裏玄跳",
+     "hp": 25544.5,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "min_dp": -5,
+    "min_slots": 0,
+    "alive": [
+     "ウァン",
+     "マントラ",
+     "イネス"
+    ]
+   }
+  },
+  "diagnosis": {
+   "errors": [],
+   "kills_155": 21,
+   "kills_165": 22,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 44198.91,
+     "max_hp": 72500,
+     "pos": [
+      5.08,
+      3.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    },
+    "74": {
+     "hp": 31719.86,
+     "max_hp": 72500,
+     "pos": [
+      3.44,
+      3.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 62095.74,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.425
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 69443.89,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 1
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.68,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 168.8,
+    "id": 74,
+    "name": "浪裏玄跳",
+    "hp": 25544.5,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 138.8,
+     "name": "水影"
+    },
+    {
+     "t": 153.5,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 168.1,
+     "name": "クロージャ"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "ミュルジス": 17.61,
+     "クロージャ": 38.5
+    },
+    "34": {}
+   },
+   "through_155": {
+    "マントラ": 120626,
+    "トラゴーディア": 143960,
+    "イネス": 4657
+   }
+  }
+ },
+ "swim_surface": {
+  "options": {
+   "stage": {
+    "swim_rule": "surface"
+   }
+  },
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 113.75,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 113.75,
+     "op": "device",
+     "pos": [
+      9,
+      5
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   },
+   "through": 113.75
+  },
+  "diagnosis": {
+   "errors": [
+    {
+     "t": 113.75,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 119.68,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 119.68,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "kills_155": 23,
+   "kills_165": 24,
+   "gate_fish": {
+    "18": {
+     "hp": 38987.04,
+     "max_hp": 72500,
+     "pos": [
+      3.389,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": "イネス",
+     "nerve": 549.9,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 44497.05,
+     "max_hp": 72500,
+     "pos": [
+      3.332,
+      3.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 65933.32,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    },
+    "30": {
+     "hp": 57800.85,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      0.165
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.72,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 152.1,
+    "id": 74,
+    "name": "浪裏玄跳",
+    "hp": 53781.4,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 135.6,
+     "name": "水影"
+    },
+    {
+     "t": 153.5,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 161.6,
+     "name": "イネス"
+    },
+    {
+     "t": 168.1,
+     "name": "クロージャ"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "マントラ": 15929.59,
+     "クロージャ": 65.6,
+     "ウァン": 22.68
+    },
+    "34": {}
+   },
+   "through_155": {
+    "マントラ": 144105,
+    "トラゴーディア": 139554,
+    "イネス": 4657
+   }
+  }
+ },
+ "single_cage": {
+  "options": {
+   "model": {
+    "cage_limit": 1
+   }
+  },
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 107.29,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 107.29,
+     "op": "device",
+     "pos": [
+      7,
+      3
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   },
+   "through": 107.29
+  },
+  "diagnosis": {
+   "errors": [
+    {
+     "t": 107.29,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 107.29,
+      "op": "device",
+      "pos": [
+       7,
+       3
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 113.75,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 119.68,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 119.68,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "kills_155": 21,
+   "kills_165": 22,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 55875.31,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 65900.52,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.53
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.72,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 126.7,
+    "id": 16,
+    "name": "抜山",
+    "hp": 1975.7,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 133.9,
+     "name": "水影"
+    },
+    {
+     "t": 153.5,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 168.1,
+     "name": "クロージャ"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "ミュルジス": 29.35,
+     "クロージャ": 114.8,
+     "ウァン": 22.68,
+     "マントラ": 6283.43,
+     "トラゴーディア": 80.08
+    },
+    "34": {
+     "イネス": 9.14
+    }
+   },
+   "through_155": {
+    "マントラ": 97761,
+    "トラゴーディア": 122890,
+    "イネス": 3881
+   }
+  }
+ },
+ "stone_product": {
+  "options": {
+   "model": {
+    "paired_slow": 1
+   }
+  },
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 50.26,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 50.26,
+     "op": "device",
+     "pos": [
+      7,
+      2
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   },
+   "through": 50.26
+  },
+  "diagnosis": {
+   "errors": [
+    {
+     "t": 50.26,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 50.26,
+      "op": "device",
+      "pos": [
+       7,
+       2
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 61.56,
+     "reason": "absent",
+     "action": {
+      "t": 61.56,
+      "op": "retreat",
+      "name": "凛御シルバーアッシュ"
+     }
+    },
+    {
+     "t": 71.32,
+     "reason": "absent or wrong slot",
+     "action": {
+      "t": 71.32,
+      "op": "skill",
+      "name": "クロージャ",
+      "slot": 2
+     }
+    },
+    {
+     "t": 84.05,
+     "reason": "glyph unavailable",
+     "action": {
+      "t": 84.05,
+      "op": "device",
+      "pos": [
+       0,
+       4
+      ],
+      "value": "Knife",
+      "cost": 20
+     }
+    },
+    {
+     "t": 88.74,
+     "reason": "glyph unavailable",
+     "action": {
+      "t": 88.74,
+      "op": "device",
+      "pos": [
+       6,
+       0
+      ],
+      "value": "Highland",
+      "cost": 0
+     }
+    },
+    {
+     "t": 107.29,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 107.29,
+      "op": "device",
+      "pos": [
+       7,
+       3
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 108.03,
+     "reason": "absent or wrong slot",
+     "action": {
+      "t": 108.03,
+      "op": "skill",
+      "name": "トラゴーディア",
+      "slot": 3
+     }
+    },
+    {
+     "t": 108.14,
+     "reason": "absent",
+     "action": {
+      "t": 108.14,
+      "op": "retreat",
+      "name": "イネス"
+     }
+    },
+    {
+     "t": 113.75,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 119.68,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 119.68,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 124.05,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 124.05,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 128.1,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 128.1,
+      "op": "device",
+      "pos": [
+       9,
+       3
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 132.15,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 132.15,
+      "op": "device",
+      "pos": [
+       9,
+       3
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 136.2,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 136.2,
+      "op": "device",
+      "pos": [
+       9,
+       3
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 140.25,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 140.25,
+      "op": "device",
+      "pos": [
+       6,
+       1
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 143.16,
+     "reason": "absent or wrong slot",
+     "action": {
+      "t": 143.16,
+      "op": "skill",
+      "name": "クロージャ",
+      "slot": 2
+     }
+    },
+    {
+     "t": 152.32,
+     "reason": "absent or wrong slot",
+     "action": {
+      "t": 152.32,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+     }
+    },
+    {
+     "t": 154.76,
+     "reason": "absent",
+     "action": {
+      "t": 154.76,
+      "op": "retreat",
+      "name": "ミュルジス"
+     }
+    }
+   ],
+   "kills_155": 13,
+   "kills_165": 13,
+   "gate_fish": {
+    "18": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 1
+    },
+    "74": {
+     "hp": 72470.65,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 1
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.72,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 102.5,
+    "id": 66,
+    "name": "浪裏玄跳",
+    "hp": 69818.6,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 45.0,
+     "name": "ウァン"
+    },
+    {
+     "t": 54.7,
+     "name": "クロージャ"
+    },
+    {
+     "t": 58.7,
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "t": 101.6,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 106.4,
+     "name": "イネス"
+    },
+    {
+     "t": 137.4,
+     "name": "ミュルジス"
+    },
+    {
+     "t": 141.4,
+     "name": "マントラ"
+    },
+    {
+     "t": 159.3,
+     "name": "イネス"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000
+    },
+    "34": {}
+   },
+   "through_155": {
+    "マントラ": 56630,
+    "トラゴーディア": 48628,
+    "イネス": 4979
+   }
+  }
+ },
+ "additive": {
+  "options": {
+   "model": {
+    "mantra_additive": true
+   }
+  },
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 101.89,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 101.89,
+     "op": "device",
+     "pos": [
+      0,
+      0
+     ],
+     "value": "Knife",
+     "cost": 20
+    }
+   },
+   "through": 101.89
+  },
+  "diagnosis": {
+   "errors": [
+    {
+     "t": 101.89,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 101.89,
+      "op": "device",
+      "pos": [
+       0,
+       0
+      ],
+      "value": "Knife",
+      "cost": 20
+     }
+    },
+    {
+     "t": 103.53,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 103.53,
+      "op": "device",
+      "pos": [
+       3,
+       1
+      ],
+      "value": "Fortune",
+      "cost": 0
+     }
+    },
+    {
+     "t": 107.29,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 107.29,
+      "op": "device",
+      "pos": [
+       7,
+       3
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 111.15,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 111.15,
+      "op": "deploy",
+      "name": "ミュルジス",
+      "pos": [
+       2,
+       2
+      ],
+      "cost": 9,
+      "facing": "right"
+     }
+    },
+    {
+     "t": 113.75,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 119.68,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 119.68,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "kills_155": 23,
+   "kills_165": 24,
+   "gate_fish": {
+    "18": {
+     "hp": 66671.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 38071.53,
+     "max_hp": 72500,
+     "pos": [
+      3.396,
+      3.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "74": {
+     "hp": 29125.45,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.735
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 55791.87,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.53
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 69461.33,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 1
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.72,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 173.6,
+    "id": 26,
+    "name": "浪裏玄跳",
+    "hp": 27016.7,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 151.9,
+     "name": "水影"
+    },
+    {
+     "t": 154.9,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 171.2,
+     "name": "イネス"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "クロージャ": 32.8,
+     "ミュルジス": 5.87
+    },
+    "34": {}
+   },
+   "through_155": {
+    "マントラ": 166216,
+    "トラゴーディア": 121237,
+    "イネス": 3961
+   }
+  }
+ },
+ "multiply": {
+  "options": {
+   "model": {
+    "additive": false
+   }
+  },
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 108.03,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 108.03,
+     "op": "skill",
+     "name": "トラゴーディア",
+     "slot": 3
+    }
+   },
+   "through": 108.03
+  },
+  "diagnosis": {
+   "errors": [
+    {
+     "t": 108.03,
+     "reason": "absent or wrong slot",
+     "action": {
+      "t": 108.03,
+      "op": "skill",
+      "name": "トラゴーディア",
+      "slot": 3
+     }
+    }
+   ],
+   "kills_155": 17,
+   "kills_165": 19,
+   "gate_fish": {
+    "18": {
+     "hp": 70299.37,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 1
+    },
+    "72": {
+     "hp": 72459.25,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 1
+    },
+    "26": {
+     "hp": 65933.32,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.76
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.72,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 113.7,
+    "id": 19,
+    "name": "浪裏玄跳",
+    "hp": 72249.1,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 106.3,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 151.9,
+     "name": "水影"
+    },
+    {
+     "t": 168.0,
+     "name": "クロージャ"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "クロージャ": 102.6,
+     "マントラ": 3952.14,
+     "ウァン": 75.6,
+     "ミュルジス": 29.35,
+     "水影": 211.3
+    },
+    "34": {
+     "イネス": 9.14
+    }
+   },
+   "through_155": {
+    "マントラ": 92206,
+    "トラゴーディア": 41145,
+    "イネス": 4654
+   }
+  }
+ },
+ "longer_delay": {
+  "options": {
+   "model": {
+    "delay": 0.6
+   }
+  },
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 113.75,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 113.75,
+     "op": "device",
+     "pos": [
+      9,
+      5
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   },
+   "through": 113.75
+  },
+  "diagnosis": {
+   "errors": [
+    {
+     "t": 113.75,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 119.68,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 119.68,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "kills_155": 22,
+   "kills_165": 23,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 45170.65,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.149
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "72": {
+     "hp": 44161.67,
+     "max_hp": 72500,
+     "pos": [
+      3.189,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": "イネス",
+     "nerve": 101.2,
+     "paralysis": 1
+    },
+    "26": {
+     "hp": 57171.26,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.53
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 69467.2,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 1
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.72,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 164.9,
+    "id": 27,
+    "name": "抜山",
+    "hp": 4997.5,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 135.6,
+     "name": "水影"
+    },
+    {
+     "t": 153.5,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 166.0,
+     "name": "イネス"
+    },
+    {
+     "t": 168.1,
+     "name": "クロージャ"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "クロージャ": 32.8
+    },
+    "34": {
+     "マントラ": 1326.15
+    }
+   },
+   "through_155": {
+    "マントラ": 131460,
+    "トラゴーディア": 121383,
+    "イネス": 4676
+   }
+  }
+ },
+ "seed1": {
+  "options": {
+   "seed": 1
+  },
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 107.29,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 107.29,
+     "op": "device",
+     "pos": [
+      7,
+      3
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   },
+   "through": 107.29
+  },
+  "diagnosis": {
+   "errors": [
+    {
+     "t": 107.29,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 107.29,
+      "op": "device",
+      "pos": [
+       7,
+       3
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 113.75,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 119.68,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 119.68,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "kills_155": 22,
+   "kills_165": 24,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 38274.65,
+     "max_hp": 72500,
+     "pos": [
+      3.255,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": "イネス",
+     "nerve": 202.5,
+     "paralysis": 2
+    },
+    "74": {
+     "hp": 49788.32,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      1.267
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "26": {
+     "hp": 60091.95,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.53
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 63461.33,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 3
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.72,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 164.4,
+    "id": 74,
+    "name": "浪裏玄跳",
+    "hp": 39170.5,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 151.9,
+     "name": "水影"
+    },
+    {
+     "t": 154.9,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 166.2,
+     "name": "イネス"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "クロージャ": 32.8,
+     "ミュルジス": 5.87,
+     "トラゴーディア": 6000
+    },
+    "34": {
+     "クロージャ": 82.0,
+     "マントラ": 1326.15
+    }
+   },
+   "through_155": {
+    "マントラ": 136977,
+    "トラゴーディア": 132699,
+    "イネス": 3789
+   }
+  }
+ },
+ "seed2": {
+  "options": {
+   "seed": 2
+  },
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 107.29,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 107.29,
+     "op": "device",
+     "pos": [
+      7,
+      3
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   },
+   "through": 107.29
+  },
+  "diagnosis": {
+   "errors": [
+    {
+     "t": 107.29,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 107.29,
+      "op": "device",
+      "pos": [
+       7,
+       3
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 113.75,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    {
+     "t": 119.68,
+     "reason": "insufficient DP (diagnostic overdraft)",
+     "action": {
+      "t": 119.68,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "kills_155": 22,
+   "kills_165": 22,
+   "gate_fish": {
+    "18": {
+     "hp": 69137.26,
+     "max_hp": 72500,
+     "pos": [
+      4,
+      3
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "19": {
+     "hp": 44417.73,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.42
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "74": {
+     "hp": 47136.48,
+     "max_hp": 72500,
+     "pos": [
+      3.538,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": "イネス",
+     "nerve": 202.5,
+     "paralysis": 1
+    },
+    "26": {
+     "hp": 56684.67,
+     "max_hp": 72500,
+     "pos": [
+      3.0,
+      2.53
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 2
+    },
+    "30": {
+     "hp": 63461.33,
+     "max_hp": 72500,
+     "pos": [
+      3,
+      2
+     ],
+     "name": "浪裏玄跳",
+     "hidden": true,
+     "swimming": true,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 3
+    },
+    "34": {
+     "hp": 72500,
+     "max_hp": 72500,
+     "pos": [
+      7.72,
+      0.0
+     ],
+     "name": "浪裏玄跳",
+     "hidden": false,
+     "swimming": false,
+     "block": null,
+     "nerve": 0,
+     "paralysis": 0
+    }
+   },
+   "first_leak": {
+    "t": 163.7,
+    "id": 74,
+    "name": "浪裏玄跳",
+    "hp": 36646.7,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "deaths": [
+    {
+     "t": 100.0,
+     "name": "指揮センター"
+    },
+    {
+     "t": 151.9,
+     "name": "水影"
+    },
+    {
+     "t": 154.9,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 161.2,
+     "name": "イネス"
+    }
+   ],
+   "fish_damage": {
+    "30": {
+     "印字": 3000,
+     "クロージャ": 32.8,
+     "ミュルジス": 5.87,
+     "トラゴーディア": 6000
+    },
+    "34": {}
+   },
+   "through_155": {
+    "マントラ": 119294,
+    "トラゴーディア": 133091,
+    "イネス": 3789
+   }
+  }
+ }
+}

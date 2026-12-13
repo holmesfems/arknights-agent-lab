@@ -1,0 +1,15 @@
+{
+  "reach": 0.2,
+  "delay": 0.5,
+  "windup": 0.7,
+  "block_radius": 0.69,
+  "stone_occupancy": 0.4,
+  "trap_radius": 0.5,
+  "line_radius": 0.8,
+  "paired_slow": 0.1,
+  "coin_radius": 3.75,
+  "additive": true,
+  "mantra_additive": false,
+  "income_delay": 0.1,
+  "cage_limit": 0
+}

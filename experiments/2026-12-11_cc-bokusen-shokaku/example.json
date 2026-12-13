@@ -1,0 +1,18 @@
+{
+  "contract": "five",
+  "start": 100,
+  "dp": 23,
+  "phase": 0,
+  "events": [
+    {"t":100,"op":"deploy","name":"トラゴーディア","pos":[4,1],"facing":"right","cost":15},
+    {"t":111,"op":"skill","name":"トラゴーディア","slot":3},
+    {"t":118,"op":"income","amount":10},
+    {"t":119,"op":"deploy","name":"イネス","pos":[3,0],"facing":"down","cost":8},
+    {"t":121,"op":"device","cost":2},
+    {"t":134,"op":"retreat","name":"イネス","refund":4}
+  ],
+  "controls":[{"id":20,"t":120,"end":126,"factor":0.5}],
+  "cages":[{"pos":[6,0],"t":121,"skill_end":141,"hits":[124,128,132]}],
+  "courier_exits":[110.73],
+  "glyphs":[{"t":103.53,"pos":[3,1],"value":"Fortune"}]
+}

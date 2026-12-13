@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1210" height="750" viewBox="0 0 1210 750">
+<rect width="100%" height="100%" fill="#101923"/>
+<g font-family="Yu Gothic, sans-serif" text-anchor="middle">
+<text x="230" y="42" fill="#eef5ff" font-size="21">墨染めの書閣   /   158.00 s    DP 3    残枠 0</text>
+<text x="799" y="42" fill="#f7c181" font-size="15">生存を仮定した推定位置  /  数字は出現 ID</text>
+<rect x="358" y="51" width="72" height="72" rx="6" fill="#1a2531" stroke="#55bfff"/>
+<text x="378" y="68" fill="#bacfdf" font-size="12">4,-1</text>
+<text x="394" y="117" fill="#edce89" font-size="12">end</text>
+<rect x="50" y="128" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="70" y="145" fill="#bacfdf" font-size="12">0,0</text>
+<text x="86" y="194" fill="#edce89" font-size="12">Empty</text>
+<rect x="127" y="128" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="147" y="145" fill="#bacfdf" font-size="12">1,0</text>
+<text x="185" y="146" fill="#75efbf" font-size="13">×2</text>
+<text x="163" y="194" fill="#edce89" font-size="12">Empty</text>
+<rect x="204" y="128" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="224" y="145" fill="#bacfdf" font-size="12">2,0</text>
+<text x="262" y="146" fill="#75efbf" font-size="13">×2</text>
+<text x="240" y="194" fill="#edce89" font-size="12">Empty</text>
+<rect x="281" y="128" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="301" y="145" fill="#bacfdf" font-size="12">3,0</text>
+<text x="339" y="146" fill="#75efbf" font-size="13">×5</text>
+<rect x="358" y="128" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="378" y="145" fill="#bacfdf" font-size="12">4,0</text>
+<text x="416" y="146" fill="#75efbf" font-size="13">×4</text>
+<text x="394" y="168" fill="#ff9278" font-size="25">×</text>
+<rect x="435" y="128" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="455" y="145" fill="#bacfdf" font-size="12">5,0</text>
+<text x="493" y="146" fill="#75efbf" font-size="13">×3</text>
+<rect x="512" y="128" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="532" y="145" fill="#bacfdf" font-size="12">6,0</text>
+<text x="548" y="194" fill="#edce89" font-size="12">Highland</text>
+<rect x="589" y="128" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="609" y="145" fill="#bacfdf" font-size="12">7,0</text>
+<rect x="666" y="128" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="686" y="145" fill="#bacfdf" font-size="12">8,0</text>
+<rect x="743" y="128" width="72" height="72" rx="6" fill="#1a2531" stroke="#607585"/>
+<text x="763" y="145" fill="#bacfdf" font-size="12">9,0</text>
+<rect x="820" y="128" width="72" height="72" rx="6" fill="#1a2531" stroke="#ff855f"/>
+<text x="840" y="145" fill="#bacfdf" font-size="12">10,0</text>
+<text x="856" y="194" fill="#edce89" font-size="12">start</text>
+<rect x="50" y="205" width="72" height="72" rx="6" fill="#1a2531" stroke="#607585"/>
+<text x="70" y="222" fill="#bacfdf" font-size="12">0,1</text>
+<text x="86" y="271" fill="#edce89" font-size="12">telout</text>
+<rect x="127" y="205" width="72" height="72" rx="6" fill="#526382" stroke="#607585"/>
+<text x="147" y="222" fill="#bacfdf" font-size="12">1,1</text>
+<text x="185" y="223" fill="#75efbf" font-size="13">×2</text>
+<rect x="204" y="205" width="72" height="72" rx="6" fill="#526382" stroke="#607585"/>
+<text x="224" y="222" fill="#bacfdf" font-size="12">2,1</text>
+<text x="262" y="223" fill="#75efbf" font-size="13">×3</text>
+<rect x="281" y="205" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="301" y="222" fill="#bacfdf" font-size="12">3,1</text>
+<text x="339" y="223" fill="#75efbf" font-size="13">×4</text>
+<text x="317" y="271" fill="#edce89" font-size="12">Fortune</text>
+<rect x="358" y="205" width="72" height="72" rx="6" fill="#526382" stroke="#607585"/>
+<text x="378" y="222" fill="#bacfdf" font-size="12">4,1</text>
+<text x="416" y="223" fill="#75efbf" font-size="13">×3</text>
+<rect x="435" y="205" width="72" height="72" rx="6" fill="#526382" stroke="#607585"/>
+<text x="455" y="222" fill="#bacfdf" font-size="12">5,1</text>
+<text x="493" y="223" fill="#75efbf" font-size="13">×2</text>
+<text x="471" y="245" fill="#ff9278" font-size="25">×</text>
+<rect x="512" y="205" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="532" y="222" fill="#bacfdf" font-size="12">6,1</text>
+<rect x="589" y="205" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="609" y="222" fill="#bacfdf" font-size="12">7,1</text>
+<rect x="666" y="205" width="72" height="72" rx="6" fill="#526382" stroke="#607585"/>
+<text x="686" y="222" fill="#bacfdf" font-size="12">8,1</text>
+<text x="702" y="245" fill="#ff9278" font-size="25">×</text>
+<rect x="743" y="205" width="72" height="72" rx="6" fill="#526382" stroke="#607585"/>
+<text x="763" y="222" fill="#bacfdf" font-size="12">9,1</text>
+<text x="779" y="245" fill="#ff9278" font-size="25">×</text>
+<rect x="50" y="282" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="70" y="299" fill="#bacfdf" font-size="12">0,2</text>
+<rect x="127" y="282" width="72" height="72" rx="6" fill="#526382" stroke="#607585"/>
+<text x="147" y="299" fill="#bacfdf" font-size="12">1,2</text>
+<text x="185" y="300" fill="#75efbf" font-size="13">×2</text>
+<rect x="204" y="282" width="72" height="72" rx="6" fill="#526382" stroke="#607585"/>
+<text x="224" y="299" fill="#bacfdf" font-size="12">2,2</text>
+<text x="262" y="300" fill="#75efbf" font-size="13">×3</text>
+<rect x="281" y="282" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="301" y="299" fill="#bacfdf" font-size="12">3,2</text>
+<text x="339" y="300" fill="#75efbf" font-size="13">×4</text>
+<text x="317" y="348" fill="#edce89" font-size="12">Empty</text>
+<rect x="358" y="282" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="378" y="299" fill="#bacfdf" font-size="12">4,2</text>
+<text x="416" y="300" fill="#75efbf" font-size="13">×3</text>
+<text x="394" y="348" fill="#edce89" font-size="12">Empty</text>
+<rect x="435" y="282" width="72" height="72" rx="6" fill="#526382" stroke="#607585"/>
+<text x="455" y="299" fill="#bacfdf" font-size="12">5,2</text>
+<text x="493" y="300" fill="#75efbf" font-size="13">×2</text>
+<rect x="512" y="282" width="72" height="72" rx="6" fill="#526382" stroke="#607585"/>
+<text x="532" y="299" fill="#bacfdf" font-size="12">6,2</text>
+<rect x="589" y="282" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="609" y="299" fill="#bacfdf" font-size="12">7,2</text>
+<rect x="666" y="282" width="72" height="72" rx="6" fill="#526382" stroke="#607585"/>
+<text x="686" y="299" fill="#bacfdf" font-size="12">8,2</text>
+<rect x="743" y="282" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="763" y="299" fill="#bacfdf" font-size="12">9,2</text>
+<text x="779" y="322" fill="#ff9278" font-size="25">×</text>
+<text x="779" y="348" fill="#edce89" font-size="12">Empty</text>
+<rect x="820" y="282" width="72" height="72" rx="6" fill="#1a2531" stroke="#ff855f"/>
+<text x="840" y="299" fill="#bacfdf" font-size="12">10,2</text>
+<text x="856" y="348" fill="#edce89" font-size="12">start</text>
+<rect x="50" y="359" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="70" y="376" fill="#bacfdf" font-size="12">0,3</text>
+<text x="86" y="425" fill="#edce89" font-size="12">Empty</text>
+<rect x="127" y="359" width="72" height="72" rx="6" fill="#1a2531" stroke="#607585"/>
+<text x="147" y="376" fill="#bacfdf" font-size="12">1,3</text>
+<text x="163" y="425" fill="#edce89" font-size="12">hole</text>
+<rect x="204" y="359" width="72" height="72" rx="6" fill="#526382" stroke="#607585"/>
+<text x="224" y="376" fill="#bacfdf" font-size="12">2,3</text>
+<text x="262" y="377" fill="#75efbf" font-size="13">×2</text>
+<rect x="281" y="359" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="301" y="376" fill="#bacfdf" font-size="12">3,3</text>
+<text x="339" y="377" fill="#75efbf" font-size="13">×2</text>
+<rect x="358" y="359" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="378" y="376" fill="#bacfdf" font-size="12">4,3</text>
+<text x="394" y="425" fill="#edce89" font-size="12">Empty</text>
+<rect x="435" y="359" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="455" y="376" fill="#bacfdf" font-size="12">5,3</text>
+<text x="471" y="399" fill="#ff9278" font-size="25">×</text>
+<text x="471" y="425" fill="#edce89" font-size="12">Camp</text>
+<rect x="512" y="359" width="72" height="72" rx="6" fill="#1a2531" stroke="#607585"/>
+<text x="532" y="376" fill="#bacfdf" font-size="12">6,3</text>
+<rect x="589" y="359" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="609" y="376" fill="#bacfdf" font-size="12">7,3</text>
+<rect x="666" y="359" width="72" height="72" rx="6" fill="#526382" stroke="#607585"/>
+<text x="686" y="376" fill="#bacfdf" font-size="12">8,3</text>
+<rect x="743" y="359" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="763" y="376" fill="#bacfdf" font-size="12">9,3</text>
+<text x="779" y="425" fill="#edce89" font-size="12">Empty</text>
+<rect x="50" y="436" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="70" y="453" fill="#bacfdf" font-size="12">0,4</text>
+<text x="86" y="502" fill="#edce89" font-size="12">Empty</text>
+<rect x="127" y="436" width="72" height="72" rx="6" fill="#1a2531" stroke="#607585"/>
+<text x="147" y="453" fill="#bacfdf" font-size="12">1,4</text>
+<text x="163" y="502" fill="#edce89" font-size="12">hole</text>
+<rect x="204" y="436" width="72" height="72" rx="6" fill="#526382" stroke="#607585"/>
+<text x="224" y="453" fill="#bacfdf" font-size="12">2,4</text>
+<rect x="512" y="436" width="72" height="72" rx="6" fill="#1a2531" stroke="#607585"/>
+<text x="532" y="453" fill="#bacfdf" font-size="12">6,4</text>
+<rect x="589" y="436" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="609" y="453" fill="#bacfdf" font-size="12">7,4</text>
+<rect x="666" y="436" width="72" height="72" rx="6" fill="#1a2531" stroke="#ff855f"/>
+<text x="686" y="453" fill="#bacfdf" font-size="12">8,4</text>
+<text x="702" y="502" fill="#edce89" font-size="12">flystart</text>
+<rect x="743" y="436" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="763" y="453" fill="#bacfdf" font-size="12">9,4</text>
+<text x="779" y="502" fill="#edce89" font-size="12">Empty</text>
+<rect x="820" y="436" width="72" height="72" rx="6" fill="#1a2531" stroke="#607585"/>
+<text x="840" y="453" fill="#bacfdf" font-size="12">10,4</text>
+<text x="856" y="502" fill="#edce89" font-size="12">telin</text>
+<rect x="50" y="513" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="70" y="530" fill="#bacfdf" font-size="12">0,5</text>
+<text x="86" y="579" fill="#edce89" font-size="12">Fortune</text>
+<rect x="127" y="513" width="72" height="72" rx="6" fill="#1a2531" stroke="#607585"/>
+<text x="147" y="530" fill="#bacfdf" font-size="12">1,5</text>
+<text x="163" y="579" fill="#edce89" font-size="12">hole</text>
+<rect x="204" y="513" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="224" y="530" fill="#bacfdf" font-size="12">2,5</text>
+<rect x="281" y="513" width="72" height="72" rx="6" fill="#1a2531" stroke="#55bfff"/>
+<text x="301" y="530" fill="#bacfdf" font-size="12">3,5</text>
+<text x="317" y="579" fill="#edce89" font-size="12">end</text>
+<rect x="435" y="513" width="72" height="72" rx="6" fill="#1a2531" stroke="#ff855f"/>
+<text x="455" y="530" fill="#bacfdf" font-size="12">5,5</text>
+<text x="471" y="579" fill="#edce89" font-size="12">start</text>
+<rect x="512" y="513" width="72" height="72" rx="6" fill="#1a2531" stroke="#607585"/>
+<text x="532" y="530" fill="#bacfdf" font-size="12">6,5</text>
+<rect x="589" y="513" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="609" y="530" fill="#bacfdf" font-size="12">7,5</text>
+<rect x="666" y="513" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="686" y="530" fill="#bacfdf" font-size="12">8,5</text>
+<rect x="743" y="513" width="72" height="72" rx="6" fill="#273c49" stroke="#607585"/>
+<text x="763" y="530" fill="#bacfdf" font-size="12">9,5</text>
+<text x="779" y="579" fill="#edce89" font-size="12">Empty</text>
+<text x="240" y="399" fill="#7ffff0" font-size="16">クロ↑</text>
+<text x="1055" y="126" fill="#7ffff0" font-size="15">クロージャ ↑  S2</text>
+<text x="163" y="245" fill="#7ffff0" font-size="16">ウァ→</text>
+<text x="1055" y="158" fill="#7ffff0" font-size="15">ウァン →  通常</text>
+<text x="394" y="245" fill="#7ffff0" font-size="16">トラ→</text>
+<text x="1055" y="190" fill="#7ffff0" font-size="15">トラゴーディア →  通常</text>
+<text x="240" y="322" fill="#7ffff0" font-size="16">マン→</text>
+<text x="1055" y="222" fill="#7ffff0" font-size="15">マントラ →  S3</text>
+<text x="471" y="168" fill="#7ffff0" font-size="16">イネ←</text>
+<text x="1055" y="254" fill="#7ffff0" font-size="15">イネス ←  S3</text>
+<text x="471" y="180" fill="#ffae89" font-size="12">31</text>
+<text x="548" y="180" fill="#ffae89" font-size="12">34</text>
+<text x="1055" y="390" fill="#bbcfdc" font-size="15">青灰＝高台　暗緑＝地上</text>
+<text x="1055" y="425" fill="#bbcfdc" font-size="15">濃紺＝配置不可</text>
+<text x="1055" y="460" fill="#bbcfdc" font-size="15">赤枠＝出現　青枠＝防衛</text>
+<text x="1055" y="495" fill="#bbcfdc" font-size="15">×数字＝重なる射程数</text>
+<text x="1055" y="530" fill="#bbcfdc" font-size="15">字＋ID＝文字化の仮説</text>
+<text x="1055" y="565" fill="#bbcfdc" font-size="15">撃破・自動ブロック未反映</text>
+<text x="465" y="683" fill="#becfde" font-size="15">赤い×は契約で配置不可と判明したマス。範囲内でも攻撃できるとは限りません。</text>
+</g></svg>

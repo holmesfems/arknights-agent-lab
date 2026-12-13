@@ -1,0 +1,4786 @@
+[
+ {
+  "name": "relay_106_121.7_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 141.7,
+  "failure": null,
+  "defense": 141.7,
+  "kills": 21,
+  "cause": {
+   "t": 141.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 55856.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_121.7_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 143.7,
+  "failure": null,
+  "defense": 143.7,
+  "kills": 21,
+  "cause": {
+   "t": 143.7,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48845.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_121.7_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 141.7,
+  "failure": null,
+  "defense": 141.7,
+  "kills": 21,
+  "cause": {
+   "t": 141.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 55856.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 143.3,
+  "failure": null,
+  "defense": 143.3,
+  "kills": 21,
+  "cause": {
+   "t": 143.3,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 62375.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_121.7_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.4,
+  "failure": null,
+  "defense": 144.4,
+  "kills": 21,
+  "cause": {
+   "t": 144.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 49055.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_121.7_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.3,
+  "failure": null,
+  "defense": 144.3,
+  "kills": 22,
+  "cause": {
+   "t": 144.3,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 49055.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_121.7_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.4,
+  "failure": null,
+  "defense": 144.4,
+  "kills": 21,
+  "cause": {
+   "t": 144.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 49055.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.6,
+  "failure": null,
+  "defense": 144.6,
+  "kills": 21,
+  "cause": {
+   "t": 144.6,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48843.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_121.7_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.9,
+  "failure": null,
+  "defense": 149.9,
+  "kills": 21,
+  "cause": {
+   "t": 149.9,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 32114.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_121.7_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 159.3,
+  "failure": null,
+  "defense": 159.3,
+  "kills": 21,
+  "cause": {
+   "t": 159.3,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 43333.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_121.7_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.9,
+  "failure": null,
+  "defense": 149.9,
+  "kills": 22,
+  "cause": {
+   "t": 149.9,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 32241.4,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.7,
+  "failure": null,
+  "defense": 156.7,
+  "kills": 21,
+  "cause": {
+   "t": 156.7,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 66097.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_114_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 147.8,
+  "failure": null,
+  "defense": 147.8,
+  "kills": 21,
+  "cause": {
+   "t": 147.8,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 51986.4,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_116_121.7_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 152.7,
+  "failure": null,
+  "defense": 152.7,
+  "kills": 21,
+  "cause": {
+   "t": 152.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 58466.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_116_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.825,
+  "failure": null,
+  "defense": 149.825,
+  "kills": 21,
+  "cause": {
+   "t": 149.825,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 56970.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_118_121.7_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.7,
+  "failure": null,
+  "defense": 156.7,
+  "kills": 22,
+  "cause": {
+   "t": 156.7,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72391.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_118_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 137.6,
+  "failure": null,
+  "defense": 137.6,
+  "kills": 18,
+  "cause": {
+   "t": 137.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 65512.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_120_121.7_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.7,
+  "failure": null,
+  "defense": 156.7,
+  "kills": 21,
+  "cause": {
+   "t": 156.7,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72391.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_120_121.7_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 22,
+  "cause": {
+   "t": 146.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 57579.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_120_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 137.6,
+  "failure": null,
+  "defense": 137.6,
+  "kills": 18,
+  "cause": {
+   "t": 137.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 65512.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_122_121.7_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.7,
+  "failure": null,
+  "defense": 156.7,
+  "kills": 21,
+  "cause": {
+   "t": 156.7,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72391.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_122_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 136.2,
+  "failure": null,
+  "defense": 136.2,
+  "kills": 15,
+  "cause": {
+   "t": 136.2,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 69253.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_123.1_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 139.1,
+  "failure": null,
+  "defense": 139.1,
+  "kills": 18,
+  "cause": {
+   "t": 139.1,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 56291.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_123.1_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.9,
+  "failure": null,
+  "defense": 144.9,
+  "kills": 21,
+  "cause": {
+   "t": 144.9,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48613.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_123.1_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 139.1,
+  "failure": null,
+  "defense": 139.1,
+  "kills": 18,
+  "cause": {
+   "t": 139.1,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 56291.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_123.1_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 139.8,
+  "failure": null,
+  "defense": 139.8,
+  "kills": 18,
+  "cause": {
+   "t": 139.8,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 62873.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_123.1_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 145.2,
+  "failure": null,
+  "defense": 145.2,
+  "kills": 21,
+  "cause": {
+   "t": 145.2,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48756.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_123.1_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 145.1,
+  "failure": null,
+  "defense": 145.1,
+  "kills": 22,
+  "cause": {
+   "t": 145.1,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48756.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_123.1_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 145.3,
+  "failure": null,
+  "defense": 145.3,
+  "kills": 21,
+  "cause": {
+   "t": 145.3,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48756.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_123.1_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 145.5,
+  "failure": null,
+  "defense": 145.5,
+  "kills": 21,
+  "cause": {
+   "t": 145.5,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48750.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_123.1_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.0,
+  "failure": null,
+  "defense": 149.0,
+  "kills": 21,
+  "cause": {
+   "t": 149.0,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 32426.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_123.1_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 157.3,
+  "failure": null,
+  "defense": 157.3,
+  "kills": 21,
+  "cause": {
+   "t": 157.3,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 66178.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_123.1_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 145.0,
+  "failure": null,
+  "defense": 145.0,
+  "kills": 21,
+  "cause": {
+   "t": 145.0,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 38850.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_123.1_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 157.6,
+  "failure": null,
+  "defense": 157.6,
+  "kills": 21,
+  "cause": {
+   "t": 157.6,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 66085.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_114_123.1_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 147.9,
+  "failure": null,
+  "defense": 147.9,
+  "kills": 22,
+  "cause": {
+   "t": 147.9,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 51918.7,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_116_123.1_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 152.3,
+  "failure": null,
+  "defense": 152.3,
+  "kills": 22,
+  "cause": {
+   "t": 152.3,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 59984.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_116_123.1_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 151.6,
+  "failure": null,
+  "defense": 151.6,
+  "kills": 22,
+  "cause": {
+   "t": 151.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 50407.7,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_120_123.1_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 136.7,
+  "failure": null,
+  "defense": 136.7,
+  "kills": 18,
+  "cause": {
+   "t": 136.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 65309.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_120_123.1_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 22,
+  "cause": {
+   "t": 146.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 57579.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_124.5_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.3,
+  "failure": null,
+  "defense": 144.3,
+  "kills": 21,
+  "cause": {
+   "t": 144.3,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 49534.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_124.5_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.1,
+  "failure": null,
+  "defense": 146.1,
+  "kills": 21,
+  "cause": {
+   "t": 146.1,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48293.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_124.5_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.3,
+  "failure": null,
+  "defense": 144.3,
+  "kills": 21,
+  "cause": {
+   "t": 144.3,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 49534.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 145.9,
+  "failure": null,
+  "defense": 145.9,
+  "kills": 21,
+  "cause": {
+   "t": 145.9,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 63056.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_124.5_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.5,
+  "failure": null,
+  "defense": 146.5,
+  "kills": 22,
+  "cause": {
+   "t": 146.5,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48438.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_124.5_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 22,
+  "cause": {
+   "t": 146.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48444.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_124.5_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.5,
+  "failure": null,
+  "defense": 146.5,
+  "kills": 21,
+  "cause": {
+   "t": 146.5,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48438.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.7,
+  "failure": null,
+  "defense": 146.7,
+  "kills": 21,
+  "cause": {
+   "t": 146.7,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48438.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_124.5_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.8,
+  "failure": null,
+  "defense": 149.8,
+  "kills": 21,
+  "cause": {
+   "t": 149.8,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 32114.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_124.5_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 159.0,
+  "failure": null,
+  "defense": 159.0,
+  "kills": 21,
+  "cause": {
+   "t": 159.0,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 43504.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_124.5_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 22,
+  "cause": {
+   "t": 146.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 38530.4,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 157.6,
+  "failure": null,
+  "defense": 157.6,
+  "kills": 21,
+  "cause": {
+   "t": 157.6,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 66010.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_114_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 147.6,
+  "failure": null,
+  "defense": 147.6,
+  "kills": 21,
+  "cause": {
+   "t": 147.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 51993.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_116_124.5_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 139.0,
+  "failure": null,
+  "defense": 139.0,
+  "kills": 16,
+  "cause": {
+   "t": 139.0,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 68815.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": 137.1
+ },
+ {
+  "name": "relay_116_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.825,
+  "failure": null,
+  "defense": 149.825,
+  "kills": 22,
+  "cause": {
+   "t": 149.825,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 56970.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_118_124.5_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 152.6,
+  "failure": null,
+  "defense": 152.6,
+  "kills": 22,
+  "cause": {
+   "t": 152.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 48354.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_118_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 137.6,
+  "failure": null,
+  "defense": 137.6,
+  "kills": 16,
+  "cause": {
+   "t": 137.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 71767.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_120_124.5_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 157.6,
+  "failure": null,
+  "defense": 157.6,
+  "kills": 22,
+  "cause": {
+   "t": 157.6,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72317.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_120_124.5_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 22,
+  "cause": {
+   "t": 146.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 57579.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_120_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 137.6,
+  "failure": null,
+  "defense": 137.6,
+  "kills": 16,
+  "cause": {
+   "t": 137.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 71767.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_122_124.5_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 157.5,
+  "failure": null,
+  "defense": 157.5,
+  "kills": 21,
+  "cause": {
+   "t": 157.5,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72404.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_122_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 135.1,
+  "failure": null,
+  "defense": 135.1,
+  "kills": 15,
+  "cause": {
+   "t": 135.1,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 69942.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": 134.4
+ },
+ {
+  "name": "relay_106_126.6_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 147.8,
+  "failure": null,
+  "defense": 147.8,
+  "kills": 21,
+  "cause": {
+   "t": 147.8,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 50507.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_126.6_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 147.8,
+  "failure": null,
+  "defense": 147.8,
+  "kills": 21,
+  "cause": {
+   "t": 147.8,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48045.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_126.6_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 147.8,
+  "failure": null,
+  "defense": 147.8,
+  "kills": 21,
+  "cause": {
+   "t": 147.8,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 50507.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 139.8,
+  "failure": null,
+  "defense": 139.8,
+  "kills": 18,
+  "cause": {
+   "t": 139.8,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 62935.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_126.6_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 148.2,
+  "failure": null,
+  "defense": 148.2,
+  "kills": 22,
+  "cause": {
+   "t": 148.2,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48118.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_126.6_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 148.1,
+  "failure": null,
+  "defense": 148.1,
+  "kills": 22,
+  "cause": {
+   "t": 148.1,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48118.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_126.6_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 148.2,
+  "failure": null,
+  "defense": 148.2,
+  "kills": 21,
+  "cause": {
+   "t": 148.2,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48118.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 148.4,
+  "failure": null,
+  "defense": 148.4,
+  "kills": 21,
+  "cause": {
+   "t": 148.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48118.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_126.6_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 148.1,
+  "failure": null,
+  "defense": 148.1,
+  "kills": 21,
+  "cause": {
+   "t": 148.1,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 34783.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_126.6_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 158.4,
+  "failure": null,
+  "defense": 158.4,
+  "kills": 21,
+  "cause": {
+   "t": 158.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 43552.7,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_126.6_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 148.1,
+  "failure": null,
+  "defense": 148.1,
+  "kills": 22,
+  "cause": {
+   "t": 148.1,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 34923.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 157.8,
+  "failure": null,
+  "defense": 157.8,
+  "kills": 21,
+  "cause": {
+   "t": 157.8,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 36427.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_114_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 147.6,
+  "failure": null,
+  "defense": 147.6,
+  "kills": 21,
+  "cause": {
+   "t": 147.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 48651.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_116_126.6_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 138.1,
+  "failure": null,
+  "defense": 138.1,
+  "kills": 16,
+  "cause": {
+   "t": 138.1,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 68814.4,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_116_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.825,
+  "failure": null,
+  "defense": 149.825,
+  "kills": 22,
+  "cause": {
+   "t": 149.825,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 56908.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_118_126.6_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 136.7,
+  "failure": null,
+  "defense": 136.7,
+  "kills": 18,
+  "cause": {
+   "t": 136.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 65512.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_118_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 135.5,
+  "failure": null,
+  "defense": 135.5,
+  "kills": 16,
+  "cause": {
+   "t": 135.5,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 69551.7,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_120_126.6_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 136.7,
+  "failure": null,
+  "defense": 136.7,
+  "kills": 18,
+  "cause": {
+   "t": 136.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 65371.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_120_126.6_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 22,
+  "cause": {
+   "t": 146.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 57579.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_120_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 135.5,
+  "failure": null,
+  "defense": 135.5,
+  "kills": 16,
+  "cause": {
+   "t": 135.5,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 69551.7,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_122_126.6_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 136.7,
+  "failure": null,
+  "defense": 136.7,
+  "kills": 18,
+  "cause": {
+   "t": 136.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 65512.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_122_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 135.1,
+  "failure": null,
+  "defense": 135.1,
+  "kills": 15,
+  "cause": {
+   "t": 135.1,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 69960.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": 134.4
+ },
+ {
+  "name": "relay_106_127.9_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 141.7,
+  "failure": null,
+  "defense": 141.7,
+  "kills": 21,
+  "cause": {
+   "t": 141.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 55856.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_127.9_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.1,
+  "failure": null,
+  "defense": 149.1,
+  "kills": 21,
+  "cause": {
+   "t": 149.1,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 47873.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_127.9_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 141.7,
+  "failure": null,
+  "defense": 141.7,
+  "kills": 21,
+  "cause": {
+   "t": 141.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 55856.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_106_127.9_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 145.0,
+  "failure": null,
+  "defense": 145.0,
+  "kills": 21,
+  "cause": {
+   "t": 145.0,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 62061.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_127.9_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.5,
+  "failure": null,
+  "defense": 149.5,
+  "kills": 22,
+  "cause": {
+   "t": 149.5,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 47872.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_127.9_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.4,
+  "failure": null,
+  "defense": 149.4,
+  "kills": 22,
+  "cause": {
+   "t": 149.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 47878.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_127.9_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.5,
+  "failure": null,
+  "defense": 149.5,
+  "kills": 21,
+  "cause": {
+   "t": 149.5,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 47872.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_109_127.9_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.7,
+  "failure": null,
+  "defense": 149.7,
+  "kills": 21,
+  "cause": {
+   "t": 149.7,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 47792.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_127.9_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.4,
+  "failure": null,
+  "defense": 149.4,
+  "kills": 21,
+  "cause": {
+   "t": 149.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 34463.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_127.9_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.7,
+  "failure": null,
+  "defense": 156.7,
+  "kills": 21,
+  "cause": {
+   "t": 156.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 51521.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_127.9_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.4,
+  "failure": null,
+  "defense": 149.4,
+  "kills": 22,
+  "cause": {
+   "t": 149.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 34603.7,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_112_127.9_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 158.7,
+  "failure": null,
+  "defense": 158.7,
+  "kills": 21,
+  "cause": {
+   "t": 158.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 36413.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_114_127.9_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 150.3,
+  "failure": null,
+  "defense": 150.3,
+  "kills": 21,
+  "cause": {
+   "t": 150.3,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 33841.7,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_116_127.9_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 139.4,
+  "failure": null,
+  "defense": 139.4,
+  "kills": 16,
+  "cause": {
+   "t": 139.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 68587.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_116_127.9_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 153.4,
+  "failure": null,
+  "defense": 153.4,
+  "kills": 22,
+  "cause": {
+   "t": 153.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 48899.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_118_127.9_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.625,
+  "failure": null,
+  "defense": 156.625,
+  "kills": 22,
+  "cause": {
+   "t": 156.625,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72185.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_118_127.9_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 136.8,
+  "failure": null,
+  "defense": 136.8,
+  "kills": 16,
+  "cause": {
+   "t": 136.8,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 69008.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_120_127.9_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.7,
+  "failure": null,
+  "defense": 156.7,
+  "kills": 22,
+  "cause": {
+   "t": 156.7,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72185.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_120_127.9_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 22,
+  "cause": {
+   "t": 146.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 57572.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_120_127.9_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 136.8,
+  "failure": null,
+  "defense": 136.8,
+  "kills": 16,
+  "cause": {
+   "t": 136.8,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 68828.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "relay_122_127.9_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.7,
+  "failure": null,
+  "defense": 156.7,
+  "kills": 21,
+  "cause": {
+   "t": 156.7,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72185.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_121.7_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 143.7,
+  "failure": null,
+  "defense": 143.7,
+  "kills": 21,
+  "cause": {
+   "t": 143.7,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48890.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_121.7_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 143.9,
+  "failure": null,
+  "defense": 143.9,
+  "kills": 21,
+  "cause": {
+   "t": 143.9,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48845.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_121.7_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 143.6,
+  "failure": null,
+  "defense": 143.6,
+  "kills": 21,
+  "cause": {
+   "t": 143.6,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48890.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 143.7,
+  "failure": null,
+  "defense": 143.7,
+  "kills": 21,
+  "cause": {
+   "t": 143.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 49474.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_121.7_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 155.0,
+  "failure": null,
+  "defense": 155.0,
+  "kills": 22,
+  "cause": {
+   "t": 155.0,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 33817.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_121.7_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.6,
+  "failure": null,
+  "defense": 144.6,
+  "kills": 21,
+  "cause": {
+   "t": 144.6,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48843.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_121.7_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.3,
+  "failure": null,
+  "defense": 144.3,
+  "kills": 21,
+  "cause": {
+   "t": 144.3,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 49055.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.6,
+  "failure": null,
+  "defense": 144.6,
+  "kills": 21,
+  "cause": {
+   "t": 144.6,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48843.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_121.7_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.1,
+  "failure": null,
+  "defense": 144.1,
+  "kills": 21,
+  "cause": {
+   "t": 144.1,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 49923.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_121.7_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 155.6,
+  "failure": null,
+  "defense": 155.6,
+  "kills": 21,
+  "cause": {
+   "t": 155.6,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 66398.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_121.7_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.1,
+  "failure": null,
+  "defense": 144.1,
+  "kills": 22,
+  "cause": {
+   "t": 144.1,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 49763.4,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.7,
+  "failure": null,
+  "defense": 156.7,
+  "kills": 21,
+  "cause": {
+   "t": 156.7,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 66391.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_114_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 147.7,
+  "failure": null,
+  "defense": 147.7,
+  "kills": 21,
+  "cause": {
+   "t": 147.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 52376.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_116_121.7_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 152.6,
+  "failure": null,
+  "defense": 152.6,
+  "kills": 21,
+  "cause": {
+   "t": 152.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 58466.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_116_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.825,
+  "failure": null,
+  "defense": 149.825,
+  "kills": 21,
+  "cause": {
+   "t": 149.825,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 56970.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_118_121.7_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.7,
+  "failure": null,
+  "defense": 156.7,
+  "kills": 22,
+  "cause": {
+   "t": 156.7,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72391.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_118_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 137.6,
+  "failure": null,
+  "defense": 137.6,
+  "kills": 18,
+  "cause": {
+   "t": 137.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 65512.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_120_121.7_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.7,
+  "failure": null,
+  "defense": 156.7,
+  "kills": 21,
+  "cause": {
+   "t": 156.7,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72391.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_120_121.7_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 22,
+  "cause": {
+   "t": 146.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 58005.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_120_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 137.6,
+  "failure": null,
+  "defense": 137.6,
+  "kills": 18,
+  "cause": {
+   "t": 137.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 65512.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_122_121.7_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.7,
+  "failure": null,
+  "defense": 156.7,
+  "kills": 21,
+  "cause": {
+   "t": 156.7,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72391.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_122_121.7_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 136.2,
+  "failure": null,
+  "defense": 136.2,
+  "kills": 15,
+  "cause": {
+   "t": 136.2,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 69253.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_123.1_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.8,
+  "failure": null,
+  "defense": 144.8,
+  "kills": 21,
+  "cause": {
+   "t": 144.8,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48798.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_123.1_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 145.0,
+  "failure": null,
+  "defense": 145.0,
+  "kills": 21,
+  "cause": {
+   "t": 145.0,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48533.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_123.1_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.8,
+  "failure": null,
+  "defense": 144.8,
+  "kills": 21,
+  "cause": {
+   "t": 144.8,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48798.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_123.1_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 144.8,
+  "failure": null,
+  "defense": 144.8,
+  "kills": 21,
+  "cause": {
+   "t": 144.8,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 49474.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_123.1_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 154.6,
+  "failure": null,
+  "defense": 154.6,
+  "kills": 22,
+  "cause": {
+   "t": 154.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 33832.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_123.1_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 145.4,
+  "failure": null,
+  "defense": 145.4,
+  "kills": 21,
+  "cause": {
+   "t": 145.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48756.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_123.1_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 145.2,
+  "failure": null,
+  "defense": 145.2,
+  "kills": 21,
+  "cause": {
+   "t": 145.2,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48756.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_123.1_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 145.5,
+  "failure": null,
+  "defense": 145.5,
+  "kills": 21,
+  "cause": {
+   "t": 145.5,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48750.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_123.1_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 145.0,
+  "failure": null,
+  "defense": 145.0,
+  "kills": 21,
+  "cause": {
+   "t": 145.0,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 49931.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_123.1_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 157.3,
+  "failure": null,
+  "defense": 157.3,
+  "kills": 21,
+  "cause": {
+   "t": 157.3,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 66178.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_123.1_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 145.0,
+  "failure": null,
+  "defense": 145.0,
+  "kills": 22,
+  "cause": {
+   "t": 145.0,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 49771.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_123.1_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 157.6,
+  "failure": null,
+  "defense": 157.6,
+  "kills": 21,
+  "cause": {
+   "t": 157.6,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 66092.7,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_114_123.1_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 148.1,
+  "failure": null,
+  "defense": 148.1,
+  "kills": 21,
+  "cause": {
+   "t": 148.1,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 52308.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_116_123.1_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 152.2,
+  "failure": null,
+  "defense": 152.2,
+  "kills": 22,
+  "cause": {
+   "t": 152.2,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 59984.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_116_123.1_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 151.7,
+  "failure": null,
+  "defense": 151.7,
+  "kills": 22,
+  "cause": {
+   "t": 151.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 50407.7,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_120_123.1_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 136.7,
+  "failure": null,
+  "defense": 136.7,
+  "kills": 18,
+  "cause": {
+   "t": 136.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 64954.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_120_123.1_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 22,
+  "cause": {
+   "t": 146.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 58005.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_124.5_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.0,
+  "failure": null,
+  "defense": 146.0,
+  "kills": 21,
+  "cause": {
+   "t": 146.0,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48556.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_124.5_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.3,
+  "failure": null,
+  "defense": 146.3,
+  "kills": 21,
+  "cause": {
+   "t": 146.3,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48293.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_124.5_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.0,
+  "failure": null,
+  "defense": 146.0,
+  "kills": 21,
+  "cause": {
+   "t": 146.0,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48556.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.1,
+  "failure": null,
+  "defense": 146.1,
+  "kills": 22,
+  "cause": {
+   "t": 146.1,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 49474.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_124.5_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 155.4,
+  "failure": null,
+  "defense": 155.4,
+  "kills": 22,
+  "cause": {
+   "t": 155.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 33824.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_124.5_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.7,
+  "failure": null,
+  "defense": 146.7,
+  "kills": 21,
+  "cause": {
+   "t": 146.7,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48438.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_124.5_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 21,
+  "cause": {
+   "t": 146.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48444.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.7,
+  "failure": null,
+  "defense": 146.7,
+  "kills": 21,
+  "cause": {
+   "t": 146.7,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48438.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_124.5_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 21,
+  "cause": {
+   "t": 146.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 49923.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_124.5_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 158.9,
+  "failure": null,
+  "defense": 158.9,
+  "kills": 21,
+  "cause": {
+   "t": 158.9,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 43504.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_124.5_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 22,
+  "cause": {
+   "t": 146.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 49763.4,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 157.6,
+  "failure": null,
+  "defense": 157.6,
+  "kills": 21,
+  "cause": {
+   "t": 157.6,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 66010.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_114_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 147.7,
+  "failure": null,
+  "defense": 147.7,
+  "kills": 21,
+  "cause": {
+   "t": 147.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 52376.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_116_124.5_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 139.0,
+  "failure": null,
+  "defense": 139.0,
+  "kills": 16,
+  "cause": {
+   "t": 139.0,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 68815.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": 137.1
+ },
+ {
+  "name": "east_116_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.825,
+  "failure": null,
+  "defense": 149.825,
+  "kills": 22,
+  "cause": {
+   "t": 149.825,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 56970.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_118_124.5_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 152.75,
+  "failure": null,
+  "defense": 152.75,
+  "kills": 22,
+  "cause": {
+   "t": 152.75,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 42155.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_118_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 137.6,
+  "failure": null,
+  "defense": 137.6,
+  "kills": 16,
+  "cause": {
+   "t": 137.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 71767.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_120_124.5_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 157.6,
+  "failure": null,
+  "defense": 157.6,
+  "kills": 22,
+  "cause": {
+   "t": 157.6,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72317.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_120_124.5_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 22,
+  "cause": {
+   "t": 146.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 58005.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_120_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 137.6,
+  "failure": null,
+  "defense": 137.6,
+  "kills": 16,
+  "cause": {
+   "t": 137.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 71767.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_122_124.5_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 157.5,
+  "failure": null,
+  "defense": 157.5,
+  "kills": 22,
+  "cause": {
+   "t": 157.5,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72404.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_122_124.5_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 135.1,
+  "failure": null,
+  "defense": 135.1,
+  "kills": 15,
+  "cause": {
+   "t": 135.1,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 69942.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": 134.4
+ },
+ {
+  "name": "east_106_126.6_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 147.7,
+  "failure": null,
+  "defense": 147.7,
+  "kills": 21,
+  "cause": {
+   "t": 147.7,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48237.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_126.6_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 148.0,
+  "failure": null,
+  "defense": 148.0,
+  "kills": 21,
+  "cause": {
+   "t": 148.0,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48045.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_126.6_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 147.7,
+  "failure": null,
+  "defense": 147.7,
+  "kills": 21,
+  "cause": {
+   "t": 147.7,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48237.2,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 147.7,
+  "failure": null,
+  "defense": 147.7,
+  "kills": 22,
+  "cause": {
+   "t": 147.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 49467.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_126.6_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 154.6,
+  "failure": null,
+  "defense": 154.6,
+  "kills": 22,
+  "cause": {
+   "t": 154.6,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 33692.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_126.6_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 148.4,
+  "failure": null,
+  "defense": 148.4,
+  "kills": 21,
+  "cause": {
+   "t": 148.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48118.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_126.6_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 148.1,
+  "failure": null,
+  "defense": 148.1,
+  "kills": 21,
+  "cause": {
+   "t": 148.1,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48118.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 148.4,
+  "failure": null,
+  "defense": 148.4,
+  "kills": 21,
+  "cause": {
+   "t": 148.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 48118.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_126.6_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 148.1,
+  "failure": null,
+  "defense": 148.1,
+  "kills": 21,
+  "cause": {
+   "t": 148.1,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 49923.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_126.6_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 158.5,
+  "failure": null,
+  "defense": 158.5,
+  "kills": 21,
+  "cause": {
+   "t": 158.5,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 43546.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_126.6_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 148.1,
+  "failure": null,
+  "defense": 148.1,
+  "kills": 22,
+  "cause": {
+   "t": 148.1,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 49763.4,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 157.8,
+  "failure": null,
+  "defense": 157.8,
+  "kills": 21,
+  "cause": {
+   "t": 157.8,
+   "id": 26,
+   "name": "浪裏玄跳",
+   "hp": 66092.7,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_114_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 147.7,
+  "failure": null,
+  "defense": 147.7,
+  "kills": 21,
+  "cause": {
+   "t": 147.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 52315.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_116_126.6_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 138.1,
+  "failure": null,
+  "defense": 138.1,
+  "kills": 16,
+  "cause": {
+   "t": 138.1,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 68814.4,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_116_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.825,
+  "failure": null,
+  "defense": 149.825,
+  "kills": 22,
+  "cause": {
+   "t": 149.825,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 56908.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_118_126.6_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 136.7,
+  "failure": null,
+  "defense": 136.7,
+  "kills": 18,
+  "cause": {
+   "t": 136.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 65157.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_118_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 135.5,
+  "failure": null,
+  "defense": 135.5,
+  "kills": 16,
+  "cause": {
+   "t": 135.5,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 69551.7,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_120_126.6_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 136.7,
+  "failure": null,
+  "defense": 136.7,
+  "kills": 18,
+  "cause": {
+   "t": 136.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 65016.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_120_126.6_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 22,
+  "cause": {
+   "t": 146.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 58005.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_120_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 135.5,
+  "failure": null,
+  "defense": 135.5,
+  "kills": 16,
+  "cause": {
+   "t": 135.5,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 69551.7,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_122_126.6_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 136.7,
+  "failure": null,
+  "defense": 136.7,
+  "kills": 18,
+  "cause": {
+   "t": 136.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 65157.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_122_126.6_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 135.1,
+  "failure": null,
+  "defense": 135.1,
+  "kills": 15,
+  "cause": {
+   "t": 135.1,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 69960.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": 134.4
+ },
+ {
+  "name": "east_106_127.9_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.0,
+  "failure": null,
+  "defense": 149.0,
+  "kills": 21,
+  "cause": {
+   "t": 149.0,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 47919.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_127.9_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.3,
+  "failure": null,
+  "defense": 149.3,
+  "kills": 21,
+  "cause": {
+   "t": 149.3,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 47733.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_127.9_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.0,
+  "failure": null,
+  "defense": 149.0,
+  "kills": 21,
+  "cause": {
+   "t": 149.0,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 47919.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_106_127.9_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.2,
+  "failure": null,
+  "defense": 149.2,
+  "kills": 22,
+  "cause": {
+   "t": 149.2,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 38328.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_127.9_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 153.7,
+  "failure": null,
+  "defense": 153.7,
+  "kills": 22,
+  "cause": {
+   "t": 153.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 33940.7,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_127.9_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.7,
+  "failure": null,
+  "defense": 149.7,
+  "kills": 21,
+  "cause": {
+   "t": 149.7,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 47792.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_127.9_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.4,
+  "failure": null,
+  "defense": 149.4,
+  "kills": 21,
+  "cause": {
+   "t": 149.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 47878.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_109_127.9_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.7,
+  "failure": null,
+  "defense": 149.7,
+  "kills": 21,
+  "cause": {
+   "t": 149.7,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 47792.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_127.9_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.4,
+  "failure": null,
+  "defense": 149.4,
+  "kills": 21,
+  "cause": {
+   "t": 149.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 43923.9,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_127.9_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.7,
+  "failure": null,
+  "defense": 156.7,
+  "kills": 21,
+  "cause": {
+   "t": 156.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 51521.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_127.9_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 149.4,
+  "failure": null,
+  "defense": 149.4,
+  "kills": 22,
+  "cause": {
+   "t": 149.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 43763.4,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_112_127.9_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 158.7,
+  "failure": null,
+  "defense": 158.7,
+  "kills": 21,
+  "cause": {
+   "t": 158.7,
+   "id": 26,
+   "name": "浪裏玄跳",
+   "hp": 63079.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_114_127.9_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 150.5,
+  "failure": null,
+  "defense": 150.5,
+  "kills": 21,
+  "cause": {
+   "t": 150.5,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 37428.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_116_127.9_62",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 139.4,
+  "failure": null,
+  "defense": 139.4,
+  "kills": 16,
+  "cause": {
+   "t": 139.4,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 68587.5,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_116_127.9_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 153.6,
+  "failure": null,
+  "defense": 153.6,
+  "kills": 22,
+  "cause": {
+   "t": 153.6,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 41945.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_118_127.9_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.625,
+  "failure": null,
+  "defense": 156.625,
+  "kills": 22,
+  "cause": {
+   "t": 156.625,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72312.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_118_127.9_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 136.8,
+  "failure": null,
+  "defense": 136.8,
+  "kills": 16,
+  "cause": {
+   "t": 136.8,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 69008.3,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_120_127.9_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.7,
+  "failure": null,
+  "defense": 156.7,
+  "kills": 22,
+  "cause": {
+   "t": 156.7,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72312.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_120_127.9_60",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 146.4,
+  "failure": null,
+  "defense": 146.4,
+  "kills": 22,
+  "cause": {
+   "t": 146.4,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 57998.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_120_127.9_52",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 136.8,
+  "failure": null,
+  "defense": 136.8,
+  "kills": 16,
+  "cause": {
+   "t": 136.8,
+   "id": 18,
+   "name": "浪裏玄跳",
+   "hp": 68828.1,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ },
+ {
+  "name": "east_122_127.9_32",
+  "case": "C",
+  "seed": 0,
+  "jitter": 0,
+  "valid": true,
+  "outcome": "DEFEAT",
+  "end": 156.7,
+  "failure": null,
+  "defense": 156.7,
+  "kills": 22,
+  "cause": {
+   "t": 156.7,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 72312.8,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "wang_death": null
+ }
+]

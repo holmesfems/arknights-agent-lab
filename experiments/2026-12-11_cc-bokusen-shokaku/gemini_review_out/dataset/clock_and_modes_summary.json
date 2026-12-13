@@ -1,0 +1,255 @@
+{
+  "print_gauge_empirical_model": {
+    "bar_width_px_at_1600x900": 690,
+    "charge_duration_sec": 38.0,
+    "drain_duration_sec": 2.0,
+    "full_period_sec": 40.0,
+    "initial_charge_sec": 18.0,
+    "print_activation_game_t_sec": [
+      20.0,
+      60.0,
+      100.0,
+      140.0,
+      180.0
+    ],
+    "measured_slow_speed_factor": 0.2,
+    "log_clock_offset_median_sec": {
+      "D02": 0.25,
+      "E05": 0.36
+    },
+    "log_clock_max_drift_sec": {
+      "D02": 1.107,
+      "E05": 0.738
+    }
+  },
+  "trials": {
+    "water8": {
+      "trial": "water8",
+      "video_path": "tmp/cc/water8.mp4",
+      "resolution": [
+        800,
+        450
+      ],
+      "fps": 8.0,
+      "total_frames": 2057,
+      "battle_start_frame": 58,
+      "battle_start_vid_t": 7.25,
+      "battle_end_frame": 2044,
+      "battle_end_vid_t": 255.5,
+      "battle_end_est_game_t": 156.719,
+      "mode_totals_sec": {
+        "slow": 3.5,
+        "1x": 147.5,
+        "paused": 27.25,
+        "paused_sel": 41.0
+      },
+      "print_events": [
+        {
+          "print_index": 1,
+          "expected_game_t": 20.0,
+          "frame": 359,
+          "vid_t": 44.875,
+          "bar_px": 658
+        },
+        {
+          "print_index": 2,
+          "expected_game_t": 60.0,
+          "frame": 846,
+          "vid_t": 105.75,
+          "bar_px": 651
+        },
+        {
+          "print_index": 3,
+          "expected_game_t": 100.0,
+          "frame": 1276,
+          "vid_t": 159.5,
+          "bar_px": 674
+        },
+        {
+          "print_index": 4,
+          "expected_game_t": 140.0,
+          "frame": 1841,
+          "vid_t": 230.125,
+          "bar_px": 634
+        }
+      ],
+      "kill_transitions_count": 37,
+      "elapsed_sec": 3.34
+    },
+    "shadow138": {
+      "trial": "shadow138",
+      "video_path": "tmp/cc/shadow138.mp4",
+      "resolution": [
+        800,
+        450
+      ],
+      "fps": 8.0,
+      "total_frames": 2144,
+      "battle_start_frame": 53,
+      "battle_start_vid_t": 6.625,
+      "battle_end_frame": 2143,
+      "battle_end_vid_t": 267.875,
+      "battle_end_est_game_t": 157.42,
+      "mode_totals_sec": {
+        "slow": 21.125,
+        "1x": 145.25,
+        "paused": 26.625,
+        "paused_sel": 39.625
+      },
+      "print_events": [
+        {
+          "print_index": 1,
+          "expected_game_t": 20.0,
+          "frame": 383,
+          "vid_t": 47.875,
+          "bar_px": 658
+        },
+        {
+          "print_index": 2,
+          "expected_game_t": 60.0,
+          "frame": 861,
+          "vid_t": 107.625,
+          "bar_px": 651
+        },
+        {
+          "print_index": 3,
+          "expected_game_t": 100.0,
+          "frame": 1410,
+          "vid_t": 176.25,
+          "bar_px": 651
+        },
+        {
+          "print_index": 4,
+          "expected_game_t": 140.0,
+          "frame": 1891,
+          "vid_t": 236.375,
+          "bar_px": 651
+        }
+      ],
+      "kill_transitions_count": 43,
+      "elapsed_sec": 4.83
+    },
+    "D02": {
+      "trial": "D02",
+      "video_path": "tmp/cc/film/D02/battle.mp4",
+      "resolution": [
+        1600,
+        900
+      ],
+      "fps": 30.0,
+      "total_frames": 8917,
+      "battle_start_frame": 314,
+      "battle_start_vid_t": 10.4739,
+      "battle_end_frame": 8756,
+      "battle_end_vid_t": 291.8745,
+      "battle_end_est_game_t": 169.371,
+      "mode_totals_sec": {
+        "slow": 21.834,
+        "1x": 162.662,
+        "paused": 40.268,
+        "paused_sel": 47.581
+      },
+      "print_events": [
+        {
+          "print_index": 1,
+          "expected_game_t": 20.0,
+          "frame": 1552,
+          "vid_t": 51.7405,
+          "bar_px": 681
+        },
+        {
+          "print_index": 2,
+          "expected_game_t": 60.0,
+          "frame": 3344,
+          "vid_t": 111.4744,
+          "bar_px": 681
+        },
+        {
+          "print_index": 3,
+          "expected_game_t": 100.0,
+          "frame": 5401,
+          "vid_t": 180.042,
+          "bar_px": 681
+        },
+        {
+          "print_index": 4,
+          "expected_game_t": 140.0,
+          "frame": 7176,
+          "vid_t": 239.2075,
+          "bar_px": 681
+        }
+      ],
+      "kill_transitions_count": 91,
+      "elapsed_sec": 62.82
+    },
+    "E05": {
+      "trial": "E05",
+      "video_path": "tmp/cc/film/E05/battle.mp4",
+      "resolution": [
+        1600,
+        900
+      ],
+      "fps": 30.0,
+      "total_frames": 5647,
+      "battle_start_frame": 302,
+      "battle_start_vid_t": 10.0741,
+      "battle_end_frame": 5646,
+      "battle_end_vid_t": 188.207,
+      "battle_end_est_game_t": 107.342,
+      "mode_totals_sec": {
+        "slow": 19.599,
+        "1x": 102.091,
+        "paused": 24.048,
+        "paused_sel": 27.399
+      },
+      "print_events": [
+        {
+          "print_index": 1,
+          "expected_game_t": 20.0,
+          "frame": 1539,
+          "vid_t": 51.3078,
+          "bar_px": 681
+        },
+        {
+          "print_index": 2,
+          "expected_game_t": 60.0,
+          "frame": 3295,
+          "vid_t": 109.8406,
+          "bar_px": 681
+        },
+        {
+          "print_index": 3,
+          "expected_game_t": 100.0,
+          "frame": 5323,
+          "vid_t": 177.4416,
+          "bar_px": 681
+        }
+      ],
+      "kill_transitions_count": 72,
+      "elapsed_sec": 26.06
+    },
+    "E05b": {
+      "trial": "E05b",
+      "video_path": "tmp/cc/film/E05b/battle.mp4",
+      "resolution": [
+        1600,
+        900
+      ],
+      "fps": 30.0,
+      "total_frames": 571,
+      "battle_start_frame": 0,
+      "battle_start_vid_t": 0.0,
+      "battle_end_frame": 570,
+      "battle_end_vid_t": 19.0073,
+      "battle_end_est_game_t": 117.971,
+      "mode_totals_sec": {
+        "paused": 6.408,
+        "paused_sel": 1.735,
+        "1x": 10.531
+      },
+      "print_events": [],
+      "kill_transitions_count": 2,
+      "elapsed_sec": 2.68
+    }
+  }
+}

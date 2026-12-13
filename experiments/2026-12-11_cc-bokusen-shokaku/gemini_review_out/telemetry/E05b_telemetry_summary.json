@@ -1,0 +1,328 @@
+{
+  "summary": {
+    "trial": "E05b",
+    "video_path": "tmp/cc/film/E05b/battle.mp4",
+    "resolution": [
+      1600,
+      900
+    ],
+    "fps": 30.0,
+    "total_frames": 571,
+    "battle_start_frame": 0,
+    "battle_start_vid_t": 0.0,
+    "battle_end_frame": 570,
+    "battle_end_vid_t": 19.0073,
+    "mode_totals_sec": {
+      "1x": 17.141,
+      "slow": 1.735
+    },
+    "bar_resets": [],
+    "enemy_change_candidates_count": 2,
+    "life_change_candidates": [
+      {
+        "frame": 78,
+        "vid_t": 2.607,
+        "diff": 0.1867,
+        "bar_px": 96,
+        "mode": "1x"
+      },
+      {
+        "frame": 105,
+        "vid_t": 3.507,
+        "diff": 0.0576,
+        "bar_px": 96,
+        "mode": "slow"
+      },
+      {
+        "frame": 106,
+        "vid_t": 3.541,
+        "diff": 0.0741,
+        "bar_px": 97,
+        "mode": "1x"
+      },
+      {
+        "frame": 107,
+        "vid_t": 3.574,
+        "diff": 0.0931,
+        "bar_px": 97,
+        "mode": "1x"
+      },
+      {
+        "frame": 117,
+        "vid_t": 3.907,
+        "diff": 0.07,
+        "bar_px": 96,
+        "mode": "1x"
+      },
+      {
+        "frame": 123,
+        "vid_t": 4.107,
+        "diff": 0.1394,
+        "bar_px": 100,
+        "mode": "1x"
+      },
+      {
+        "frame": 124,
+        "vid_t": 4.141,
+        "diff": 0.1363,
+        "bar_px": 100,
+        "mode": "1x"
+      },
+      {
+        "frame": 186,
+        "vid_t": 6.207,
+        "diff": 0.0797,
+        "bar_px": 137,
+        "mode": "1x"
+      },
+      {
+        "frame": 197,
+        "vid_t": 6.575,
+        "diff": 0.0715,
+        "bar_px": 137,
+        "mode": "1x"
+      },
+      {
+        "frame": 324,
+        "vid_t": 10.807,
+        "diff": 0.0802,
+        "bar_px": 215,
+        "mode": "1x"
+      },
+      {
+        "frame": 340,
+        "vid_t": 11.341,
+        "diff": 0.1867,
+        "bar_px": 215,
+        "mode": "1x"
+      },
+      {
+        "frame": 368,
+        "vid_t": 12.274,
+        "diff": 0.0849,
+        "bar_px": 215,
+        "mode": "1x"
+      },
+      {
+        "frame": 369,
+        "vid_t": 12.307,
+        "diff": 0.0797,
+        "bar_px": 215,
+        "mode": "1x"
+      },
+      {
+        "frame": 370,
+        "vid_t": 12.341,
+        "diff": 0.0658,
+        "bar_px": 215,
+        "mode": "1x"
+      },
+      {
+        "frame": 378,
+        "vid_t": 12.607,
+        "diff": 0.0715,
+        "bar_px": 215,
+        "mode": "1x"
+      },
+      {
+        "frame": 501,
+        "vid_t": 16.708,
+        "diff": 0.0715,
+        "bar_px": 290,
+        "mode": "1x"
+      }
+    ],
+    "deploy_change_candidates_count": 2,
+    "mode_intervals_count": 5,
+    "elapsed_scan_sec": 1.27
+  },
+  "bar_resets": [],
+  "enemy_changes": [
+    {
+      "frame": 0,
+      "vid_t": 0.0,
+      "diff": 0.0,
+      "bar_px": 96,
+      "mode": "1x"
+    },
+    {
+      "frame": 294,
+      "vid_t": 9.808,
+      "diff": 0.102,
+      "bar_px": 197,
+      "mode": "1x"
+    }
+  ],
+  "life_changes": [
+    {
+      "frame": 78,
+      "vid_t": 2.607,
+      "diff": 0.1867,
+      "bar_px": 96,
+      "mode": "1x"
+    },
+    {
+      "frame": 105,
+      "vid_t": 3.507,
+      "diff": 0.0576,
+      "bar_px": 96,
+      "mode": "slow"
+    },
+    {
+      "frame": 106,
+      "vid_t": 3.541,
+      "diff": 0.0741,
+      "bar_px": 97,
+      "mode": "1x"
+    },
+    {
+      "frame": 107,
+      "vid_t": 3.574,
+      "diff": 0.0931,
+      "bar_px": 97,
+      "mode": "1x"
+    },
+    {
+      "frame": 117,
+      "vid_t": 3.907,
+      "diff": 0.07,
+      "bar_px": 96,
+      "mode": "1x"
+    },
+    {
+      "frame": 123,
+      "vid_t": 4.107,
+      "diff": 0.1394,
+      "bar_px": 100,
+      "mode": "1x"
+    },
+    {
+      "frame": 124,
+      "vid_t": 4.141,
+      "diff": 0.1363,
+      "bar_px": 100,
+      "mode": "1x"
+    },
+    {
+      "frame": 186,
+      "vid_t": 6.207,
+      "diff": 0.0797,
+      "bar_px": 137,
+      "mode": "1x"
+    },
+    {
+      "frame": 197,
+      "vid_t": 6.575,
+      "diff": 0.0715,
+      "bar_px": 137,
+      "mode": "1x"
+    },
+    {
+      "frame": 324,
+      "vid_t": 10.807,
+      "diff": 0.0802,
+      "bar_px": 215,
+      "mode": "1x"
+    },
+    {
+      "frame": 340,
+      "vid_t": 11.341,
+      "diff": 0.1867,
+      "bar_px": 215,
+      "mode": "1x"
+    },
+    {
+      "frame": 368,
+      "vid_t": 12.274,
+      "diff": 0.0849,
+      "bar_px": 215,
+      "mode": "1x"
+    },
+    {
+      "frame": 369,
+      "vid_t": 12.307,
+      "diff": 0.0797,
+      "bar_px": 215,
+      "mode": "1x"
+    },
+    {
+      "frame": 370,
+      "vid_t": 12.341,
+      "diff": 0.0658,
+      "bar_px": 215,
+      "mode": "1x"
+    },
+    {
+      "frame": 378,
+      "vid_t": 12.607,
+      "diff": 0.0715,
+      "bar_px": 215,
+      "mode": "1x"
+    },
+    {
+      "frame": 501,
+      "vid_t": 16.708,
+      "diff": 0.0715,
+      "bar_px": 290,
+      "mode": "1x"
+    }
+  ],
+  "deploy_changes": [
+    {
+      "frame": 0,
+      "vid_t": 0.0,
+      "diff": 0.0,
+      "bar_px": 96,
+      "mode": "1x"
+    },
+    {
+      "frame": 488,
+      "vid_t": 16.274,
+      "diff": 0.0829,
+      "bar_px": 282,
+      "mode": "1x"
+    }
+  ],
+  "mode_intervals": [
+    {
+      "mode": "1x",
+      "start_frame": 0,
+      "end_frame": 78,
+      "start_t": 0.0,
+      "end_t": 2.6071,
+      "dur_s": 2.607
+    },
+    {
+      "mode": "slow",
+      "start_frame": 79,
+      "end_frame": 105,
+      "start_t": 2.6405,
+      "end_t": 3.5074,
+      "dur_s": 0.867
+    },
+    {
+      "mode": "1x",
+      "start_frame": 106,
+      "end_frame": 340,
+      "start_t": 3.5413,
+      "end_t": 11.3413,
+      "dur_s": 7.8
+    },
+    {
+      "mode": "slow",
+      "start_frame": 341,
+      "end_frame": 367,
+      "start_t": 11.374,
+      "end_t": 12.2417,
+      "dur_s": 0.868
+    },
+    {
+      "mode": "1x",
+      "start_frame": 368,
+      "end_frame": 570,
+      "start_t": 12.2737,
+      "end_t": 19.0073,
+      "dur_s": 6.734
+    }
+  ]
+}

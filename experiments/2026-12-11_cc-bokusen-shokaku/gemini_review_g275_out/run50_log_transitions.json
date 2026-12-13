@@ -1,0 +1,794 @@
+[
+  {
+    "vid_t": 9.01,
+    "frame": 36,
+    "gt": 0.119,
+    "enemies": 0,
+    "deploy_left": 5,
+    "cost": 10,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 13.01,
+    "frame": 52,
+    "gt": 0.229,
+    "enemies": 0,
+    "deploy_left": 4,
+    "cost": 0,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 16.01,
+    "frame": 64,
+    "gt": 0.449,
+    "enemies": 0,
+    "deploy_left": 3,
+    "cost": 0,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 17.01,
+    "frame": 68,
+    "gt": 1.441,
+    "enemies": 0,
+    "deploy_left": 4,
+    "cost": 0,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 27.01,
+    "frame": 108,
+    "gt": 8.104,
+    "enemies": 0,
+    "deploy_left": 3,
+    "cost": 3,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 33.01,
+    "frame": 132,
+    "gt": 8.765,
+    "enemies": 0,
+    "deploy_left": 2,
+    "cost": 0,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 34.01,
+    "frame": 136,
+    "gt": 8.93,
+    "enemies": 0,
+    "deploy_left": 2,
+    "cost": 9,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 36.01,
+    "frame": 144,
+    "gt": 8.93,
+    "enemies": 0,
+    "deploy_left": 1,
+    "cost": 3,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 41.01,
+    "frame": 164,
+    "gt": 10.087,
+    "enemies": 0,
+    "deploy_left": 0,
+    "cost": 3,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 48.01,
+    "frame": 192,
+    "gt": 13.391,
+    "enemies": 0,
+    "deploy_left": 0,
+    "cost": 2,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 56.01,
+    "frame": 224,
+    "gt": 18.678,
+    "enemies": 0,
+    "deploy_left": 1,
+    "cost": 13,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 60.01,
+    "frame": 240,
+    "gt": 19.449,
+    "enemies": 0,
+    "deploy_left": 0,
+    "cost": 5,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 62.01,
+    "frame": 248,
+    "gt": 20.664,
+    "enemies": 1,
+    "deploy_left": 0,
+    "cost": 6,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 66.01,
+    "frame": 264,
+    "gt": 24.478,
+    "enemies": 2,
+    "deploy_left": 0,
+    "cost": 11,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 72.01,
+    "frame": 288,
+    "gt": 27.287,
+    "enemies": 2,
+    "deploy_left": 0,
+    "cost": 5,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 77.01,
+    "frame": 308,
+    "gt": 32.188,
+    "enemies": 5,
+    "deploy_left": 0,
+    "cost": 0,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 82.01,
+    "frame": 328,
+    "gt": 37.2,
+    "enemies": 6,
+    "deploy_left": 0,
+    "cost": 7,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 89.01,
+    "frame": 356,
+    "gt": 39.678,
+    "enemies": 8,
+    "deploy_left": 1,
+    "cost": 16,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 94.01,
+    "frame": 376,
+    "gt": 41.881,
+    "enemies": 8,
+    "deploy_left": 0,
+    "cost": 3,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 95.01,
+    "frame": 380,
+    "gt": 42.762,
+    "enemies": 10,
+    "deploy_left": 0,
+    "cost": 1,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 99.01,
+    "frame": 396,
+    "gt": 46.397,
+    "enemies": 11,
+    "deploy_left": 0,
+    "cost": 10,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 100.01,
+    "frame": 400,
+    "gt": 46.452,
+    "enemies": 11,
+    "deploy_left": 1,
+    "cost": 16,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 102.01,
+    "frame": 408,
+    "gt": 46.452,
+    "enemies": 11,
+    "deploy_left": 0,
+    "cost": 0,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 108.01,
+    "frame": 432,
+    "gt": 52.29,
+    "enemies": 12,
+    "deploy_left": 0,
+    "cost": 4,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 137.01,
+    "frame": 548,
+    "gt": 78.852,
+    "enemies": 13,
+    "deploy_left": 0,
+    "cost": 22,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 167.01,
+    "frame": 668,
+    "gt": 107.728,
+    "enemies": 14,
+    "deploy_left": 0,
+    "cost": 36,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 168.01,
+    "frame": 672,
+    "gt": 108.664,
+    "enemies": 15,
+    "deploy_left": 0,
+    "cost": 36,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 174.01,
+    "frame": 696,
+    "gt": 112.409,
+    "enemies": 16,
+    "deploy_left": 0,
+    "cost": 37,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 175.01,
+    "frame": 700,
+    "gt": 113.455,
+    "enemies": 17,
+    "deploy_left": 0,
+    "cost": 37,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 177.01,
+    "frame": 708,
+    "gt": 114.391,
+    "enemies": 21,
+    "deploy_left": 0,
+    "cost": 39,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 186.01,
+    "frame": 744,
+    "gt": 123.478,
+    "enemies": 22,
+    "deploy_left": 0,
+    "cost": 57,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 193.01,
+    "frame": 772,
+    "gt": 130.528,
+    "enemies": 23,
+    "deploy_left": 0,
+    "cost": 59,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 201.01,
+    "frame": 804,
+    "gt": 136.696,
+    "enemies": 23,
+    "deploy_left": 1,
+    "cost": 66,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 204.01,
+    "frame": 816,
+    "gt": 136.806,
+    "enemies": 23,
+    "deploy_left": 0,
+    "cost": 32,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 207.01,
+    "frame": 828,
+    "gt": 136.806,
+    "enemies": 23,
+    "deploy_left": 0,
+    "cost": 22,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 211.01,
+    "frame": 844,
+    "gt": 140.548,
+    "enemies": 24,
+    "deploy_left": 0,
+    "cost": null,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 212.01,
+    "frame": 848,
+    "gt": 141.568,
+    "enemies": 27,
+    "deploy_left": 0,
+    "cost": 23,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 213.01,
+    "frame": 852,
+    "gt": 142.441,
+    "enemies": 28,
+    "deploy_left": 0,
+    "cost": 23,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 216.01,
+    "frame": 864,
+    "gt": 144.088,
+    "enemies": 28,
+    "deploy_left": 0,
+    "cost": 36,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 221.01,
+    "frame": 884,
+    "gt": 145.084,
+    "enemies": 28,
+    "deploy_left": 1,
+    "cost": 36,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 225.01,
+    "frame": 900,
+    "gt": 145.745,
+    "enemies": 28,
+    "deploy_left": 1,
+    "cost": 48,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 228.01,
+    "frame": 912,
+    "gt": 145.745,
+    "enemies": 28,
+    "deploy_left": 0,
+    "cost": 27,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 237.01,
+    "frame": 948,
+    "gt": 153.29,
+    "enemies": 28,
+    "deploy_left": 1,
+    "cost": 44,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 240.01,
+    "frame": 960,
+    "gt": 153.29,
+    "enemies": 28,
+    "deploy_left": 0,
+    "cost": 0,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 266.01,
+    "frame": 1064,
+    "gt": 175.539,
+    "enemies": 29,
+    "deploy_left": 0,
+    "cost": 5,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 268.01,
+    "frame": 1072,
+    "gt": 176.31,
+    "enemies": 29,
+    "deploy_left": 1,
+    "cost": 13,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 273.01,
+    "frame": 1092,
+    "gt": 181.2,
+    "enemies": 30,
+    "deploy_left": 1,
+    "cost": 14,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 281.01,
+    "frame": 1124,
+    "gt": 187.948,
+    "enemies": 31,
+    "deploy_left": 1,
+    "cost": 21,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 282.01,
+    "frame": 1128,
+    "gt": 189.214,
+    "enemies": 32,
+    "deploy_left": 1,
+    "cost": 21,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 290.01,
+    "frame": 1160,
+    "gt": 196.759,
+    "enemies": 32,
+    "deploy_left": 1,
+    "cost": 41,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 292.01,
+    "frame": 1168,
+    "gt": 197.53,
+    "enemies": 32,
+    "deploy_left": 2,
+    "cost": 41,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 296.01,
+    "frame": 1184,
+    "gt": 197.861,
+    "enemies": 32,
+    "deploy_left": 1,
+    "cost": 13,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 297.01,
+    "frame": 1188,
+    "gt": 198.742,
+    "enemies": 33,
+    "deploy_left": 1,
+    "cost": 13,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 298.01,
+    "frame": 1192,
+    "gt": 198.797,
+    "enemies": 33,
+    "deploy_left": 1,
+    "cost": 22,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 301.01,
+    "frame": 1204,
+    "gt": 199.128,
+    "enemies": 33,
+    "deploy_left": 0,
+    "cost": 0,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 304.01,
+    "frame": 1216,
+    "gt": 199.293,
+    "enemies": 33,
+    "deploy_left": 0,
+    "cost": 10,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 306.01,
+    "frame": 1224,
+    "gt": 199.623,
+    "enemies": 33,
+    "deploy_left": 1,
+    "cost": 19,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 308.01,
+    "frame": 1232,
+    "gt": 199.623,
+    "enemies": 33,
+    "deploy_left": 0,
+    "cost": 0,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 309.01,
+    "frame": 1236,
+    "gt": 200.339,
+    "enemies": 40,
+    "deploy_left": 0,
+    "cost": 1,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 310.01,
+    "frame": 1240,
+    "gt": 201.386,
+    "enemies": 41,
+    "deploy_left": 0,
+    "cost": 2,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 318.01,
+    "frame": 1272,
+    "gt": 209.481,
+    "enemies": 42,
+    "deploy_left": 0,
+    "cost": 8,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 324.01,
+    "frame": 1296,
+    "gt": 211.188,
+    "enemies": 42,
+    "deploy_left": 0,
+    "cost": 0,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 325.01,
+    "frame": 1300,
+    "gt": 212.125,
+    "enemies": 42,
+    "deploy_left": 2,
+    "cost": 1,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 329.01,
+    "frame": 1316,
+    "gt": 212.896,
+    "enemies": 42,
+    "deploy_left": 1,
+    "cost": 0,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 332.01,
+    "frame": 1328,
+    "gt": 213.281,
+    "enemies": 42,
+    "deploy_left": 0,
+    "cost": 0,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 338.01,
+    "frame": 1352,
+    "gt": 218.238,
+    "enemies": 42,
+    "deploy_left": 1,
+    "cost": 12,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 345.01,
+    "frame": 1380,
+    "gt": 222.33,
+    "enemies": 43,
+    "deploy_left": 1,
+    "cost": 15,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 354.01,
+    "frame": 1416,
+    "gt": 231.362,
+    "enemies": 44,
+    "deploy_left": 1,
+    "cost": 27,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 361.01,
+    "frame": 1444,
+    "gt": 238.412,
+    "enemies": 45,
+    "deploy_left": 1,
+    "cost": 32,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 372.01,
+    "frame": 1488,
+    "gt": 247.168,
+    "enemies": 45,
+    "deploy_left": 2,
+    "cost": 48,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 375.01,
+    "frame": 1500,
+    "gt": 247.168,
+    "enemies": 45,
+    "deploy_left": 1,
+    "cost": 0,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 377.01,
+    "frame": 1508,
+    "gt": 248.49,
+    "enemies": 46,
+    "deploy_left": 1,
+    "cost": 1,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 379.01,
+    "frame": 1516,
+    "gt": 249.206,
+    "enemies": 46,
+    "deploy_left": 2,
+    "cost": 41,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 403.01,
+    "frame": 1612,
+    "gt": 268.664,
+    "enemies": 46,
+    "deploy_left": 1,
+    "cost": 14,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 405.01,
+    "frame": 1620,
+    "gt": 269.6,
+    "enemies": 47,
+    "deploy_left": 1,
+    "cost": 14,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 410.01,
+    "frame": 1640,
+    "gt": 272.078,
+    "enemies": 47,
+    "deploy_left": 0,
+    "cost": 0,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 412.01,
+    "frame": 1648,
+    "gt": 272.684,
+    "enemies": 48,
+    "deploy_left": 0,
+    "cost": 1,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 413.01,
+    "frame": 1652,
+    "gt": 273.73,
+    "enemies": 49,
+    "deploy_left": 0,
+    "cost": 4,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 414.01,
+    "frame": 1656,
+    "gt": 274.777,
+    "enemies": 51,
+    "deploy_left": 0,
+    "cost": 6,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 418.01,
+    "frame": 1672,
+    "gt": 278.577,
+    "enemies": 52,
+    "deploy_left": 0,
+    "cost": 15,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 429.01,
+    "frame": 1716,
+    "gt": 283.368,
+    "enemies": 53,
+    "deploy_left": 0,
+    "cost": 20,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 433.01,
+    "frame": 1732,
+    "gt": 285.075,
+    "enemies": 54,
+    "deploy_left": 0,
+    "cost": 21,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 434.01,
+    "frame": 1736,
+    "gt": 286.067,
+    "enemies": 55,
+    "deploy_left": 0,
+    "cost": 21,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 448.01,
+    "frame": 1792,
+    "gt": 299.009,
+    "enemies": 55,
+    "deploy_left": 1,
+    "cost": 31,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 455.01,
+    "frame": 1820,
+    "gt": 303.707,
+    "enemies": null,
+    "deploy_left": 1,
+    "cost": 32,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 456.01,
+    "frame": 1824,
+    "gt": 303.707,
+    "enemies": 55,
+    "deploy_left": 0,
+    "cost": 4,
+    "scene": "battle_paused"
+  },
+  {
+    "vid_t": 469.01,
+    "frame": 1876,
+    "gt": 306.406,
+    "enemies": 56,
+    "deploy_left": 0,
+    "cost": 8,
+    "scene": "battle_running"
+  },
+  {
+    "vid_t": 473.01,
+    "frame": 1892,
+    "gt": 310.426,
+    "enemies": 57,
+    "deploy_left": 0,
+    "cost": 9,
+    "scene": "battle_running"
+  }
+]

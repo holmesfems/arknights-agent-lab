@@ -1,0 +1,13592 @@
+{
+ "sha256": {
+  "plan.json": "6e7dcafdb1ad6eb93e9323f420d1d078a92ec1475ba198a6fe4b61dceb7d5384",
+  "observed.json": "4887567e3119c7bf8bbcd06800f2b641c34117e50065aa727435a0e79b59061d",
+  "engine.py": "2188ff880ea45beae9187fb57cde0c49db805670dcd255822be7d3f3d9765afc",
+  "revised.py": "6da9467e9782626506c4e2ef6eba4bd72eeeacb7008b961339b43ec9754cdd2c",
+  "flight.py": "1df75ca8d94a8d35762a060a699c47db61dc31529e8cc13bec4ef28584d73cdd"
+ },
+ "groups": {
+  "development": {
+   "summary": {
+    "n": 64,
+    "strict": {
+     "DEFEAT": 51,
+     "INVALID": 13
+    },
+    "prefix": {
+     "DEFEAT": 51,
+     "INVALID": 7,
+     "VICTORY": 6
+    },
+    "skipped": {
+     "2": 6
+    },
+    "finish": [
+     296.5,
+     298.2,
+     295.6,
+     295.1,
+     296.5,
+     295.4
+    ],
+    "seeds": [
+     14,
+     27,
+     39,
+     54,
+     62,
+     63
+    ]
+   },
+   "options": {},
+   "trials": [
+    {
+     "seed": 0,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 2,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 3,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 4,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 5,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 6,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 7,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 8,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 24,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 9,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 51,
+     "end": 279.8,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 279.8,
+       "id": 86,
+       "name": "浪裏玄跳",
+       "hp": 21169.9,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 10,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 11,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 12,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 24602.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 13,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 14,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 296.5,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 15,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 16,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 51,
+     "end": 277.6,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 277.6,
+       "id": 86,
+       "name": "浪裏玄跳",
+       "hp": 29582.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 17,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 18,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 19,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 20,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 21,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 22,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 23,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 24602.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 24,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 25,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 26,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 28734.9,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 27,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 298.2,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 28,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 29,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 30,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 31,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 32,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 33,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 34,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 35,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.8,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.8,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 28275.4,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 36,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 37,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 50,
+     "end": 278.5,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 278.5,
+       "id": 86,
+       "name": "浪裏玄跳",
+       "hp": 41533.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 38,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 39,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 295.6,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 40,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 41,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 45,
+     "end": 265.6,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 265.6,
+       "id": 38,
+       "name": "浪裏玄跳",
+       "hp": 271.2,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 42,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 43,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 44,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 45,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 46,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 47,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 48,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 49,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 50,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 51,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 52,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 53,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 54,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 295.1,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 55,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 205.6,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 205.6,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 28133.8,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 56,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 57,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 58,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 59,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 60,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 61,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 45,
+     "end": 265.6,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 265.6,
+       "id": 38,
+       "name": "浪裏玄跳",
+       "hp": 271.2,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 62,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 296.5,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 63,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 295.4,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {
+      "浪裏玄跳": 1
+     }
+    }
+   ]
+  },
+  "replication": {
+   "summary": {
+    "n": 128,
+    "strict": {
+     "DEFEAT": 93,
+     "INVALID": 35
+    },
+    "prefix": {
+     "DEFEAT": 93,
+     "INVALID": 16,
+     "VICTORY": 19
+    },
+    "skipped": {
+     "2": 15,
+     "1": 4
+    },
+    "finish": [
+     295.6,
+     297.5,
+     299.6,
+     297.5,
+     295.6,
+     296.8,
+     295.0,
+     298.2,
+     298.2,
+     296.9,
+     297.7,
+     295.1,
+     299.6,
+     298.2,
+     301.7,
+     295.1,
+     298.2,
+     297.9,
+     300.0
+    ],
+    "seeds": [
+     1007,
+     1028,
+     1029,
+     1032,
+     1046,
+     1049,
+     1054,
+     1062,
+     1064,
+     1073,
+     1079,
+     1084,
+     1089,
+     1090,
+     1096,
+     1104,
+     1117,
+     1120,
+     1124
+    ]
+   },
+   "options": {},
+   "trials": [
+    {
+     "seed": 1000,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1001,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 47,
+     "end": 271.0,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 271.0,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 30878.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1002,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1003,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 45,
+     "end": 263.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 263.1,
+       "id": 38,
+       "name": "浪裏玄跳",
+       "hp": 110.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1004,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1005,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 28734.9,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1006,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1007,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 295.6,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 1008,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1009,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1010,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1011,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1012,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1013,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1014,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1015,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1016,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1017,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1018,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1019,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1020,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1021,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1022,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1023,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1024,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1025,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1026,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1027,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1028,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 297.5,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 1029,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 304.36,
+     "finish": 299.6,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 304.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "deploy",
+        "t": 304.36,
+        "pos": [
+         3,
+         0
+        ],
+        "facing": "right",
+        "name": "イネス",
+        "cost": 18
+       }
+      }
+     ],
+     "executed": 70,
+     "skipped": 1,
+     "remaining": {}
+    },
+    {
+     "seed": 1030,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 45,
+     "end": 265.6,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 265.6,
+       "id": 38,
+       "name": "浪裏玄跳",
+       "hp": 1086.4,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1031,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1032,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 297.5,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 1033,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 51,
+     "end": 278.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 278.1,
+       "id": 86,
+       "name": "浪裏玄跳",
+       "hp": 38884.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1034,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1035,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 51,
+     "end": 277.7,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 277.7,
+       "id": 86,
+       "name": "浪裏玄跳",
+       "hp": 29582.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1036,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1037,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1038,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1039,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 24602.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1040,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1041,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 45,
+     "end": 263.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 263.1,
+       "id": 38,
+       "name": "浪裏玄跳",
+       "hp": 1691.9,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1042,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1043,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1044,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1045,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 42,
+     "end": 245.8,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 245.8,
+       "id": 78,
+       "name": "浪裏玄跳",
+       "hp": 8076.8,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1046,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 295.6,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 1047,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1048,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1049,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 296.8,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {
+      "浪裏玄跳": 2
+     }
+    },
+    {
+     "seed": 1050,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1051,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1052,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1053,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1054,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 295.0,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 1055,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1056,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1057,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1058,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1059,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1060,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 205.6,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 205.6,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 28133.8,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1061,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 28734.9,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1062,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 298.2,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 1063,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1064,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 298.2,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 1065,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 45,
+     "end": 263.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 263.1,
+       "id": 38,
+       "name": "浪裏玄跳",
+       "hp": 1691.9,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1066,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 51,
+     "end": 280.2,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 280.2,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 1755.9,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1067,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1068,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1069,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1070,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1071,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1072,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1073,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 296.9,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 1074,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1075,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1076,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1077,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 45,
+     "end": 263.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 263.1,
+       "id": 38,
+       "name": "浪裏玄跳",
+       "hp": 1691.9,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1078,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1079,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 297.7,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 1080,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1081,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1082,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1083,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1084,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 295.1,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 1085,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1086,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1087,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 51,
+     "end": 277.7,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 277.7,
+       "id": 86,
+       "name": "浪裏玄跳",
+       "hp": 26412.4,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1088,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1089,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 304.36,
+     "finish": 299.6,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 304.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "deploy",
+        "t": 304.36,
+        "pos": [
+         3,
+         0
+        ],
+        "facing": "right",
+        "name": "イネス",
+        "cost": 18
+       }
+      }
+     ],
+     "executed": 70,
+     "skipped": 1,
+     "remaining": {}
+    },
+    {
+     "seed": 1090,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 298.2,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 1091,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1092,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1093,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1094,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1095,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1096,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 304.36,
+     "finish": 301.7,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 304.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "deploy",
+        "t": 304.36,
+        "pos": [
+         3,
+         0
+        ],
+        "facing": "right",
+        "name": "イネス",
+        "cost": 18
+       }
+      }
+     ],
+     "executed": 70,
+     "skipped": 1,
+     "remaining": {
+      "浪裏玄跳": 1,
+      "餉事": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 1097,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1098,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1099,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 51,
+     "end": 277.7,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 277.7,
+       "id": 86,
+       "name": "浪裏玄跳",
+       "hp": 29582.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1100,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1101,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1102,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 205.6,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 205.6,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29167.4,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1103,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 46,
+     "end": 266.0,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 266.0,
+       "id": 49,
+       "name": "浪裏玄跳",
+       "hp": 48273.8,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1104,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 295.1,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 1105,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1106,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 29,
+     "end": 197.62,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 197.62,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 197.62,
+        "name": "マントラ",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1107,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 51,
+     "end": 279.8,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 279.8,
+       "id": 86,
+       "name": "浪裏玄跳",
+       "hp": 26030.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1108,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1109,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 45,
+     "end": 263.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 263.1,
+       "id": 38,
+       "name": "浪裏玄跳",
+       "hp": 622.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1110,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 1111,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1112,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 24602.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1113,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1114,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1115,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 45,
+     "end": 263.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 263.1,
+       "id": 38,
+       "name": "浪裏玄跳",
+       "hp": 1691.9,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1116,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1117,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 298.2,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 1118,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1119,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1120,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 297.9,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 1121,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1122,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1123,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1124,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 304.36,
+     "finish": 300.0,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 304.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "deploy",
+        "t": 304.36,
+        "pos": [
+         3,
+         0
+        ],
+        "facing": "right",
+        "name": "イネス",
+        "cost": 18
+       }
+      }
+     ],
+     "executed": 70,
+     "skipped": 1,
+     "remaining": {}
+    },
+    {
+     "seed": 1125,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1126,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1127,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    }
+   ]
+  },
+  "all_gates": {
+   "summary": {
+    "n": 16,
+    "strict": {
+     "DEFEAT": 11,
+     "INVALID": 5
+    },
+    "prefix": {
+     "DEFEAT": 11,
+     "INVALID": 5
+    },
+    "skipped": {},
+    "finish": [],
+    "seeds": []
+   },
+   "options": {
+    "scope": "all"
+   },
+   "trials": [
+    {
+     "seed": 0,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 132.5,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 132.5,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 21702.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 2,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 132.5,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 132.5,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 21702.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 3,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 132.5,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 132.5,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 21702.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 4,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 132.5,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 132.5,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 21702.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 5,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 6,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 132.5,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 132.5,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 21702.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 7,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 8,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 9,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 132.5,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 132.5,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 21702.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 10,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 11,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 132.5,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 132.5,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 21702.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 12,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 132.5,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 132.5,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 21702.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 13,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 132.5,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 132.5,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 21702.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 14,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 132.5,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 132.5,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 21702.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 15,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 132.5,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 132.5,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 21702.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    }
+   ]
+  },
+  "no_lag": {
+   "summary": {
+    "n": 16,
+    "strict": {
+     "DEFEAT": 10,
+     "INVALID": 6
+    },
+    "prefix": {
+     "DEFEAT": 10,
+     "INVALID": 6
+    },
+    "skipped": {},
+    "finish": [],
+    "seeds": []
+   },
+   "options": {
+    "lag": 0
+   },
+   "trials": [
+    {
+     "seed": 0,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 34,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 2,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 34,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 3,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 4,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 34,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 5,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 6,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 34,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 7,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 37282.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 8,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 24,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 9,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 40,
+     "end": 210.85,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 210.85,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 210.85,
+        "name": "ケルシー・エスペランタ",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 10,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 11,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 12,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 34112.4,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 13,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 41,
+     "end": 210.85,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 210.85,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 210.85,
+        "name": "ケルシー・エスペランタ",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 14,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 39,
+     "end": 210.85,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 210.85,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 210.85,
+        "name": "ケルシー・エスペランタ",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 15,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 34,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    }
+   ]
+  },
+  "old_coins": {
+   "summary": {
+    "n": 16,
+    "strict": {
+     "DEFEAT": 13,
+     "INVALID": 3
+    },
+    "prefix": {
+     "DEFEAT": 13,
+     "INVALID": 3
+    },
+    "skipped": {},
+    "finish": [],
+    "seeds": []
+   },
+   "options": {
+    "coin_timing": false
+   },
+   "trials": [
+    {
+     "seed": 0,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 2,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 3,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 4,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 5,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 6,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 7,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 8,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 24,
+     "end": 153.11,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 153.11,
+       "reason": "absent",
+       "action": {
+        "op": "retreat",
+        "t": 153.11,
+        "name": "イネス"
+       }
+      }
+     ]
+    },
+    {
+     "seed": 9,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 46,
+     "end": 262.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 262.9,
+       "id": 86,
+       "name": "浪裏玄跳",
+       "hp": 70144.2,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 10,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 11,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 12,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 24602.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 13,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 14,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 43,
+     "end": 245.8,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 245.8,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 46285.0,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 15,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 32,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    }
+   ]
+  },
+  "field_only": {
+   "summary": {
+    "n": 16,
+    "strict": {
+     "INVALID": 9,
+     "DEFEAT": 7
+    },
+    "prefix": {
+     "VICTORY": 3,
+     "DEFEAT": 7,
+     "INVALID": 6
+    },
+    "skipped": {
+     "2": 3
+    },
+    "finish": [
+     296.8,
+     295.0,
+     296.5
+    ],
+    "seeds": [
+     0,
+     2,
+     15
+    ]
+   },
+   "options": {
+    "allow_near": false
+   },
+   "trials": [
+    {
+     "seed": 0,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 296.8,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 1,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 2,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 295.0,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 3,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 51,
+     "end": 279.8,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 279.8,
+       "id": 84,
+       "name": "浪裏玄跳",
+       "hp": 26281.5,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 4,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 52,
+     "end": 284.6,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 5,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 44,
+     "end": 263.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 263.1,
+       "id": 38,
+       "name": "浪裏玄跳",
+       "hp": 622.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 6,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 51,
+     "end": 284.6,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 7,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 21,
+     "end": 115.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 115.9,
+       "id": 19,
+       "name": "浪裏玄跳",
+       "hp": 70746.2,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 8,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 24,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 9,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 51,
+     "end": 279.8,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 279.8,
+       "id": 84,
+       "name": "浪裏玄跳",
+       "hp": 22860.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 10,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 11,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 12,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 21,
+     "end": 115.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 115.9,
+       "id": 19,
+       "name": "浪裏玄跳",
+       "hp": 70746.2,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 13,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 52,
+     "end": 284.6,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 14,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 45,
+     "end": 265.3,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 265.3,
+       "id": 41,
+       "name": "旺財",
+       "hp": 2911.9,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 15,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 296.5,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    }
+   ]
+  },
+  "require_fish": {
+   "summary": {
+    "n": 16,
+    "strict": {
+     "DEFEAT": 12,
+     "INVALID": 4
+    },
+    "prefix": {
+     "DEFEAT": 12,
+     "INVALID": 3,
+     "VICTORY": 1
+    },
+    "skipped": {
+     "2": 1
+    },
+    "finish": [
+     296.5
+    ],
+    "seeds": [
+     14
+    ]
+   },
+   "options": {
+    "wait_for_extra_fish": true
+   },
+   "trials": [
+    {
+     "seed": 0,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 1,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 2,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 3,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 4,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 5,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 6,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 7,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 27772.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 8,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 24,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 9,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 51,
+     "end": 279.8,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 279.8,
+       "id": 86,
+       "name": "浪裏玄跳",
+       "hp": 21169.9,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 10,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 11,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "kills": 25,
+     "end": 171.58,
+     "finish": null,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ]
+    },
+    {
+     "seed": 12,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 22,
+     "end": 127.9,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 127.9,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 24602.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 13,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 36,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    },
+    {
+     "seed": 14,
+     "hz": 10,
+     "strict": "INVALID",
+     "prefix": "VICTORY",
+     "kills": 57,
+     "end": 299.36,
+     "finish": 296.5,
+     "life": 1,
+     "first_leak": [],
+     "errors": [
+      {
+       "t": 299.36,
+       "reason": "operation after clear",
+       "action": {
+        "op": "retreat",
+        "t": 299.36,
+        "name": "サイラッハ"
+       }
+      }
+     ],
+     "executed": 69,
+     "skipped": 2,
+     "remaining": {}
+    },
+    {
+     "seed": 15,
+     "hz": 10,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "kills": 35,
+     "end": 206.1,
+     "finish": null,
+     "life": 0,
+     "first_leak": [
+      {
+       "t": 206.1,
+       "id": 34,
+       "name": "浪裏玄跳",
+       "hp": 29056.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "errors": []
+    }
+   ]
+  }
+ },
+ "evidence": [
+  {
+   "seed": 0,
+   "hz": 5,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "kills": 35,
+   "end": 205.4,
+   "finish": null,
+   "life": 0,
+   "first_leak": [
+    {
+     "t": 205.4,
+     "id": 34,
+     "name": "浪裏玄跳",
+     "hp": 29178.2,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "compare": [
+    [
+     0.0,
+     [
+      0,
+      0,
+      3
+     ],
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     4.3,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     4.41,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     7.65,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     7.76,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     8.36,
+     [
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    [
+     8.64,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     8.75,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     9.25,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -3,
+      0
+     ]
+    ],
+    [
+     12.75,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -2,
+      0
+     ]
+    ],
+    [
+     14.05,
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     18.12,
+     [
+      0,
+      9,
+      0
+     ],
+     [
+      0,
+      9,
+      0
+     ]
+    ],
+    [
+     18.23,
+     [
+      0,
+      13,
+      1
+     ],
+     [
+      0,
+      13,
+      1
+     ]
+    ],
+    [
+     18.98,
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      -1,
+      0
+     ]
+    ],
+    [
+     19.09,
+     [
+      0,
+      5,
+      0
+     ],
+     [
+      0,
+      5,
+      0
+     ]
+    ],
+    [
+     27.08,
+     [
+      2,
+      15,
+      0
+     ],
+     [
+      2,
+      15,
+      0
+     ]
+    ],
+    [
+     27.19,
+     [
+      2,
+      -5,
+      0
+     ],
+     [
+      2,
+      -5,
+      0
+     ]
+    ],
+    [
+     37.49,
+     [
+      6,
+      7,
+      0
+     ],
+     [
+      5,
+      7,
+      0
+     ]
+    ],
+    [
+     39.02,
+     [
+      6,
+      9,
+      0
+     ],
+     [
+      5,
+      10,
+      0
+     ]
+    ],
+    [
+     39.13,
+     [
+      6,
+      15,
+      1
+     ],
+     [
+      5,
+      15,
+      1
+     ]
+    ],
+    [
+     41.36,
+     [
+      8,
+      -4,
+      0
+     ],
+     [
+      5,
+      -4,
+      0
+     ]
+    ],
+    [
+     46.28,
+     [
+      11,
+      10,
+      0
+     ],
+     [
+      10,
+      10,
+      0
+     ]
+    ],
+    [
+     46.39,
+     [
+      11,
+      0,
+      0
+     ],
+     [
+      10,
+      0,
+      0
+     ]
+    ],
+    [
+     60.59,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     60.7,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     73.2,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     73.31,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     105.8,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     105.91,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     111.81,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     111.92,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     112.32,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     112.43,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.33,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.44,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     133.04,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     133.15,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     136.45,
+     [
+      23,
+      61,
+      0
+     ],
+     [
+      23,
+      61,
+      0
+     ]
+    ],
+    [
+     136.56,
+     [
+      23,
+      22,
+      0
+     ],
+     [
+      23,
+      22,
+      0
+     ]
+    ],
+    [
+     143.85,
+     [
+      28,
+      24,
+      0
+     ],
+     [
+      24,
+      24,
+      0
+     ]
+    ],
+    [
+     145.0,
+     [
+      28,
+      36,
+      1
+     ],
+     [
+      24,
+      36,
+      0
+     ]
+    ],
+    [
+     145.61,
+     [
+      28,
+      25,
+      0
+     ],
+     [
+      24,
+      25,
+      0
+     ]
+    ],
+    [
+     145.72,
+     [
+      28,
+      27,
+      0
+     ],
+     [
+      24,
+      30,
+      0
+     ]
+    ],
+    [
+     153.0,
+     [
+      28,
+      38,
+      0
+     ],
+     [
+      24,
+      39,
+      0
+     ]
+    ],
+    [
+     153.11,
+     [
+      28,
+      0,
+      0
+     ],
+     [
+      24,
+      0,
+      0
+     ]
+    ],
+    [
+     156.71,
+     [
+      28,
+      1,
+      0
+     ],
+     [
+      24,
+      1,
+      0
+     ]
+    ],
+    [
+     156.82,
+     [
+      28,
+      1,
+      0
+     ],
+     [
+      24,
+      1,
+      0
+     ]
+    ],
+    [
+     171.47,
+     [
+      28,
+      4,
+      0
+     ],
+     [
+      26,
+      4,
+      0
+     ]
+    ],
+    [
+     171.58,
+     [
+      28,
+      4,
+      0
+     ],
+     [
+      26,
+      5,
+      0
+     ]
+    ],
+    [
+     175.88,
+     [
+      29,
+      6,
+      0
+     ],
+     [
+      26,
+      6,
+      0
+     ]
+    ],
+    [
+     175.99,
+     [
+      29,
+      13,
+      1
+     ],
+     [
+      26,
+      13,
+      1
+     ]
+    ],
+    [
+     185.37,
+     [
+      30,
+      15,
+      1
+     ],
+     [
+      29,
+      15,
+      2
+     ]
+    ],
+    [
+     185.48,
+     [
+      30,
+      15,
+      1
+     ],
+     [
+      29,
+      15,
+      2
+     ]
+    ],
+    [
+     196.84,
+     [
+      32,
+      41,
+      1
+     ],
+     [
+      29,
+      41,
+      3
+     ]
+    ],
+    [
+     196.95,
+     [
+      32,
+      41,
+      1
+     ],
+     [
+      29,
+      41,
+      3
+     ]
+    ],
+    [
+     197.51,
+     [
+      32,
+      41,
+      2
+     ],
+     [
+      29,
+      41,
+      3
+     ]
+    ],
+    [
+     197.62,
+     [
+      32,
+      13,
+      1
+     ],
+     [
+      29,
+      13,
+      2
+     ]
+    ],
+    [
+     198.57,
+     [
+      33,
+      13,
+      1
+     ],
+     [
+      30,
+      13,
+      2
+     ]
+    ],
+    [
+     198.68,
+     [
+      33,
+      13,
+      1
+     ],
+     [
+      31,
+      13,
+      2
+     ]
+    ],
+    [
+     199.05,
+     [
+      33,
+      0,
+      0
+     ],
+     [
+      31,
+      0,
+      1
+     ]
+    ],
+    [
+     199.16,
+     [
+      33,
+      0,
+      0
+     ],
+     [
+      31,
+      0,
+      1
+     ]
+    ],
+    [
+     199.63,
+     [
+      33,
+      10,
+      0
+     ],
+     [
+      31,
+      11,
+      1
+     ]
+    ],
+    [
+     199.74,
+     [
+      33,
+      0,
+      0
+     ],
+     [
+      31,
+      0,
+      1
+     ]
+    ]
+   ],
+   "timing": [
+    {
+     "t": 102.0,
+     "event": "spawn",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      10,
+      0
+     ],
+     "route": 22
+    },
+    {
+     "t": 108.0,
+     "event": "block",
+     "id": 19,
+     "name": "斬業ホシグマ"
+    },
+    {
+     "t": 112.4,
+     "event": "spawn",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8,
+      4
+     ],
+     "route": 19
+    },
+    {
+     "t": 114.0,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8.0,
+      4.768529449999993
+     ]
+    },
+    {
+     "t": 127.6,
+     "event": "kill",
+     "source": "トラゴーディア",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      6.580000000000006,
+      0.0
+     ]
+    },
+    {
+     "t": 198.4,
+     "event": "spawn",
+     "id": 44,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8,
+      4
+     ],
+     "route": 19
+    },
+    {
+     "t": 203.4,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 44,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8.754999999999985,
+      5.0
+     ]
+    }
+   ],
+   "deaths": [
+    {
+     "t": 179.1,
+     "name": "トラゴーディア"
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "hz": 10,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "kills": 36,
+   "end": 206.1,
+   "finish": null,
+   "life": 0,
+   "first_leak": [
+    {
+     "t": 206.1,
+     "id": 34,
+     "name": "浪裏玄跳",
+     "hp": 29056.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "compare": [
+    [
+     0.0,
+     [
+      0,
+      0,
+      3
+     ],
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     4.3,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     4.41,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     7.65,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     7.76,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     8.36,
+     [
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    [
+     8.64,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     8.75,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     9.25,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -3,
+      0
+     ]
+    ],
+    [
+     12.75,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -1,
+      0
+     ]
+    ],
+    [
+     14.05,
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     18.12,
+     [
+      0,
+      9,
+      0
+     ],
+     [
+      0,
+      9,
+      0
+     ]
+    ],
+    [
+     18.23,
+     [
+      0,
+      13,
+      1
+     ],
+     [
+      0,
+      14,
+      1
+     ]
+    ],
+    [
+     18.98,
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     19.09,
+     [
+      0,
+      5,
+      0
+     ],
+     [
+      0,
+      6,
+      0
+     ]
+    ],
+    [
+     27.08,
+     [
+      2,
+      15,
+      0
+     ],
+     [
+      2,
+      16,
+      0
+     ]
+    ],
+    [
+     27.19,
+     [
+      2,
+      -5,
+      0
+     ],
+     [
+      2,
+      -4,
+      0
+     ]
+    ],
+    [
+     37.49,
+     [
+      6,
+      7,
+      0
+     ],
+     [
+      5,
+      8,
+      0
+     ]
+    ],
+    [
+     39.02,
+     [
+      6,
+      9,
+      0
+     ],
+     [
+      5,
+      11,
+      0
+     ]
+    ],
+    [
+     39.13,
+     [
+      6,
+      15,
+      1
+     ],
+     [
+      5,
+      16,
+      1
+     ]
+    ],
+    [
+     41.36,
+     [
+      8,
+      -4,
+      0
+     ],
+     [
+      5,
+      -3,
+      0
+     ]
+    ],
+    [
+     46.28,
+     [
+      11,
+      10,
+      0
+     ],
+     [
+      10,
+      11,
+      0
+     ]
+    ],
+    [
+     46.39,
+     [
+      11,
+      0,
+      0
+     ],
+     [
+      10,
+      0,
+      0
+     ]
+    ],
+    [
+     60.59,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     60.7,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     73.2,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     73.31,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     105.8,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     105.91,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     111.81,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     111.92,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     112.32,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     112.43,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.33,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.44,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     133.04,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     133.15,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     136.45,
+     [
+      23,
+      61,
+      0
+     ],
+     [
+      23,
+      61,
+      0
+     ]
+    ],
+    [
+     136.56,
+     [
+      23,
+      22,
+      0
+     ],
+     [
+      23,
+      22,
+      0
+     ]
+    ],
+    [
+     143.85,
+     [
+      28,
+      24,
+      0
+     ],
+     [
+      24,
+      24,
+      0
+     ]
+    ],
+    [
+     145.0,
+     [
+      28,
+      36,
+      1
+     ],
+     [
+      24,
+      36,
+      0
+     ]
+    ],
+    [
+     145.61,
+     [
+      28,
+      25,
+      0
+     ],
+     [
+      24,
+      25,
+      0
+     ]
+    ],
+    [
+     145.72,
+     [
+      28,
+      27,
+      0
+     ],
+     [
+      24,
+      30,
+      0
+     ]
+    ],
+    [
+     153.0,
+     [
+      28,
+      38,
+      0
+     ],
+     [
+      24,
+      40,
+      0
+     ]
+    ],
+    [
+     153.11,
+     [
+      28,
+      0,
+      0
+     ],
+     [
+      24,
+      0,
+      0
+     ]
+    ],
+    [
+     156.71,
+     [
+      28,
+      1,
+      0
+     ],
+     [
+      24,
+      1,
+      0
+     ]
+    ],
+    [
+     156.82,
+     [
+      28,
+      1,
+      0
+     ],
+     [
+      24,
+      1,
+      0
+     ]
+    ],
+    [
+     171.47,
+     [
+      28,
+      4,
+      0
+     ],
+     [
+      26,
+      5,
+      0
+     ]
+    ],
+    [
+     171.58,
+     [
+      28,
+      4,
+      0
+     ],
+     [
+      26,
+      5,
+      0
+     ]
+    ],
+    [
+     175.88,
+     [
+      29,
+      6,
+      0
+     ],
+     [
+      26,
+      6,
+      0
+     ]
+    ],
+    [
+     175.99,
+     [
+      29,
+      13,
+      1
+     ],
+     [
+      26,
+      13,
+      1
+     ]
+    ],
+    [
+     185.37,
+     [
+      30,
+      15,
+      1
+     ],
+     [
+      29,
+      15,
+      2
+     ]
+    ],
+    [
+     185.48,
+     [
+      30,
+      15,
+      1
+     ],
+     [
+      29,
+      15,
+      2
+     ]
+    ],
+    [
+     196.84,
+     [
+      32,
+      41,
+      1
+     ],
+     [
+      29,
+      41,
+      3
+     ]
+    ],
+    [
+     196.95,
+     [
+      32,
+      41,
+      1
+     ],
+     [
+      29,
+      41,
+      3
+     ]
+    ],
+    [
+     197.51,
+     [
+      32,
+      41,
+      2
+     ],
+     [
+      29,
+      41,
+      3
+     ]
+    ],
+    [
+     197.62,
+     [
+      32,
+      13,
+      1
+     ],
+     [
+      29,
+      13,
+      2
+     ]
+    ],
+    [
+     198.57,
+     [
+      33,
+      13,
+      1
+     ],
+     [
+      30,
+      13,
+      2
+     ]
+    ],
+    [
+     198.68,
+     [
+      33,
+      13,
+      1
+     ],
+     [
+      31,
+      13,
+      2
+     ]
+    ],
+    [
+     199.05,
+     [
+      33,
+      0,
+      0
+     ],
+     [
+      31,
+      0,
+      1
+     ]
+    ],
+    [
+     199.16,
+     [
+      33,
+      0,
+      0
+     ],
+     [
+      31,
+      0,
+      1
+     ]
+    ],
+    [
+     199.63,
+     [
+      33,
+      10,
+      0
+     ],
+     [
+      31,
+      10,
+      1
+     ]
+    ],
+    [
+     199.74,
+     [
+      33,
+      0,
+      0
+     ],
+     [
+      31,
+      0,
+      1
+     ]
+    ]
+   ],
+   "timing": [
+    {
+     "t": 102.0,
+     "event": "spawn",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      10,
+      0
+     ],
+     "route": 22
+    },
+    {
+     "t": 106.2,
+     "event": "block",
+     "id": 19,
+     "name": "斬業ホシグマ"
+    },
+    {
+     "t": 112.4,
+     "event": "spawn",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8,
+      4
+     ],
+     "route": 19
+    },
+    {
+     "t": 114.0,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8.0,
+      4.780000000000001
+     ]
+    },
+    {
+     "t": 127.9,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      7.659999999999984,
+      0.0
+     ]
+    },
+    {
+     "t": 198.3,
+     "event": "spawn",
+     "id": 44,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8,
+      4
+     ],
+     "route": 19
+    },
+    {
+     "t": 203.2,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 44,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8.755000000000004,
+      5.0
+     ]
+    }
+   ],
+   "deaths": [
+    {
+     "t": 179.1,
+     "name": "トラゴーディア"
+    }
+   ]
+  },
+  {
+   "seed": 0,
+   "hz": 20,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "kills": 23,
+   "end": 144.15,
+   "finish": null,
+   "life": 0,
+   "first_leak": [
+    {
+     "t": 144.15,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 10779.9,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "compare": [
+    [
+     0.0,
+     [
+      0,
+      0,
+      3
+     ],
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     4.3,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     4.41,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     7.65,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     7.76,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     8.36,
+     [
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    [
+     8.64,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     8.75,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     9.25,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -3,
+      0
+     ]
+    ],
+    [
+     12.75,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -1,
+      0
+     ]
+    ],
+    [
+     14.05,
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     18.12,
+     [
+      0,
+      9,
+      0
+     ],
+     [
+      0,
+      9,
+      0
+     ]
+    ],
+    [
+     18.23,
+     [
+      0,
+      13,
+      1
+     ],
+     [
+      0,
+      14,
+      1
+     ]
+    ],
+    [
+     18.98,
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     19.09,
+     [
+      0,
+      5,
+      0
+     ],
+     [
+      0,
+      6,
+      0
+     ]
+    ],
+    [
+     27.08,
+     [
+      2,
+      15,
+      0
+     ],
+     [
+      2,
+      16,
+      0
+     ]
+    ],
+    [
+     27.19,
+     [
+      2,
+      -5,
+      0
+     ],
+     [
+      2,
+      -4,
+      0
+     ]
+    ],
+    [
+     37.49,
+     [
+      6,
+      7,
+      0
+     ],
+     [
+      5,
+      8,
+      0
+     ]
+    ],
+    [
+     39.02,
+     [
+      6,
+      9,
+      0
+     ],
+     [
+      5,
+      11,
+      0
+     ]
+    ],
+    [
+     39.13,
+     [
+      6,
+      15,
+      1
+     ],
+     [
+      5,
+      16,
+      1
+     ]
+    ],
+    [
+     41.36,
+     [
+      8,
+      -4,
+      0
+     ],
+     [
+      5,
+      -3,
+      0
+     ]
+    ],
+    [
+     46.28,
+     [
+      11,
+      10,
+      0
+     ],
+     [
+      10,
+      11,
+      0
+     ]
+    ],
+    [
+     46.39,
+     [
+      11,
+      0,
+      0
+     ],
+     [
+      10,
+      0,
+      0
+     ]
+    ],
+    [
+     60.59,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     60.7,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     73.2,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     73.31,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     105.8,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     105.91,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     111.81,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     111.92,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     112.32,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     112.43,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.33,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.44,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      17,
+      37,
+      0
+     ]
+    ],
+    [
+     133.04,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     133.15,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     136.45,
+     [
+      23,
+      61,
+      0
+     ],
+     [
+      22,
+      61,
+      0
+     ]
+    ],
+    [
+     136.56,
+     [
+      23,
+      22,
+      0
+     ],
+     [
+      22,
+      22,
+      0
+     ]
+    ],
+    [
+     143.85,
+     [
+      28,
+      24,
+      0
+     ],
+     [
+      23,
+      24,
+      0
+     ]
+    ]
+   ],
+   "timing": [
+    {
+     "t": 102.0,
+     "event": "spawn",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      10,
+      0
+     ],
+     "route": 22
+    },
+    {
+     "t": 106.2,
+     "event": "block",
+     "id": 19,
+     "name": "斬業ホシグマ"
+    },
+    {
+     "t": 112.35,
+     "event": "spawn",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8,
+      4
+     ],
+     "route": 19
+    },
+    {
+     "t": 113.95,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8.0,
+      4.812499999999999
+     ]
+    },
+    {
+     "t": 127.8,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      7.660000000000036,
+      0.0
+     ]
+    }
+   ],
+   "deaths": []
+  },
+  {
+   "seed": 0,
+   "hz": 30,
+   "strict": "INVALID",
+   "prefix": "INVALID",
+   "kills": 30,
+   "end": 197.62,
+   "finish": null,
+   "life": 1,
+   "first_leak": [],
+   "errors": [
+    {
+     "t": 197.62,
+     "reason": "absent or wrong slot",
+     "action": {
+      "op": "skill",
+      "t": 197.62,
+      "name": "マントラ",
+      "slot": 3
+     }
+    }
+   ],
+   "compare": [
+    [
+     0.0,
+     [
+      0,
+      0,
+      3
+     ],
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     4.3,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     4.41,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     7.65,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     7.76,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     8.36,
+     [
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    [
+     8.64,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     8.75,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     9.25,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -3,
+      0
+     ]
+    ],
+    [
+     12.75,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -1,
+      0
+     ]
+    ],
+    [
+     14.05,
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     18.12,
+     [
+      0,
+      9,
+      0
+     ],
+     [
+      0,
+      9,
+      0
+     ]
+    ],
+    [
+     18.23,
+     [
+      0,
+      13,
+      1
+     ],
+     [
+      0,
+      14,
+      1
+     ]
+    ],
+    [
+     18.98,
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     19.09,
+     [
+      0,
+      5,
+      0
+     ],
+     [
+      0,
+      6,
+      0
+     ]
+    ],
+    [
+     27.08,
+     [
+      2,
+      15,
+      0
+     ],
+     [
+      2,
+      16,
+      0
+     ]
+    ],
+    [
+     27.19,
+     [
+      2,
+      -5,
+      0
+     ],
+     [
+      2,
+      -4,
+      0
+     ]
+    ],
+    [
+     37.49,
+     [
+      6,
+      7,
+      0
+     ],
+     [
+      5,
+      8,
+      0
+     ]
+    ],
+    [
+     39.02,
+     [
+      6,
+      9,
+      0
+     ],
+     [
+      5,
+      11,
+      0
+     ]
+    ],
+    [
+     39.13,
+     [
+      6,
+      15,
+      1
+     ],
+     [
+      5,
+      16,
+      1
+     ]
+    ],
+    [
+     41.36,
+     [
+      8,
+      -4,
+      0
+     ],
+     [
+      5,
+      -3,
+      0
+     ]
+    ],
+    [
+     46.28,
+     [
+      11,
+      10,
+      0
+     ],
+     [
+      10,
+      11,
+      0
+     ]
+    ],
+    [
+     46.39,
+     [
+      11,
+      0,
+      0
+     ],
+     [
+      10,
+      0,
+      0
+     ]
+    ],
+    [
+     60.59,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     60.7,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     73.2,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     73.31,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     105.8,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     105.91,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     111.81,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     111.92,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     112.32,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     112.43,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.33,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.44,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     133.04,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     133.15,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     136.45,
+     [
+      23,
+      61,
+      0
+     ],
+     [
+      22,
+      61,
+      0
+     ]
+    ],
+    [
+     136.56,
+     [
+      23,
+      22,
+      0
+     ],
+     [
+      22,
+      22,
+      0
+     ]
+    ],
+    [
+     143.85,
+     [
+      28,
+      24,
+      0
+     ],
+     [
+      24,
+      24,
+      0
+     ]
+    ],
+    [
+     145.0,
+     [
+      28,
+      36,
+      1
+     ],
+     [
+      24,
+      36,
+      0
+     ]
+    ],
+    [
+     145.61,
+     [
+      28,
+      25,
+      0
+     ],
+     [
+      24,
+      25,
+      0
+     ]
+    ],
+    [
+     145.72,
+     [
+      28,
+      27,
+      0
+     ],
+     [
+      24,
+      30,
+      0
+     ]
+    ],
+    [
+     153.0,
+     [
+      28,
+      38,
+      0
+     ],
+     [
+      24,
+      40,
+      0
+     ]
+    ],
+    [
+     153.11,
+     [
+      28,
+      0,
+      0
+     ],
+     [
+      24,
+      0,
+      0
+     ]
+    ],
+    [
+     156.71,
+     [
+      28,
+      1,
+      0
+     ],
+     [
+      24,
+      1,
+      0
+     ]
+    ],
+    [
+     156.82,
+     [
+      28,
+      1,
+      0
+     ],
+     [
+      24,
+      1,
+      0
+     ]
+    ],
+    [
+     171.47,
+     [
+      28,
+      4,
+      0
+     ],
+     [
+      25,
+      5,
+      0
+     ]
+    ],
+    [
+     171.58,
+     [
+      28,
+      4,
+      0
+     ],
+     [
+      25,
+      5,
+      0
+     ]
+    ],
+    [
+     175.88,
+     [
+      29,
+      6,
+      0
+     ],
+     [
+      26,
+      6,
+      0
+     ]
+    ],
+    [
+     175.99,
+     [
+      29,
+      13,
+      1
+     ],
+     [
+      26,
+      13,
+      1
+     ]
+    ],
+    [
+     185.37,
+     [
+      30,
+      15,
+      1
+     ],
+     [
+      30,
+      15,
+      2
+     ]
+    ],
+    [
+     185.48,
+     [
+      30,
+      15,
+      1
+     ],
+     [
+      30,
+      15,
+      2
+     ]
+    ],
+    [
+     196.84,
+     [
+      32,
+      41,
+      1
+     ],
+     [
+      30,
+      41,
+      3
+     ]
+    ],
+    [
+     196.95,
+     [
+      32,
+      41,
+      1
+     ],
+     [
+      30,
+      41,
+      3
+     ]
+    ],
+    [
+     197.51,
+     [
+      32,
+      41,
+      2
+     ],
+     [
+      30,
+      41,
+      4
+     ]
+    ],
+    [
+     197.62,
+     [
+      32,
+      13,
+      1
+     ],
+     [
+      30,
+      41,
+      4
+     ]
+    ]
+   ],
+   "timing": [
+    {
+     "t": 102.0,
+     "event": "spawn",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      10,
+      0
+     ],
+     "route": 22
+    },
+    {
+     "t": 106.1666667,
+     "event": "block",
+     "id": 19,
+     "name": "斬業ホシグマ"
+    },
+    {
+     "t": 112.3666667,
+     "event": "spawn",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8,
+      4
+     ],
+     "route": 19
+    },
+    {
+     "t": 113.9333333,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8.0,
+      4.801666645000008
+     ]
+    },
+    {
+     "t": 127.3333333,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      7.679999979999973,
+      0.0
+     ]
+    }
+   ],
+   "deaths": [
+    {
+     "t": 179.1666667,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 197.1666667,
+     "name": "マントラ"
+    }
+   ]
+  },
+  {
+   "seed": 14,
+   "hz": 5,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "kills": 33,
+   "end": 205.4,
+   "finish": null,
+   "life": 0,
+   "first_leak": [
+    {
+     "t": 205.4,
+     "id": 34,
+     "name": "浪裏玄跳",
+     "hp": 29178.2,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "compare": [
+    [
+     0.0,
+     [
+      0,
+      0,
+      3
+     ],
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     4.3,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     4.41,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     7.65,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     7.76,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     8.36,
+     [
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    [
+     8.64,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     8.75,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     9.25,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -3,
+      0
+     ]
+    ],
+    [
+     12.75,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -2,
+      0
+     ]
+    ],
+    [
+     14.05,
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     18.12,
+     [
+      0,
+      9,
+      0
+     ],
+     [
+      0,
+      9,
+      0
+     ]
+    ],
+    [
+     18.23,
+     [
+      0,
+      13,
+      1
+     ],
+     [
+      0,
+      13,
+      1
+     ]
+    ],
+    [
+     18.98,
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      -1,
+      0
+     ]
+    ],
+    [
+     19.09,
+     [
+      0,
+      5,
+      0
+     ],
+     [
+      0,
+      5,
+      0
+     ]
+    ],
+    [
+     27.08,
+     [
+      2,
+      15,
+      0
+     ],
+     [
+      2,
+      15,
+      0
+     ]
+    ],
+    [
+     27.19,
+     [
+      2,
+      -5,
+      0
+     ],
+     [
+      2,
+      -5,
+      0
+     ]
+    ],
+    [
+     37.49,
+     [
+      6,
+      7,
+      0
+     ],
+     [
+      5,
+      7,
+      0
+     ]
+    ],
+    [
+     39.02,
+     [
+      6,
+      9,
+      0
+     ],
+     [
+      5,
+      10,
+      0
+     ]
+    ],
+    [
+     39.13,
+     [
+      6,
+      15,
+      1
+     ],
+     [
+      5,
+      15,
+      1
+     ]
+    ],
+    [
+     41.36,
+     [
+      8,
+      -4,
+      0
+     ],
+     [
+      5,
+      -4,
+      0
+     ]
+    ],
+    [
+     46.28,
+     [
+      11,
+      10,
+      0
+     ],
+     [
+      10,
+      10,
+      0
+     ]
+    ],
+    [
+     46.39,
+     [
+      11,
+      0,
+      0
+     ],
+     [
+      10,
+      0,
+      0
+     ]
+    ],
+    [
+     60.59,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     60.7,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     73.2,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     73.31,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     105.8,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     105.91,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     111.81,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     111.92,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     112.32,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     112.43,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.33,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.44,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     133.04,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     133.15,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     136.45,
+     [
+      23,
+      61,
+      0
+     ],
+     [
+      23,
+      61,
+      0
+     ]
+    ],
+    [
+     136.56,
+     [
+      23,
+      22,
+      0
+     ],
+     [
+      23,
+      22,
+      0
+     ]
+    ],
+    [
+     143.85,
+     [
+      28,
+      24,
+      0
+     ],
+     [
+      24,
+      24,
+      0
+     ]
+    ],
+    [
+     145.0,
+     [
+      28,
+      36,
+      1
+     ],
+     [
+      24,
+      36,
+      0
+     ]
+    ],
+    [
+     145.61,
+     [
+      28,
+      25,
+      0
+     ],
+     [
+      24,
+      25,
+      0
+     ]
+    ],
+    [
+     145.72,
+     [
+      28,
+      27,
+      0
+     ],
+     [
+      24,
+      30,
+      0
+     ]
+    ],
+    [
+     153.0,
+     [
+      28,
+      38,
+      0
+     ],
+     [
+      24,
+      39,
+      0
+     ]
+    ],
+    [
+     153.11,
+     [
+      28,
+      0,
+      0
+     ],
+     [
+      24,
+      0,
+      0
+     ]
+    ],
+    [
+     156.71,
+     [
+      28,
+      1,
+      0
+     ],
+     [
+      24,
+      1,
+      0
+     ]
+    ],
+    [
+     156.82,
+     [
+      28,
+      1,
+      0
+     ],
+     [
+      24,
+      1,
+      0
+     ]
+    ],
+    [
+     171.47,
+     [
+      28,
+      4,
+      0
+     ],
+     [
+      26,
+      4,
+      0
+     ]
+    ],
+    [
+     171.58,
+     [
+      28,
+      4,
+      0
+     ],
+     [
+      26,
+      5,
+      0
+     ]
+    ],
+    [
+     175.88,
+     [
+      29,
+      6,
+      0
+     ],
+     [
+      26,
+      6,
+      0
+     ]
+    ],
+    [
+     175.99,
+     [
+      29,
+      13,
+      1
+     ],
+     [
+      26,
+      13,
+      1
+     ]
+    ],
+    [
+     185.37,
+     [
+      30,
+      15,
+      1
+     ],
+     [
+      28,
+      15,
+      2
+     ]
+    ],
+    [
+     185.48,
+     [
+      30,
+      15,
+      1
+     ],
+     [
+      28,
+      15,
+      2
+     ]
+    ],
+    [
+     196.84,
+     [
+      32,
+      41,
+      1
+     ],
+     [
+      28,
+      41,
+      3
+     ]
+    ],
+    [
+     196.95,
+     [
+      32,
+      41,
+      1
+     ],
+     [
+      28,
+      41,
+      3
+     ]
+    ],
+    [
+     197.51,
+     [
+      32,
+      41,
+      2
+     ],
+     [
+      28,
+      41,
+      3
+     ]
+    ],
+    [
+     197.62,
+     [
+      32,
+      13,
+      1
+     ],
+     [
+      28,
+      13,
+      2
+     ]
+    ],
+    [
+     198.57,
+     [
+      33,
+      13,
+      1
+     ],
+     [
+      29,
+      13,
+      2
+     ]
+    ],
+    [
+     198.68,
+     [
+      33,
+      13,
+      1
+     ],
+     [
+      30,
+      13,
+      2
+     ]
+    ],
+    [
+     199.05,
+     [
+      33,
+      0,
+      0
+     ],
+     [
+      30,
+      0,
+      1
+     ]
+    ],
+    [
+     199.16,
+     [
+      33,
+      0,
+      0
+     ],
+     [
+      30,
+      0,
+      1
+     ]
+    ],
+    [
+     199.63,
+     [
+      33,
+      10,
+      0
+     ],
+     [
+      30,
+      11,
+      1
+     ]
+    ],
+    [
+     199.74,
+     [
+      33,
+      0,
+      0
+     ],
+     [
+      30,
+      0,
+      1
+     ]
+    ]
+   ],
+   "timing": [
+    {
+     "t": 102.0,
+     "event": "spawn",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      10,
+      0
+     ],
+     "route": 22
+    },
+    {
+     "t": 108.0,
+     "event": "block",
+     "id": 19,
+     "name": "斬業ホシグマ"
+    },
+    {
+     "t": 112.4,
+     "event": "spawn",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8,
+      4
+     ],
+     "route": 19
+    },
+    {
+     "t": 114.0,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8.0,
+      4.768529449999993
+     ]
+    },
+    {
+     "t": 127.6,
+     "event": "kill",
+     "source": "トラゴーディア",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      6.580000000000006,
+      0.0
+     ]
+    },
+    {
+     "t": 198.4,
+     "event": "spawn",
+     "id": 44,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8,
+      4
+     ],
+     "route": 19
+    }
+   ],
+   "deaths": [
+    {
+     "t": 179.1,
+     "name": "トラゴーディア"
+    }
+   ]
+  },
+  {
+   "seed": 14,
+   "hz": 10,
+   "strict": "INVALID",
+   "prefix": "VICTORY",
+   "kills": 57,
+   "end": 299.36,
+   "finish": 296.5,
+   "life": 1,
+   "first_leak": [],
+   "errors": [
+    {
+     "t": 299.36,
+     "reason": "operation after clear",
+     "action": {
+      "op": "retreat",
+      "t": 299.36,
+      "name": "サイラッハ"
+     }
+    }
+   ],
+   "executed": 69,
+   "skipped": 2,
+   "remaining": {},
+   "compare": [
+    [
+     0.0,
+     [
+      0,
+      0,
+      3
+     ],
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     4.3,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     4.41,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     7.65,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     7.76,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     8.36,
+     [
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    [
+     8.64,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     8.75,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     9.25,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -3,
+      0
+     ]
+    ],
+    [
+     12.75,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -1,
+      0
+     ]
+    ],
+    [
+     14.05,
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     18.12,
+     [
+      0,
+      9,
+      0
+     ],
+     [
+      0,
+      9,
+      0
+     ]
+    ],
+    [
+     18.23,
+     [
+      0,
+      13,
+      1
+     ],
+     [
+      0,
+      14,
+      1
+     ]
+    ],
+    [
+     18.98,
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     19.09,
+     [
+      0,
+      5,
+      0
+     ],
+     [
+      0,
+      6,
+      0
+     ]
+    ],
+    [
+     27.08,
+     [
+      2,
+      15,
+      0
+     ],
+     [
+      2,
+      16,
+      0
+     ]
+    ],
+    [
+     27.19,
+     [
+      2,
+      -5,
+      0
+     ],
+     [
+      2,
+      -4,
+      0
+     ]
+    ],
+    [
+     37.49,
+     [
+      6,
+      7,
+      0
+     ],
+     [
+      5,
+      8,
+      0
+     ]
+    ],
+    [
+     39.02,
+     [
+      6,
+      9,
+      0
+     ],
+     [
+      5,
+      11,
+      0
+     ]
+    ],
+    [
+     39.13,
+     [
+      6,
+      15,
+      1
+     ],
+     [
+      5,
+      16,
+      1
+     ]
+    ],
+    [
+     41.36,
+     [
+      8,
+      -4,
+      0
+     ],
+     [
+      5,
+      -3,
+      0
+     ]
+    ],
+    [
+     46.28,
+     [
+      11,
+      10,
+      0
+     ],
+     [
+      10,
+      11,
+      0
+     ]
+    ],
+    [
+     46.39,
+     [
+      11,
+      0,
+      0
+     ],
+     [
+      10,
+      0,
+      0
+     ]
+    ],
+    [
+     60.59,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     60.7,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     73.2,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     73.31,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     105.8,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     105.91,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     111.81,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     111.92,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     112.32,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     112.43,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.33,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.44,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     133.04,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     133.15,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     136.45,
+     [
+      23,
+      61,
+      0
+     ],
+     [
+      23,
+      61,
+      0
+     ]
+    ],
+    [
+     136.56,
+     [
+      23,
+      22,
+      0
+     ],
+     [
+      23,
+      22,
+      0
+     ]
+    ],
+    [
+     143.85,
+     [
+      28,
+      24,
+      0
+     ],
+     [
+      24,
+      24,
+      0
+     ]
+    ],
+    [
+     145.0,
+     [
+      28,
+      36,
+      1
+     ],
+     [
+      24,
+      36,
+      0
+     ]
+    ],
+    [
+     145.61,
+     [
+      28,
+      25,
+      0
+     ],
+     [
+      24,
+      25,
+      0
+     ]
+    ],
+    [
+     145.72,
+     [
+      28,
+      27,
+      0
+     ],
+     [
+      24,
+      30,
+      0
+     ]
+    ],
+    [
+     153.0,
+     [
+      28,
+      38,
+      0
+     ],
+     [
+      24,
+      40,
+      0
+     ]
+    ],
+    [
+     153.11,
+     [
+      28,
+      0,
+      0
+     ],
+     [
+      24,
+      0,
+      0
+     ]
+    ],
+    [
+     156.71,
+     [
+      28,
+      1,
+      0
+     ],
+     [
+      24,
+      1,
+      0
+     ]
+    ],
+    [
+     156.82,
+     [
+      28,
+      1,
+      0
+     ],
+     [
+      24,
+      1,
+      0
+     ]
+    ],
+    [
+     171.47,
+     [
+      28,
+      4,
+      0
+     ],
+     [
+      26,
+      5,
+      0
+     ]
+    ],
+    [
+     171.58,
+     [
+      28,
+      4,
+      0
+     ],
+     [
+      26,
+      5,
+      0
+     ]
+    ],
+    [
+     175.88,
+     [
+      29,
+      6,
+      0
+     ],
+     [
+      26,
+      6,
+      0
+     ]
+    ],
+    [
+     175.99,
+     [
+      29,
+      13,
+      1
+     ],
+     [
+      26,
+      13,
+      1
+     ]
+    ],
+    [
+     185.37,
+     [
+      30,
+      15,
+      1
+     ],
+     [
+      29,
+      15,
+      1
+     ]
+    ],
+    [
+     185.48,
+     [
+      30,
+      15,
+      1
+     ],
+     [
+      29,
+      15,
+      1
+     ]
+    ],
+    [
+     196.84,
+     [
+      32,
+      41,
+      1
+     ],
+     [
+      32,
+      41,
+      2
+     ]
+    ],
+    [
+     196.95,
+     [
+      32,
+      41,
+      1
+     ],
+     [
+      32,
+      41,
+      2
+     ]
+    ],
+    [
+     197.51,
+     [
+      32,
+      41,
+      2
+     ],
+     [
+      32,
+      41,
+      2
+     ]
+    ],
+    [
+     197.62,
+     [
+      32,
+      13,
+      1
+     ],
+     [
+      32,
+      13,
+      1
+     ]
+    ],
+    [
+     198.57,
+     [
+      33,
+      13,
+      1
+     ],
+     [
+      33,
+      13,
+      1
+     ]
+    ],
+    [
+     198.68,
+     [
+      33,
+      13,
+      1
+     ],
+     [
+      33,
+      13,
+      1
+     ]
+    ],
+    [
+     199.05,
+     [
+      33,
+      0,
+      0
+     ],
+     [
+      33,
+      0,
+      0
+     ]
+    ],
+    [
+     199.16,
+     [
+      33,
+      0,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ]
+    ],
+    [
+     199.63,
+     [
+      33,
+      10,
+      0
+     ],
+     [
+      34,
+      10,
+      0
+     ]
+    ],
+    [
+     199.74,
+     [
+      33,
+      0,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ]
+    ],
+    [
+     210.74,
+     [
+      42,
+      8,
+      0
+     ],
+     [
+      40,
+      8,
+      0
+     ]
+    ],
+    [
+     210.85,
+     [
+      42,
+      8,
+      0
+     ],
+     [
+      40,
+      9,
+      0
+     ]
+    ],
+    [
+     211.15,
+     [
+      42,
+      0,
+      0
+     ],
+     [
+      40,
+      0,
+      2
+     ]
+    ],
+    [
+     212.95,
+     [
+      42,
+      0,
+      0
+     ],
+     [
+      40,
+      0,
+      0
+     ]
+    ],
+    [
+     217.97,
+     [
+      42,
+      3,
+      0
+     ],
+     [
+      40,
+      3,
+      0
+     ]
+    ],
+    [
+     218.08,
+     [
+      42,
+      12,
+      1
+     ],
+     [
+      40,
+      12,
+      1
+     ]
+    ],
+    [
+     218.76,
+     [
+      42,
+      12,
+      1
+     ],
+     [
+      40,
+      13,
+      1
+     ]
+    ],
+    [
+     219.58,
+     [
+      42,
+      13,
+      1
+     ],
+     [
+      40,
+      14,
+      1
+     ]
+    ],
+    [
+     246.97,
+     [
+      45,
+      39,
+      1
+     ],
+     [
+      42,
+      40,
+      1
+     ]
+    ],
+    [
+     247.34,
+     [
+      45,
+      0,
+      1
+     ],
+     [
+      42,
+      0,
+      1
+     ]
+    ],
+    [
+     247.45,
+     [
+      45,
+      0,
+      1
+     ],
+     [
+      42,
+      0,
+      1
+     ]
+    ],
+    [
+     249.09,
+     [
+      46,
+      1,
+      1
+     ],
+     [
+      42,
+      0,
+      1
+     ]
+    ],
+    [
+     249.2,
+     [
+      46,
+      41,
+      2
+     ],
+     [
+      42,
+      40,
+      2
+     ]
+    ],
+    [
+     252.29,
+     [
+      46,
+      42,
+      2
+     ],
+     [
+      44,
+      41,
+      2
+     ]
+    ],
+    [
+     252.4,
+     [
+      46,
+      42,
+      2
+     ],
+     [
+      44,
+      41,
+      2
+     ]
+    ],
+    [
+     268.74,
+     [
+      46,
+      46,
+      2
+     ],
+     [
+      46,
+      45,
+      2
+     ]
+    ],
+    [
+     269.13,
+     [
+      46,
+      14,
+      1
+     ],
+     [
+      46,
+      13,
+      1
+     ]
+    ],
+    [
+     269.24,
+     [
+      46,
+      14,
+      1
+     ],
+     [
+      47,
+      13,
+      1
+     ]
+    ],
+    [
+     272.3,
+     [
+      47,
+      0,
+      0
+     ],
+     [
+      47,
+      -1,
+      0
+     ]
+    ],
+    [
+     272.41,
+     [
+      47,
+      0,
+      0
+     ],
+     [
+      48,
+      -1,
+      0
+     ]
+    ],
+    [
+     278.96,
+     [
+      52,
+      15,
+      0
+     ],
+     [
+      51,
+      14,
+      0
+     ]
+    ],
+    [
+     281.2,
+     [
+      52,
+      20,
+      0
+     ],
+     [
+      53,
+      19,
+      0
+     ]
+    ],
+    [
+     283.07,
+     [
+      52,
+      20,
+      0
+     ],
+     [
+      54,
+      19,
+      0
+     ]
+    ],
+    [
+     284.6,
+     [
+      53,
+      21,
+      0
+     ],
+     [
+      54,
+      20,
+      0
+     ]
+    ]
+   ],
+   "timing": [
+    {
+     "t": 102.0,
+     "event": "spawn",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      10,
+      0
+     ],
+     "route": 22
+    },
+    {
+     "t": 106.2,
+     "event": "block",
+     "id": 19,
+     "name": "斬業ホシグマ"
+    },
+    {
+     "t": 112.4,
+     "event": "spawn",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8,
+      4
+     ],
+     "route": 19
+    },
+    {
+     "t": 114.0,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8.0,
+      4.780000000000001
+     ]
+    },
+    {
+     "t": 127.9,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      7.659999999999984,
+      0.0
+     ]
+    },
+    {
+     "t": 198.3,
+     "event": "spawn",
+     "id": 44,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8,
+      4
+     ],
+     "route": 19
+    },
+    {
+     "t": 220.0,
+     "event": "kill",
+     "source": "印字",
+     "id": 44,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      9.0,
+      4.6730000000000045
+     ]
+    },
+    {
+     "t": 243.0,
+     "event": "spawn",
+     "id": 54,
+     "name": "旺財",
+     "pos": [
+      10,
+      0
+     ],
+     "route": 34
+    },
+    {
+     "t": 243.0,
+     "event": "spawn",
+     "id": 55,
+     "name": "旺財",
+     "pos": [
+      10,
+      2
+     ],
+     "route": 35
+    },
+    {
+     "t": 246.0,
+     "event": "aim",
+     "id": 54,
+     "target": "凛御シルバーアッシュ",
+     "pos": [
+      9.054999999999998,
+      0.0
+     ]
+    },
+    {
+     "t": 246.0,
+     "event": "aim",
+     "id": 55,
+     "target": "凛御シルバーアッシュ",
+     "pos": [
+      9.054999999999998,
+      2.0
+     ]
+    },
+    {
+     "t": 246.8,
+     "event": "coin",
+     "id": 54,
+     "target": "凛御シルバーアッシュ",
+     "due": 247.4,
+     "left": 1
+    },
+    {
+     "t": 246.8,
+     "event": "coin",
+     "id": 55,
+     "target": "凛御シルバーアッシュ",
+     "due": 247.4,
+     "left": 1
+    },
+    {
+     "t": 247.4,
+     "event": "coin_miss",
+     "id": 54,
+     "target": "凛御シルバーアッシュ"
+    },
+    {
+     "t": 247.4,
+     "event": "coin_miss",
+     "id": 55,
+     "target": "凛御シルバーアッシュ"
+    },
+    {
+     "t": 248.0,
+     "event": "aim",
+     "id": 54,
+     "target": "バグパイプ",
+     "pos": [
+      9,
+      0
+     ]
+    },
+    {
+     "t": 248.0,
+     "event": "aim",
+     "id": 55,
+     "target": "バグパイプ",
+     "pos": [
+      9,
+      2
+     ]
+    },
+    {
+     "t": 248.8,
+     "event": "coin",
+     "id": 54,
+     "target": "バグパイプ",
+     "due": 249.4,
+     "left": 0
+    },
+    {
+     "t": 248.8,
+     "event": "coin",
+     "id": 55,
+     "target": "バグパイプ",
+     "due": 249.4,
+     "left": 0
+    },
+    {
+     "t": 249.4,
+     "event": "coin_miss",
+     "id": 54,
+     "target": "バグパイプ"
+    },
+    {
+     "t": 249.4,
+     "event": "coin_miss",
+     "id": 55,
+     "target": "バグパイプ"
+    },
+    {
+     "t": 284.6,
+     "event": "block",
+     "id": 55,
+     "name": "彷徨の檻@4,0"
+    },
+    {
+     "t": 292.1,
+     "event": "block",
+     "id": 54,
+     "name": "彷徨の檻@6,0"
+    },
+    {
+     "t": 295.1,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 54,
+     "name": "旺財",
+     "pos": [
+      6.14,
+      0.0
+     ]
+    },
+    {
+     "t": 296.5,
+     "event": "kill",
+     "source": "トラゴーディア",
+     "id": 55,
+     "name": "旺財",
+     "pos": [
+      3.9095280000000057,
+      0.0
+     ]
+    }
+   ],
+   "deaths": []
+  },
+  {
+   "seed": 14,
+   "hz": 20,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "kills": 23,
+   "end": 144.15,
+   "finish": null,
+   "life": 0,
+   "first_leak": [
+    {
+     "t": 144.15,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 10779.9,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "compare": [
+    [
+     0.0,
+     [
+      0,
+      0,
+      3
+     ],
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     4.3,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     4.41,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     7.65,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     7.76,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     8.36,
+     [
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    [
+     8.64,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     8.75,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     9.25,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -3,
+      0
+     ]
+    ],
+    [
+     12.75,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -1,
+      0
+     ]
+    ],
+    [
+     14.05,
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     18.12,
+     [
+      0,
+      9,
+      0
+     ],
+     [
+      0,
+      9,
+      0
+     ]
+    ],
+    [
+     18.23,
+     [
+      0,
+      13,
+      1
+     ],
+     [
+      0,
+      14,
+      1
+     ]
+    ],
+    [
+     18.98,
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     19.09,
+     [
+      0,
+      5,
+      0
+     ],
+     [
+      0,
+      6,
+      0
+     ]
+    ],
+    [
+     27.08,
+     [
+      2,
+      15,
+      0
+     ],
+     [
+      2,
+      16,
+      0
+     ]
+    ],
+    [
+     27.19,
+     [
+      2,
+      -5,
+      0
+     ],
+     [
+      2,
+      -4,
+      0
+     ]
+    ],
+    [
+     37.49,
+     [
+      6,
+      7,
+      0
+     ],
+     [
+      5,
+      8,
+      0
+     ]
+    ],
+    [
+     39.02,
+     [
+      6,
+      9,
+      0
+     ],
+     [
+      5,
+      11,
+      0
+     ]
+    ],
+    [
+     39.13,
+     [
+      6,
+      15,
+      1
+     ],
+     [
+      5,
+      16,
+      1
+     ]
+    ],
+    [
+     41.36,
+     [
+      8,
+      -4,
+      0
+     ],
+     [
+      5,
+      -3,
+      0
+     ]
+    ],
+    [
+     46.28,
+     [
+      11,
+      10,
+      0
+     ],
+     [
+      10,
+      11,
+      0
+     ]
+    ],
+    [
+     46.39,
+     [
+      11,
+      0,
+      0
+     ],
+     [
+      10,
+      0,
+      0
+     ]
+    ],
+    [
+     60.59,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     60.7,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     73.2,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     73.31,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     105.8,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     105.91,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     111.81,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     111.92,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     112.32,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     112.43,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.33,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.44,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      17,
+      37,
+      0
+     ]
+    ],
+    [
+     133.04,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     133.15,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     136.45,
+     [
+      23,
+      61,
+      0
+     ],
+     [
+      22,
+      61,
+      0
+     ]
+    ],
+    [
+     136.56,
+     [
+      23,
+      22,
+      0
+     ],
+     [
+      22,
+      22,
+      0
+     ]
+    ],
+    [
+     143.85,
+     [
+      28,
+      24,
+      0
+     ],
+     [
+      23,
+      24,
+      0
+     ]
+    ]
+   ],
+   "timing": [
+    {
+     "t": 102.0,
+     "event": "spawn",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      10,
+      0
+     ],
+     "route": 22
+    },
+    {
+     "t": 106.2,
+     "event": "block",
+     "id": 19,
+     "name": "斬業ホシグマ"
+    },
+    {
+     "t": 112.35,
+     "event": "spawn",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8,
+      4
+     ],
+     "route": 19
+    },
+    {
+     "t": 113.95,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8.0,
+      4.812499999999999
+     ]
+    },
+    {
+     "t": 127.8,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      7.660000000000036,
+      0.0
+     ]
+    }
+   ],
+   "deaths": []
+  },
+  {
+   "seed": 14,
+   "hz": 30,
+   "strict": "INVALID",
+   "prefix": "INVALID",
+   "kills": 29,
+   "end": 197.62,
+   "finish": null,
+   "life": 1,
+   "first_leak": [],
+   "errors": [
+    {
+     "t": 197.62,
+     "reason": "absent or wrong slot",
+     "action": {
+      "op": "skill",
+      "t": 197.62,
+      "name": "マントラ",
+      "slot": 3
+     }
+    }
+   ],
+   "compare": [
+    [
+     0.0,
+     [
+      0,
+      0,
+      3
+     ],
+     [
+      0,
+      0,
+      3
+     ]
+    ],
+    [
+     4.3,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     4.41,
+     [
+      0,
+      1,
+      4
+     ],
+     [
+      0,
+      1,
+      4
+     ]
+    ],
+    [
+     7.65,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     7.76,
+     [
+      0,
+      -3,
+      3
+     ],
+     [
+      0,
+      -3,
+      3
+     ]
+    ],
+    [
+     8.36,
+     [
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      2
+     ]
+    ],
+    [
+     8.64,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     8.75,
+     [
+      0,
+      -3,
+      1
+     ],
+     [
+      0,
+      -3,
+      1
+     ]
+    ],
+    [
+     9.25,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -3,
+      0
+     ]
+    ],
+    [
+     12.75,
+     [
+      0,
+      -4,
+      0
+     ],
+     [
+      0,
+      -1,
+      0
+     ]
+    ],
+    [
+     14.05,
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     18.12,
+     [
+      0,
+      9,
+      0
+     ],
+     [
+      0,
+      9,
+      0
+     ]
+    ],
+    [
+     18.23,
+     [
+      0,
+      13,
+      1
+     ],
+     [
+      0,
+      14,
+      1
+     ]
+    ],
+    [
+     18.98,
+     [
+      0,
+      -1,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    [
+     19.09,
+     [
+      0,
+      5,
+      0
+     ],
+     [
+      0,
+      6,
+      0
+     ]
+    ],
+    [
+     27.08,
+     [
+      2,
+      15,
+      0
+     ],
+     [
+      2,
+      16,
+      0
+     ]
+    ],
+    [
+     27.19,
+     [
+      2,
+      -5,
+      0
+     ],
+     [
+      2,
+      -4,
+      0
+     ]
+    ],
+    [
+     37.49,
+     [
+      6,
+      7,
+      0
+     ],
+     [
+      5,
+      8,
+      0
+     ]
+    ],
+    [
+     39.02,
+     [
+      6,
+      9,
+      0
+     ],
+     [
+      5,
+      11,
+      0
+     ]
+    ],
+    [
+     39.13,
+     [
+      6,
+      15,
+      1
+     ],
+     [
+      5,
+      16,
+      1
+     ]
+    ],
+    [
+     41.36,
+     [
+      8,
+      -4,
+      0
+     ],
+     [
+      5,
+      -3,
+      0
+     ]
+    ],
+    [
+     46.28,
+     [
+      11,
+      10,
+      0
+     ],
+     [
+      10,
+      11,
+      0
+     ]
+    ],
+    [
+     46.39,
+     [
+      11,
+      0,
+      0
+     ],
+     [
+      10,
+      0,
+      0
+     ]
+    ],
+    [
+     60.59,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     60.7,
+     [
+      12,
+      6,
+      0
+     ],
+     [
+      13,
+      6,
+      0
+     ]
+    ],
+    [
+     73.2,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     73.31,
+     [
+      12,
+      9,
+      0
+     ],
+     [
+      13,
+      9,
+      0
+     ]
+    ],
+    [
+     105.8,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     105.91,
+     [
+      13,
+      35,
+      0
+     ],
+     [
+      13,
+      35,
+      0
+     ]
+    ],
+    [
+     111.81,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     111.92,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      15,
+      37,
+      0
+     ]
+    ],
+    [
+     112.32,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     112.43,
+     [
+      15,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.33,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     113.44,
+     [
+      17,
+      37,
+      0
+     ],
+     [
+      16,
+      37,
+      0
+     ]
+    ],
+    [
+     133.04,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     133.15,
+     [
+      23,
+      60,
+      0
+     ],
+     [
+      22,
+      60,
+      0
+     ]
+    ],
+    [
+     136.45,
+     [
+      23,
+      61,
+      0
+     ],
+     [
+      23,
+      61,
+      0
+     ]
+    ],
+    [
+     136.56,
+     [
+      23,
+      22,
+      0
+     ],
+     [
+      23,
+      22,
+      0
+     ]
+    ],
+    [
+     143.85,
+     [
+      28,
+      24,
+      0
+     ],
+     [
+      24,
+      24,
+      0
+     ]
+    ],
+    [
+     145.0,
+     [
+      28,
+      36,
+      1
+     ],
+     [
+      24,
+      36,
+      0
+     ]
+    ],
+    [
+     145.61,
+     [
+      28,
+      25,
+      0
+     ],
+     [
+      24,
+      25,
+      0
+     ]
+    ],
+    [
+     145.72,
+     [
+      28,
+      27,
+      0
+     ],
+     [
+      24,
+      30,
+      0
+     ]
+    ],
+    [
+     153.0,
+     [
+      28,
+      38,
+      0
+     ],
+     [
+      24,
+      40,
+      0
+     ]
+    ],
+    [
+     153.11,
+     [
+      28,
+      0,
+      0
+     ],
+     [
+      24,
+      0,
+      0
+     ]
+    ],
+    [
+     156.71,
+     [
+      28,
+      1,
+      0
+     ],
+     [
+      24,
+      1,
+      0
+     ]
+    ],
+    [
+     156.82,
+     [
+      28,
+      1,
+      0
+     ],
+     [
+      24,
+      1,
+      0
+     ]
+    ],
+    [
+     171.47,
+     [
+      28,
+      4,
+      0
+     ],
+     [
+      25,
+      5,
+      0
+     ]
+    ],
+    [
+     171.58,
+     [
+      28,
+      4,
+      0
+     ],
+     [
+      25,
+      5,
+      0
+     ]
+    ],
+    [
+     175.88,
+     [
+      29,
+      6,
+      0
+     ],
+     [
+      26,
+      6,
+      0
+     ]
+    ],
+    [
+     175.99,
+     [
+      29,
+      13,
+      1
+     ],
+     [
+      26,
+      13,
+      1
+     ]
+    ],
+    [
+     185.37,
+     [
+      30,
+      15,
+      1
+     ],
+     [
+      29,
+      15,
+      2
+     ]
+    ],
+    [
+     185.48,
+     [
+      30,
+      15,
+      1
+     ],
+     [
+      29,
+      15,
+      2
+     ]
+    ],
+    [
+     196.84,
+     [
+      32,
+      41,
+      1
+     ],
+     [
+      29,
+      41,
+      3
+     ]
+    ],
+    [
+     196.95,
+     [
+      32,
+      41,
+      1
+     ],
+     [
+      29,
+      41,
+      3
+     ]
+    ],
+    [
+     197.51,
+     [
+      32,
+      41,
+      2
+     ],
+     [
+      29,
+      41,
+      4
+     ]
+    ],
+    [
+     197.62,
+     [
+      32,
+      13,
+      1
+     ],
+     [
+      29,
+      41,
+      4
+     ]
+    ]
+   ],
+   "timing": [
+    {
+     "t": 102.0,
+     "event": "spawn",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      10,
+      0
+     ],
+     "route": 22
+    },
+    {
+     "t": 106.1666667,
+     "event": "block",
+     "id": 19,
+     "name": "斬業ホシグマ"
+    },
+    {
+     "t": 112.3666667,
+     "event": "spawn",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8,
+      4
+     ],
+     "route": 19
+    },
+    {
+     "t": 113.9333333,
+     "event": "kill",
+     "source": "マントラ",
+     "id": 23,
+     "name": "雲中墨賊・蝕",
+     "pos": [
+      8.0,
+      4.801666645000008
+     ]
+    },
+    {
+     "t": 127.3333333,
+     "event": "kill",
+     "source": "トラゴーディア",
+     "id": 19,
+     "name": "浪裏玄跳",
+     "pos": [
+      7.679999979999973,
+      0.0
+     ]
+    }
+   ],
+   "deaths": [
+    {
+     "t": 179.1666667,
+     "name": "トラゴーディア"
+    },
+    {
+     "t": 197.1666667,
+     "name": "マントラ"
+    }
+   ]
+  }
+ ]
+}

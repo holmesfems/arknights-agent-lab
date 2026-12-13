@@ -1,0 +1,1055 @@
+{
+ "D02": {
+  "original": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "outcome": "INVALID",
+   "error_count": 1,
+   "first_error": {
+    "t": 141.32,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 141.32,
+     "op": "device",
+     "pos": [
+      3,
+      1
+     ],
+     "value": "Drone",
+     "cost": 3
+    }
+   },
+   "through": 141.32
+  },
+  "scenarios": {
+   "nominal": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": false,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 140.7
+   },
+   "short_hit": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": false,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 137.55
+   },
+   "late_hit": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": false,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 140.4
+   },
+   "move": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": false,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 141.0
+   },
+   "windup": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": false,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 140.9
+   },
+   "fuse": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "invalid",
+    "complete": false,
+    "outcome": "INVALID",
+    "error_count": 1,
+    "first_error": {
+     "t": 107.29,
+     "reason": "enemy on stone tile",
+     "action": {
+      "t": 107.29,
+      "op": "device",
+      "pos": [
+       7,
+       3
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    "through": 107.29
+   },
+   "layer": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "invalid",
+    "complete": false,
+    "outcome": "INVALID",
+    "error_count": 1,
+    "first_error": {
+     "t": 50.73,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 50.73,
+      "op": "device",
+      "pos": [
+       7,
+       2
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    "through": 50.73
+   },
+   "one_cage": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "invalid",
+    "complete": false,
+    "outcome": "INVALID",
+    "error_count": 1,
+    "first_error": {
+     "t": 78.9,
+     "reason": "absent or wrong slot",
+     "action": {
+      "t": 78.9,
+      "op": "skill",
+      "name": "イネス",
+      "slot": 2
+     }
+    },
+    "through": 78.9
+   },
+   "capture": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": false,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 140.7
+   },
+   "fish": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": false,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 140.7
+   },
+   "ridge": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": false,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 140.7
+   },
+   "hz30": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": false,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 140.8666667
+   }
+  },
+  "n_valid": 0,
+  "variants": 12,
+  "all_valid": false,
+  "victories": 0,
+  "right_censored": 0,
+  "valid_only": null,
+  "unanimous_victory": false
+ },
+ "water8": {
+  "original": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "defeat",
+   "complete": true,
+   "outcome": "DEFEAT",
+   "error_count": 0,
+   "first_error": null,
+   "through": 156.8,
+   "score": {
+    "kills": 23,
+    "defense": 156.8,
+    "censored": false,
+    "life": 0,
+    "cause": {
+     "t": 156.8,
+     "id": 70,
+     "name": "浪裏玄跳",
+     "hp": 54576.4,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "min_dp": -5,
+    "min_slots": 0,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "トラゴーディア",
+     "マントラ",
+     "指揮センター",
+     "イネス"
+    ]
+   }
+  },
+  "scenarios": {
+   "nominal": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 165.9,
+    "score": {
+     "kills": 24,
+     "defense": 165.9,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 165.9,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 71494.3,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター"
+     ]
+    }
+   },
+   "short_hit": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "invalid",
+    "complete": false,
+    "outcome": "INVALID",
+    "error_count": 1,
+    "first_error": {
+     "t": 122.33,
+     "reason": "no free clone",
+     "action": {
+      "t": 122.33,
+      "op": "device",
+      "pos": [
+       5,
+       2
+      ],
+      "value": "Copy",
+      "cost": 0,
+      "facing": "left"
+     }
+    },
+    "through": 122.33
+   },
+   "late_hit": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 155.6,
+    "score": {
+     "kills": 22,
+     "defense": 155.6,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 155.6,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 16420.4,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター",
+      "イネス"
+     ]
+    }
+   },
+   "move": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 155.5,
+    "score": {
+     "kills": 22,
+     "defense": 155.5,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 155.5,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 16189.8,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター",
+      "イネス"
+     ]
+    }
+   },
+   "windup": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 156.7,
+    "score": {
+     "kills": 23,
+     "defense": 156.7,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 156.7,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 8304.4,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター",
+      "イネス"
+     ]
+    }
+   },
+   "fuse": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "invalid",
+    "complete": false,
+    "outcome": "INVALID",
+    "error_count": 1,
+    "first_error": {
+     "t": 107.29,
+     "reason": "enemy on stone tile",
+     "action": {
+      "t": 107.29,
+      "op": "device",
+      "pos": [
+       7,
+       3
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    "through": 107.29
+   },
+   "layer": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "invalid",
+    "complete": false,
+    "outcome": "INVALID",
+    "error_count": 1,
+    "first_error": {
+     "t": 50.26,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 50.26,
+      "op": "device",
+      "pos": [
+       7,
+       2
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    "through": 50.26
+   },
+   "one_cage": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "invalid",
+    "complete": false,
+    "outcome": "INVALID",
+    "error_count": 1,
+    "first_error": {
+     "t": 113.75,
+     "reason": "insufficient DP",
+     "action": {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+       9,
+       5
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    "through": 113.75
+   },
+   "capture": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "invalid",
+    "complete": false,
+    "outcome": "INVALID",
+    "error_count": 1,
+    "first_error": {
+     "t": 122.33,
+     "reason": "no free clone",
+     "action": {
+      "t": 122.33,
+      "op": "device",
+      "pos": [
+       5,
+       2
+      ],
+      "value": "Copy",
+      "cost": 0,
+      "facing": "left"
+     }
+    },
+    "through": 122.33
+   },
+   "fish": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": false,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 154.5
+   },
+   "ridge": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 156.0,
+    "score": {
+     "kills": 22,
+     "defense": 156.0,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 156.0,
+      "id": 26,
+      "name": "浪裏玄跳",
+      "hp": 62616.4,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター",
+      "イネス"
+     ]
+    }
+   },
+   "hz30": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 165.8333333,
+    "score": {
+     "kills": 24,
+     "defense": 165.8333333,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 165.8333333,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 71494.3,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター"
+     ]
+    }
+   }
+  },
+  "n_valid": 6,
+  "variants": 12,
+  "all_valid": false,
+  "victories": 0,
+  "right_censored": 0,
+  "valid_only": {
+   "mean": 159.25555555,
+   "sd": 4.690639475843959,
+   "worst": 155.5,
+   "best": 165.9
+  },
+  "unanimous_victory": false
+ },
+ "battle_results/reduced.json": {
+  "original": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "defeat",
+   "complete": true,
+   "outcome": "DEFEAT",
+   "error_count": 0,
+   "first_error": null,
+   "through": 156.8,
+   "score": {
+    "kills": 22,
+    "defense": 156.8,
+    "censored": false,
+    "life": 0,
+    "cause": {
+     "t": 156.8,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 54828.9,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "min_dp": -5,
+    "min_slots": 0,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "トラゴーディア",
+     "マントラ",
+     "指揮センター",
+     "彷徨の檻@4,3",
+     "イネス"
+    ]
+   }
+  },
+  "scenarios": {
+   "nominal": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 157.0,
+    "score": {
+     "kills": 23,
+     "defense": 157.0,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 157.0,
+      "id": 70,
+      "name": "浪裏玄跳",
+      "hp": 28319.5,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター",
+      "イネス"
+     ]
+    }
+   },
+   "short_hit": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 155.3,
+    "score": {
+     "kills": 22,
+     "defense": 155.3,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 155.3,
+      "id": 70,
+      "name": "浪裏玄跳",
+      "hp": 41089.5,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター",
+      "彷徨の檻@4,3",
+      "イネス"
+     ]
+    }
+   },
+   "late_hit": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 163.3,
+    "score": {
+     "kills": 24,
+     "defense": 163.3,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 163.3,
+      "id": 70,
+      "name": "浪裏玄跳",
+      "hp": 7239.4,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター"
+     ]
+    }
+   },
+   "move": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 156.0,
+    "score": {
+     "kills": 23,
+     "defense": 156.0,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 156.0,
+      "id": 70,
+      "name": "浪裏玄跳",
+      "hp": 33643.8,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター",
+      "イネス"
+     ]
+    }
+   },
+   "windup": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 163.9,
+    "score": {
+     "kills": 23,
+     "defense": 163.9,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 163.9,
+      "id": 27,
+      "name": "抜山",
+      "hp": 536.6,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター"
+     ]
+    }
+   },
+   "fuse": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 157.0,
+    "score": {
+     "kills": 23,
+     "defense": 157.0,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 157.0,
+      "id": 70,
+      "name": "浪裏玄跳",
+      "hp": 25336.5,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター",
+      "イネス"
+     ]
+    }
+   },
+   "layer": {
+    "valid": false,
+    "diagnostic": false,
+    "status": "invalid",
+    "complete": false,
+    "outcome": "INVALID",
+    "error_count": 1,
+    "first_error": {
+     "t": 50.26,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 50.26,
+      "op": "device",
+      "pos": [
+       7,
+       2
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    },
+    "through": 50.26
+   },
+   "one_cage": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 156.9,
+    "score": {
+     "kills": 23,
+     "defense": 156.9,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 156.9,
+      "id": 70,
+      "name": "浪裏玄跳",
+      "hp": 30851.5,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター",
+      "イネス"
+     ]
+    }
+   },
+   "capture": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 157.0,
+    "score": {
+     "kills": 23,
+     "defense": 157.0,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 157.0,
+      "id": 70,
+      "name": "浪裏玄跳",
+      "hp": 28319.5,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター",
+      "イネス"
+     ]
+    }
+   },
+   "fish": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 156.5,
+    "score": {
+     "kills": 23,
+     "defense": 156.5,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 156.5,
+      "id": 19,
+      "name": "浪裏玄跳",
+      "hp": 29151.4,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター",
+      "イネス"
+     ]
+    }
+   },
+   "ridge": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 155.9,
+    "score": {
+     "kills": 23,
+     "defense": 155.9,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 155.9,
+      "id": 26,
+      "name": "浪裏玄跳",
+      "hp": 62616.4,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター",
+      "イネス"
+     ]
+    }
+   },
+   "hz30": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 156.9,
+    "score": {
+     "kills": 23,
+     "defense": 156.9,
+     "censored": false,
+     "life": 0,
+     "cause": {
+      "t": 156.9,
+      "id": 70,
+      "name": "浪裏玄跳",
+      "hp": 28259.2,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "min_dp": -5,
+     "min_slots": 0,
+     "alive": [
+      "クロージャ",
+      "ウァン",
+      "トラゴーディア",
+      "マントラ",
+      "指揮センター",
+      "イネス"
+     ]
+    }
+   }
+  },
+  "n_valid": 11,
+  "variants": 12,
+  "all_valid": false,
+  "victories": 0,
+  "right_censored": 0,
+  "valid_only": {
+   "mean": 157.79090909090908,
+   "sd": 2.79267045396746,
+   "worst": 155.3,
+   "best": 163.9
+  },
+  "unanimous_victory": false
+ }
+}

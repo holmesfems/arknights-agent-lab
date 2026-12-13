@@ -1,0 +1,429 @@
+{
+ "relay": {
+  "C": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "absent or wrong slot": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "product": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "absent or wrong slot": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "double": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.3,
+   "median": 159.3,
+   "high": 159.3,
+   "kills": 22.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "swim": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "absent or wrong slot": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "splash": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "absent or wrong slot": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "fuse": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "absent or wrong slot": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "seal": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "absent or wrong slot": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "30hz": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "absent or wrong slot": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "C+j": {
+   "n": 16,
+   "ok": 2,
+   "reasons": {
+    "absent or wrong slot": 14
+   },
+   "low": 156.3,
+   "median": 156.4,
+   "high": 156.5,
+   "kills": 22.0,
+   "outcomes": {
+    "DEFEAT": 2
+   }
+  },
+  "product+j": {
+   "n": 16,
+   "ok": 2,
+   "reasons": {
+    "absent or wrong slot": 14
+   },
+   "low": 156.3,
+   "median": 156.4,
+   "high": 156.5,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 2
+   }
+  },
+  "double+j": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 156.3,
+   "median": 159.25,
+   "high": 159.3,
+   "kills": 21.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  }
+ },
+ "east": {
+  "C": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "absent or wrong slot": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "product": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "absent or wrong slot": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "double": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 154.2,
+   "median": 156.7,
+   "high": 159.2,
+   "kills": 22.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "swim": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "absent or wrong slot": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "splash": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "absent or wrong slot": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "fuse": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "absent or wrong slot": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "seal": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "absent or wrong slot": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "30hz": {
+   "n": 16,
+   "ok": 16,
+   "reasons": {},
+   "low": 139.1666667,
+   "median": 150.9666667,
+   "high": 153.7333333,
+   "kills": 22.0,
+   "outcomes": {
+    "DEFEAT": 16
+   }
+  },
+  "C+j": {
+   "n": 16,
+   "ok": 5,
+   "reasons": {
+    "absent or wrong slot": 8,
+    "glyph unavailable": 2,
+    "unfinished": 1
+   },
+   "low": 152.65,
+   "median": 154.2,
+   "high": 155.3,
+   "kills": 22,
+   "outcomes": {
+    "DEFEAT": 5
+   }
+  },
+  "product+j": {
+   "n": 16,
+   "ok": 5,
+   "reasons": {
+    "absent or wrong slot": 8,
+    "glyph unavailable": 2,
+    "unfinished": 1
+   },
+   "low": 152.65,
+   "median": 154.2,
+   "high": 155.3,
+   "kills": 21,
+   "outcomes": {
+    "DEFEAT": 5
+   }
+  },
+  "double+j": {
+   "n": 16,
+   "ok": 5,
+   "reasons": {
+    "absent or wrong slot": 9,
+    "glyph unavailable": 2
+   },
+   "low": 152.5,
+   "median": 152.6,
+   "high": 152.7,
+   "kills": 21,
+   "outcomes": {
+    "DEFEAT": 5
+   }
+  }
+ },
+ "water": {
+  "C": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "unfinished": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "product": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "unfinished": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "double": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "absent or wrong slot": 7,
+    "stone unavailable": 9
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "swim": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "unfinished": 9,
+    "stone unavailable": 7
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "splash": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "unfinished": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "fuse": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "unfinished": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "seal": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "unfinished": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "30hz": {
+   "n": 16,
+   "ok": 0,
+   "reasons": {
+    "unfinished": 16
+   },
+   "low": null,
+   "median": null,
+   "high": null,
+   "kills": null,
+   "outcomes": {}
+  },
+  "C+j": {
+   "n": 16,
+   "ok": 3,
+   "reasons": {
+    "unfinished": 13
+   },
+   "low": 142.7,
+   "median": 142.7,
+   "high": 142.7,
+   "kills": 19,
+   "outcomes": {
+    "DEFEAT": 3
+   }
+  },
+  "product+j": {
+   "n": 16,
+   "ok": 3,
+   "reasons": {
+    "unfinished": 13
+   },
+   "low": 142.7,
+   "median": 142.7,
+   "high": 142.7,
+   "kills": 19,
+   "outcomes": {
+    "DEFEAT": 3
+   }
+  },
+  "double+j": {
+   "n": 16,
+   "ok": 4,
+   "reasons": {
+    "stone unavailable": 9,
+    "absent or wrong slot": 2,
+    "unfinished": 1
+   },
+   "low": 143.1,
+   "median": 143.1,
+   "high": 143.1,
+   "kills": 20.0,
+   "outcomes": {
+    "DEFEAT": 4
+   }
+  }
+ }
+}

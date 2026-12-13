@@ -1,0 +1,5066 @@
+[
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": false,
+  "diagonal": false,
+  "fortune": false,
+  "rescue": false,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [],
+    "ranked": [
+     [
+      5,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      5,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 8.0,
+    "id": 0,
+    "origin": [
+     4,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     3
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      4,
+      false,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      6,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      4,
+      false,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      6,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       2
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 12.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      5,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      5,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 16.0,
+    "id": 0,
+    "origin": [
+     3,
+     1
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     3,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      2,
+      true,
+      3,
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      4,
+      true,
+      2,
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      2,
+      true,
+      3,
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      4,
+      true,
+      2,
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       2,
+       1
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": false,
+  "diagonal": false,
+  "fortune": false,
+  "rescue": true,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [],
+    "ranked": [
+     [
+      5,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      5,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 8.0,
+    "id": 0,
+    "origin": [
+     4,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     3
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      4,
+      false,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      6,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      4,
+      false,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      6,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       2
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 12.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      5,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      5,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 16.0,
+    "id": 0,
+    "origin": [
+     3,
+     1
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     3,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      2,
+      true,
+      3,
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      4,
+      true,
+      2,
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      2,
+      true,
+      3,
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      4,
+      true,
+      2,
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       2,
+       1
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": false,
+  "diagonal": true,
+  "fortune": false,
+  "rescue": false,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [],
+    "ranked": [
+     [
+      5,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      5,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 8.0,
+    "id": 0,
+    "origin": [
+     4,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     3
+    ],
+    "occupied": [
+     [
+      3,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      6,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      6,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       2
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 12.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      5,
+      true,
+      3,
+      [
+       4,
+       2
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      5,
+      true,
+      3,
+      [
+       4,
+       2
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": false,
+  "diagonal": true,
+  "fortune": false,
+  "rescue": true,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [],
+    "ranked": [
+     [
+      5,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      5,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 8.0,
+    "id": 0,
+    "origin": [
+     4,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     3
+    ],
+    "occupied": [
+     [
+      3,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      6,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      6,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       2
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 12.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      5,
+      true,
+      3,
+      [
+       4,
+       2
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      5,
+      true,
+      3,
+      [
+       4,
+       2
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   3,
+   2
+  ],
+  "up": false,
+  "diagonal": false,
+  "fortune": false,
+  "rescue": false,
+  "path": [
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [],
+    "ranked": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      5,
+      false,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      5,
+      false,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 8.0,
+    "id": 0,
+    "origin": [
+     3,
+     1
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     3,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      2,
+      true,
+      3,
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      4,
+      true,
+      2,
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      2,
+      true,
+      3,
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      4,
+      true,
+      2,
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       2,
+       1
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   3,
+   2
+  ],
+  "up": false,
+  "diagonal": false,
+  "fortune": false,
+  "rescue": true,
+  "path": [
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [],
+    "ranked": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      5,
+      false,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      5,
+      false,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      5,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 8.0,
+    "id": 0,
+    "origin": [
+     3,
+     1
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     3,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      2,
+      true,
+      3,
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      4,
+      true,
+      2,
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      2,
+      true,
+      3,
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      4,
+      true,
+      2,
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       2,
+       1
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": true,
+  "diagonal": false,
+  "fortune": false,
+  "rescue": false,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [
+     [
+      4,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": true,
+  "diagonal": false,
+  "fortune": false,
+  "rescue": true,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [
+     [
+      4,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": true,
+  "diagonal": true,
+  "fortune": false,
+  "rescue": false,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [
+     [
+      4,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": true,
+  "diagonal": true,
+  "fortune": false,
+  "rescue": true,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [
+     [
+      4,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      5,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   3,
+   2
+  ],
+  "up": true,
+  "diagonal": false,
+  "fortune": false,
+  "rescue": false,
+  "path": [
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [
+     [
+      4,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      5,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      5,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 8.0,
+    "id": 0,
+    "origin": [
+     3,
+     1
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     3,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      2,
+      true,
+      3,
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      4,
+      true,
+      2,
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      2,
+      true,
+      3,
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      4,
+      true,
+      2,
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       2,
+       1
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   3,
+   2
+  ],
+  "up": true,
+  "diagonal": false,
+  "fortune": false,
+  "rescue": true,
+  "path": [
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [
+     [
+      4,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      5,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ],
+     [
+      5,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 8.0,
+    "id": 0,
+    "origin": [
+     3,
+     1
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     3,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      2,
+      true,
+      3,
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      4,
+      true,
+      2,
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      2,
+      true,
+      3,
+      [
+       3,
+       0
+      ]
+     ],
+     [
+      4,
+      true,
+      2,
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       2,
+       1
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": false,
+  "diagonal": false,
+  "fortune": true,
+  "rescue": false,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ]
+  ],
+  "hidden": true,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 8.0,
+    "id": 0,
+    "origin": [
+     4,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     3
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1003,
+      false,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1003,
+      false,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       2
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 12.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 16.0,
+    "id": 0,
+    "origin": [
+     4,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     3,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1003,
+      true,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      false,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1003,
+      true,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      false,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       2
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 20.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": false,
+  "diagonal": false,
+  "fortune": true,
+  "rescue": true,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ]
+  ],
+  "hidden": true,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 8.0,
+    "id": 0,
+    "origin": [
+     4,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     3
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1003,
+      false,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1003,
+      false,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       2
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 12.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 16.0,
+    "id": 0,
+    "origin": [
+     4,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     3,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1003,
+      true,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      false,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1003,
+      true,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      false,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       2
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 20.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": false,
+  "diagonal": true,
+  "fortune": true,
+  "rescue": false,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 8.0,
+    "id": 0,
+    "origin": [
+     4,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     3
+    ],
+    "occupied": [
+     [
+      3,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      1005,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1005,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       2
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 12.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      1004,
+      true,
+      3,
+      [
+       4,
+       2
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      1004,
+      true,
+      3,
+      [
+       4,
+       2
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": false,
+  "diagonal": true,
+  "fortune": true,
+  "rescue": true,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      false,
+      3,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 8.0,
+    "id": 0,
+    "origin": [
+     4,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     3
+    ],
+    "occupied": [
+     [
+      3,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      1005,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1005,
+      true,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       2
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 12.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      1004,
+      true,
+      3,
+      [
+       4,
+       2
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ],
+     [
+      1004,
+      true,
+      3,
+      [
+       4,
+       2
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   3,
+   2
+  ],
+  "up": false,
+  "diagonal": false,
+  "fortune": true,
+  "rescue": false,
+  "path": [
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ]
+  ],
+  "hidden": true,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      false,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      false,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 8.0,
+    "id": 0,
+    "origin": [
+     4,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     3,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1003,
+      true,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      false,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1003,
+      true,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      false,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       2
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 12.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 16.0,
+    "id": 0,
+    "origin": [
+     4,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     3,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1003,
+      true,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      false,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1003,
+      true,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      false,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       2
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 20.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   3,
+   2
+  ],
+  "up": false,
+  "diagonal": false,
+  "fortune": true,
+  "rescue": true,
+  "path": [
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ]
+  ],
+  "hidden": true,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      false,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      false,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 8.0,
+    "id": 0,
+    "origin": [
+     4,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     3,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1003,
+      true,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      false,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1003,
+      true,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      false,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       2
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 12.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 16.0,
+    "id": 0,
+    "origin": [
+     4,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     3,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1003,
+      true,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      false,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1003,
+      true,
+      0,
+      [
+       3,
+       2
+      ]
+     ],
+     [
+      1005,
+      false,
+      2,
+      [
+       4,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       2
+      ],
+      "terrain"
+     ],
+     [
+      [
+       4,
+       1
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   },
+   {
+    "t": 20.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": [
+     4,
+     2
+    ],
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": true,
+  "diagonal": false,
+  "fortune": true,
+  "rescue": false,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [
+     [
+      4,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": true,
+  "diagonal": false,
+  "fortune": true,
+  "rescue": true,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [
+     [
+      4,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": true,
+  "diagonal": true,
+  "fortune": true,
+  "rescue": false,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [
+     [
+      4,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   4,
+   3
+  ],
+  "up": true,
+  "diagonal": true,
+  "fortune": true,
+  "rescue": true,
+  "path": [
+   [
+    4,
+    3
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     4,
+     3
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [
+     [
+      4,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      0,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [],
+    "rejected": [
+     [
+      [
+       5,
+       3
+      ],
+      "Camp"
+     ],
+     [
+      [
+       4,
+       4
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   3,
+   2
+  ],
+  "up": true,
+  "diagonal": false,
+  "fortune": true,
+  "rescue": false,
+  "path": [
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [
+     [
+      4,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": false,
+  "origin": [
+   3,
+   2
+  ],
+  "up": true,
+  "diagonal": false,
+  "fortune": true,
+  "rescue": true,
+  "path": [
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    1
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [
+     [
+      4,
+      2
+     ]
+    ],
+    "ranked": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "F"
+   }
+  ]
+ },
+ {
+  "double": true,
+  "origin": [
+   3,
+   2
+  ],
+  "up": false,
+  "diagonal": false,
+  "fortune": true,
+  "rescue": false,
+  "path": [
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [
+     [
+      1004,
+      false,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ },
+ {
+  "double": true,
+  "origin": [
+   3,
+   2
+  ],
+  "up": false,
+  "diagonal": false,
+  "fortune": true,
+  "rescue": true,
+  "path": [
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    3
+   ]
+  ],
+  "hidden": false,
+  "why": [
+   {
+    "t": 4.0,
+    "id": 0,
+    "origin": [
+     3,
+     2
+    ],
+    "goal": [
+     4,
+     -1
+    ],
+    "previous": null,
+    "occupied": [],
+    "ranked": [
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "ordinary": [
+     [
+      1004,
+      true,
+      2,
+      [
+       3,
+       3
+      ]
+     ]
+    ],
+    "fortune": [
+     [
+      1004,
+      false,
+      1,
+      [
+       4,
+       2
+      ]
+     ],
+     [
+      3,
+      false,
+      3,
+      [
+       3,
+       1
+      ]
+     ]
+    ],
+    "rejected": [
+     [
+      [
+       2,
+       2
+      ],
+      "terrain"
+     ]
+    ],
+    "rule": "R"
+   }
+  ]
+ }
+]

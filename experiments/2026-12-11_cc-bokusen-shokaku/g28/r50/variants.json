@@ -1,0 +1,8637 @@
+{
+ "hashes": {
+  "g28\\battle.py": "82e10a8c9471e65c534febca6341b90d48818481ab70c64ff3070cfcc0216f04",
+  "g28\\battle_ops.py": "3b140f15ff15274b7f702abce586d397ec3ffaeae3f2ebea4a3cfeb6acf83316",
+  "g28\\battle_stage.py": "f2a3f0bcd5062b7565c10d448b326d38d925ec9759431636af96e981aed4794a",
+  "g28\\battle.json": "bdffd9c639c957eed89965f09905e7d0600b1d54de527f2252b2e69e8001afc1",
+  "g28\\battle_ops.json": "ec8c563653c97a565aabdab2f5ecb0c3bde92a49a9697d285a118da0ea343dd0",
+  "g28\\battle_stage.json": "53e593aac308b217508663213bbdb0e91eb049632a811cfea371c59956076ed5",
+  "g28\\shoal.py": "5767508fde1bd5c5130e67db25c8e05f261338125e56c9b500160e98b7cf766b",
+  "g28\\r50\\squad.py": "2cf6cfcec57985648f3e317b213777e2de6c86d7986a34db49b11ca4155a4d60",
+  "g28\\r50\\study.py": "d96d44c44691a3464a08924ba629d9ce30ba6e601a3e82937152112c125472e5",
+  "g25_run50\\plan.json": "6e7dcafdb1ad6eb93e9323f420d1d078a92ec1475ba198a6fe4b61dceb7d5384"
+ },
+ "groups": {
+  "default": {
+   "options": {
+    "model": {},
+    "contact": false
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    }
+   ]
+  },
+  "gates": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 3.7,
+     "retaliate_cancel": true,
+     "cage_print": true
+    },
+    "contact": false
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    }
+   ]
+  },
+  "chain": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 3.7,
+     "retaliate_cancel": true,
+     "cage_print": true,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2.3
+    },
+    "contact": false
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      34,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 2,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      35,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 2,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      35,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 2,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      35,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 2,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      35,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.3,
+      50.925
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 2,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      34,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 1,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      34,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 2,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      34,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 1,
+      "浪裏玄跳": 1
+     }
+    }
+   ]
+  },
+  "normal": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 3.7,
+     "retaliate_cancel": true,
+     "cage_print": true,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2.3,
+     "fly_interval": 0.45,
+     "fly_gate": 0.3,
+     "base_transfer": true,
+     "reach": 0.2,
+     "jump_flight": 0.1
+    },
+    "contact": false
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 261.5,
+     "kills": 44,
+     "error": [],
+     "leak": [
+      {
+       "t": 261.5,
+       "id": 37,
+       "name": "浪裏玄跳",
+       "hp": 10841.2,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      77,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "餉事": 1,
+      "操戈": 4
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 48,
+     "total": 71,
+     "life": 1,
+     "end": 199.05,
+     "kills": 33,
+     "error": [
+      {
+       "t": 199.05,
+       "reason": "center tile",
+       "action": {
+        "op": "device",
+        "t": 199.05,
+        "pos": [
+         9,
+         3
+        ],
+        "value": "Center",
+        "cost": 0
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 60,
+     "abs_error": [
+      31,
+      28,
+      4
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 48,
+     "total": 71,
+     "life": 1,
+     "end": 199.05,
+     "kills": 33,
+     "error": [
+      {
+       "t": 199.05,
+       "reason": "center tile",
+       "action": {
+        "op": "device",
+        "t": 199.05,
+        "pos": [
+         9,
+         3
+        ],
+        "value": "Center",
+        "cost": 0
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 60,
+     "abs_error": [
+      31,
+      28,
+      4
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 48,
+     "total": 71,
+     "life": 1,
+     "end": 199.05,
+     "kills": 33,
+     "error": [
+      {
+       "t": 199.05,
+       "reason": "center tile",
+       "action": {
+        "op": "device",
+        "t": 199.05,
+        "pos": [
+         9,
+         3
+        ],
+        "value": "Center",
+        "cost": 0
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 60,
+     "abs_error": [
+      27,
+      28,
+      4
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 48,
+     "total": 71,
+     "life": 1,
+     "end": 199.05,
+     "kills": 33,
+     "error": [
+      {
+       "t": 199.05,
+       "reason": "center tile",
+       "action": {
+        "op": "device",
+        "t": 199.05,
+        "pos": [
+         9,
+         3
+        ],
+        "value": "Center",
+        "cost": 0
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 60,
+     "abs_error": [
+      31,
+      28,
+      4
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.3,
+      50.925
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 48,
+     "total": 71,
+     "life": 1,
+     "end": 199.05,
+     "kills": 33,
+     "error": [
+      {
+       "t": 199.05,
+       "reason": "center tile",
+       "action": {
+        "op": "device",
+        "t": 199.05,
+        "pos": [
+         9,
+         3
+        ],
+        "value": "Center",
+        "cost": 0
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 60,
+     "abs_error": [
+      30,
+      28,
+      4
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 48,
+     "total": 71,
+     "life": 1,
+     "end": 199.05,
+     "kills": 34,
+     "error": [
+      {
+       "t": 199.05,
+       "reason": "center tile",
+       "action": {
+        "op": "device",
+        "t": 199.05,
+        "pos": [
+         9,
+         3
+        ],
+        "value": "Center",
+        "cost": 0
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 60,
+     "abs_error": [
+      33,
+      28,
+      4
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 48,
+     "total": 71,
+     "life": 1,
+     "end": 199.05,
+     "kills": 33,
+     "error": [
+      {
+       "t": 199.05,
+       "reason": "center tile",
+       "action": {
+        "op": "device",
+        "t": 199.05,
+        "pos": [
+         9,
+         3
+        ],
+        "value": "Center",
+        "cost": 0
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 60,
+     "abs_error": [
+      29,
+      28,
+      4
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    }
+   ]
+  },
+  "contact": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 3.7,
+     "retaliate_cancel": true,
+     "cage_print": true,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2.3,
+     "fly_interval": 0.45,
+     "fly_gate": 0.3,
+     "base_transfer": true,
+     "reach": 0.2,
+     "jump_flight": 0.1
+    },
+    "contact": true
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 263.2,
+     "kills": 44,
+     "error": [],
+     "leak": [
+      {
+       "t": 263.2,
+       "id": 37,
+       "name": "浪裏玄跳",
+       "hp": 4716.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      45,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "餉事": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 53,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      49,
+      45,
+      12
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 265.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 265.8,
+       "id": 50,
+       "name": "浪裏玄跳",
+       "hp": 51824.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      47,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "餉事": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 65,
+     "total": 71,
+     "life": 0,
+     "end": 270.8,
+     "kills": 47,
+     "error": [],
+     "leak": [
+      {
+       "t": 270.8,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 5436.4,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 81,
+     "abs_error": [
+      54,
+      48,
+      11
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.0,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.0,
+       "id": 49,
+       "name": "浪裏玄跳",
+       "hp": 44596.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      47,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.3,
+      50.925
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.8,
+       "id": 76,
+       "name": "浪裏玄跳",
+       "hp": 56668.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      50,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "操戈": 5,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 263.6,
+     "kills": 45,
+     "error": [],
+     "leak": [
+      {
+       "t": 263.6,
+       "id": 84,
+       "name": "浪裏玄跳",
+       "hp": 61517.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      57,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 268.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 268.8,
+       "id": 50,
+       "name": "浪裏玄跳",
+       "hp": 48041.2,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 79,
+     "abs_error": [
+      48,
+      37,
+      7
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    }
+   ]
+  },
+  "noPause": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 0,
+     "retaliate_cancel": true,
+     "cage_print": true,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2.3,
+     "fly_interval": 0.45,
+     "fly_gate": 0.3,
+     "base_transfer": true,
+     "reach": 0.2,
+     "jump_flight": 0.1
+    },
+    "contact": true
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.8,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 11340.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      44,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [
+      37.0
+     ],
+     "writers": [
+      42.1,
+      43.8,
+      49.8
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 52,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      38,
+      45,
+      14
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [
+      37.0
+     ],
+     "writers": [
+      42.1,
+      43.8,
+      49.8
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 54,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      40,
+      45,
+      14
+     ],
+     "opening": [
+      5,
+      11
+     ],
+     "write": [
+      37.0
+     ],
+     "writers": [
+      43.8,
+      45.4,
+      45.5
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 65,
+     "total": 71,
+     "life": 0,
+     "end": 269.6,
+     "kills": 47,
+     "error": [],
+     "leak": [
+      {
+       "t": 269.6,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 6815.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 81,
+     "abs_error": [
+      55,
+      48,
+      11
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [
+      37.0
+     ],
+     "writers": [
+      42.1,
+      43.8,
+      49.8
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 54,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      59,
+      47,
+      12
+     ],
+     "opening": [
+      5,
+      11
+     ],
+     "write": [
+      37.0
+     ],
+     "writers": [
+      42.1,
+      43.7,
+      45.3
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.4,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.4,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 13043.5,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      50,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [
+      37.0
+     ],
+     "writers": [
+      42.1,
+      43.8,
+      49.8
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.9,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.9,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 12761.8,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      53,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [
+      37.0
+     ],
+     "writers": [
+      42.1,
+      43.8,
+      49.8
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 3,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.4,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.4,
+       "id": 50,
+       "name": "浪裏玄跳",
+       "hp": 46241.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      36,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [
+      37.0
+     ],
+     "writers": [
+      42.1,
+      43.8,
+      49.8
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    }
+   ]
+  },
+  "short": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 1.5,
+     "retaliate_cancel": true,
+     "cage_print": true,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2.3,
+     "fly_interval": 0.45,
+     "fly_gate": 0.3,
+     "base_transfer": true,
+     "reach": 0.2,
+     "jump_flight": 0.1
+    },
+    "contact": true
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 268.1,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 268.1,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 6751.8,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      51,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [
+      39.0
+     ],
+     "writers": [
+      42.1,
+      43.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.2,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.2,
+       "id": 50,
+       "name": "浪裏玄跳",
+       "hp": 46455.2,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      41,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [
+      39.0
+     ],
+     "writers": [
+      42.1,
+      43.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 53,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      50,
+      45,
+      14
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [
+      39.0
+     ],
+     "writers": [
+      42.1,
+      43.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.4,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.4,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 8001.2,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      53,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [
+      39.0
+     ],
+     "writers": [
+      42.1,
+      43.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 268.3,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 268.3,
+       "id": 49,
+       "name": "浪裏玄跳",
+       "hp": 34030.0,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      37,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [
+      39.0
+     ],
+     "writers": [
+      42.1,
+      43.7,
+      50.6
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.8,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 11517.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      55,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [
+      39.0
+     ],
+     "writers": [
+      42.1,
+      43.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 54,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      58,
+      50,
+      14
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [
+      39.0
+     ],
+     "writers": [
+      42.1,
+      43.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 53,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      46,
+      50,
+      14
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [
+      39.0
+     ],
+     "writers": [
+      42.1,
+      43.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2
+     }
+    }
+   ]
+  },
+  "long": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 4.2,
+     "retaliate_cancel": true,
+     "cage_print": true,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2.3,
+     "fly_interval": 0.45,
+     "fly_gate": 0.3,
+     "base_transfer": true,
+     "reach": 0.2,
+     "jump_flight": 0.1
+    },
+    "contact": true
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 263.2,
+     "kills": 44,
+     "error": [],
+     "leak": [
+      {
+       "t": 263.2,
+       "id": 37,
+       "name": "浪裏玄跳",
+       "hp": 2515.2,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      48,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      11
+     ],
+     "write": [],
+     "writers": [
+      40.8,
+      45.3,
+      45.4
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "餉事": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.4,
+     "kills": 44,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.4,
+       "id": 84,
+       "name": "浪裏玄跳",
+       "hp": 61100.2,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      46,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      11
+     ],
+     "write": [],
+     "writers": [
+      40.8,
+      45.3,
+      45.4
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 65,
+     "total": 71,
+     "life": 0,
+     "end": 269.5,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 269.5,
+       "id": 50,
+       "name": "浪裏玄跳",
+       "hp": 51789.4,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 81,
+     "abs_error": [
+      42,
+      39,
+      9
+     ],
+     "opening": [
+      5,
+      11
+     ],
+     "write": [],
+     "writers": [
+      40.8,
+      45.3,
+      45.4
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.3,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.3,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 16301.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      51,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      11
+     ],
+     "write": [],
+     "writers": [
+      40.8,
+      45.3,
+      45.4
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 53,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      49,
+      45,
+      14
+     ],
+     "opening": [
+      5,
+      11
+     ],
+     "write": [],
+     "writers": [
+      40.8,
+      43.9,
+      44.0
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 53,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      47,
+      50,
+      14
+     ],
+     "opening": [
+      5,
+      11
+     ],
+     "write": [],
+     "writers": [
+      40.8,
+      45.3,
+      45.4
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.5,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.5,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 8338.0,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      48,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      11
+     ],
+     "write": [],
+     "writers": [
+      40.8,
+      45.3,
+      45.4
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.8,
+       "id": 50,
+       "name": "浪裏玄跳",
+       "hp": 44922.0,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      40,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      11
+     ],
+     "write": [],
+     "writers": [
+      40.8,
+      45.3,
+      45.4
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    }
+   ]
+  },
+  "noRet": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 3.7,
+     "retaliate_cancel": false,
+     "cage_print": true,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2.3,
+     "fly_interval": 0.45,
+     "fly_gate": 0.3,
+     "base_transfer": true,
+     "reach": 0.2,
+     "jump_flight": 0.1
+    },
+    "contact": true
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 40,
+     "total": 71,
+     "life": 1,
+     "end": 171.58,
+     "kills": 26,
+     "error": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": null,
+     "n": 49,
+     "abs_error": [
+      37,
+      28,
+      10
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      45.4,
+      45.4,
+      49.8
+     ],
+     "upper": [],
+     "extra": {}
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.9,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.9,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 18000.4,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      46,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      45.4,
+      45.4,
+      49.8
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 54,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      54,
+      50,
+      14
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      45.4,
+      45.4,
+      49.8
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 65,
+     "total": 71,
+     "life": 0,
+     "end": 270.9,
+     "kills": 47,
+     "error": [],
+     "leak": [
+      {
+       "t": 270.9,
+       "id": 49,
+       "name": "浪裏玄跳",
+       "hp": 41057.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 81,
+     "abs_error": [
+      44,
+      39,
+      11
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      45.4,
+      45.4,
+      49.8
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.7,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.7,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 12455.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      48,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      44.0,
+      44.9,
+      49.8
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 40,
+     "total": 71,
+     "life": 1,
+     "end": 171.58,
+     "kills": 28,
+     "error": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": null,
+     "n": 49,
+     "abs_error": [
+      33,
+      28,
+      4
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      45.4,
+      45.4,
+      49.8
+     ],
+     "upper": [],
+     "extra": {}
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 263.6,
+     "kills": 45,
+     "error": [],
+     "leak": [
+      {
+       "t": 263.6,
+       "id": 86,
+       "name": "浪裏玄跳",
+       "hp": 63289.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      58,
+      33,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      45.4,
+      45.4,
+      49.8
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 40,
+     "total": 71,
+     "life": 1,
+     "end": 171.58,
+     "kills": 28,
+     "error": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": null,
+     "n": 49,
+     "abs_error": [
+      33,
+      28,
+      4
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      45.4,
+      45.4,
+      49.8
+     ],
+     "upper": [],
+     "extra": {}
+    }
+   ]
+  },
+  "allGate": {
+   "options": {
+    "model": {
+     "red_gate": false,
+     "first_interval": 1.0,
+     "cancel_pause": 3.7,
+     "retaliate_cancel": true,
+     "cage_print": true,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2.3,
+     "fly_interval": 0.45,
+     "fly_gate": 0.3,
+     "base_transfer": true,
+     "reach": 0.2,
+     "jump_flight": 0.1
+    },
+    "contact": true
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      37.0,
+      46.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      37.0,
+      46.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      37.0,
+      46.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      37.0,
+      46.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      37.0,
+      46.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      37.0,
+      46.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      37.0,
+      46.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      37.0,
+      46.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    }
+   ]
+  },
+  "immediate": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 0,
+     "cancel_pause": 3.7,
+     "retaliate_cancel": true,
+     "cage_print": true,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2.3,
+     "fly_interval": 0.45,
+     "fly_gate": 0.3,
+     "base_transfer": true,
+     "reach": 0.2,
+     "jump_flight": 0.1
+    },
+    "contact": true
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      41.0,
+      50.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      41.0,
+      50.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      41.0,
+      50.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      41.0,
+      50.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 40,
+     "total": 71,
+     "life": 1,
+     "end": 171.58,
+     "kills": 28,
+     "error": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": null,
+     "n": 49,
+     "abs_error": [
+      24,
+      28,
+      4
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      40.5,
+      42.3,
+      53.3
+     ],
+     "upper": [],
+     "extra": {}
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      41.0,
+      50.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      41.0,
+      50.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 7,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      38,
+      19,
+      10
+     ],
+     "opening": [
+      5,
+      5
+     ],
+     "write": [
+      41.0,
+      50.0
+     ],
+     "writers": [],
+     "upper": [],
+     "extra": {
+      "操戈": 8
+     }
+    }
+   ]
+  },
+  "noCagePrint": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 3.7,
+     "retaliate_cancel": true,
+     "cage_print": false,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2.3,
+     "fly_interval": 0.45,
+     "fly_gate": 0.3,
+     "base_transfer": true,
+     "reach": 0.2,
+     "jump_flight": 0.1
+    },
+    "contact": true
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 263.2,
+     "kills": 44,
+     "error": [],
+     "leak": [
+      {
+       "t": 263.2,
+       "id": 37,
+       "name": "浪裏玄跳",
+       "hp": 4716.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      45,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "餉事": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 54,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      50,
+      50,
+      12
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 265.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 265.8,
+       "id": 50,
+       "name": "浪裏玄跳",
+       "hp": 51824.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      47,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "餉事": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 65,
+     "total": 71,
+     "life": 0,
+     "end": 270.8,
+     "kills": 47,
+     "error": [],
+     "leak": [
+      {
+       "t": 270.8,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 5436.4,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 81,
+     "abs_error": [
+      54,
+      48,
+      11
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.0,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.0,
+       "id": 49,
+       "name": "浪裏玄跳",
+       "hp": 44596.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      47,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.3,
+      50.925
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.8,
+       "id": 78,
+       "name": "浪裏玄跳",
+       "hp": 56668.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      50,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "操戈": 5,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 263.6,
+     "kills": 45,
+     "error": [],
+     "leak": [
+      {
+       "t": 263.6,
+       "id": 84,
+       "name": "浪裏玄跳",
+       "hp": 61517.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      57,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 268.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 268.8,
+       "id": 50,
+       "name": "浪裏玄跳",
+       "hp": 48041.2,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 79,
+     "abs_error": [
+      48,
+      37,
+      7
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    }
+   ]
+  },
+  "noFlight": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 3.7,
+     "retaliate_cancel": true,
+     "cage_print": true,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2.3,
+     "fly_interval": 0,
+     "fly_gate": 0,
+     "base_transfer": true,
+     "reach": 0.2,
+     "jump_flight": 0.1
+    },
+    "contact": true
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      32,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 2,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      37,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 2,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      37,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 2,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      37,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 2,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      37,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.3,
+      50.925
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 2,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      34,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 1,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      34,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 2,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 43,
+     "total": 71,
+     "life": 0,
+     "end": 194.8,
+     "kills": 31,
+     "error": [],
+     "leak": [
+      {
+       "t": 194.8,
+       "id": 23,
+       "name": "雲中墨賊・蝕",
+       "hp": 5830.1,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 53,
+     "abs_error": [
+      34,
+      28,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "操戈": 1,
+      "浪裏玄跳": 1
+     }
+    }
+   ]
+  },
+  "noChain": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 3.7,
+     "retaliate_cancel": true,
+     "cage_print": true,
+     "jump_in_area": true,
+     "jump_priority": 1,
+     "jump_range": 2,
+     "fly_interval": 0.45,
+     "fly_gate": 0.3,
+     "base_transfer": true,
+     "reach": 0.2,
+     "jump_flight": 0.1
+    },
+    "contact": true
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 24,
+     "total": 71,
+     "life": 0,
+     "end": 103.6,
+     "kills": 12,
+     "error": [],
+     "leak": [
+      {
+       "t": 103.6,
+       "id": 2,
+       "name": "雲中墨賊・蝕",
+       "hp": 8753.0,
+       "pos": [
+        3,
+        5
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 27,
+     "abs_error": [
+      16,
+      19,
+      1
+     ],
+     "opening": [
+      5,
+      6
+     ],
+     "write": [],
+     "writers": [
+      43.8,
+      46.9,
+      49.8
+     ],
+     "upper": [],
+     "extra": {
+      "操戈": 2
+     }
+    }
+   ]
+  },
+  "jump2": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 3.7,
+     "retaliate_cancel": true,
+     "cage_print": true,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2,
+     "fly_interval": 0.45,
+     "fly_gate": 0.3,
+     "base_transfer": true,
+     "reach": 0.2,
+     "jump_flight": 0.1
+    },
+    "contact": true
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 263.2,
+     "kills": 45,
+     "error": [],
+     "leak": [
+      {
+       "t": 263.2,
+       "id": 37,
+       "name": "浪裏玄跳",
+       "hp": 3853.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      59,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      9
+     ],
+     "write": [],
+     "writers": [
+      42.8,
+      43.6,
+      49.8
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "餉事": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.7,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.7,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 5199.0,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      56,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      9
+     ],
+     "write": [],
+     "writers": [
+      42.8,
+      43.8,
+      53.4
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 54,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      60,
+      45,
+      14
+     ],
+     "opening": [
+      5,
+      9
+     ],
+     "write": [],
+     "writers": [
+      42.8,
+      43.8,
+      53.4
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 64,
+     "total": 71,
+     "life": 0,
+     "end": 269.24,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 269.24,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 11865.0,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 81,
+     "abs_error": [
+      54,
+      39,
+      11
+     ],
+     "opening": [
+      5,
+      9
+     ],
+     "write": [],
+     "writers": [
+      42.8,
+      43.8,
+      53.4
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.0,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.0,
+       "id": 49,
+       "name": "浪裏玄跳",
+       "hp": 44596.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      53,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      9
+     ],
+     "write": [],
+     "writers": [
+      42.8,
+      43.8,
+      53.4
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 52,
+     "total": 71,
+     "life": 1,
+     "end": 210.85,
+     "kills": 42,
+     "error": [
+      {
+       "t": 210.85,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 210.85,
+        "name": "ケルシー・エスペランタ",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 65,
+     "abs_error": [
+      39,
+      29,
+      6
+     ],
+     "opening": [
+      5,
+      9
+     ],
+     "write": [],
+     "writers": [
+      42.8,
+      43.8,
+      53.4
+     ],
+     "upper": [
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 40,
+     "total": 71,
+     "life": 1,
+     "end": 171.58,
+     "kills": 28,
+     "error": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": null,
+     "n": 49,
+     "abs_error": [
+      31,
+      25,
+      6
+     ],
+     "opening": [
+      5,
+      9
+     ],
+     "write": [],
+     "writers": [
+      42.8,
+      43.8,
+      53.4
+     ],
+     "upper": [],
+     "extra": {}
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.7,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.7,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 15850.0,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      55,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      9
+     ],
+     "write": [],
+     "writers": [
+      42.8,
+      43.8,
+      53.4
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    }
+   ]
+  },
+  "noTravel": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 3.7,
+     "retaliate_cancel": true,
+     "cage_print": true,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2.3,
+     "fly_interval": 0.45,
+     "fly_gate": 0.3,
+     "base_transfer": true,
+     "reach": 0.2,
+     "jump_flight": 0
+    },
+    "contact": true
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 55,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      64,
+      45,
+      14
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.6,
+      42.8,
+      49.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.8,
+       "id": 49,
+       "name": "浪裏玄跳",
+       "hp": 39610.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      59,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.6,
+      42.8,
+      49.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 263.5,
+     "kills": 44,
+     "error": [],
+     "leak": [
+      {
+       "t": 263.5,
+       "id": 49,
+       "name": "浪裏玄跳",
+       "hp": 47437.4,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      46,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.6,
+      42.8,
+      49.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 8
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.5,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.5,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 10632.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      55,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.6,
+      42.8,
+      50.925
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.6,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.6,
+       "id": 78,
+       "name": "浪裏玄跳",
+       "hp": 56332.8,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      54,
+      33,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.6,
+      42.8,
+      48.1
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "操戈": 5,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 263.3,
+     "kills": 44,
+     "error": [],
+     "leak": [
+      {
+       "t": 263.3,
+       "id": 37,
+       "name": "浪裏玄跳",
+       "hp": 6956.0,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      81,
+      33,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.6,
+      42.8,
+      49.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 55,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      58,
+      47,
+      14
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.6,
+      42.8,
+      49.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.8,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 8166.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      54,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.6,
+      42.8,
+      49.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    }
+   ]
+  },
+  "reach30": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 3.7,
+     "retaliate_cancel": true,
+     "cage_print": true,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2.3,
+     "fly_interval": 0.45,
+     "fly_gate": 0.3,
+     "base_transfer": true,
+     "reach": 0.3,
+     "jump_flight": 0.1
+    },
+    "contact": true
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.3,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.3,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 17021.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      47,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 58,
+     "total": 71,
+     "life": 0,
+     "end": 245.3,
+     "kills": 43,
+     "error": [],
+     "leak": [
+      {
+       "t": 245.3,
+       "id": 38,
+       "name": "浪裏玄跳",
+       "hp": 7103.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 71,
+     "abs_error": [
+      41,
+      31,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 265.4,
+     "kills": 45,
+     "error": [],
+     "leak": [
+      {
+       "t": 265.4,
+       "id": 37,
+       "name": "浪裏玄跳",
+       "hp": 4837.0,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      51,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "餉事": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.6,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.6,
+       "id": 49,
+       "name": "浪裏玄跳",
+       "hp": 44099.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      62,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 263.2,
+     "kills": 44,
+     "error": [],
+     "leak": [
+      {
+       "t": 263.2,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 21753.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      62,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.3,
+      50.925
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "餉事": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.7,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.7,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 17428.9,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      65,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 62,
+     "total": 71,
+     "life": 0,
+     "end": 250.1,
+     "kills": 44,
+     "error": [],
+     "leak": [
+      {
+       "t": 250.1,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 31964.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 76,
+     "abs_error": [
+      53,
+      31,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 54,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      55,
+      48,
+      14
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {}
+    }
+   ]
+  },
+  "transfer": {
+   "options": {
+    "model": {
+     "red_gate": true,
+     "first_interval": 1.0,
+     "cancel_pause": 3.7,
+     "retaliate_cancel": true,
+     "cage_print": true,
+     "jump_in_area": false,
+     "jump_priority": 0,
+     "jump_range": 2.3,
+     "fly_interval": 0.45,
+     "fly_gate": 0.3,
+     "base_transfer": false,
+     "reach": 0.2,
+     "jump_flight": 0.1
+    },
+    "contact": true
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 263.2,
+     "kills": 44,
+     "error": [],
+     "leak": [
+      {
+       "t": 263.2,
+       "id": 37,
+       "name": "浪裏玄跳",
+       "hp": 4716.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      45,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "餉事": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 53,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      49,
+      45,
+      12
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 265.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 265.8,
+       "id": 50,
+       "name": "浪裏玄跳",
+       "hp": 51824.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      47,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "餉事": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 65,
+     "total": 71,
+     "life": 0,
+     "end": 270.8,
+     "kills": 47,
+     "error": [],
+     "leak": [
+      {
+       "t": 270.8,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 5436.4,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 81,
+     "abs_error": [
+      54,
+      48,
+      11
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.0,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.0,
+       "id": 49,
+       "name": "浪裏玄跳",
+       "hp": 44596.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      47,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.3,
+      50.925
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 267.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 267.8,
+       "id": 76,
+       "name": "浪裏玄跳",
+       "hp": 56668.6,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      50,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "操戈": 5,
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 263.6,
+     "kills": 45,
+     "error": [],
+     "leak": [
+      {
+       "t": 263.6,
+       "id": 84,
+       "name": "浪裏玄跳",
+       "hp": 61517.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      57,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 268.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 268.8,
+       "id": 50,
+       "name": "浪裏玄跳",
+       "hp": 48041.2,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 79,
+     "abs_error": [
+      48,
+      37,
+      7
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    }
+   ]
+  },
+  "5Hz-0": {
+   "options": {
+    "hz": 5,
+    "radius": 0
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 32,
+     "total": 71,
+     "life": 0,
+     "end": 140.4,
+     "kills": 24,
+     "error": [],
+     "leak": [
+      {
+       "t": 140.4,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 7349.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 39,
+     "abs_error": [
+      23,
+      8,
+      1
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.0,
+      41.4,
+      45.4
+     ],
+     "upper": [],
+     "extra": {}
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 32,
+     "total": 71,
+     "life": 0,
+     "end": 143.0,
+     "kills": 25,
+     "error": [],
+     "leak": [
+      {
+       "t": 143.0,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 562.5,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 39,
+     "abs_error": [
+      23,
+      8,
+      1
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.0,
+      41.4,
+      45.4
+     ],
+     "upper": [],
+     "extra": {}
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 32,
+     "total": 71,
+     "life": 0,
+     "end": 140.4,
+     "kills": 24,
+     "error": [],
+     "leak": [
+      {
+       "t": 140.4,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 7349.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 39,
+     "abs_error": [
+      24,
+      8,
+      1
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.4,
+      42.4,
+      42.6
+     ],
+     "upper": [],
+     "extra": {}
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 32,
+     "total": 71,
+     "life": 0,
+     "end": 143.0,
+     "kills": 25,
+     "error": [],
+     "leak": [
+      {
+       "t": 143.0,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 562.5,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 39,
+     "abs_error": [
+      23,
+      8,
+      1
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.0,
+      41.4,
+      45.4
+     ],
+     "upper": [],
+     "extra": {}
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 32,
+     "total": 71,
+     "life": 0,
+     "end": 140.4,
+     "kills": 24,
+     "error": [],
+     "leak": [
+      {
+       "t": 140.4,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 7349.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 39,
+     "abs_error": [
+      23,
+      8,
+      1
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.0,
+      41.4,
+      45.4
+     ],
+     "upper": [],
+     "extra": {}
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 32,
+     "total": 71,
+     "life": 0,
+     "end": 140.4,
+     "kills": 24,
+     "error": [],
+     "leak": [
+      {
+       "t": 140.4,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 7349.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": null,
+     "n": 39,
+     "abs_error": [
+      23,
+      8,
+      1
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.0,
+      41.4,
+      45.4
+     ],
+     "upper": [],
+     "extra": {}
+    },
+    {
+     "seed": 2003,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 40,
+     "total": 71,
+     "life": 1,
+     "end": 171.58,
+     "kills": 29,
+     "error": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": null,
+     "n": 49,
+     "abs_error": [
+      34,
+      20,
+      8
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.0,
+      41.4,
+      45.4
+     ],
+     "upper": [],
+     "extra": {}
+    },
+    {
+     "seed": 2004,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 40,
+     "total": 71,
+     "life": 1,
+     "end": 171.58,
+     "kills": 29,
+     "error": [
+      {
+       "t": 171.58,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 171.58,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": null,
+     "n": 49,
+     "abs_error": [
+      34,
+      20,
+      8
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      41.0,
+      41.4,
+      45.4
+     ],
+     "upper": [],
+     "extra": {}
+    }
+   ]
+  },
+  "20Hz-0": {
+   "options": {
+    "hz": 20,
+    "radius": 0
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 269.05,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 269.05,
+       "id": 50,
+       "name": "浪裏玄跳",
+       "hp": 46249.1,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 79,
+     "abs_error": [
+      54,
+      41,
+      7
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 65,
+     "total": 71,
+     "life": 0,
+     "end": 270.95,
+     "kills": 47,
+     "error": [],
+     "leak": [
+      {
+       "t": 270.95,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 7555.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 81,
+     "abs_error": [
+      58,
+      40,
+      9
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 65,
+     "total": 71,
+     "life": 0,
+     "end": 270.25,
+     "kills": 47,
+     "error": [],
+     "leak": [
+      {
+       "t": 270.25,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 12524.5,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 81,
+     "abs_error": [
+      48,
+      49,
+      9
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 268.7,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 268.7,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 7732.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      58,
+      37,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 268.35,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 268.35,
+       "id": 49,
+       "name": "浪裏玄跳",
+       "hp": 36359.2,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      45,
+      37,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.3,
+      50.925
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2002,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.6,
+     "kills": 54,
+     "error": [
+      {
+       "t": 284.6,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.6,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      65,
+      45,
+      12
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 268.3,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 268.3,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 15590.5,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      41,
+      36,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 264.7,
+     "kills": 45,
+     "error": [],
+     "leak": [
+      {
+       "t": 264.7,
+       "id": 37,
+       "name": "浪裏玄跳",
+       "hp": 9047.3,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      44,
+      37,
+      6
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "餉事": 1,
+      "操戈": 5
+     }
+    }
+   ]
+  },
+  "10Hz-0.1": {
+   "options": {
+    "hz": 10,
+    "radius": 0.1
+   },
+   "trials": [
+    {
+     "seed": 27597,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 35,
+     "total": 71,
+     "life": 1,
+     "end": 145.67,
+     "kills": 28,
+     "error": [
+      {
+       "t": 145.67,
+       "reason": "insufficient SP",
+       "action": {
+        "op": "skill",
+        "t": 145.67,
+        "name": "スズラン",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": null,
+     "n": 42,
+     "abs_error": [
+      22,
+      111,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.2,
+      42.8,
+      51.8
+     ],
+     "upper": [],
+     "extra": {}
+    },
+    {
+     "seed": 16,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 266.0,
+     "kills": 44,
+     "error": [],
+     "leak": [
+      {
+       "t": 266.0,
+       "id": 41,
+       "name": "旺財",
+       "hp": 14342.5,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      63,
+      306,
+      9
+     ],
+     "opening": [
+      5,
+      9
+     ],
+     "write": [],
+     "writers": [
+      40.7,
+      40.8,
+      50.925
+     ],
+     "upper": [
+      true,
+      true,
+      false
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "操戈": 7
+     }
+    },
+    {
+     "seed": 2000,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 35,
+     "total": 71,
+     "life": 1,
+     "end": 145.67,
+     "kills": 28,
+     "error": [
+      {
+       "t": 145.67,
+       "reason": "insufficient SP",
+       "action": {
+        "op": "skill",
+        "t": 145.67,
+        "name": "スズラン",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": null,
+     "n": 42,
+     "abs_error": [
+      19,
+      107,
+      2
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [],
+     "extra": {}
+    },
+    {
+     "seed": 2065,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 268.3,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 268.3,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 6812.7,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      58,
+      217,
+      10
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.8,
+      51.7
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2001,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 35,
+     "total": 71,
+     "life": 1,
+     "end": 145.62,
+     "kills": 28,
+     "error": [
+      {
+       "t": 145.62,
+       "reason": "insufficient SP",
+       "action": {
+        "op": "skill",
+        "t": 145.62,
+        "name": "スズラン",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": null,
+     "n": 42,
+     "abs_error": [
+      19,
+      47,
+      4
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.1,
+      42.3,
+      50.925
+     ],
+     "upper": [],
+     "extra": {}
+    },
+    {
+     "seed": 2002,
+     "strict": "DEFEAT",
+     "prefix": "DEFEAT",
+     "executed": 63,
+     "total": 71,
+     "life": 0,
+     "end": 265.8,
+     "kills": 46,
+     "error": [],
+     "leak": [
+      {
+       "t": 265.8,
+       "id": 45,
+       "name": "浪裏玄跳",
+       "hp": 24283.5,
+       "pos": [
+        4,
+        -1
+       ]
+      }
+     ],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 78,
+     "abs_error": [
+      49,
+      144,
+      12
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.2,
+      42.8,
+      51.8
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 1,
+      "餉事": 1,
+      "操戈": 5
+     }
+    },
+    {
+     "seed": 2003,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 68,
+     "total": 71,
+     "life": 1,
+     "end": 284.7,
+     "kills": 54,
+     "error": [
+      {
+       "t": 284.7,
+       "reason": "absent or wrong slot",
+       "action": {
+        "op": "skill",
+        "t": 284.7,
+        "name": "トラゴーディア",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": [
+      "トラゴーディア",
+      "斬業ホシグマ"
+     ],
+     "n": 87,
+     "abs_error": [
+      60,
+      284,
+      16
+     ],
+     "opening": [
+      5,
+      10
+     ],
+     "write": [],
+     "writers": [
+      42.2,
+      42.8,
+      51.8
+     ],
+     "upper": [
+      true,
+      true,
+      true
+     ],
+     "extra": {
+      "浪裏玄跳": 2
+     }
+    },
+    {
+     "seed": 2004,
+     "strict": "INVALID",
+     "prefix": "INVALID",
+     "executed": 35,
+     "total": 71,
+     "life": 1,
+     "end": 145.65,
+     "kills": 28,
+     "error": [
+      {
+       "t": 145.65,
+       "reason": "insufficient SP",
+       "action": {
+        "op": "skill",
+        "t": 145.65,
+        "name": "スズラン",
+        "slot": 3
+       }
+      }
+     ],
+     "leak": [],
+     "alive192": null,
+     "n": 42,
+     "abs_error": [
+      22,
+      161,
+      4
+     ],
+     "opening": [
+      5,
+      9
+     ],
+     "write": [],
+     "writers": [
+      40.7,
+      40.8,
+      50.925
+     ],
+     "upper": [],
+     "extra": {}
+    }
+   ]
+  }
+ },
+ "unchanged": true
+}

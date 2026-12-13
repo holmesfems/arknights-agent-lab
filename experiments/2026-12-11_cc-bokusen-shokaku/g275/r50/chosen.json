@@ -1,0 +1,1690 @@
+{
+ "base": {
+  "model": "C",
+  "options": {},
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "VICTORY",
+    "prefix": "VICTORY",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 307.95,
+    "end": 307.95,
+    "leak": [],
+    "errors": [],
+    "dp": 11,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     85,
+     39,
+     5
+    ],
+    "t56": 300.5,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 11,
+     "操戈": 42,
+     "浪裏玄跳": 3
+    },
+    "remaining": {
+     "操戈": 8,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "VICTORY",
+    "prefix": "VICTORY",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 306.9,
+    "end": 306.9,
+    "leak": [],
+    "errors": [],
+    "dp": 5,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     89,
+     39,
+     5
+    ],
+    "t56": 297.7,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 10,
+     "操戈": 42,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": false,
+      "frog": true
+     }
+    ]
+   }
+  ]
+ },
+ "no_pull": {
+  "model": "C",
+  "options": {
+   "pull": false
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 66,
+    "total": 71,
+    "kills": 46,
+    "life": 0,
+    "finish": null,
+    "end": 272.4,
+    "leak": [
+     {
+      "t": 272.4,
+      "id": 37,
+      "name": "浪裏玄跳",
+      "hp": 683.4,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": -1,
+    "slots": 0,
+    "n": 82,
+    "abs_error": [
+     89,
+     34,
+     5
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 9,
+     "操戈": 34,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "浪裏玄跳": 1,
+     "操戈": 3
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 63,
+    "total": 71,
+    "kills": 45,
+    "life": 0,
+    "finish": null,
+    "end": 266.3,
+    "leak": [
+     {
+      "t": 266.3,
+      "id": 45,
+      "name": "浪裏玄跳",
+      "hp": 24038.4,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 44,
+    "slots": 2,
+    "n": 78,
+    "abs_error": [
+     84,
+     30,
+     5
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 9,
+     "操戈": 34,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "浪裏玄跳": 1,
+     "操戈": 5
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   }
+  ]
+ },
+ "hp3": {
+  "model": "C",
+  "options": {
+   "cage_contract": false
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "INVALID",
+    "prefix": "VICTORY",
+    "executed": 70,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 302.65,
+    "end": 302.65,
+    "leak": [],
+    "errors": [
+     {
+      "t": 304.36,
+      "reason": "operation after clear",
+      "action": {
+       "op": "deploy",
+       "t": 304.36,
+       "pos": [
+        3,
+        0
+       ],
+       "facing": "right",
+       "name": "イネス",
+       "cost": 18
+      }
+     }
+    ],
+    "dp": 31,
+    "slots": 1,
+    "n": 89,
+    "abs_error": [
+     94,
+     39,
+     5
+    ],
+    "t56": 294.0,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 11,
+     "操戈": 42,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "餉事": 1,
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "VICTORY",
+    "prefix": "VICTORY",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 306.9,
+    "end": 306.9,
+    "leak": [],
+    "errors": [],
+    "dp": 5,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     85,
+     39,
+     5
+    ],
+    "t56": 297.9,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 10,
+     "操戈": 42,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": false,
+      "frog": true
+     }
+    ]
+   }
+  ]
+ },
+ "legacy_fish": {
+  "model": "C",
+  "options": {
+   "surface": false
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "VICTORY",
+    "prefix": "VICTORY",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 307.95,
+    "end": 307.95,
+    "leak": [],
+    "errors": [],
+    "dp": 11,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     85,
+     39,
+     5
+    ],
+    "t56": 300.5,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 11,
+     "操戈": 42,
+     "浪裏玄跳": 3
+    },
+    "remaining": {
+     "操戈": 8,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "VICTORY",
+    "prefix": "VICTORY",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 306.9,
+    "end": 306.9,
+    "leak": [],
+    "errors": [],
+    "dp": 5,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     89,
+     39,
+     5
+    ],
+    "t56": 297.7,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 10,
+     "操戈": 42,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": false,
+      "frog": true
+     }
+    ]
+   }
+  ]
+ },
+ "legacy_guard": {
+  "model": "C",
+  "options": {
+   "protect": false
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 65,
+    "total": 71,
+    "kills": 47,
+    "life": 0,
+    "finish": null,
+    "end": 272.2,
+    "leak": [
+     {
+      "t": 272.2,
+      "id": 45,
+      "name": "浪裏玄跳",
+      "hp": 11277.8,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 19,
+    "slots": 1,
+    "n": 81,
+    "abs_error": [
+     82,
+     42,
+     5
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 10,
+     "操戈": 34,
+     "浪裏玄跳": 3
+    },
+    "remaining": {
+     "浪裏玄跳": 2,
+     "操戈": 3
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "VICTORY",
+    "prefix": "VICTORY",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 306.9,
+    "end": 306.9,
+    "leak": [],
+    "errors": [],
+    "dp": 5,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     89,
+     39,
+     5
+    ],
+    "t56": 297.7,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 10,
+     "操戈": 42,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": false,
+      "frog": true
+     }
+    ]
+   }
+  ]
+ },
+ "two_old": {
+  "model": "C",
+  "options": {
+   "cage_contract": false,
+   "pull": false
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "VICTORY",
+    "prefix": "VICTORY",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 306.9,
+    "end": 306.9,
+    "leak": [],
+    "errors": [],
+    "dp": 10,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     91,
+     39,
+     5
+    ],
+    "t56": 297.7,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 11,
+     "操戈": 42,
+     "浪裏玄跳": 3
+    },
+    "remaining": {
+     "操戈": 8,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "INVALID",
+    "prefix": "VICTORY",
+    "executed": 70,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 299.95,
+    "end": 299.95,
+    "leak": [],
+    "errors": [
+     {
+      "t": 304.36,
+      "reason": "operation after clear",
+      "action": {
+       "op": "deploy",
+       "t": 304.36,
+       "pos": [
+        3,
+        0
+       ],
+       "facing": "right",
+       "name": "イネス",
+       "cost": 18
+      }
+     }
+    ],
+    "dp": 31,
+    "slots": 1,
+    "n": 89,
+    "abs_error": [
+     81,
+     39,
+     5
+    ],
+    "t56": 298.1,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 9,
+     "操戈": 34,
+     "浪裏玄跳": 2
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   }
+  ]
+ },
+ "neutral": {
+  "model": "C",
+  "options": {
+   "cage_ally": false
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "VICTORY",
+    "prefix": "VICTORY",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 307.95,
+    "end": 307.95,
+    "leak": [],
+    "errors": [],
+    "dp": 11,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     85,
+     39,
+     5
+    ],
+    "t56": 300.5,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 11,
+     "操戈": 42,
+     "浪裏玄跳": 3
+    },
+    "remaining": {
+     "操戈": 8,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "VICTORY",
+    "prefix": "VICTORY",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 306.9,
+    "end": 306.9,
+    "leak": [],
+    "errors": [],
+    "dp": 10,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     89,
+     39,
+     5
+    ],
+    "t56": 297.7,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 11,
+     "操戈": 42,
+     "浪裏玄跳": 3
+    },
+    "remaining": {
+     "操戈": 8,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": true,
+      "frog": true
+     }
+    ]
+   }
+  ]
+ },
+ "late": {
+  "model": "C",
+  "options": {
+   "snapshot": false
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "VICTORY",
+    "prefix": "VICTORY",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 307.95,
+    "end": 307.95,
+    "leak": [],
+    "errors": [],
+    "dp": 11,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     85,
+     39,
+     5
+    ],
+    "t56": 300.5,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 11,
+     "操戈": 42,
+     "浪裏玄跳": 3
+    },
+    "remaining": {
+     "操戈": 8,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "VICTORY",
+    "prefix": "VICTORY",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 306.9,
+    "end": 306.9,
+    "leak": [],
+    "errors": [],
+    "dp": 5,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     89,
+     39,
+     5
+    ],
+    "t56": 297.7,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 10,
+     "操戈": 42,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": false,
+      "frog": true
+     }
+    ]
+   }
+  ]
+ },
+ "no_rank": {
+  "model": "C",
+  "options": {
+   "rerank": false
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "INVALID",
+    "prefix": "VICTORY",
+    "executed": 69,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 299.3,
+    "end": 299.3,
+    "leak": [],
+    "errors": [
+     {
+      "t": 299.36,
+      "reason": "operation after clear",
+      "action": {
+       "op": "retreat",
+       "t": 299.36,
+       "name": "サイラッハ"
+      }
+     }
+    ],
+    "dp": 24,
+    "slots": 0,
+    "n": 88,
+    "abs_error": [
+     105,
+     39,
+     5
+    ],
+    "t56": 296.4,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 9,
+     "操戈": 34,
+     "浪裏玄跳": 2
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 63,
+    "total": 71,
+    "kills": 45,
+    "life": 0,
+    "finish": null,
+    "end": 255.8,
+    "leak": [
+     {
+      "t": 255.8,
+      "id": 45,
+      "name": "浪裏玄跳",
+      "hp": 36788.9,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 42,
+    "slots": 2,
+    "n": 78,
+    "abs_error": [
+     77,
+     30,
+     5
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 8,
+     "操戈": 26,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   }
+  ]
+ },
+ "no_falls": {
+  "model": "C",
+  "options": {
+   "falls": false
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "VICTORY",
+    "prefix": "VICTORY",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 307.95,
+    "end": 307.95,
+    "leak": [],
+    "errors": [],
+    "dp": 11,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     85,
+     39,
+     5
+    ],
+    "t56": 300.5,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "操戈": 42,
+     "餉事": 3,
+     "浪裏玄跳": 3
+    },
+    "remaining": {
+     "操戈": 8,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "VICTORY",
+    "prefix": "VICTORY",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 306.9,
+    "end": 306.9,
+    "leak": [],
+    "errors": [],
+    "dp": 5,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     89,
+     39,
+     5
+    ],
+    "t56": 297.7,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "操戈": 42,
+     "餉事": 2,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": false,
+      "frog": true
+     }
+    ]
+   }
+  ]
+ },
+ "required": {
+  "model": "C",
+  "options": {
+   "wait_for_extra_fish": true
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "TIMEOUT",
+    "prefix": "TIMEOUT",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": null,
+    "end": 330,
+    "leak": [],
+    "errors": [],
+    "dp": 16,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     85,
+     39,
+     5
+    ],
+    "t56": 300.5,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 11,
+     "操戈": 42,
+     "浪裏玄跳": 3
+    },
+    "remaining": {
+     "操戈": 8,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "VICTORY",
+    "prefix": "VICTORY",
+    "executed": 71,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 306.9,
+    "end": 306.9,
+    "leak": [],
+    "errors": [],
+    "dp": 5,
+    "slots": 0,
+    "n": 90,
+    "abs_error": [
+     89,
+     39,
+     5
+    ],
+    "t56": 297.7,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 10,
+     "操戈": 42,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     },
+     {
+      "t": 300.0,
+      "upper": false,
+      "frog": true
+     }
+    ]
+   }
+  ]
+ },
+ "noise05": {
+  "model": "C",
+  "options": {
+   "radius": 0.05
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 65,
+    "total": 71,
+    "kills": 45,
+    "life": 0,
+    "finish": null,
+    "end": 270.6,
+    "leak": [
+     {
+      "t": 270.6,
+      "id": 37,
+      "name": "浪裏玄跳",
+      "hp": 8761.7,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 13,
+    "slots": 1,
+    "n": 81,
+    "abs_error": [
+     103,
+     216,
+     9
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 9,
+     "操戈": 34,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "浪裏玄跳": 1,
+     "操戈": 5
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 35,
+    "total": 71,
+    "kills": 24,
+    "life": 1,
+    "finish": null,
+    "end": 145.69,
+    "leak": [],
+    "errors": [
+     {
+      "t": 145.69,
+      "reason": "insufficient SP",
+      "action": {
+       "op": "skill",
+       "t": 145.69,
+       "name": "スズラン",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 25,
+    "slots": 0,
+    "n": 42,
+    "abs_error": [
+     32,
+     107,
+     1
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   }
+  ]
+ },
+ "noise10": {
+  "model": "C",
+  "options": {
+   "radius": 0.1
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 63,
+    "total": 71,
+    "kills": 44,
+    "life": 0,
+    "finish": null,
+    "end": 268.9,
+    "leak": [
+     {
+      "t": 268.9,
+      "id": 37,
+      "name": "浪裏玄跳",
+      "hp": 10047.5,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 46,
+    "slots": 2,
+    "n": 79,
+    "abs_error": [
+     100,
+     211,
+     9
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 9,
+     "操戈": 34,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "浪裏玄跳": 1,
+     "操戈": 5
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 35,
+    "total": 71,
+    "kills": 24,
+    "life": 1,
+    "finish": null,
+    "end": 145.67,
+    "leak": [],
+    "errors": [
+     {
+      "t": 145.67,
+      "reason": "insufficient SP",
+      "action": {
+       "op": "skill",
+       "t": 145.67,
+       "name": "スズラン",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 25,
+    "slots": 0,
+    "n": 42,
+    "abs_error": [
+     32,
+     107,
+     1
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   }
+  ]
+ },
+ "hz5": {
+  "model": "C",
+  "options": {
+   "hz": 5
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 52,
+    "total": 71,
+    "kills": 35,
+    "life": 0,
+    "finish": null,
+    "end": 204.8,
+    "leak": [
+     {
+      "t": 204.8,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 28539.4,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 4,
+    "slots": 1,
+    "n": 63,
+    "abs_error": [
+     97,
+     10,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 58,
+    "total": 71,
+    "kills": 41,
+    "life": 0,
+    "finish": null,
+    "end": 236.2,
+    "leak": [
+     {
+      "t": 236.2,
+      "id": 37,
+      "name": "浪裏玄跳",
+      "hp": 23165.6,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 31,
+    "slots": 1,
+    "n": 71,
+    "abs_error": [
+     84,
+     12,
+     5
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 8,
+     "操戈": 26,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "浪裏玄跳": 2
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   }
+  ]
+ },
+ "hz20": {
+  "model": "C",
+  "options": {
+   "hz": 20
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 44,
+    "total": 71,
+    "kills": 29,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 4,
+    "n": 57,
+    "abs_error": [
+     68,
+     50,
+     12
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "操戈": 2,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 32,
+    "total": 71,
+    "kills": 25,
+    "life": 0,
+    "finish": null,
+    "end": 143.0,
+    "leak": [
+     {
+      "t": 143.0,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 5609.7,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 24,
+    "slots": 0,
+    "n": 39,
+    "abs_error": [
+     20,
+     15,
+     0
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 8
+    },
+    "remaining": {},
+    "stamps": []
+   }
+  ]
+ },
+ "hz30": {
+  "model": "C",
+  "options": {
+   "hz": 30
+  },
+  "trials": [
+   {
+    "seed": 2065,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 44,
+    "total": 71,
+    "kills": 29,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 4,
+    "n": 57,
+    "abs_error": [
+     68,
+     50,
+     12
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "操戈": 2,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 27597,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 44,
+    "total": 71,
+    "kills": 29,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 4,
+    "n": 57,
+    "abs_error": [
+     76,
+     50,
+     12
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "操戈": 2,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   }
+  ]
+ }
+}

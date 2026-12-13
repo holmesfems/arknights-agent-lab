@@ -1,0 +1,263 @@
+{
+  "A01": {
+    "changes": [
+      {
+        "t": 94.46,
+        "event": "sp_shortfall",
+        "name": "マントラ",
+        "missing": 0.01,
+        "earliest": 94.47,
+        "new": 94.533333
+      }
+    ],
+    "result": {
+      "valid": true,
+      "diagnostic": false,
+      "status": "defeat",
+      "complete": true,
+      "outcome": "DEFEAT",
+      "error_count": 0,
+      "first_error": null,
+      "through": 134.7,
+      "score": {
+        "kills": 15,
+        "defense": 134.7,
+        "censored": false,
+        "life": 0,
+        "cause": {
+          "t": 134.7,
+          "id": 18,
+          "name": "浪裏玄跳",
+          "hp": 72415.3,
+          "pos": [
+            4,
+            -1
+          ]
+        },
+        "min_dp": -5,
+        "min_slots": 3,
+        "alive": [
+          "ウァン"
+        ]
+      }
+    }
+  },
+  "A03": {
+    "changes": [
+      {
+        "t": 94.46,
+        "event": "sp_shortfall",
+        "name": "マントラ",
+        "missing": 0.06,
+        "earliest": 94.52,
+        "new": 94.566667
+      }
+    ],
+    "result": {
+      "valid": true,
+      "diagnostic": false,
+      "status": "defeat",
+      "complete": true,
+      "outcome": "DEFEAT",
+      "error_count": 0,
+      "first_error": null,
+      "through": 134.7,
+      "score": {
+        "kills": 18,
+        "defense": 134.7,
+        "censored": false,
+        "life": 0,
+        "cause": {
+          "t": 134.7,
+          "id": 18,
+          "name": "浪裏玄跳",
+          "hp": 58894.4,
+          "pos": [
+            4,
+            -1
+          ]
+        },
+        "min_dp": -5,
+        "min_slots": 3,
+        "alive": [
+          "クロージャ",
+          "イネス",
+          "ウァン",
+          "トラゴーディア",
+          "マゼラン",
+          "マントラ",
+          "指揮センター",
+          "彷徨の檻@6,3"
+        ]
+      }
+    }
+  },
+  "A05": {
+    "changes": [
+      {
+        "t": 94.38,
+        "event": "sp_shortfall",
+        "name": "マントラ",
+        "missing": 0.14,
+        "earliest": 94.52,
+        "new": 94.566667
+      }
+    ],
+    "result": {
+      "valid": false,
+      "diagnostic": false,
+      "status": "invalid",
+      "complete": false,
+      "outcome": "INVALID",
+      "error_count": 1,
+      "first_error": {
+        "t": 138.36,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 138.36,
+          "op": "device",
+          "pos": [
+            6,
+            2
+          ],
+          "value": "Stone",
+          "cost": 2
+        }
+      },
+      "through": 138.36
+    }
+  },
+  "A04": {
+    "changes": [
+      {
+        "t": 94.34,
+        "event": "sp_shortfall",
+        "name": "マントラ",
+        "missing": 0.09,
+        "earliest": 94.43,
+        "new": 94.466667
+      }
+    ],
+    "result": {
+      "valid": false,
+      "diagnostic": false,
+      "status": "invalid",
+      "complete": false,
+      "outcome": "INVALID",
+      "error_count": 1,
+      "first_error": {
+        "t": 138.36,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 138.36,
+          "op": "device",
+          "pos": [
+            6,
+            2
+          ],
+          "value": "Stone",
+          "cost": 2
+        }
+      },
+      "through": 138.36
+    }
+  },
+  "C01": {
+    "changes": [
+      {
+        "t": 94.34,
+        "event": "sp_shortfall",
+        "name": "マントラ",
+        "missing": 0.11,
+        "earliest": 94.45,
+        "new": 94.5
+      }
+    ],
+    "result": {
+      "valid": true,
+      "diagnostic": false,
+      "status": "defeat",
+      "complete": true,
+      "outcome": "DEFEAT",
+      "error_count": 0,
+      "first_error": null,
+      "through": 140.4,
+      "score": {
+        "kills": 21,
+        "defense": 140.4,
+        "censored": false,
+        "life": 0,
+        "cause": {
+          "t": 140.4,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 55663.2,
+          "pos": [
+            4,
+            -1
+          ]
+        },
+        "min_dp": -5,
+        "min_slots": 3,
+        "alive": [
+          "クロージャ",
+          "ウァン",
+          "トラゴーディア",
+          "マゼラン",
+          "マントラ",
+          "彷徨の檻@6,3",
+          "彷徨の檻@4,0"
+        ]
+      }
+    }
+  },
+  "F01": {
+    "changes": [
+      {
+        "t": 94.41,
+        "event": "sp_shortfall",
+        "name": "マントラ",
+        "missing": 0.01,
+        "earliest": 94.42,
+        "new": 94.466667
+      }
+    ],
+    "result": {
+      "valid": true,
+      "diagnostic": false,
+      "status": "defeat",
+      "complete": true,
+      "outcome": "DEFEAT",
+      "error_count": 0,
+      "first_error": null,
+      "through": 140.2,
+      "score": {
+        "kills": 18,
+        "defense": 140.2,
+        "censored": false,
+        "life": 0,
+        "cause": {
+          "t": 140.2,
+          "id": 18,
+          "name": "浪裏玄跳",
+          "hp": 39582.1,
+          "pos": [
+            4,
+            -1
+          ]
+        },
+        "min_dp": -5,
+        "min_slots": 3,
+        "alive": [
+          "クロージャ",
+          "イネス",
+          "ウァン",
+          "トラゴーディア",
+          "マゼラン",
+          "マントラ",
+          "彷徨の檻@6,3"
+        ]
+      }
+    }
+  }
+}

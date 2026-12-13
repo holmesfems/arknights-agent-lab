@@ -1,0 +1,416 @@
+{
+ "development": {
+  "common": {
+   "n": 258,
+   "A": [
+    0.0814,
+    0.99225,
+    0.99612
+   ],
+   "C": [
+    0.09302,
+    0.99225,
+    0.98837
+   ]
+  },
+  "film": {
+   "n": 78,
+   "A": 1.6606,
+   "C": 1.80294
+  },
+  "ranking": {
+   "total": 10,
+   "matched": 10,
+   "different": 6,
+   "hit": 3,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {
+    "配置者集合": {
+     "n": 4,
+     "mean": 0.5
+    },
+    "スキル・時刻": {
+     "n": 2,
+     "mean": 0.5
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 4,
+     "eligible": 1,
+     "top": 2,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 4,
+     "eligible": 0,
+     "top": 2,
+     "rho": 0.33333,
+     "retained": 0.66667,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "140": {
+     "n": 4,
+     "eligible": 0,
+     "top": 2,
+     "rho": 0.54433,
+     "retained": 1,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "150": {
+     "n": 3,
+     "eligible": 0,
+     "top": 1,
+     "rho": 0.5,
+     "retained": 0.5,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "160": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  }
+ },
+ "validation": {
+  "common": {
+   "n": 460,
+   "A": [
+    0.06087,
+    1.06304,
+    0.98696
+   ],
+   "C": [
+    0.06304,
+    1.06957,
+    0.98261
+   ]
+  },
+  "film": {
+   "n": 0,
+   "A": null,
+   "C": null
+  },
+  "ranking": {
+   "total": 55,
+   "matched": 45,
+   "different": 27,
+   "hit": 17,
+   "valid": {
+    "n": 13,
+    "mean": 0.76923
+   },
+   "groups": {
+    "スキル・時刻": {
+     "n": 6,
+     "mean": 0.33333
+    },
+    "配置者集合": {
+     "n": 18,
+     "mean": 0.72222
+    },
+    "座標・向き": {
+     "n": 3,
+     "mean": 0.66667
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 9,
+     "eligible": 6,
+     "top": 3,
+     "rho": 1.0,
+     "retained": 0.375,
+     "retained_valid": 0.375,
+     "best": [
+      "A01",
+      "A03",
+      "A05",
+      "D01",
+      "D03",
+      "E02",
+      "E04",
+      "E06"
+     ]
+    },
+    "120": {
+     "n": 2,
+     "eligible": 1,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 2,
+     "eligible": 1,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  }
+ },
+ "holdout": {
+  "common": {
+   "n": 187,
+   "A": [
+    0.04278,
+    1.29947,
+    1
+   ],
+   "C": [
+    0.05882,
+    1.29947,
+    1
+   ]
+  },
+  "film": {
+   "n": 0,
+   "A": null,
+   "C": null
+  },
+  "ranking": {
+   "total": 6,
+   "matched": 6,
+   "different": 0,
+   "hit": 0,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {},
+   "landmarks": {
+    "95": {
+     "n": 3,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  }
+ },
+ "secondary": {
+  "common": {
+   "n": 252,
+   "A": [
+    0.05952,
+    0.40079,
+    0.99206
+   ],
+   "C": [
+    0.09524,
+    0.98016,
+    0.78968
+   ]
+  },
+  "film": {
+   "n": 0,
+   "A": null,
+   "C": null
+  },
+  "ranking": {
+   "total": 45,
+   "matched": 21,
+   "different": 0,
+   "hit": 0,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {},
+   "landmarks": {
+    "95": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  }
+ },
+ "ice": {
+  "common": {
+   "n": 433,
+   "A": [
+    0.16397,
+    0.74827,
+    1
+   ],
+   "C": [
+    0.16397,
+    0.74827,
+    0.99307
+   ]
+  },
+  "film": {
+   "n": 0,
+   "A": null,
+   "C": null
+  },
+  "ranking": {
+   "total": 28,
+   "matched": 28,
+   "different": 1,
+   "hit": 0,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {
+    "配置者集合": {
+     "n": 1,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 7,
+     "eligible": 0,
+     "top": 3,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": 0.5,
+     "retained_valid": 0,
+     "best": [
+      "ice_9cde063ea2726906_1797069722810259900"
+     ]
+    },
+    "150": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  }
+ }
+}

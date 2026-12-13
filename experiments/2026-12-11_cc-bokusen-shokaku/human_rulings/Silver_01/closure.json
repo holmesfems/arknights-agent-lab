@@ -1,0 +1,121 @@
+{
+  "operator": {
+    "id": "char_4228_closur",
+    "name": "クロージャ"
+  },
+  "conditions": {
+    "phase": 2,
+    "level": 90,
+    "max_level": 90,
+    "trust": 100,
+    "potential": 1
+  },
+  "talents": [
+    {
+      "index": 1,
+      "name": "スマートデプロイ",
+      "description": "戦術召集点に指揮センターを援軍として召喚可能\n援軍が倒された時、15秒後に再召喚される。戦術召集点の効果範囲はセット中のスキルに応じて変化し、効果範囲内の味方ユニットは自身の援軍と見なされる",
+      "blackboard": {
+        "cnt": 1
+      },
+      "token": {
+        "id": "token_10066_closur_ourbase",
+        "name": "指揮センター"
+      }
+    },
+    {
+      "index": 2,
+      "name": "極限スケジューリング",
+      "description": "編成中、所持コスト下限-3、味方【ロドス】の攻撃力+4%",
+      "blackboard": {
+        "atk": 0.04,
+        "cost": -3
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slot": 2,
+      "id": "skchr_closur_2",
+      "name": "モデル拡張",
+      "skill_type": "手動発動",
+      "sp_type": "自然回復",
+      "ammo": false,
+      "unlock_phase": 1,
+      "unlocked": true,
+      "levels": [
+        {
+          "level": 10,
+          "label": "特化3",
+          "sp_cost": 40,
+          "init_sp": 34,
+          "duration": 30,
+          "description": "所持コスト+10、スキル発動中所持コストが徐々に増加（合計15）。自身の援軍の防御力+60%、ブロック数+1。自身の攻撃力+80%、2体を同時に攻撃し、自身の援軍がブロックしている敵を攻撃可能になる\n戦術召集点の効果範囲内にオペレーターを配置すると、配置コストの40%を即座に返還",
+          "blackboard": {
+            "atk": 0.8,
+            "attack@max_target": 2,
+            "block_cnt": 1,
+            "closur_s_2[add_cost_period].cost": 1,
+            "closur_s_2[add_cost_period].interval": 2,
+            "cost": 10,
+            "cost_period": 15,
+            "cost_return": 0.4,
+            "def": 0.6
+          }
+        }
+      ]
+    }
+  ],
+  "tokens": [
+    {
+      "id": "token_10066_closur_ourbase",
+      "name": "指揮センター",
+      "description": "攻撃しない、敵を2体までブロック\n召喚者の攻撃範囲内にしか配置できない",
+      "profession": "召喚物",
+      "stats": {
+        "max_hp": 3275,
+        "atk": 0,
+        "def": 432,
+        "magic_resistance": 0,
+        "cost": 0,
+        "block_cnt": 2,
+        "attack_speed": 100,
+        "base_attack_time": 1,
+        "respawn_time": 10,
+        "hp_recovery_per_sec": 0,
+        "sp_recovery_per_sec": 1,
+        "move_speed": 1,
+        "taunt_level": 0,
+        "max_deploy_count": 1
+      },
+      "range": {
+        "id": "0-1",
+        "cells": 1,
+        "grid": "◎"
+      },
+      "talents": [
+        {
+          "index": 1,
+          "name": "広域カバー",
+          "description": "効果範囲はクロージャに装着中のスキルによって変化し、効果範囲内の味方ユニットはクロージャの援軍と見なされる",
+          "blackboard": {}
+        }
+      ],
+      "skills": [
+        {
+          "id": "sktok_closur_ourbase1",
+          "name": "Missing"
+        },
+        {
+          "id": "sktok_closur_ourbase2",
+          "name": "Missing"
+        },
+        {
+          "id": "sktok_closur_ourbase3",
+          "name": "Missing"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

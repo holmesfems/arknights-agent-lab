@@ -1,0 +1,2579 @@
+{
+  "summary": {
+    "trial": "slow8",
+    "video_path": "tmp/cc/slow8.mp4",
+    "resolution": [
+      800,
+      450
+    ],
+    "fps": 8.0,
+    "total_frames": 2031,
+    "battle_start_frame": 54,
+    "battle_start_vid_t": 6.75,
+    "battle_end_frame": 2028,
+    "battle_end_vid_t": 253.5,
+    "battle_end_est_game_t": 151.307,
+    "mode_totals_sec": {
+      "slow": 19.5,
+      "1x": 140.75,
+      "paused": 22.375,
+      "paused_sel": 37.125
+    },
+    "print_events": [
+      {
+        "print_index": 1,
+        "expected_game_t": 20.0,
+        "frame": 383,
+        "vid_t": 47.875,
+        "bar_px": 658
+      },
+      {
+        "print_index": 2,
+        "expected_game_t": 60.0,
+        "frame": 860,
+        "vid_t": 107.5,
+        "bar_px": 670
+      },
+      {
+        "print_index": 3,
+        "expected_game_t": 100.0,
+        "frame": 1409,
+        "vid_t": 176.125,
+        "bar_px": 651
+      },
+      {
+        "print_index": 4,
+        "expected_game_t": 140.0,
+        "frame": 1878,
+        "vid_t": 234.75,
+        "bar_px": 651
+      }
+    ],
+    "kill_transitions_count": 40,
+    "elapsed_sec": 4.11
+  },
+  "print_events": [
+    {
+      "print_index": 1,
+      "expected_game_t": 20.0,
+      "frame": 383,
+      "vid_t": 47.875,
+      "bar_px": 658
+    },
+    {
+      "print_index": 2,
+      "expected_game_t": 60.0,
+      "frame": 860,
+      "vid_t": 107.5,
+      "bar_px": 670
+    },
+    {
+      "print_index": 3,
+      "expected_game_t": 100.0,
+      "frame": 1409,
+      "vid_t": 176.125,
+      "bar_px": 651
+    },
+    {
+      "print_index": 4,
+      "expected_game_t": 140.0,
+      "frame": 1878,
+      "vid_t": 234.75,
+      "bar_px": 651
+    }
+  ],
+  "kill_transitions": [
+    {
+      "idx": 0,
+      "frame": 54,
+      "vid_t": 6.75,
+      "est_game_t": 0.119,
+      "t_err": 0.15,
+      "mode": "slow"
+    },
+    {
+      "idx": 1,
+      "frame": 56,
+      "vid_t": 7.0,
+      "est_game_t": 0.119,
+      "t_err": 0.15,
+      "mode": "slow"
+    },
+    {
+      "idx": 2,
+      "frame": 78,
+      "vid_t": 9.75,
+      "est_game_t": 0.119,
+      "t_err": 0.06,
+      "mode": "paused_sel"
+    },
+    {
+      "idx": 3,
+      "frame": 112,
+      "vid_t": 14.0,
+      "est_game_t": 0.504,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 4,
+      "frame": 145,
+      "vid_t": 18.125,
+      "est_game_t": 2.762,
+      "t_err": 0.06,
+      "mode": "paused_sel"
+    },
+    {
+      "idx": 5,
+      "frame": 150,
+      "vid_t": 18.75,
+      "est_game_t": 2.762,
+      "t_err": 0.06,
+      "mode": "paused_sel"
+    },
+    {
+      "idx": 6,
+      "frame": 153,
+      "vid_t": 19.125,
+      "est_game_t": 2.762,
+      "t_err": 0.06,
+      "mode": "paused_sel"
+    },
+    {
+      "idx": 7,
+      "frame": 178,
+      "vid_t": 22.25,
+      "est_game_t": 3.368,
+      "t_err": 0.06,
+      "mode": "paused_sel"
+    },
+    {
+      "idx": 8,
+      "frame": 186,
+      "vid_t": 23.25,
+      "est_game_t": 3.368,
+      "t_err": 0.06,
+      "mode": "paused"
+    },
+    {
+      "idx": 9,
+      "frame": 383,
+      "vid_t": 47.875,
+      "est_game_t": 20.093,
+      "t_err": 0.03,
+      "mode": "1x"
+    },
+    {
+      "idx": 10,
+      "frame": 390,
+      "vid_t": 48.75,
+      "est_game_t": 20.896,
+      "t_err": 0.03,
+      "mode": "paused"
+    },
+    {
+      "idx": 11,
+      "frame": 405,
+      "vid_t": 50.625,
+      "est_game_t": 21.067,
+      "t_err": 0.03,
+      "mode": "1x"
+    },
+    {
+      "idx": 12,
+      "frame": 420,
+      "vid_t": 52.5,
+      "est_game_t": 22.441,
+      "t_err": 0.06,
+      "mode": "slow"
+    },
+    {
+      "idx": 13,
+      "frame": 428,
+      "vid_t": 53.5,
+      "est_game_t": 22.661,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 14,
+      "frame": 450,
+      "vid_t": 56.25,
+      "est_game_t": 25.139,
+      "t_err": 0.06,
+      "mode": "paused"
+    },
+    {
+      "idx": 15,
+      "frame": 461,
+      "vid_t": 57.625,
+      "est_game_t": 25.139,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 16,
+      "frame": 497,
+      "vid_t": 62.125,
+      "est_game_t": 29.104,
+      "t_err": 0.06,
+      "mode": "paused_sel"
+    },
+    {
+      "idx": 17,
+      "frame": 512,
+      "vid_t": 64.0,
+      "est_game_t": 29.71,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 18,
+      "frame": 544,
+      "vid_t": 68.0,
+      "est_game_t": 33.29,
+      "t_err": 0.06,
+      "mode": "paused_sel"
+    },
+    {
+      "idx": 19,
+      "frame": 554,
+      "vid_t": 69.25,
+      "est_game_t": 33.29,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 20,
+      "frame": 572,
+      "vid_t": 71.5,
+      "est_game_t": 35.052,
+      "t_err": 0.06,
+      "mode": "slow"
+    },
+    {
+      "idx": 21,
+      "frame": 581,
+      "vid_t": 72.625,
+      "est_game_t": 35.438,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 22,
+      "frame": 620,
+      "vid_t": 77.5,
+      "est_game_t": 38.577,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 23,
+      "frame": 669,
+      "vid_t": 83.625,
+      "est_game_t": 42.983,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 24,
+      "frame": 739,
+      "vid_t": 92.375,
+      "est_game_t": 50.528,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 25,
+      "frame": 823,
+      "vid_t": 102.875,
+      "est_game_t": 57.357,
+      "t_err": 0.06,
+      "mode": "paused_sel"
+    },
+    {
+      "idx": 26,
+      "frame": 832,
+      "vid_t": 104.0,
+      "est_game_t": 57.357,
+      "t_err": 0.06,
+      "mode": "paused"
+    },
+    {
+      "idx": 27,
+      "frame": 940,
+      "vid_t": 117.5,
+      "est_game_t": 68.829,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 28,
+      "frame": 1251,
+      "vid_t": 156.375,
+      "est_game_t": 88.27,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 29,
+      "frame": 1372,
+      "vid_t": 171.5,
+      "est_game_t": 96.255,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 30,
+      "frame": 1409,
+      "vid_t": 176.125,
+      "est_game_t": 100.113,
+      "t_err": 0.03,
+      "mode": "1x"
+    },
+    {
+      "idx": 31,
+      "frame": 1429,
+      "vid_t": 178.625,
+      "est_game_t": 102.496,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 32,
+      "frame": 1451,
+      "vid_t": 181.375,
+      "est_game_t": 105.249,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 33,
+      "frame": 1498,
+      "vid_t": 187.25,
+      "est_game_t": 108.278,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 34,
+      "frame": 1527,
+      "vid_t": 190.875,
+      "est_game_t": 109.82,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 35,
+      "frame": 1609,
+      "vid_t": 201.125,
+      "est_game_t": 118.357,
+      "t_err": 0.192,
+      "mode": "paused_sel"
+    },
+    {
+      "idx": 36,
+      "frame": 1668,
+      "vid_t": 208.5,
+      "est_game_t": 122.101,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 37,
+      "frame": 1688,
+      "vid_t": 211.0,
+      "est_game_t": 122.817,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 38,
+      "frame": 1840,
+      "vid_t": 230.0,
+      "est_game_t": 135.814,
+      "t_err": 0.06,
+      "mode": "1x"
+    },
+    {
+      "idx": 39,
+      "frame": 1878,
+      "vid_t": 234.75,
+      "est_game_t": 140.113,
+      "t_err": 0.03,
+      "mode": "1x"
+    }
+  ],
+  "mode_intervals": [
+    {
+      "mode": "slow",
+      "start_frame": 54,
+      "end_frame": 65,
+      "start_vid_t": 6.75,
+      "end_vid_t": 8.125,
+      "start_game_t": 0.119,
+      "end_game_t": 0.119,
+      "dur_s": 1.375
+    },
+    {
+      "mode": "1x",
+      "start_frame": 66,
+      "end_frame": 66,
+      "start_vid_t": 8.25,
+      "end_vid_t": 8.25,
+      "start_game_t": 0.119,
+      "end_game_t": 0.119,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused",
+      "start_frame": 67,
+      "end_frame": 70,
+      "start_vid_t": 8.375,
+      "end_vid_t": 8.75,
+      "start_game_t": 0.119,
+      "end_game_t": 0.119,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 71,
+      "end_frame": 86,
+      "start_vid_t": 8.875,
+      "end_vid_t": 10.75,
+      "start_game_t": 0.119,
+      "end_game_t": 0.119,
+      "dur_s": 1.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 87,
+      "end_frame": 90,
+      "start_vid_t": 10.875,
+      "end_vid_t": 11.25,
+      "start_game_t": 0.119,
+      "end_game_t": 0.119,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 91,
+      "end_frame": 98,
+      "start_vid_t": 11.375,
+      "end_vid_t": 12.25,
+      "start_game_t": 0.119,
+      "end_game_t": 0.119,
+      "dur_s": 0.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 99,
+      "end_frame": 100,
+      "start_vid_t": 12.375,
+      "end_vid_t": 12.5,
+      "start_game_t": 0.119,
+      "end_game_t": 0.119,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 101,
+      "end_frame": 101,
+      "start_vid_t": 12.625,
+      "end_vid_t": 12.625,
+      "start_game_t": 0.119,
+      "end_game_t": 0.119,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused",
+      "start_frame": 102,
+      "end_frame": 104,
+      "start_vid_t": 12.75,
+      "end_vid_t": 13.0,
+      "start_game_t": 0.284,
+      "end_game_t": 0.284,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 105,
+      "end_frame": 105,
+      "start_vid_t": 13.125,
+      "end_vid_t": 13.125,
+      "start_game_t": 0.339,
+      "end_game_t": 0.339,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 106,
+      "end_frame": 109,
+      "start_vid_t": 13.25,
+      "end_vid_t": 13.625,
+      "start_game_t": 0.339,
+      "end_game_t": 0.339,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 110,
+      "end_frame": 111,
+      "start_vid_t": 13.75,
+      "end_vid_t": 13.875,
+      "start_game_t": 0.339,
+      "end_game_t": 0.339,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 112,
+      "end_frame": 115,
+      "start_vid_t": 14.0,
+      "end_vid_t": 14.375,
+      "start_game_t": 0.504,
+      "end_game_t": 0.78,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 116,
+      "end_frame": 117,
+      "start_vid_t": 14.5,
+      "end_vid_t": 14.625,
+      "start_game_t": 0.78,
+      "end_game_t": 0.78,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 118,
+      "end_frame": 133,
+      "start_vid_t": 14.75,
+      "end_vid_t": 16.625,
+      "start_game_t": 1.0,
+      "end_game_t": 2.762,
+      "dur_s": 1.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 134,
+      "end_frame": 137,
+      "start_vid_t": 16.75,
+      "end_vid_t": 17.125,
+      "start_game_t": 2.762,
+      "end_game_t": 2.762,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 138,
+      "end_frame": 153,
+      "start_vid_t": 17.25,
+      "end_vid_t": 19.125,
+      "start_game_t": 2.762,
+      "end_game_t": 2.762,
+      "dur_s": 1.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 154,
+      "end_frame": 155,
+      "start_vid_t": 19.25,
+      "end_vid_t": 19.375,
+      "start_game_t": 2.762,
+      "end_game_t": 2.762,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 156,
+      "end_frame": 158,
+      "start_vid_t": 19.5,
+      "end_vid_t": 19.75,
+      "start_game_t": 2.762,
+      "end_game_t": 2.983,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 159,
+      "end_frame": 161,
+      "start_vid_t": 19.875,
+      "end_vid_t": 20.125,
+      "start_game_t": 3.258,
+      "end_game_t": 3.258,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 162,
+      "end_frame": 162,
+      "start_vid_t": 20.25,
+      "end_vid_t": 20.25,
+      "start_game_t": 3.258,
+      "end_game_t": 3.258,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 163,
+      "end_frame": 165,
+      "start_vid_t": 20.375,
+      "end_vid_t": 20.625,
+      "start_game_t": 3.368,
+      "end_game_t": 3.368,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 166,
+      "end_frame": 169,
+      "start_vid_t": 20.75,
+      "end_vid_t": 21.125,
+      "start_game_t": 3.368,
+      "end_game_t": 3.368,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 170,
+      "end_frame": 185,
+      "start_vid_t": 21.25,
+      "end_vid_t": 23.125,
+      "start_game_t": 3.368,
+      "end_game_t": 3.368,
+      "dur_s": 1.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 186,
+      "end_frame": 188,
+      "start_vid_t": 23.25,
+      "end_vid_t": 23.5,
+      "start_game_t": 3.368,
+      "end_game_t": 3.368,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 189,
+      "end_frame": 262,
+      "start_vid_t": 23.625,
+      "end_vid_t": 32.75,
+      "start_game_t": 3.368,
+      "end_game_t": 12.51,
+      "dur_s": 9.125
+    },
+    {
+      "mode": "paused",
+      "start_frame": 263,
+      "end_frame": 264,
+      "start_vid_t": 32.875,
+      "end_vid_t": 33.0,
+      "start_game_t": 12.51,
+      "end_game_t": 12.51,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 265,
+      "end_frame": 265,
+      "start_vid_t": 33.125,
+      "end_vid_t": 33.125,
+      "start_game_t": 12.565,
+      "end_game_t": 12.565,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 266,
+      "end_frame": 269,
+      "start_vid_t": 33.25,
+      "end_vid_t": 33.625,
+      "start_game_t": 12.565,
+      "end_game_t": 12.565,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 270,
+      "end_frame": 271,
+      "start_vid_t": 33.75,
+      "end_vid_t": 33.875,
+      "start_game_t": 12.565,
+      "end_game_t": 12.565,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 272,
+      "end_frame": 299,
+      "start_vid_t": 34.0,
+      "end_vid_t": 37.375,
+      "start_game_t": 12.62,
+      "end_game_t": 16.035,
+      "dur_s": 3.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 300,
+      "end_frame": 303,
+      "start_vid_t": 37.5,
+      "end_vid_t": 37.875,
+      "start_game_t": 16.145,
+      "end_game_t": 16.145,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 304,
+      "end_frame": 319,
+      "start_vid_t": 38.0,
+      "end_vid_t": 39.875,
+      "start_game_t": 16.365,
+      "end_game_t": 16.365,
+      "dur_s": 1.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 320,
+      "end_frame": 322,
+      "start_vid_t": 40.0,
+      "end_vid_t": 40.25,
+      "start_game_t": 16.365,
+      "end_game_t": 16.365,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 323,
+      "end_frame": 323,
+      "start_vid_t": 40.375,
+      "end_vid_t": 40.375,
+      "start_game_t": 16.365,
+      "end_game_t": 16.365,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused",
+      "start_frame": 324,
+      "end_frame": 326,
+      "start_vid_t": 40.5,
+      "end_vid_t": 40.75,
+      "start_game_t": 16.365,
+      "end_game_t": 16.365,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 327,
+      "end_frame": 340,
+      "start_vid_t": 40.875,
+      "end_vid_t": 42.5,
+      "start_game_t": 16.475,
+      "end_game_t": 18.017,
+      "dur_s": 1.625
+    },
+    {
+      "mode": "paused",
+      "start_frame": 341,
+      "end_frame": 342,
+      "start_vid_t": 42.625,
+      "end_vid_t": 42.75,
+      "start_game_t": 18.072,
+      "end_game_t": 18.072,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 343,
+      "end_frame": 352,
+      "start_vid_t": 42.875,
+      "end_vid_t": 44.0,
+      "start_game_t": 18.072,
+      "end_game_t": 19.174,
+      "dur_s": 1.125
+    },
+    {
+      "mode": "paused",
+      "start_frame": 353,
+      "end_frame": 356,
+      "start_vid_t": 44.125,
+      "end_vid_t": 44.5,
+      "start_game_t": 19.339,
+      "end_game_t": 19.339,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 357,
+      "end_frame": 372,
+      "start_vid_t": 44.625,
+      "end_vid_t": 46.5,
+      "start_game_t": 19.339,
+      "end_game_t": 19.339,
+      "dur_s": 1.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 373,
+      "end_frame": 375,
+      "start_vid_t": 46.625,
+      "end_vid_t": 46.875,
+      "start_game_t": 19.339,
+      "end_game_t": 19.339,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 376,
+      "end_frame": 389,
+      "start_vid_t": 47.0,
+      "end_vid_t": 48.625,
+      "start_game_t": 19.394,
+      "end_game_t": 20.852,
+      "dur_s": 1.625
+    },
+    {
+      "mode": "paused",
+      "start_frame": 390,
+      "end_frame": 393,
+      "start_vid_t": 48.75,
+      "end_vid_t": 49.125,
+      "start_game_t": 20.896,
+      "end_game_t": 20.904,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 394,
+      "end_frame": 400,
+      "start_vid_t": 49.25,
+      "end_vid_t": 50.0,
+      "start_game_t": 20.904,
+      "end_game_t": 20.904,
+      "dur_s": 0.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 401,
+      "end_frame": 403,
+      "start_vid_t": 50.125,
+      "end_vid_t": 50.375,
+      "start_game_t": 20.904,
+      "end_game_t": 20.904,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 404,
+      "end_frame": 416,
+      "start_vid_t": 50.5,
+      "end_vid_t": 52.0,
+      "start_game_t": 20.93,
+      "end_game_t": 22.33,
+      "dur_s": 1.5
+    },
+    {
+      "mode": "paused",
+      "start_frame": 417,
+      "end_frame": 418,
+      "start_vid_t": 52.125,
+      "end_vid_t": 52.25,
+      "start_game_t": 22.33,
+      "end_game_t": 22.33,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 419,
+      "end_frame": 419,
+      "start_vid_t": 52.375,
+      "end_vid_t": 52.375,
+      "start_game_t": 22.441,
+      "end_game_t": 22.441,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "slow",
+      "start_frame": 420,
+      "end_frame": 420,
+      "start_vid_t": 52.5,
+      "end_vid_t": 52.5,
+      "start_game_t": 22.441,
+      "end_game_t": 22.441,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 421,
+      "end_frame": 423,
+      "start_vid_t": 52.625,
+      "end_vid_t": 52.875,
+      "start_game_t": 22.441,
+      "end_game_t": 22.441,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 424,
+      "end_frame": 425,
+      "start_vid_t": 53.0,
+      "end_vid_t": 53.125,
+      "start_game_t": 22.441,
+      "end_game_t": 22.441,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 426,
+      "end_frame": 446,
+      "start_vid_t": 53.25,
+      "end_vid_t": 55.75,
+      "start_game_t": 22.441,
+      "end_game_t": 24.919,
+      "dur_s": 2.5
+    },
+    {
+      "mode": "paused",
+      "start_frame": 447,
+      "end_frame": 450,
+      "start_vid_t": 55.875,
+      "end_vid_t": 56.25,
+      "start_game_t": 25.139,
+      "end_game_t": 25.139,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 451,
+      "end_frame": 457,
+      "start_vid_t": 56.375,
+      "end_vid_t": 57.125,
+      "start_game_t": 25.139,
+      "end_game_t": 25.139,
+      "dur_s": 0.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 458,
+      "end_frame": 460,
+      "start_vid_t": 57.25,
+      "end_vid_t": 57.5,
+      "start_game_t": 25.139,
+      "end_game_t": 25.139,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 461,
+      "end_frame": 492,
+      "start_vid_t": 57.625,
+      "end_vid_t": 61.5,
+      "start_game_t": 25.139,
+      "end_game_t": 28.939,
+      "dur_s": 3.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 493,
+      "end_frame": 496,
+      "start_vid_t": 61.625,
+      "end_vid_t": 62.0,
+      "start_game_t": 29.104,
+      "end_game_t": 29.104,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 497,
+      "end_frame": 504,
+      "start_vid_t": 62.125,
+      "end_vid_t": 63.0,
+      "start_game_t": 29.104,
+      "end_game_t": 29.104,
+      "dur_s": 0.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 505,
+      "end_frame": 506,
+      "start_vid_t": 63.125,
+      "end_vid_t": 63.25,
+      "start_game_t": 29.104,
+      "end_game_t": 29.104,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 507,
+      "end_frame": 539,
+      "start_vid_t": 63.375,
+      "end_vid_t": 67.375,
+      "start_game_t": 29.104,
+      "end_game_t": 33.29,
+      "dur_s": 4.0
+    },
+    {
+      "mode": "paused",
+      "start_frame": 540,
+      "end_frame": 543,
+      "start_vid_t": 67.5,
+      "end_vid_t": 67.875,
+      "start_game_t": 33.29,
+      "end_game_t": 33.29,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 544,
+      "end_frame": 550,
+      "start_vid_t": 68.0,
+      "end_vid_t": 68.75,
+      "start_game_t": 33.29,
+      "end_game_t": 33.29,
+      "dur_s": 0.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 551,
+      "end_frame": 553,
+      "start_vid_t": 68.875,
+      "end_vid_t": 69.125,
+      "start_game_t": 33.29,
+      "end_game_t": 33.29,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 554,
+      "end_frame": 568,
+      "start_vid_t": 69.25,
+      "end_vid_t": 71.0,
+      "start_game_t": 33.29,
+      "end_game_t": 34.887,
+      "dur_s": 1.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 569,
+      "end_frame": 571,
+      "start_vid_t": 71.125,
+      "end_vid_t": 71.375,
+      "start_game_t": 35.052,
+      "end_game_t": 35.052,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "slow",
+      "start_frame": 572,
+      "end_frame": 572,
+      "start_vid_t": 71.5,
+      "end_vid_t": 71.5,
+      "start_game_t": 35.052,
+      "end_game_t": 35.052,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 573,
+      "end_frame": 575,
+      "start_vid_t": 71.625,
+      "end_vid_t": 71.875,
+      "start_game_t": 35.052,
+      "end_game_t": 35.052,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 576,
+      "end_frame": 577,
+      "start_vid_t": 72.0,
+      "end_vid_t": 72.125,
+      "start_game_t": 35.052,
+      "end_game_t": 35.052,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 578,
+      "end_frame": 595,
+      "start_vid_t": 72.25,
+      "end_vid_t": 74.375,
+      "start_game_t": 35.272,
+      "end_game_t": 37.255,
+      "dur_s": 2.125
+    },
+    {
+      "mode": "paused",
+      "start_frame": 596,
+      "end_frame": 600,
+      "start_vid_t": 74.5,
+      "end_vid_t": 75.0,
+      "start_game_t": 37.475,
+      "end_game_t": 37.475,
+      "dur_s": 0.5
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 601,
+      "end_frame": 607,
+      "start_vid_t": 75.125,
+      "end_vid_t": 75.875,
+      "start_game_t": 37.475,
+      "end_game_t": 37.475,
+      "dur_s": 0.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 608,
+      "end_frame": 610,
+      "start_vid_t": 76.0,
+      "end_vid_t": 76.25,
+      "start_game_t": 37.475,
+      "end_game_t": 37.475,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 611,
+      "end_frame": 642,
+      "start_vid_t": 76.375,
+      "end_vid_t": 80.25,
+      "start_game_t": 37.475,
+      "end_game_t": 41.275,
+      "dur_s": 3.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 643,
+      "end_frame": 646,
+      "start_vid_t": 80.375,
+      "end_vid_t": 80.75,
+      "start_game_t": 41.441,
+      "end_game_t": 41.441,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 647,
+      "end_frame": 654,
+      "start_vid_t": 80.875,
+      "end_vid_t": 81.75,
+      "start_game_t": 41.441,
+      "end_game_t": 41.441,
+      "dur_s": 0.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 655,
+      "end_frame": 656,
+      "start_vid_t": 81.875,
+      "end_vid_t": 82.0,
+      "start_game_t": 41.441,
+      "end_game_t": 41.441,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 657,
+      "end_frame": 698,
+      "start_vid_t": 82.125,
+      "end_vid_t": 87.25,
+      "start_game_t": 41.441,
+      "end_game_t": 46.562,
+      "dur_s": 5.125
+    },
+    {
+      "mode": "paused",
+      "start_frame": 699,
+      "end_frame": 700,
+      "start_vid_t": 87.375,
+      "end_vid_t": 87.5,
+      "start_game_t": 46.617,
+      "end_game_t": 46.617,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 701,
+      "end_frame": 701,
+      "start_vid_t": 87.625,
+      "end_vid_t": 87.625,
+      "start_game_t": 46.617,
+      "end_game_t": 46.617,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "slow",
+      "start_frame": 702,
+      "end_frame": 702,
+      "start_vid_t": 87.75,
+      "end_vid_t": 87.75,
+      "start_game_t": 46.728,
+      "end_game_t": 46.728,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 703,
+      "end_frame": 705,
+      "start_vid_t": 87.875,
+      "end_vid_t": 88.125,
+      "start_game_t": 46.728,
+      "end_game_t": 46.728,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 706,
+      "end_frame": 707,
+      "start_vid_t": 88.25,
+      "end_vid_t": 88.375,
+      "start_game_t": 46.728,
+      "end_game_t": 46.728,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 708,
+      "end_frame": 725,
+      "start_vid_t": 88.5,
+      "end_vid_t": 90.625,
+      "start_game_t": 46.728,
+      "end_game_t": 48.93,
+      "dur_s": 2.125
+    },
+    {
+      "mode": "paused",
+      "start_frame": 726,
+      "end_frame": 727,
+      "start_vid_t": 90.75,
+      "end_vid_t": 90.875,
+      "start_game_t": 48.93,
+      "end_game_t": 48.93,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 728,
+      "end_frame": 742,
+      "start_vid_t": 91.0,
+      "end_vid_t": 92.75,
+      "start_game_t": 48.93,
+      "end_game_t": 50.748,
+      "dur_s": 1.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 743,
+      "end_frame": 744,
+      "start_vid_t": 92.875,
+      "end_vid_t": 93.0,
+      "start_game_t": 50.748,
+      "end_game_t": 50.748,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 745,
+      "end_frame": 748,
+      "start_vid_t": 93.125,
+      "end_vid_t": 93.5,
+      "start_game_t": 50.748,
+      "end_game_t": 51.133,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 749,
+      "end_frame": 752,
+      "start_vid_t": 93.625,
+      "end_vid_t": 94.0,
+      "start_game_t": 51.188,
+      "end_game_t": 51.188,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 753,
+      "end_frame": 759,
+      "start_vid_t": 94.125,
+      "end_vid_t": 94.875,
+      "start_game_t": 51.188,
+      "end_game_t": 51.188,
+      "dur_s": 0.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 760,
+      "end_frame": 762,
+      "start_vid_t": 95.0,
+      "end_vid_t": 95.25,
+      "start_game_t": 51.299,
+      "end_game_t": 51.299,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 763,
+      "end_frame": 811,
+      "start_vid_t": 95.375,
+      "end_vid_t": 101.375,
+      "start_game_t": 51.409,
+      "end_game_t": 57.191,
+      "dur_s": 6.0
+    },
+    {
+      "mode": "paused",
+      "start_frame": 812,
+      "end_frame": 815,
+      "start_vid_t": 101.5,
+      "end_vid_t": 101.875,
+      "start_game_t": 57.357,
+      "end_game_t": 57.357,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 816,
+      "end_frame": 831,
+      "start_vid_t": 102.0,
+      "end_vid_t": 103.875,
+      "start_game_t": 57.357,
+      "end_game_t": 57.357,
+      "dur_s": 1.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 832,
+      "end_frame": 834,
+      "start_vid_t": 104.0,
+      "end_vid_t": 104.25,
+      "start_game_t": 57.357,
+      "end_game_t": 57.357,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 835,
+      "end_frame": 849,
+      "start_vid_t": 104.375,
+      "end_vid_t": 106.125,
+      "start_game_t": 57.412,
+      "end_game_t": 59.174,
+      "dur_s": 1.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 850,
+      "end_frame": 852,
+      "start_vid_t": 106.25,
+      "end_vid_t": 106.5,
+      "start_game_t": 59.339,
+      "end_game_t": 59.339,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 853,
+      "end_frame": 880,
+      "start_vid_t": 106.625,
+      "end_vid_t": 110.0,
+      "start_game_t": 59.339,
+      "end_game_t": 62.441,
+      "dur_s": 3.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 881,
+      "end_frame": 882,
+      "start_vid_t": 110.125,
+      "end_vid_t": 110.25,
+      "start_game_t": 62.441,
+      "end_game_t": 62.441,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 883,
+      "end_frame": 883,
+      "start_vid_t": 110.375,
+      "end_vid_t": 110.375,
+      "start_game_t": 62.441,
+      "end_game_t": 62.441,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 884,
+      "end_frame": 887,
+      "start_vid_t": 110.5,
+      "end_vid_t": 110.875,
+      "start_game_t": 62.606,
+      "end_game_t": 62.606,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 888,
+      "end_frame": 889,
+      "start_vid_t": 111.0,
+      "end_vid_t": 111.125,
+      "start_game_t": 62.606,
+      "end_game_t": 62.606,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 890,
+      "end_frame": 956,
+      "start_vid_t": 111.25,
+      "end_vid_t": 119.5,
+      "start_game_t": 62.606,
+      "end_game_t": 70.867,
+      "dur_s": 8.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 957,
+      "end_frame": 959,
+      "start_vid_t": 119.625,
+      "end_vid_t": 119.875,
+      "start_game_t": 70.977,
+      "end_game_t": 70.977,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 960,
+      "end_frame": 960,
+      "start_vid_t": 120.0,
+      "end_vid_t": 120.0,
+      "start_game_t": 71.032,
+      "end_game_t": 71.032,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 961,
+      "end_frame": 963,
+      "start_vid_t": 120.125,
+      "end_vid_t": 120.375,
+      "start_game_t": 71.032,
+      "end_game_t": 71.032,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 964,
+      "end_frame": 966,
+      "start_vid_t": 120.5,
+      "end_vid_t": 120.75,
+      "start_game_t": 71.032,
+      "end_game_t": 71.032,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 967,
+      "end_frame": 1005,
+      "start_vid_t": 120.875,
+      "end_vid_t": 125.625,
+      "start_game_t": 71.307,
+      "end_game_t": 75.933,
+      "dur_s": 4.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1006,
+      "end_frame": 1008,
+      "start_vid_t": 125.75,
+      "end_vid_t": 126.0,
+      "start_game_t": 75.933,
+      "end_game_t": 75.933,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "slow",
+      "start_frame": 1009,
+      "end_frame": 1009,
+      "start_vid_t": 126.125,
+      "end_vid_t": 126.125,
+      "start_game_t": 76.043,
+      "end_game_t": 76.043,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1010,
+      "end_frame": 1012,
+      "start_vid_t": 126.25,
+      "end_vid_t": 126.5,
+      "start_game_t": 76.043,
+      "end_game_t": 76.043,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1013,
+      "end_frame": 1014,
+      "start_vid_t": 126.625,
+      "end_vid_t": 126.75,
+      "start_game_t": 76.043,
+      "end_game_t": 76.043,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1015,
+      "end_frame": 1015,
+      "start_vid_t": 126.875,
+      "end_vid_t": 126.875,
+      "start_game_t": 76.043,
+      "end_game_t": 76.043,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "slow",
+      "start_frame": 1016,
+      "end_frame": 1016,
+      "start_vid_t": 127.0,
+      "end_vid_t": 127.0,
+      "start_game_t": 76.099,
+      "end_game_t": 76.099,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1017,
+      "end_frame": 1018,
+      "start_vid_t": 127.125,
+      "end_vid_t": 127.25,
+      "start_game_t": 76.123,
+      "end_game_t": 76.123,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "slow",
+      "start_frame": 1019,
+      "end_frame": 1129,
+      "start_vid_t": 127.375,
+      "end_vid_t": 141.125,
+      "start_game_t": 76.123,
+      "end_game_t": 78.828,
+      "dur_s": 13.75
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1130,
+      "end_frame": 1132,
+      "start_vid_t": 141.25,
+      "end_vid_t": 141.5,
+      "start_game_t": 78.852,
+      "end_game_t": 78.852,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1133,
+      "end_frame": 1134,
+      "start_vid_t": 141.625,
+      "end_vid_t": 141.75,
+      "start_game_t": 78.852,
+      "end_game_t": 78.852,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1135,
+      "end_frame": 1141,
+      "start_vid_t": 141.875,
+      "end_vid_t": 142.625,
+      "start_game_t": 78.852,
+      "end_game_t": 79.678,
+      "dur_s": 0.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1142,
+      "end_frame": 1144,
+      "start_vid_t": 142.75,
+      "end_vid_t": 143.0,
+      "start_game_t": 79.678,
+      "end_game_t": 79.678,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1145,
+      "end_frame": 1191,
+      "start_vid_t": 143.125,
+      "end_vid_t": 148.875,
+      "start_game_t": 79.788,
+      "end_game_t": 85.626,
+      "dur_s": 5.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1192,
+      "end_frame": 1195,
+      "start_vid_t": 149.0,
+      "end_vid_t": 149.375,
+      "start_game_t": 85.626,
+      "end_game_t": 85.626,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1196,
+      "end_frame": 1211,
+      "start_vid_t": 149.5,
+      "end_vid_t": 151.375,
+      "start_game_t": 85.626,
+      "end_game_t": 85.626,
+      "dur_s": 1.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1212,
+      "end_frame": 1213,
+      "start_vid_t": 151.5,
+      "end_vid_t": 151.625,
+      "start_game_t": 85.626,
+      "end_game_t": 85.626,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1214,
+      "end_frame": 1226,
+      "start_vid_t": 151.75,
+      "end_vid_t": 153.25,
+      "start_game_t": 85.626,
+      "end_game_t": 87.058,
+      "dur_s": 1.5
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1227,
+      "end_frame": 1229,
+      "start_vid_t": 153.375,
+      "end_vid_t": 153.625,
+      "start_game_t": 87.223,
+      "end_game_t": 87.223,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1230,
+      "end_frame": 1240,
+      "start_vid_t": 153.75,
+      "end_vid_t": 155.0,
+      "start_game_t": 87.223,
+      "end_game_t": 87.223,
+      "dur_s": 1.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1241,
+      "end_frame": 1242,
+      "start_vid_t": 155.125,
+      "end_vid_t": 155.25,
+      "start_game_t": 87.223,
+      "end_game_t": 87.223,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1243,
+      "end_frame": 1254,
+      "start_vid_t": 155.375,
+      "end_vid_t": 156.75,
+      "start_game_t": 87.223,
+      "end_game_t": 88.655,
+      "dur_s": 1.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1255,
+      "end_frame": 1257,
+      "start_vid_t": 156.875,
+      "end_vid_t": 157.125,
+      "start_game_t": 88.71,
+      "end_game_t": 88.71,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1258,
+      "end_frame": 1268,
+      "start_vid_t": 157.25,
+      "end_vid_t": 158.5,
+      "start_game_t": 88.71,
+      "end_game_t": 88.71,
+      "dur_s": 1.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1269,
+      "end_frame": 1271,
+      "start_vid_t": 158.625,
+      "end_vid_t": 158.875,
+      "start_game_t": 88.71,
+      "end_game_t": 88.71,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1272,
+      "end_frame": 1311,
+      "start_vid_t": 159.0,
+      "end_vid_t": 163.875,
+      "start_game_t": 88.71,
+      "end_game_t": 93.667,
+      "dur_s": 4.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1312,
+      "end_frame": 1313,
+      "start_vid_t": 164.0,
+      "end_vid_t": 164.125,
+      "start_game_t": 93.722,
+      "end_game_t": 93.722,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1314,
+      "end_frame": 1314,
+      "start_vid_t": 164.25,
+      "end_vid_t": 164.25,
+      "start_game_t": 93.722,
+      "end_game_t": 93.722,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1315,
+      "end_frame": 1317,
+      "start_vid_t": 164.375,
+      "end_vid_t": 164.625,
+      "start_game_t": 93.788,
+      "end_game_t": 93.788,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "slow",
+      "start_frame": 1318,
+      "end_frame": 1353,
+      "start_vid_t": 164.75,
+      "end_vid_t": 169.125,
+      "start_game_t": 93.788,
+      "end_game_t": 94.634,
+      "dur_s": 4.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1354,
+      "end_frame": 1356,
+      "start_vid_t": 169.25,
+      "end_vid_t": 169.5,
+      "start_game_t": 94.658,
+      "end_game_t": 94.658,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1357,
+      "end_frame": 1358,
+      "start_vid_t": 169.625,
+      "end_vid_t": 169.75,
+      "start_game_t": 94.658,
+      "end_game_t": 94.658,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1359,
+      "end_frame": 1390,
+      "start_vid_t": 169.875,
+      "end_vid_t": 173.75,
+      "start_game_t": 94.713,
+      "end_game_t": 98.568,
+      "dur_s": 3.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1391,
+      "end_frame": 1393,
+      "start_vid_t": 173.875,
+      "end_vid_t": 174.125,
+      "start_game_t": 98.678,
+      "end_game_t": 98.678,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1394,
+      "end_frame": 1404,
+      "start_vid_t": 174.25,
+      "end_vid_t": 175.5,
+      "start_game_t": 98.733,
+      "end_game_t": 100.0,
+      "dur_s": 1.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1405,
+      "end_frame": 1406,
+      "start_vid_t": 175.625,
+      "end_vid_t": 175.75,
+      "start_game_t": 100.0,
+      "end_game_t": 100.0,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1407,
+      "end_frame": 1467,
+      "start_vid_t": 175.875,
+      "end_vid_t": 183.375,
+      "start_game_t": 100.0,
+      "end_game_t": 107.287,
+      "dur_s": 7.5
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1468,
+      "end_frame": 1471,
+      "start_vid_t": 183.5,
+      "end_vid_t": 183.875,
+      "start_game_t": 107.397,
+      "end_game_t": 107.397,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1472,
+      "end_frame": 1478,
+      "start_vid_t": 184.0,
+      "end_vid_t": 184.75,
+      "start_game_t": 107.397,
+      "end_game_t": 107.397,
+      "dur_s": 0.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1479,
+      "end_frame": 1481,
+      "start_vid_t": 184.875,
+      "end_vid_t": 185.125,
+      "start_game_t": 107.397,
+      "end_game_t": 107.397,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1482,
+      "end_frame": 1486,
+      "start_vid_t": 185.25,
+      "end_vid_t": 185.75,
+      "start_game_t": 107.397,
+      "end_game_t": 107.948,
+      "dur_s": 0.5
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1487,
+      "end_frame": 1489,
+      "start_vid_t": 185.875,
+      "end_vid_t": 186.125,
+      "start_game_t": 108.058,
+      "end_game_t": 108.058,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1490,
+      "end_frame": 1490,
+      "start_vid_t": 186.25,
+      "end_vid_t": 186.25,
+      "start_game_t": 108.058,
+      "end_game_t": 108.058,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1491,
+      "end_frame": 1494,
+      "start_vid_t": 186.375,
+      "end_vid_t": 186.75,
+      "start_game_t": 108.058,
+      "end_game_t": 108.058,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1495,
+      "end_frame": 1496,
+      "start_vid_t": 186.875,
+      "end_vid_t": 187.0,
+      "start_game_t": 108.113,
+      "end_game_t": 108.113,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1497,
+      "end_frame": 1508,
+      "start_vid_t": 187.125,
+      "end_vid_t": 188.5,
+      "start_game_t": 108.168,
+      "end_game_t": 109.545,
+      "dur_s": 1.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1509,
+      "end_frame": 1511,
+      "start_vid_t": 188.625,
+      "end_vid_t": 188.875,
+      "start_game_t": 109.82,
+      "end_game_t": 109.82,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1512,
+      "end_frame": 1522,
+      "start_vid_t": 189.0,
+      "end_vid_t": 190.25,
+      "start_game_t": 109.82,
+      "end_game_t": 109.82,
+      "dur_s": 1.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1523,
+      "end_frame": 1525,
+      "start_vid_t": 190.375,
+      "end_vid_t": 190.625,
+      "start_game_t": 109.82,
+      "end_game_t": 109.82,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1526,
+      "end_frame": 1558,
+      "start_vid_t": 190.75,
+      "end_vid_t": 194.75,
+      "start_game_t": 109.82,
+      "end_game_t": 113.73,
+      "dur_s": 4.0
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1559,
+      "end_frame": 1562,
+      "start_vid_t": 194.875,
+      "end_vid_t": 195.25,
+      "start_game_t": 113.951,
+      "end_game_t": 113.951,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1563,
+      "end_frame": 1569,
+      "start_vid_t": 195.375,
+      "end_vid_t": 196.125,
+      "start_game_t": 113.951,
+      "end_game_t": 113.951,
+      "dur_s": 0.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1570,
+      "end_frame": 1572,
+      "start_vid_t": 196.25,
+      "end_vid_t": 196.5,
+      "start_game_t": 113.951,
+      "end_game_t": 113.951,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1573,
+      "end_frame": 1604,
+      "start_vid_t": 196.625,
+      "end_vid_t": 200.5,
+      "start_game_t": 113.951,
+      "end_game_t": 117.806,
+      "dur_s": 3.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1605,
+      "end_frame": 1608,
+      "start_vid_t": 200.625,
+      "end_vid_t": 201.0,
+      "start_game_t": 117.916,
+      "end_game_t": 117.916,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1609,
+      "end_frame": 1616,
+      "start_vid_t": 201.125,
+      "end_vid_t": 202.0,
+      "start_game_t": 118.357,
+      "end_game_t": 118.797,
+      "dur_s": 0.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1617,
+      "end_frame": 1618,
+      "start_vid_t": 202.125,
+      "end_vid_t": 202.25,
+      "start_game_t": 118.797,
+      "end_game_t": 118.797,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1619,
+      "end_frame": 1632,
+      "start_vid_t": 202.375,
+      "end_vid_t": 204.0,
+      "start_game_t": 118.797,
+      "end_game_t": 119.568,
+      "dur_s": 1.625
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1633,
+      "end_frame": 1634,
+      "start_vid_t": 204.125,
+      "end_vid_t": 204.25,
+      "start_game_t": 119.623,
+      "end_game_t": 119.623,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1635,
+      "end_frame": 1635,
+      "start_vid_t": 204.375,
+      "end_vid_t": 204.375,
+      "start_game_t": 119.623,
+      "end_game_t": 119.623,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "slow",
+      "start_frame": 1636,
+      "end_frame": 1636,
+      "start_vid_t": 204.5,
+      "end_vid_t": 204.5,
+      "start_game_t": 119.623,
+      "end_game_t": 119.623,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1637,
+      "end_frame": 1639,
+      "start_vid_t": 204.625,
+      "end_vid_t": 204.875,
+      "start_game_t": 119.678,
+      "end_game_t": 119.678,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1640,
+      "end_frame": 1641,
+      "start_vid_t": 205.0,
+      "end_vid_t": 205.125,
+      "start_game_t": 119.678,
+      "end_game_t": 119.678,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1642,
+      "end_frame": 1642,
+      "start_vid_t": 205.25,
+      "end_vid_t": 205.25,
+      "start_game_t": 119.678,
+      "end_game_t": 119.678,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1643,
+      "end_frame": 1646,
+      "start_vid_t": 205.375,
+      "end_vid_t": 205.75,
+      "start_game_t": 119.733,
+      "end_game_t": 119.733,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1647,
+      "end_frame": 1648,
+      "start_vid_t": 205.875,
+      "end_vid_t": 206.0,
+      "start_game_t": 119.733,
+      "end_game_t": 119.733,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1649,
+      "end_frame": 1668,
+      "start_vid_t": 206.125,
+      "end_vid_t": 208.5,
+      "start_game_t": 119.733,
+      "end_game_t": 122.101,
+      "dur_s": 2.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1669,
+      "end_frame": 1672,
+      "start_vid_t": 208.625,
+      "end_vid_t": 209.0,
+      "start_game_t": 122.157,
+      "end_game_t": 122.157,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1673,
+      "end_frame": 1679,
+      "start_vid_t": 209.125,
+      "end_vid_t": 209.875,
+      "start_game_t": 122.157,
+      "end_game_t": 122.157,
+      "dur_s": 0.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1680,
+      "end_frame": 1682,
+      "start_vid_t": 210.0,
+      "end_vid_t": 210.25,
+      "start_game_t": 122.157,
+      "end_game_t": 122.157,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1683,
+      "end_frame": 1714,
+      "start_vid_t": 210.375,
+      "end_vid_t": 214.25,
+      "start_game_t": 122.212,
+      "end_game_t": 126.342,
+      "dur_s": 3.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1715,
+      "end_frame": 1717,
+      "start_vid_t": 214.375,
+      "end_vid_t": 214.625,
+      "start_game_t": 126.342,
+      "end_game_t": 126.342,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1718,
+      "end_frame": 1718,
+      "start_vid_t": 214.75,
+      "end_vid_t": 214.75,
+      "start_game_t": 126.342,
+      "end_game_t": 126.342,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1719,
+      "end_frame": 1721,
+      "start_vid_t": 214.875,
+      "end_vid_t": 215.125,
+      "start_game_t": 126.342,
+      "end_game_t": 126.342,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1722,
+      "end_frame": 1725,
+      "start_vid_t": 215.25,
+      "end_vid_t": 215.625,
+      "start_game_t": 126.342,
+      "end_game_t": 126.342,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1726,
+      "end_frame": 1733,
+      "start_vid_t": 215.75,
+      "end_vid_t": 216.625,
+      "start_game_t": 126.342,
+      "end_game_t": 126.342,
+      "dur_s": 0.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1734,
+      "end_frame": 1736,
+      "start_vid_t": 216.75,
+      "end_vid_t": 217.0,
+      "start_game_t": 126.342,
+      "end_game_t": 126.342,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1737,
+      "end_frame": 1768,
+      "start_vid_t": 217.125,
+      "end_vid_t": 221.0,
+      "start_game_t": 126.397,
+      "end_game_t": 130.528,
+      "dur_s": 3.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1769,
+      "end_frame": 1772,
+      "start_vid_t": 221.125,
+      "end_vid_t": 221.5,
+      "start_game_t": 130.528,
+      "end_game_t": 130.528,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1773,
+      "end_frame": 1780,
+      "start_vid_t": 221.625,
+      "end_vid_t": 222.5,
+      "start_game_t": 130.528,
+      "end_game_t": 130.528,
+      "dur_s": 0.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1781,
+      "end_frame": 1782,
+      "start_vid_t": 222.625,
+      "end_vid_t": 222.75,
+      "start_game_t": 130.528,
+      "end_game_t": 130.528,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1783,
+      "end_frame": 1815,
+      "start_vid_t": 222.875,
+      "end_vid_t": 226.875,
+      "start_game_t": 130.528,
+      "end_game_t": 134.493,
+      "dur_s": 4.0
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1816,
+      "end_frame": 1819,
+      "start_vid_t": 227.0,
+      "end_vid_t": 227.375,
+      "start_game_t": 134.658,
+      "end_game_t": 134.658,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1820,
+      "end_frame": 1826,
+      "start_vid_t": 227.5,
+      "end_vid_t": 228.25,
+      "start_game_t": 134.658,
+      "end_game_t": 134.713,
+      "dur_s": 0.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1827,
+      "end_frame": 1829,
+      "start_vid_t": 228.375,
+      "end_vid_t": 228.625,
+      "start_game_t": 134.713,
+      "end_game_t": 134.713,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1830,
+      "end_frame": 1862,
+      "start_vid_t": 228.75,
+      "end_vid_t": 232.75,
+      "start_game_t": 134.713,
+      "end_game_t": 138.678,
+      "dur_s": 4.0
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1863,
+      "end_frame": 1864,
+      "start_vid_t": 232.875,
+      "end_vid_t": 233.0,
+      "start_game_t": 138.678,
+      "end_game_t": 138.678,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1865,
+      "end_frame": 1878,
+      "start_vid_t": 233.125,
+      "end_vid_t": 234.75,
+      "start_game_t": 138.678,
+      "end_game_t": 140.113,
+      "dur_s": 1.625
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1879,
+      "end_frame": 1882,
+      "start_vid_t": 234.875,
+      "end_vid_t": 235.25,
+      "start_game_t": 140.255,
+      "end_game_t": 140.255,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1883,
+      "end_frame": 1890,
+      "start_vid_t": 235.375,
+      "end_vid_t": 236.25,
+      "start_game_t": 140.255,
+      "end_game_t": 140.255,
+      "dur_s": 0.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1891,
+      "end_frame": 1893,
+      "start_vid_t": 236.375,
+      "end_vid_t": 236.625,
+      "start_game_t": 140.255,
+      "end_game_t": 140.255,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1894,
+      "end_frame": 1902,
+      "start_vid_t": 236.75,
+      "end_vid_t": 237.75,
+      "start_game_t": 140.359,
+      "end_game_t": 141.371,
+      "dur_s": 1.0
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1903,
+      "end_frame": 1905,
+      "start_vid_t": 237.875,
+      "end_vid_t": 238.125,
+      "start_game_t": 141.501,
+      "end_game_t": 141.501,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1906,
+      "end_frame": 1906,
+      "start_vid_t": 238.25,
+      "end_vid_t": 238.25,
+      "start_game_t": 141.533,
+      "end_game_t": 141.533,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1907,
+      "end_frame": 1910,
+      "start_vid_t": 238.375,
+      "end_vid_t": 238.75,
+      "start_game_t": 141.562,
+      "end_game_t": 141.562,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1911,
+      "end_frame": 1912,
+      "start_vid_t": 238.875,
+      "end_vid_t": 239.0,
+      "start_game_t": 141.562,
+      "end_game_t": 141.562,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1913,
+      "end_frame": 1935,
+      "start_vid_t": 239.125,
+      "end_vid_t": 241.875,
+      "start_game_t": 141.626,
+      "end_game_t": 144.313,
+      "dur_s": 2.75
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1936,
+      "end_frame": 1937,
+      "start_vid_t": 242.0,
+      "end_vid_t": 242.125,
+      "start_game_t": 144.313,
+      "end_game_t": 144.313,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1938,
+      "end_frame": 1938,
+      "start_vid_t": 242.25,
+      "end_vid_t": 242.25,
+      "start_game_t": 144.313,
+      "end_game_t": 144.313,
+      "dur_s": 0.0
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1939,
+      "end_frame": 1942,
+      "start_vid_t": 242.375,
+      "end_vid_t": 242.75,
+      "start_game_t": 144.313,
+      "end_game_t": 144.313,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1943,
+      "end_frame": 1944,
+      "start_vid_t": 242.875,
+      "end_vid_t": 243.0,
+      "start_game_t": 144.423,
+      "end_game_t": 144.423,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1945,
+      "end_frame": 1964,
+      "start_vid_t": 243.125,
+      "end_vid_t": 245.5,
+      "start_game_t": 144.423,
+      "end_game_t": 146.846,
+      "dur_s": 2.375
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1965,
+      "end_frame": 1967,
+      "start_vid_t": 245.625,
+      "end_vid_t": 245.875,
+      "start_game_t": 146.901,
+      "end_game_t": 146.901,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 1968,
+      "end_frame": 1991,
+      "start_vid_t": 246.0,
+      "end_vid_t": 248.875,
+      "start_game_t": 146.901,
+      "end_game_t": 149.82,
+      "dur_s": 2.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 1992,
+      "end_frame": 1995,
+      "start_vid_t": 249.0,
+      "end_vid_t": 249.375,
+      "start_game_t": 150.096,
+      "end_game_t": 150.096,
+      "dur_s": 0.375
+    },
+    {
+      "mode": "paused_sel",
+      "start_frame": 1996,
+      "end_frame": 2011,
+      "start_vid_t": 249.5,
+      "end_vid_t": 251.375,
+      "start_game_t": 150.096,
+      "end_game_t": 150.096,
+      "dur_s": 1.875
+    },
+    {
+      "mode": "paused",
+      "start_frame": 2012,
+      "end_frame": 2013,
+      "start_vid_t": 251.5,
+      "end_vid_t": 251.625,
+      "start_game_t": 150.096,
+      "end_game_t": 150.096,
+      "dur_s": 0.125
+    },
+    {
+      "mode": "1x",
+      "start_frame": 2014,
+      "end_frame": 2018,
+      "start_vid_t": 251.75,
+      "end_vid_t": 252.25,
+      "start_game_t": 150.096,
+      "end_game_t": 150.426,
+      "dur_s": 0.5
+    },
+    {
+      "mode": "paused",
+      "start_frame": 2019,
+      "end_frame": 2021,
+      "start_vid_t": 252.375,
+      "end_vid_t": 252.625,
+      "start_game_t": 150.426,
+      "end_game_t": 150.426,
+      "dur_s": 0.25
+    },
+    {
+      "mode": "1x",
+      "start_frame": 2022,
+      "end_frame": 2028,
+      "start_vid_t": 252.75,
+      "end_vid_t": 253.5,
+      "start_game_t": 150.646,
+      "end_game_t": 151.307,
+      "dur_s": 0.75
+    }
+  ]
+}

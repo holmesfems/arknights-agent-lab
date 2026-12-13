@@ -1,0 +1,134 @@
+{
+ "D02": [
+  {
+   "step": "closure",
+   "cut": 459,
+   "change": 443,
+   "logged": 0.0,
+   "gauge": 0.229,
+   "onset": 0.229
+  },
+  {
+   "step": "pipe",
+   "cut": 709,
+   "change": 694,
+   "logged": 2.64,
+   "gauge": 3.038,
+   "onset": 2.872
+  },
+  {
+   "step": "ines",
+   "cut": 831,
+   "change": 815,
+   "logged": 3.1,
+   "gauge": 3.478,
+   "onset": 3.313
+  },
+  {
+   "step": "wang",
+   "cut": 1328,
+   "change": 1313,
+   "logged": 15.74,
+   "gauge": 16.145,
+   "onset": 15.98
+  },
+  {
+   "step": "trago",
+   "cut": 1530,
+   "change": 1515,
+   "logged": 18.91,
+   "gauge": 19.394,
+   "onset": 19.284
+  },
+  {
+   "step": "mag",
+   "cut": 3252,
+   "change": 3236,
+   "logged": 56.82,
+   "gauge": 57.412,
+   "onset": 57.301
+  },
+  {
+   "step": "mantra",
+   "cut": 4684,
+   "change": 4669,
+   "logged": 85.48,
+   "gauge": 85.736,
+   "onset": 85.626
+  },
+  {
+   "step": "decoy",
+   "cut": 7708,
+   "change": 7693,
+   "logged": 149.98,
+   "gauge": 150.151,
+   "onset": 150.041
+  },
+  {
+   "step": "ines_return",
+   "cut": 8163,
+   "change": 8148,
+   "logged": 157.42,
+   "gauge": 157.751,
+   "onset": 157.586
+  }
+ ],
+ "E05": [
+  {
+   "step": "closure",
+   "cut": 447,
+   "change": 430,
+   "logged": 0.0,
+   "gauge": 0.229,
+   "onset": 0.229
+  },
+  {
+   "step": "pipe",
+   "cut": 697,
+   "change": 681,
+   "logged": 2.64,
+   "gauge": 3.038,
+   "onset": 2.872
+  },
+  {
+   "step": "ines",
+   "cut": 819,
+   "change": 803,
+   "logged": 3.1,
+   "gauge": 3.478,
+   "onset": 3.313
+  },
+  {
+   "step": "wang",
+   "cut": 1319,
+   "change": 1303,
+   "logged": 15.83,
+   "gauge": 16.31,
+   "onset": 16.09
+  },
+  {
+   "step": "trago",
+   "cut": 1518,
+   "change": 1502,
+   "logged": 18.91,
+   "gauge": 19.449,
+   "onset": 19.284
+  },
+  {
+   "step": "mag",
+   "cut": 3251,
+   "change": 3234,
+   "logged": 57.94,
+   "gauge": 58.678,
+   "onset": 58.513
+  },
+  {
+   "step": "mantra",
+   "cut": 4631,
+   "change": 4614,
+   "logged": 85.28,
+   "gauge": 85.571,
+   "onset": 85.406
+  }
+ ]
+}

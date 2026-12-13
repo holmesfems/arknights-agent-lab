@@ -1,0 +1,330 @@
+[
+ {
+  "run": 44,
+  "path": "play44/last_run.json",
+  "sha256": "6169d3349937f690454dcaced92903b12d4bdd42aa7919c843f11a38813c6cfd",
+  "rows": 106,
+  "same_ids": true,
+  "same_ops_conditions": false,
+  "first_id_mismatch": null,
+  "changed_conditions_or_ops": [
+   "s438_wait"
+  ],
+  "terminal_step": "s644_wait",
+  "terminal_log_time": 262.83,
+  "error": "battle exited during wait",
+  "last_hud": {
+   "scene": "battle_paused",
+   "speed": "1x",
+   "cost": 41,
+   "enemies": [
+    45,
+    57
+   ],
+   "life": 1,
+   "deploy_left": 2,
+   "clock": 0.4,
+   "id": "s608_ascalon_s3",
+   "op": "skill",
+   "game_t": 252.43
+  },
+  "warnings": [
+   [
+    "s474_wait",
+    [
+     "enemies expected >=34, got [33, 57]"
+    ]
+   ],
+   [
+    "s533_wait",
+    [
+     "wait timed out, went on: {'enemies': [42, 57]}"
+    ]
+   ]
+  ]
+ },
+ {
+  "run": 45,
+  "path": "play45/last_run.json",
+  "sha256": "2cb20435759468462eea88559b297e001d279e9b2817d5491463dcba78ab2983",
+  "rows": 106,
+  "same_ids": true,
+  "same_ops_conditions": false,
+  "first_id_mismatch": null,
+  "changed_conditions_or_ops": [
+   "s438_wait",
+   "s596_wait"
+  ],
+  "terminal_step": "s644_wait",
+  "terminal_log_time": 263.09,
+  "error": "battle exited during wait",
+  "last_hud": {
+   "scene": "battle_paused",
+   "speed": "1x",
+   "cost": 42,
+   "enemies": [
+    43,
+    57
+   ],
+   "life": 1,
+   "deploy_left": 2,
+   "clock": 0.5,
+   "id": "s608_ascalon_s3",
+   "op": "skill",
+   "game_t": 252.43
+  },
+  "warnings": [
+   [
+    "s463_until_c22",
+    [
+     "enemies expected >=33, got [32, 57]"
+    ]
+   ],
+   [
+    "s474_wait",
+    [
+     "enemies expected >=34, got [33, 57]"
+    ]
+   ],
+   [
+    "s533_wait",
+    [
+     "wait timed out, went on: {'enemies': [38, 57]}"
+    ]
+   ]
+  ]
+ },
+ {
+  "run": 46,
+  "path": "play46_01/last_run.json",
+  "sha256": "44733f5b5e7ef368e82a7d8ec673bc6ddfe82fa58c1a8cb53d50e80d3c8efdbe",
+  "rows": 106,
+  "same_ids": true,
+  "same_ops_conditions": true,
+  "first_id_mismatch": null,
+  "changed_conditions_or_ops": [],
+  "terminal_step": "s644_wait",
+  "terminal_log_time": 262.74,
+  "error": "battle exited during wait",
+  "last_hud": {
+   "scene": "battle_paused",
+   "speed": "1x",
+   "cost": 42,
+   "enemies": [
+    44,
+    57
+   ],
+   "life": 1,
+   "deploy_left": 2,
+   "clock": 0.4,
+   "id": "s608_ascalon_s3",
+   "op": "skill",
+   "game_t": 252.35
+  },
+  "warnings": [
+   [
+    "s474_wait",
+    [
+     "enemies expected >=34, got [33, 57]"
+    ]
+   ],
+   [
+    "s533_wait",
+    [
+     "wait timed out, went on: {'enemies': [41, 57]}"
+    ]
+   ]
+  ],
+  "prefix_actions": 63
+ },
+ {
+  "run": 47,
+  "path": "play47_01/last_run.json",
+  "sha256": "776d85fd9fae2097305090f494bd39a35b2b3117217aabaaf689aa33d620f5ed",
+  "rows": 86,
+  "same_ids": false,
+  "same_ops_conditions": false,
+  "first_id_mismatch": "s394_mantra_s3_asap",
+  "changed_conditions_or_ops": [],
+  "terminal_step": "s508_wait",
+  "terminal_log_time": 211.13,
+  "error": "deploy_left expected 0, got 1",
+  "last_hud": {
+   "scene": "battle_paused",
+   "speed": "1x",
+   "cost": 8,
+   "enemies": [
+    41,
+    57
+   ],
+   "life": 1,
+   "deploy_left": 1,
+   "timer": 41.9,
+   "clock": 41.9,
+   "waited": 11.099,
+   "condition": {
+    "timer": {
+     "card": 0,
+     "le": 42.0
+    }
+   },
+   "observed": {
+    "timer": 41.9
+   },
+   "timer_target": 42.0,
+   "id": "s508_wait",
+   "op": "until",
+   "game_t": 211.13,
+   "error": "deploy_left expected 0, got 1"
+  },
+  "warnings": []
+ },
+ {
+  "run": 48,
+  "path": "play48_01/last_run.json",
+  "sha256": "0125b783441a570b2036b82a11a3b5a5c176c85d47119ed8dff88dc05ee6d0c6",
+  "rows": 87,
+  "same_ids": true,
+  "same_ops_conditions": true,
+  "first_id_mismatch": null,
+  "changed_conditions_or_ops": [],
+  "terminal_step": "s508_wait",
+  "terminal_log_time": 210.73,
+  "error": "deploy_left expected 0, got 1",
+  "last_hud": {
+   "scene": "battle_paused",
+   "speed": "1x",
+   "cost": 6,
+   "enemies": [
+    42,
+    57
+   ],
+   "life": 1,
+   "deploy_left": 1,
+   "timer": 41.9,
+   "clock": 41.9,
+   "waited": 11.1,
+   "condition": {
+    "timer": {
+     "card": 0,
+     "le": 42.0
+    }
+   },
+   "observed": {
+    "timer": 41.9
+   },
+   "timer_target": 42.0,
+   "id": "s508_wait",
+   "op": "until",
+   "game_t": 210.73,
+   "error": "deploy_left expected 0, got 1"
+  },
+  "warnings": [
+   [
+    "s463_until_c22",
+    [
+     "enemies expected >=33, got [32, 57]"
+    ]
+   ],
+   [
+    "s474_wait",
+    [
+     "enemies expected >=34, got [33, 57]"
+    ]
+   ]
+  ],
+  "prefix_actions": 52
+ },
+ {
+  "run": 49,
+  "path": "play49_01/last_run.json",
+  "sha256": "1e5bc32312eb5db47e2cf3b09d73ad2740f858b284a25f8131ec4736d7af1ab8",
+  "rows": 102,
+  "same_ids": true,
+  "same_ops_conditions": true,
+  "first_id_mismatch": null,
+  "changed_conditions_or_ops": [],
+  "terminal_step": "s596_wait",
+  "terminal_log_time": 248.62,
+  "error": "battle exited during wait",
+  "last_hud": {
+   "scene": "battle_paused",
+   "speed": "1x",
+   "cost": 0,
+   "enemies": [
+    46,
+    57
+   ],
+   "life": 1,
+   "deploy_left": 1,
+   "clock": 5.3,
+   "id": "s587_bagpipe_s3",
+   "op": "skill",
+   "game_t": 247.46
+  },
+  "warnings": [
+   [
+    "s463_until_c22",
+    [
+     "enemies expected >=33, got [32, 57]"
+    ]
+   ],
+   [
+    "s474_wait",
+    [
+     "enemies expected >=34, got [33, 57]"
+    ]
+   ]
+  ],
+  "prefix_actions": 61
+ },
+ {
+  "run": 50,
+  "path": "play50_01/last_run.json",
+  "sha256": "0bfac15ed42ece3aa3b25fd0e62282b637e8e4ce38032b5dc413aa0537bedf99",
+  "rows": 120,
+  "same_ids": true,
+  "same_ops_conditions": true,
+  "first_id_mismatch": null,
+  "changed_conditions_or_ops": [],
+  "terminal_step": "s692_deploy_ines",
+  "terminal_log_time": 304.36,
+  "error": null,
+  "last_hud": {
+   "scene": "battle_paused",
+   "speed": "1x",
+   "cost": 4,
+   "enemies": [
+    55,
+    57
+   ],
+   "life": 1,
+   "deploy_left": 0,
+   "clock": 37.8,
+   "id": "s692_deploy_ines",
+   "op": "deploy",
+   "game_t": 304.36
+  },
+  "warnings": [
+   [
+    "s474_wait",
+    [
+     "enemies expected >=34, got [33, 57]"
+    ]
+   ],
+   [
+    "s533_wait",
+    [
+     "wait timed out, went on: {'enemies': [42, 57]}"
+    ]
+   ],
+   [
+    "s678_wait",
+    [
+     "enemies expected >=53, got [52, 57]"
+    ]
+   ]
+  ],
+  "prefix_actions": 71
+ }
+]

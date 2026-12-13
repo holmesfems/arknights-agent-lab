@@ -1,0 +1,2759 @@
+{
+ "split_sha256": "ca799bcc30f51244f125b6844132273c7dfa14dcadfc607ff06e425646563865",
+ "gemini_counts": {
+  "film_30fps": 39,
+  "cc_root_8fps_or_4fps": 114,
+  "rec_dir": 49
+ },
+ "duplicates": [
+  [
+   "decoy152.mp4",
+   "sevenprobe.mp4"
+  ]
+ ],
+ "files": [
+  {
+   "path": "at8755.mp4",
+   "group": "at8755",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 4.0,
+   "frames": 614,
+   "bytes": 23852259,
+   "sha256": "d54387f9afc3ec9ddabf82c1172bca3754b12aa83d32108978b09f510d18b8c9",
+   "sidecars": {
+    "at8755.mp4.log": null
+   }
+  },
+  {
+   "path": "auto130.mp4",
+   "group": "auto130",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 4.0,
+   "frames": 888,
+   "bytes": 36576611,
+   "sha256": "1f31a852c641f3a81457dd7f333cfe6c2a29bce1164d132468c77940b33b0d91",
+   "sidecars": {
+    "auto130.mp4.log": null
+   }
+  },
+  {
+   "path": "bind145.mp4",
+   "group": "bind145",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1808,
+   "bytes": 58220806,
+   "sha256": "636124a218b92228bb1a7d0644d7c8670dafa23ed61a79ecb8a8aa99277f9b7d",
+   "sidecars": {
+    "bind145.mp4.log": "4bcf6c93e66d815e262359a7d734a84bfbaef6822d95a0f9f8b3f5e54a8123f3"
+   }
+  },
+  {
+   "path": "bind8.mp4",
+   "group": "bind8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1482,
+   "bytes": 46181047,
+   "sha256": "0d9a1bf6547dafab03e1c2157a91630b82d40fcb33fc55768061d9dc33d4d1d4",
+   "sidecars": {
+    "bind8.mp4.log": "0c18e89fdadce6acfe7efa59e189689b2f4967b9f5a5fe82842e4c0145a41e9e"
+   }
+  },
+  {
+   "path": "bind_return.mp4",
+   "group": "bind_return",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1279,
+   "bytes": 39599751,
+   "sha256": "6c7f05a3d2406b30e10a75f6d7deecc284baf2a9ba0300ebd76bc8ec18ab809a",
+   "sidecars": {
+    "bind_return.mp4.log": "9d4127a583e08cf90b6760d0b180d555a5d9aeafaa1abccf5ae0a21847cf3d10"
+   }
+  },
+  {
+   "path": "bindb8.mp4",
+   "group": "bindb8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1480,
+   "bytes": 45705357,
+   "sha256": "7ecab815c8a8d6fbace3798f586cf28a1b100c7994d8456d20b5b321a6743d5b",
+   "sidecars": {
+    "bindb8.mp4.log": "624a7726479d7fb98a55263791703bb629d110222ecac667d90aba4c1a4b63c9"
+   }
+  },
+  {
+   "path": "bindc8.mp4",
+   "group": "bindc8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1409,
+   "bytes": 45202113,
+   "sha256": "2c977098af86a015b6ce93b6325ff3a3ebe694e7802f5f73783eefb100989820",
+   "sidecars": {
+    "bindc8.mp4.log": "ec505fd1e6430d2c044cde6b9b0f20215deee7afa0b5551f61767675f05c85a0"
+   }
+  },
+  {
+   "path": "bindd8.mp4",
+   "group": "bindd8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2085,
+   "bytes": 68392967,
+   "sha256": "8533b14dbb8ac64130c7046f7ec206daf7b5d47db6454a6882aed1cd483c9efd",
+   "sidecars": {
+    "bindd8.mp4.log": "a42354de1b734d8e8c70f4297db23aae969e6048e3220a2ac80b91255f995f9c"
+   }
+  },
+  {
+   "path": "binde8.mp4",
+   "group": "binde8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2066,
+   "bytes": 67730238,
+   "sha256": "c64ad7518723d53ee2247bb13d0dd87f1db57d200c86d8b52c4fb69b3157fbff",
+   "sidecars": {
+    "binde8.mp4.log": "fb1bf4a244fb6c08d842ed7f57ed8e60af881245f960f659be091c14ac6fe5b3"
+   }
+  },
+  {
+   "path": "birds.mp4",
+   "group": "birds",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 4.0,
+   "frames": 386,
+   "bytes": 14529073,
+   "sha256": "b2ea45a1b07d8ebd772aee4db9aace36e8bc423cb7782af529d48987cb81a796",
+   "sidecars": {
+    "birds.mp4.log": null
+   }
+  },
+  {
+   "path": "blockleft1.mp4",
+   "group": "blockleft1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1871,
+   "bytes": 61469332,
+   "sha256": "19c578e5151cc8c194b6d5f386948fdff10e18c6163bd461240ca6539d1aa6f9",
+   "sidecars": {
+    "blockleft1.mp4.log": "5fe7506543a7d386caa6d7185811f4ece771be4b11bd93f5217394d291f87a1e"
+   }
+  },
+  {
+   "path": "cage0.mp4",
+   "group": "cage0",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2072,
+   "bytes": 69318345,
+   "sha256": "352fcc5aee6e2d12b9e6525770e1b5aaed1c0ff9dbbae9760e4468384161693c",
+   "sidecars": {
+    "cage0.mp4.log": "a3efed1297398db97d133bb8f59e1b52c0d10e4be2a0575877ec6516edfb53bc"
+   }
+  },
+  {
+   "path": "catch8.mp4",
+   "group": "catch8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2092,
+   "bytes": 70286558,
+   "sha256": "046faa9110ef6d3556f5d2404ac664186ed75900509c0509d078ada171624650",
+   "sidecars": {
+    "catch8.mp4.log": "06c2d34769a490aaa1235ae3fbf211e3d40e51a17b58c5e0236f130fc2723146"
+   }
+  },
+  {
+   "path": "chain8.mp4",
+   "group": "chain8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1468,
+   "bytes": 45865179,
+   "sha256": "5f8c05671c3870fc3bbbe3b7bd1e565c1bdfd868e35165c5b45d5c8c4d7d94cf",
+   "sidecars": {
+    "chain8.mp4.log": "89e3434135b6d48440d9e27c9f346fc1cf10cf320e85148d0a763c512b90611d"
+   }
+  },
+  {
+   "path": "chainfast1.mp4",
+   "group": "chainfast1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2076,
+   "bytes": 67297779,
+   "sha256": "8bec4cc5a360a79af8f7b2bb666a79ff6adb9ca01272ed5e97d08cb32a898ccf",
+   "sidecars": {
+    "chainfast1.mp4.log": "81b6584c012b3741535eaf71b9e1f0a6e7177991a313a2d2ea468d89bfc4d15d"
+   }
+  },
+  {
+   "path": "chainfast2.mp4",
+   "group": "chainfast2",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1470,
+   "bytes": 45775245,
+   "sha256": "f8475206e32a7e09b5f2029a1cf7069c9669b669ea2a5d589602faff0bdc605b",
+   "sidecars": {
+    "chainfast2.mp4.log": "2ebf5ca920bd6547cd71b69b9f8d678dceabe5bdecaa9fb08dbe00cc15188b35"
+   }
+  },
+  {
+   "path": "coin8.mp4",
+   "group": "coin8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2057,
+   "bytes": 68936603,
+   "sha256": "2600d39441774243b8e62209319797eecef416852cdf4f8b1a5ea6e6c97508ee",
+   "sidecars": {
+    "coin8.mp4.log": "98eff16794a08cb367db15c19e39210993542dcc066ec7b3f2e7e6115f7358dc"
+   }
+  },
+  {
+   "path": "courier8.mp4",
+   "group": "courier8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1450,
+   "bytes": 45466167,
+   "sha256": "1b1d5282cca4d302045dd17fa635df61526ef333167add8b6cd0fb9875ec724f",
+   "sidecars": {
+    "courier8.mp4.log": "1c1de9631c57f6ae1fd905e25bbaff93702faf801c7c4a7ab5f72f02e18c4da1"
+   }
+  },
+  {
+   "path": "cross1.mp4",
+   "group": "cross1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2112,
+   "bytes": 69706502,
+   "sha256": "82a2c27033fe2e17a375d009d7946912d44b485ceaa177bb3c4b9a9b2c74a965",
+   "sidecars": {
+    "cross1.mp4.log": "334cb14e383c32bed7a346e5219c993929d2dd839e5dc0da8316735bb9820721"
+   }
+  },
+  {
+   "path": "cross2.mp4",
+   "group": "cross2",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1468,
+   "bytes": 45707679,
+   "sha256": "374e9531bf5237853cbecd1f832bc384d54019ed95205063124310865ae4c257",
+   "sidecars": {
+    "cross2.mp4.log": "faf9937fd6247eb6129c73c60f8f72b0621aa131a217d7f10410c7aa7b89a98b"
+   }
+  },
+  {
+   "path": "decoy152.mp4",
+   "group": "decoy152",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 4.0,
+   "frames": 1025,
+   "bytes": 44681081,
+   "sha256": "294adb4142aead169930a0746b7afb7e138fcab38c65feca47b68e31c50a9621",
+   "sidecars": {
+    "decoy152.mp4.log": null
+   }
+  },
+  {
+   "path": "deep1.mp4",
+   "group": "deep1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1324,
+   "bytes": 42406498,
+   "sha256": "2fcecec4298e2d79c8955f875b9323570310d9d5fcb76d70b678e816b695ae75",
+   "sidecars": {
+    "deep1.mp4.log": "85a330778ade111c5de79f55e06e4d36e8655f12a69ce1cf44e97911b0281e51"
+   }
+  },
+  {
+   "path": "deep2.mp4",
+   "group": "deep2",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1728,
+   "bytes": 58038196,
+   "sha256": "436c07d4b7c867dca9833d7c7a0e30c89b9b1daf6887bc5d057aa4b2d3e17165",
+   "sidecars": {
+    "deep2.mp4.log": "079828c2b4d82dcd7503f7ed1514ee6913db9b842ec7e64c82a1dce9b2e5e31e"
+   }
+  },
+  {
+   "path": "double1.mp4",
+   "group": "double1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1365,
+   "bytes": 42306248,
+   "sha256": "4c645896aed24c1736f5c1c491051eff2738179dfc1bbf94ff0d86a26bb6b45f",
+   "sidecars": {
+    "double1.mp4.log": "3d974f6193e68e3a45c854315d5034881a107c5df333d5a6c5c29cad61375c08"
+   }
+  },
+  {
+   "path": "double126.mp4",
+   "group": "double126",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 4.0,
+   "frames": 860,
+   "bytes": 34298877,
+   "sha256": "8eea9b1176845197a6b1ef3be891d758f6c015517b9ddfdf46f5774f6dc05d42",
+   "sidecars": {
+    "double126.mp4.log": null
+   }
+  },
+  {
+   "path": "double2.mp4",
+   "group": "double2",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1281,
+   "bytes": 40812942,
+   "sha256": "207c5b7ef5e876d601a509d453af1e8d626dc3889ceafa3d05dcf23f01b698aa",
+   "sidecars": {
+    "double2.mp4.log": "21d72f99dc73570ab404d5d5215efab8358a2176d5ebac408772dd1e02908e54"
+   }
+  },
+  {
+   "path": "double3.mp4",
+   "group": "double3",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1244,
+   "bytes": 39840048,
+   "sha256": "b66e2658ced52df1b1d3f34e9bf6aebf1aab6932fe16dd0edb3d021498981e0e",
+   "sidecars": {
+    "double3.mp4.log": "216dbcf16c889f706c49ac36980b5e9c04425ef61449919ede04439dee46ccec"
+   }
+  },
+  {
+   "path": "double4.mp4",
+   "group": "double4",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1272,
+   "bytes": 41200416,
+   "sha256": "269815b35606dad2de547722ec43866e952603e8aaad1538800f0aaf1e421b3e",
+   "sidecars": {
+    "double4.mp4.log": "f4987a745f9b1fd63a49db9db986035bbf7f69ba96bf18ff81cba698fdbcc436"
+   }
+  },
+  {
+   "path": "drone160a.mp4",
+   "group": "drone160a",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2084,
+   "bytes": 68022631,
+   "sha256": "802a159e6902452d481843006c62f524f39d4b806bc9b5e50d5c5fb8057a6e1e",
+   "sidecars": {
+    "drone160a.mp4.log": "374293135ad30e56840a4b27eaad004d247eb3b2fa779e3979bd25bb3dbf407a"
+   }
+  },
+  {
+   "path": "drone160b.mp4",
+   "group": "drone160b",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2373,
+   "bytes": 79935458,
+   "sha256": "dec4183949d84d1c9295616068f843dad32369156e44b99077ae7800678fcce4",
+   "sidecars": {
+    "drone160b.mp4.log": "9ef982df7c8128550efe30a53054d7807229be4342c610e977a40016dc4c2940"
+   }
+  },
+  {
+   "path": "early8.mp4",
+   "group": "early8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 343,
+   "bytes": 8361311,
+   "sha256": "74374fdfffaa557d9fee32581ae9e3b7f1debc1428224784d49eab2b3f0c5af5",
+   "sidecars": {
+    "early8.mp4.log": "081646f89305b08f8e5e3de257f198384e515976a3603e216957bca0b19aa310"
+   }
+  },
+  {
+   "path": "early_top1.mp4",
+   "group": "early_top1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1691,
+   "bytes": 54444310,
+   "sha256": "e073a07c64750ec68f8cca23c63c94cd987803931625c0ca95ccaedde3a3f18c",
+   "sidecars": {
+    "early_top1.mp4.log": "a95bbbd34b0fada22fab8d46c16baf0d4da8ab0e9d03e232d4f5410cd3d4dd29"
+   }
+  },
+  {
+   "path": "early_top2.mp4",
+   "group": "early_top2",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2147,
+   "bytes": 70333095,
+   "sha256": "35087ef44a7ae0abfd9feaa09e8e1cfb93d7faf93aa8edbb39715991b841f970",
+   "sidecars": {
+    "early_top2.mp4.log": "726ce413bfa683f4bf42a0fb361329a82c3f900c3b8a0b41eb5c3219f3d47381"
+   }
+  },
+  {
+   "path": "earlyb8.mp4",
+   "group": "earlyb8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2076,
+   "bytes": 68366773,
+   "sha256": "b09d3c984b702183af7474c6ae0949afac36f218c71fa6bd0a5dd992ddbb405f",
+   "sidecars": {
+    "earlyb8.mp4.log": "21a54da6e83231247913a6003756b8f14e6a158d1060e2cf13324cc01a20aa12"
+   }
+  },
+  {
+   "path": "fast0.mp4",
+   "group": "fast0",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2045,
+   "bytes": 68008384,
+   "sha256": "d49505cf8b4d0a8343cf7230037083318421ff1d52c7ad5a9921fdc7f2ed47c2",
+   "sidecars": {
+    "fast0.mp4.log": "070a2f3767f9c39a285d2975755222f00fcb4ff3ff186570a51227dc72210a69"
+   }
+  },
+  {
+   "path": "fast_return1.mp4",
+   "group": "fast_return1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2023,
+   "bytes": 66566371,
+   "sha256": "acaae77fa26c92c04933880fcfef05d2d79143cb99f9c80ec98c4568ef9d0c46",
+   "sidecars": {
+    "fast_return1.mp4.log": "91278851b66d3a8eb86b043b5e75d66dfbc093e0547e438173a69cf9575cace1"
+   }
+  },
+  {
+   "path": "fast_return2.mp4",
+   "group": "fast_return2",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1921,
+   "bytes": 64651961,
+   "sha256": "c88a108119eefa4c3844a1b0d903f8c96837ebfcdcecba0f8e81146cf617bc4f",
+   "sidecars": {
+    "fast_return2.mp4.log": "371564002fa19b07e55c873d6c30357b44b9610d1ec2b2f927ecab67448bef0b"
+   }
+  },
+  {
+   "path": "film/A01/battle.mp4",
+   "group": "A01",
+   "split": "validation",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 5652,
+   "bytes": 393437211,
+   "sha256": "1057b3211f566ff3c98f1c579e9d826295ced4654ac4cfba44dba1f74096f209",
+   "sidecars": {
+    "last_run.json": "f0aa97e34146dccb5d83c95b7e01a9d6d4ba8797b801e7b5e2eed995b7dee9f3",
+    "plan.json": "71d6b68a86471cbabdc66f99c424fbaf7aa6a6b8992bd3727cd6b4a8a0f50679",
+    "battle.frames.csv": "f3bb178ff7ed755a7d420339df4f291a98834ce340e67cedc31364a7c9e07a44",
+    "cuts.csv": "4098e902f990f35cb90393c3746c7b062e282068efdf2be7e2997bcde836662d"
+   }
+  },
+  {
+   "path": "film/A01b/battle.mp4",
+   "group": "A01",
+   "split": "validation",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 1258,
+   "bytes": 100886381,
+   "sha256": "855748595a9e2b55d956ce1203edd09120e2861a9ddcbd7a4afcd2987ce32114",
+   "sidecars": {
+    "last_run.json": "0b5a7ceecc55a89eec88ca24666636ca6a0d3218f2202707f0d6690c2fda7947",
+    "plan.json": "cea1d5f31fb18fd49fb0f4244e48b210c3a5cc838b716c19749ee203a75c05cd",
+    "battle.frames.csv": "867b51762798a33a4e04507fed82e30865ab2ca9ae01d3ae4bab659afc896404",
+    "cuts.csv": "1658f16256584819a4bf9cdb97664e2415d623a05fb4cd2b4fabc8ac4e13eb2c"
+   }
+  },
+  {
+   "path": "film/A01c/battle.mp4",
+   "group": "A01",
+   "split": "validation",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 498,
+   "bytes": 40984563,
+   "sha256": "ffb88e0f1314620eff1ee2fc9fd7dde7952a61c1a17bbff0faaccc4650cca6b4",
+   "sidecars": {
+    "last_run.json": "ef444cb728fca52eac939774c34ccb1576296710fb54c8879284e5fa10d83fbe",
+    "plan.json": "3905e92291445736c662244e4cf37d4c948c4b5de3400a3b04dd9c9ac76834fa",
+    "battle.frames.csv": "6c674185def2c34c6b8a44c3b696c2ff34b44b499397c77afaf443e2f3953769",
+    "cuts.csv": "77751d5f13f63a65b46861b73659ad5f1dfb86c9050883bb5164fc6f5e6ab952"
+   }
+  },
+  {
+   "path": "film/A01d/battle.mp4",
+   "group": "A01",
+   "split": "validation",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 174,
+   "bytes": 5407087,
+   "sha256": "eaff3ba252b31a1c0931f5af74fcd2cd748584a92fdbe8ce9096dcd944be7f51",
+   "sidecars": {
+    "last_run.json": "58881e24d3a9ec9990f0914129456c77f8a85cd230e6609e259335b606d08900",
+    "plan.json": "98d418c5e5bc48927792ef9e5ae52e961342cd2a0f4de7267a71f5268fa04111",
+    "battle.frames.csv": "57c8bde8fde24ecccba0ace41293051597568a0a86bacc84d07a9496af1cdac7",
+    "cuts.csv": "1990be2e73410aae960a91809ea6780ce628534a58098e337fefd5609e0b4e8c"
+   }
+  },
+  {
+   "path": "film/A01e/battle.mp4",
+   "group": "A01",
+   "split": "validation",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 297,
+   "bytes": 15035166,
+   "sha256": "ba4a004bdb74df6a92169ebea23549e6dee50a96faa189376cc7e36548f88f23",
+   "sidecars": {
+    "last_run.json": "1120d850755f757176025f2bcf5730832d077aac4727d286ab88ffe67c282380",
+    "plan.json": "cd0d8baf22097ab1a77f7095a2e7daa5e38c6b93bcd8192dba24d39c7f7eaf55",
+    "battle.frames.csv": "5e7766580146fcdaff89ed4139a2bf844d1c430586d44e1bd1aaafe0503a6cf0",
+    "cuts.csv": "b847ca1ae6301841063012d3231c636209b40a2448159628b1a8b690a1c61511"
+   }
+  },
+  {
+   "path": "film/A02/battle.mp4",
+   "group": "A02",
+   "split": "validation",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 4922,
+   "bytes": 334859844,
+   "sha256": "3b6c665fcacb4cca075e20e452c73fc8bf5789c676fa98d15afa14c873839ec4",
+   "sidecars": {
+    "last_run.json": "fd7f4501232a96b24714d61287cccc4c57f573115b02292180b94fd4ba3e7009",
+    "plan.json": "3392d030a4c84a28b775c7c3810e3c29e1ec90572615ece6286dcd59d9c4c2f0",
+    "battle.frames.csv": "5b06a3901147521f65d78b6a9b61a486fd902048e68d84bdf2eadaa9f7ebbd90",
+    "cuts.csv": "5ab1bda11b992edcbd6d518b1f817d99d98c19ea24814d4855b35c467592ec0f"
+   }
+  },
+  {
+   "path": "film/A02b/battle.mp4",
+   "group": "A02",
+   "split": "validation",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 945,
+   "bytes": 69917770,
+   "sha256": "2a9d1371d0bc5bd3c49005bcb61ee7c0d6ad2d6f6614159c21b195a78e7497c1",
+   "sidecars": {
+    "last_run.json": "d7e1c5a06473ba972f9beeb2e2602262eb524ca59971531cae729c00887e868f",
+    "plan.json": "10d8c1439206dafe693fbec95c144444c1f370d9605059cb732f0cce861a8ad0",
+    "battle.frames.csv": "31de6f734790df57499e9a781a9139ac7a4c51c9be5909ba6b9ff65942bb4654",
+    "cuts.csv": "ed27720184c7d20411d8089dc985109054395829277ddeed55931b07e2a99fb9"
+   }
+  },
+  {
+   "path": "film/A03/battle.mp4",
+   "group": "A03",
+   "split": "validation",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 5695,
+   "bytes": 394838984,
+   "sha256": "426f47b81d1082cf5d942bfbe8da7cfbafc9f50a94b1e0dc37f2db6500073944",
+   "sidecars": {
+    "last_run.json": "c68e3d51e0d08a2524f22d2f2cca7f0f6b380ef85977a3a1a23f1e7168b08475",
+    "plan.json": "2392985fcdb2487d825a776e7c113383251ab311ecb81c363de8553217557b41",
+    "battle.frames.csv": "63e5561560c14badff52f3f73327292864f8590f18779207207b38d09f529a17",
+    "cuts.csv": "e75677ed1c0dabb4fe0e00a1ec69f6fdecf16ef1542afffec37ed84d601f155c"
+   }
+  },
+  {
+   "path": "film/A03b/battle.mp4",
+   "group": "A03",
+   "split": "validation",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 1919,
+   "bytes": 158978564,
+   "sha256": "05f19b9c0bb7beee759564ab644dca6d42047d8aec61094c8a30d6c194185339",
+   "sidecars": {
+    "last_run.json": "8f3e91a4d600984c9052286bdcda9ef51640beb35eece4b3718f64e551179aa4",
+    "plan.json": "fe38fb68fac778948f7c923cd45779be18a009b87ac73f052eecb4e719de09da",
+    "battle.frames.csv": "54cd34bf10b3eb22129b64875af2102cc3579c2da39df7394dedd0f26ee9c87d",
+    "cuts.csv": "13d25ab0a527e2d52887d840fd128bb5265b0418286c87dc6bf56d31379647ea"
+   }
+  },
+  {
+   "path": "film/A04/battle.mp4",
+   "group": "A04",
+   "split": "development",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 8085,
+   "bytes": 607311978,
+   "sha256": "5e5e03b85bbcfd8ddfee33408033859d3273b2206ee4d9420389f8c6c99d42dc",
+   "sidecars": {
+    "last_run.json": "20e4f2dfaa0fc94c57e207fc1a22195dc5bafe2b1bc4d1a541b83fe69673a357",
+    "plan.json": "cbf94f7692cff3dd237412f8d15239ebc1a3c29c247961f26c1a2ea5fc2b0317",
+    "battle.frames.csv": "99c2be7b63d6808db202fd4cece11765a08e2a2ea9a2d4bd254a7e722f0cb394",
+    "cuts.csv": "425ba998df9f8b8f5182839c6336394189bcba16c4339e6719a4c167933147da"
+   }
+  },
+  {
+   "path": "film/A05/battle.mp4",
+   "group": "A05",
+   "split": "validation",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 8005,
+   "bytes": 592110670,
+   "sha256": "99a3c5836dc332a2b2492ebfa42f9d01c23501d7009d7ca47cccc33e0abbbf9b",
+   "sidecars": {
+    "last_run.json": "94714194254a490dda05b9e06550d7ba45c609ac8a55bd586ead3416ba1b4a18",
+    "plan.json": "0eccb09ec63cc55783f9aaee295c5a0c50fbdf2b4c825c4746ea5e86acd5a622",
+    "battle.frames.csv": "4ffeb5fd82595c4301c0b3992a2e1dfbb5a1e0dc5b9e0524c0acb9b3d67f21c0",
+    "cuts.csv": "7f9c8432349d40d9aa1cb90ae79b19b094b1a87869067e459175fd719cf2bbf5"
+   }
+  },
+  {
+   "path": "film/A05b/battle.mp4",
+   "group": "A05",
+   "split": "validation",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 351,
+   "bytes": 10047818,
+   "sha256": "ec2632f5828aaa8d5034a1377b644d6e9b6f4cc1c29c39c7337b62ed7b6f8a20",
+   "sidecars": {
+    "last_run.json": "781b4c14d1afad6371d7d63c03cd89e92e4abeccaa45fde32cf7931ed6a839ae",
+    "plan.json": "4a0e62e4b0f791b5a6f3479d38cf685f7d47b4aba22d79ba67d34b8449e9bb78",
+    "battle.frames.csv": "582b7864c39d99cb82f9428c33f48bf9fa9bf98fcc43417ae1ceeaf95610400b",
+    "cuts.csv": "53e0586fb34f498ecf930fcd91ba737ff7cfd5c48382b280388ebb32c6c2c8b4"
+   }
+  },
+  {
+   "path": "film/B01/battle.mp4",
+   "group": "B01",
+   "split": "holdout",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 4956,
+   "bytes": 339971192,
+   "sha256": "26b5e89d24e4d341c6b756b39bd22ea524b1069cfa1760efb43cb39f4ebe89a9",
+   "sidecars": {
+    "last_run.json": "f4f2cbd09d5883b9d9732a82c5a8dfcaa72a9e324982b8cd344d3b37b4ac1b88",
+    "plan.json": "843ce1f1929eefa42f775fde2def160354899e9e418cb5bddcbe579438dc7d4d",
+    "battle.frames.csv": "e9e8a0fb1f949938da54b647f3ce9bde98d9aa032ca9ff2adeaf7bb12a98f68a",
+    "cuts.csv": "9d33404e7feaffdce9adfb565cc1e0a59593be87dd5fae21a554ed6b5cff8542"
+   }
+  },
+  {
+   "path": "film/B01b/battle.mp4",
+   "group": "B01",
+   "split": "holdout",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 668,
+   "bytes": 46764884,
+   "sha256": "b8c3b284b110fc0a13f7a2faa7e737a5cc2904f0cec227d66ed07271b8745f36",
+   "sidecars": {
+    "last_run.json": "74d578bd195a85646c84ecc000a2cf496264a38bba809cf0ab9e25b6f966ccbf",
+    "plan.json": "0c21f876481f980cfdb1a2364f31ae3650b33642cfd6cd991246246ba0a64dde",
+    "battle.frames.csv": "ff788881a6fb1de2e1166d88f1d399915b849517ee92ee50c200a14e26f34054",
+    "cuts.csv": "1d6e826f9553d8f0f0a3e976cafd0a2091da1ede9e8ca973f9bf60e7b934aca3"
+   }
+  },
+  {
+   "path": "film/C01/battle.mp4",
+   "group": "C01",
+   "split": "holdout",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 7233,
+   "bytes": 531346874,
+   "sha256": "a72c0f076e47faad5e474ed87719cf05226ca6c8f162a2f643207b378091e5ae",
+   "sidecars": {
+    "last_run.json": "fcee8788fb2f5931c5ab4ac692b2c5886d2811090c2a682f1262bb9fa9235149",
+    "plan.json": "545029d6d0731f9c002190fda4a4d9cb9d794c61171a35a488fb849e85c46a0d",
+    "battle.frames.csv": "8337fe5091df226251179c59049b050cd4e27f1f5bb9f314269c49a207074153",
+    "cuts.csv": "ec7b58abe05c248095c7b11818d1b068a7018fde37c0a683cca96a3c183b4e30"
+   }
+  },
+  {
+   "path": "film/C01b/battle.mp4",
+   "group": "C01",
+   "split": "holdout",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 850,
+   "bytes": 56611899,
+   "sha256": "907584332ffab60bbb774c351d947e5bcb558b7df27497111e5c517072ff5bcd",
+   "sidecars": {
+    "last_run.json": "6060b903eedb91c8a129980db9bc2c086dbfb84c61c6cf2177aad5f823c9ba4f",
+    "plan.json": "545029d6d0731f9c002190fda4a4d9cb9d794c61171a35a488fb849e85c46a0d",
+    "battle.frames.csv": "315389924e02ae1f74d03be69918a0ad76567618820949593a7ebc4824a9ce9d",
+    "cuts.csv": "45f856877755b5e3fd0d92944bcc680731b728c2b5b7419b5efb12bf0afd0d2c"
+   }
+  },
+  {
+   "path": "film/D01/battle.mp4",
+   "group": "D01",
+   "split": "validation",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 5688,
+   "bytes": 397892601,
+   "sha256": "ffdf177464e6d6b5668473921e22f608cc98ed4472b54f978c20c848afbeb235",
+   "sidecars": {
+    "last_run.json": "325b1273fffc9ab56ec2ef899c9c7466aa55643fef3513329ddd9b933f967594",
+    "plan.json": "d174a738a6bf9ace18541de2fb25530f4332c9ee187f73136caed95a1ecc5854",
+    "battle.frames.csv": "a8d4bf4aeeb875dd56e1f64f8f500534c935a9f76441647451e0ef8374e735ec",
+    "cuts.csv": "0e4cb8fae74370c38a5eaf409f86c5a34ce0331462e96f3d2dab663f46a185dc"
+   }
+  },
+  {
+   "path": "film/D02/battle.mp4",
+   "group": "D02",
+   "split": "development",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 8917,
+   "bytes": 664574234,
+   "sha256": "9f19a66afc7e3f10e7d2c93d2057e244bb394434a5a062db2883ff92d0288223",
+   "sidecars": {
+    "last_run.json": "e262bddd29b1e2c4520cc6952d2f5b8322722a4e82cc0399fcf55f984a2ed1ee",
+    "plan.json": "a71de84fa64106b6d4716742acc675998fd6273a496088df0dff1c575e2a9fa9",
+    "battle.frames.csv": "056d7a753592c33e4f59cff0498c7327a97d70be2348e1b95719de8164ad886e",
+    "cuts.csv": "e6ebe8c66c9561b22ae1f56ce0f28bd9c1475a094612a6b1d0df8a571024a989"
+   }
+  },
+  {
+   "path": "film/D03/battle.mp4",
+   "group": "D03",
+   "split": "validation",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 7386,
+   "bytes": 544226475,
+   "sha256": "a1810ba38bbdde295499b7f7e7c62c3dd9dd6566c4167bdab63ee5d08b9f09ea",
+   "sidecars": {
+    "last_run.json": "2a3e929bd985018aae4a4b493cad430ab3203b7c3b48d1c270e3ef894f419c80",
+    "plan.json": "00f3a7cfc033c4b141da32c99314fa3b605da9959834f4936819968c4242fe9a",
+    "battle.frames.csv": "b7f26c4f41d4e4985a1ae54a892ab603081e905da0ce69ac7eebb2be2c2e2ef3",
+    "cuts.csv": "8fa4f8ce0c769d8ed53302091838f59ef5f9b1d1ea30570e4cb4f05591845891"
+   }
+  },
+  {
+   "path": "film/D03b/battle.mp4",
+   "group": "D03",
+   "split": "validation",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 886,
+   "bytes": 60562872,
+   "sha256": "392383bcb0e510e13c9648cef3f07dd5ef89959cda37fbd78c73c52e16c5cb01",
+   "sidecars": {
+    "last_run.json": "c4d586e54ad8a46def5056a236ed4c91261e715cb0eb537d37d9c0c5d31a579a",
+    "plan.json": "fa922eceacf3953aeb9bdd5128640296bff8732c09ae4b89c32c86727449d787",
+    "battle.frames.csv": "c1886e98b79d7b3182eddf751e53422902ee22c8e041baf4d32e0fdd2b2e1e5a",
+    "cuts.csv": "b3392cb5ee0db44a369e5075db17d9e8f3e86e169d2dfdccf22551a458d06f63"
+   }
+  },
+  {
+   "path": "film/D03c/battle.mp4",
+   "group": "D03",
+   "split": "validation",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 467,
+   "bytes": 28923007,
+   "sha256": "95d804ac7cbee63915c9be7ade2e4dc6d0d2f86b34e3e60a9bc45a9d454a9738",
+   "sidecars": {
+    "last_run.json": "e4f81e67c20dd6a38767353b73825eb2f1e2b75d8dcd58abfdd877b73bb03e63",
+    "plan.json": "4ab6015a21cb9075e84bd366eca7c7bb34cb4d15a8ffb18c95c2763d1fc85fd1",
+    "battle.frames.csv": "51c3888027fd7fdc16d8289204220cf7d4ce8c4f1fa3c61aa4b2a2ab8b3096ef",
+    "cuts.csv": "2437e462a4ae877e9c39a31e9bd709a5ab4e62ecacbaa5554676feda24d17270"
+   }
+  },
+  {
+   "path": "film/E00/battle.mp4",
+   "group": "E00",
+   "split": "excluded",
+   "reason": "no opening deployment",
+   "fps": 30.0,
+   "frames": 404,
+   "bytes": 8998507,
+   "sha256": "b4acae62f3cdc6597d39b001b50a109d512ca66f58ff5af8b8f50b1edc7f04de",
+   "sidecars": {
+    "last_run.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "plan.json": "8764bcc1e68513b4e8948f9811a489c3ac8c8b485fd777aadd06a0d296d0dbe3",
+    "battle.frames.csv": "b230d265eaaa2da2c63723305852c5daf57609232b4cb4d398c6cc81c6a05bae",
+    "cuts.csv": null
+   }
+  },
+  {
+   "path": "film/E01/battle.mp4",
+   "group": "E01",
+   "split": "validation",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 1001,
+   "bytes": 57949518,
+   "sha256": "dc76619848fa105cb7a824d6366e63ff1a5f5a7034d54f3c50d4458e054be117",
+   "sidecars": {
+    "last_run.json": "472246d8c06d55f6f101131d9b910bcae26c1dffeb2bd6ea3eab5aebb2ca6435",
+    "plan.json": "4b75c831b79b1455e612a49cdbbfb17485c6ea00e4c098eea73e5cb74a31ea58",
+    "battle.frames.csv": "c7e8053276b0382312ffcbdbdf728358c7a847bd7b54d0d1d9ff86a82ee23af8",
+    "cuts.csv": "d542c2268b54a746a6399274bbdbd50b4d6e39b03bcca597a50578b347e0d0e0"
+   }
+  },
+  {
+   "path": "film/E02/battle.mp4",
+   "group": "E02",
+   "split": "validation",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 5612,
+   "bytes": 409655616,
+   "sha256": "d6c71eea33e36577ca52bd3d86803c7219df4c433ee0048a7c37cd88930d19fe",
+   "sidecars": {
+    "last_run.json": "5ce98185298f27d1c7fe7511b8e9edea7faee1bf3566f28e3228ccddc27d5b85",
+    "plan.json": "4b75c831b79b1455e612a49cdbbfb17485c6ea00e4c098eea73e5cb74a31ea58",
+    "battle.frames.csv": "a50a00b5d8e24927022310251f26e5aac5bbec98bc57b98a6b3b2055b7106f40",
+    "cuts.csv": "24349cb47e87814bb686be6f98eab0164520259407282af3898ad8fcdfc64cd6"
+   }
+  },
+  {
+   "path": "film/E02b/battle.mp4",
+   "group": "E02",
+   "split": "validation",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 568,
+   "bytes": 47432234,
+   "sha256": "e12d1d83204ce4e5c8d30c332c73c4fcf0fe74b30624864d932016bbab5beda6",
+   "sidecars": {
+    "last_run.json": "fdeca86af93e21942375f413bd1603593aaab9a6beaac0d519e399ab0c75463f",
+    "plan.json": "299d8caac696e6197617214da831079cadf409154b70b92bc6dc2677bb579f76",
+    "battle.frames.csv": "e32ab3b5543624cb75d75470898c9a4594e358035d3e5ec84e84c6c543a8b28e",
+    "cuts.csv": "fc9ec035e6a89ace14b754264879068dc21796e3d6fb1537fd3d70f03317c247"
+   }
+  },
+  {
+   "path": "film/E03/battle.mp4",
+   "group": "E03",
+   "split": "validation",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 5314,
+   "bytes": 367818101,
+   "sha256": "9057a370285d80a7a0d91d500a03879e03dd38463700d1c4c6d5bac8efda117d",
+   "sidecars": {
+    "last_run.json": "0ec08430b76f80125aec19a0b60372b5a86b9c24cdfef74a888e8fca779c179d",
+    "plan.json": "06c33c285db6f3ea4d848d4b074c2ea12b625075d26960ff91e5b5e0d9ea1ae7",
+    "battle.frames.csv": "4b36a8d6ea3678376a6ed4cc01e9a3c12d962ecbc6a7e06589443bc57f209fbe",
+    "cuts.csv": "2c7f7b8506858c26ab078fa6b5f27479ec7ff97c1000d1dbc25b1516f1adf535"
+   }
+  },
+  {
+   "path": "film/E04/battle.mp4",
+   "group": "E04",
+   "split": "validation",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 5663,
+   "bytes": 413726080,
+   "sha256": "d7520cfe0d128ac0144dc9109dd64a9298e25ef7c282934fd14830fec3647baf",
+   "sidecars": {
+    "last_run.json": "8e1c225298b614a24930089b4e42752009a6145d7f2159a66f8ac76f9d41452d",
+    "plan.json": "994d2ad426f01055294815564c90cdbdb1b7be816f9417d35ef5ded181e01e8d",
+    "battle.frames.csv": "4874cfc59ab67a1124f4a63a3b6556374f05aaa93d821121dd0688bb4b651c7c",
+    "cuts.csv": "bc6fc6d46cab8f311ad2ffaf77a6cb9dd16bd571e2e8c7e99b63ed180d2db708"
+   }
+  },
+  {
+   "path": "film/E04b/battle.mp4",
+   "group": "E04",
+   "split": "validation",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 568,
+   "bytes": 47304275,
+   "sha256": "25613365d6b2426a88c9d0975425a1ea2183c7ed70bb10eafdab85a8780534b9",
+   "sidecars": {
+    "last_run.json": "edf253cc1e617cae89bfbd1bb8ce87e89eecb9577c7755d3a50eb6b12c7b0e43",
+    "plan.json": "4ce59ff876938a92c11f6c5b1dbc19b7a67f8b8c40b262c7221c559765ce9378",
+    "battle.frames.csv": "2a6100fdbf8dba04f58fbc3a98e81d56f50ba2668d4db318d94c526aa3e56103",
+    "cuts.csv": "74b449f9516f739bfbb3a62945a756a5a9d2fec936b5cd5f3747666fc2fc7af7"
+   }
+  },
+  {
+   "path": "film/E05/battle.mp4",
+   "group": "E05",
+   "split": "development",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 5647,
+   "bytes": 407518442,
+   "sha256": "2f38190b3624597f64c3ba72ce361ce52af1a26f24dcca450901753d2ff959c0",
+   "sidecars": {
+    "last_run.json": "d9e93408791cf984dbd45d2e86ff8725700939976da0ef9f080825fb3bd59514",
+    "plan.json": "72ec56c649546d3d7ac22ea3fd53ffa54dfceb64a80b6678b3a445079746f747",
+    "battle.frames.csv": "3507e507f7575313a60287ae4933066032217920e14eb6bfffa89157bb29bc24",
+    "cuts.csv": "f9abe367358907f9b0c7ec569e2972dc7617ed03b44e3292a627b7af893f6cdb"
+   }
+  },
+  {
+   "path": "film/E05b/battle.mp4",
+   "group": "E05",
+   "split": "development",
+   "reason": "merged into E05",
+   "fps": 30.0,
+   "frames": 571,
+   "bytes": 47977431,
+   "sha256": "1f52c28d73f3a7943bafa0e35b86c05a86936fa6c457e248c970794ab3f63d66",
+   "sidecars": {
+    "last_run.json": "af2c7cc83013fdb6a8b8148c5de579c09b80845c32e1f1064cb001a274ce240b",
+    "plan.json": "917a3d246f66b1dd86edeec584933f45afe0b5d8b4bf1dde93b78ca313ea8695",
+    "battle.frames.csv": "25349b9909e2c530f1682458e704c9a589d99902beb498938ff9a090bf46f0da",
+    "cuts.csv": "6b5a59612f599553bca6274e620498b6a9c4a75e8a7bc9125a080434a7024b62"
+   }
+  },
+  {
+   "path": "film/E06/battle.mp4",
+   "group": "E06",
+   "split": "validation",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 5782,
+   "bytes": 420245367,
+   "sha256": "b0fcb61b2b0b60ae4720d5543ca60539e8b8ab48f061763734d2cc44c413d5b9",
+   "sidecars": {
+    "last_run.json": "c9749c205c161ee38b5af794a6c347f0eb354a35817bd5275819c0a2c87facfa",
+    "plan.json": "472aad86f1e7f1c07bd30a441f7f701c838f90b62b2dd036859b9d6927b3adfd",
+    "battle.frames.csv": "cd52d10bb0c7eb18060b0302e6f1fac0f855b2a9ac2a111c3f256c846c411fa0",
+    "cuts.csv": "726eff2b027c60f4a74bc7b5dc630c56c8cadf0bb114521e806c19f89faa0c99"
+   }
+  },
+  {
+   "path": "film/E06b/battle.mp4",
+   "group": "E06",
+   "split": "validation",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 501,
+   "bytes": 40275401,
+   "sha256": "05b8acb36e4acdac1592ead7a5091e5bdf482ae02428d45eea4c6ac3d6d643f9",
+   "sidecars": {
+    "last_run.json": "64b60e17ee46ab2b4383a22ed7f98c4664ad4780eb37ca7ddf241c9c136b91e9",
+    "plan.json": "3bf102a3f3c850dbef578ec72d9a426b8abaa8c2c90ed90129caf34c1f404727",
+    "battle.frames.csv": "25f94bd60eb5b97b55e5440d55cac41f97dda51acf8c7edd403f39396be846af",
+    "cuts.csv": "80101424b893117ce2100b05324c40bf8f4c0b52186518cc99036f06a6b5b4b9"
+   }
+  },
+  {
+   "path": "film/F01/battle.mp4",
+   "group": "F01",
+   "split": "holdout",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 6787,
+   "bytes": 494583816,
+   "sha256": "ff66f96736ecfa5d9ff942b6cd6e0fefca7d250c9d6fe3492fc3c04eaabd3ac7",
+   "sidecars": {
+    "last_run.json": "30b7adbdc7c348eb70464150228de484c4b7e19df18ec073ceaf65bc174d4b0e",
+    "plan.json": "910f23f8962fca87d220cfea4566b1f377da3543860d35e577e6f9030658c09f",
+    "battle.frames.csv": "7fd14e5677986a079a15bfd81752d21a4b76dec35b63ee90c99b9bf023d904c2",
+    "cuts.csv": "ff924252cf4dadb239782b01a8413a314ddcce133daff8eb6c227cb74c3c786f"
+   }
+  },
+  {
+   "path": "film/F01b/battle.mp4",
+   "group": "F01",
+   "split": "holdout",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 709,
+   "bytes": 52828059,
+   "sha256": "55bb99afd317c37889527116f6ff4b50e315e34c707a542e17aa77392f1f0402",
+   "sidecars": {
+    "last_run.json": "9b5f12c7952e5112c88855dc473171c0c9f8dcc5fc9a1ce842ae644b17b662d2",
+    "plan.json": "60ee0b3895cbff8bb6a2400194478454a55f1e4c0ce54ffde68df4ecf7e95baa",
+    "battle.frames.csv": "f364fb4d46d66c7f3d6aa6aef984b6d36b2dc213c40b6fe61385d47305d9af48",
+    "cuts.csv": "24bda3952bf5bc175a81d6f2ac4b6ad967256bc4d01974396df3fce7f1db7cd6"
+   }
+  },
+  {
+   "path": "film/F01c/battle.mp4",
+   "group": "F01",
+   "split": "holdout",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 738,
+   "bytes": 49485382,
+   "sha256": "2092b2c3d5ac3384cf62e92614fb4e56370bed92362e91880e38ea0759143217",
+   "sidecars": {
+    "last_run.json": "d93b7273df28d0a41464db6ec934bd151bb73c2dcfc891b6ce9ec58387a1099e",
+    "plan.json": "36f3599bad72b12b34b9df444948ad379fd9c51c509b335bf33b48fa6aadd4c0",
+    "battle.frames.csv": "ebe0fa03b4c1c075c1bcd3d5d720b5337abf6170f90bdf36207fdbdd10e46d8e",
+    "cuts.csv": "c0b5ffeb6026ffba2f08c60a56d90f82f5723add9c7fe20df00cdab2fcaacf49"
+   }
+  },
+  {
+   "path": "film/F01d/battle.mp4",
+   "group": "F01",
+   "split": "holdout",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 353,
+   "bytes": 19384229,
+   "sha256": "55eab4d8ffa7dd08264c980839d52ebc6d79a2ece6201bea98ddf59544de0165",
+   "sidecars": {
+    "last_run.json": "5ade3b84628c02ce448739a8c8408f28730cb6747e0b53a029f4a96b72ba479c",
+    "plan.json": "3a44c26ba574a6e40b012d102c423584ce3843edf3b3c0426513636d8ad5c629",
+    "battle.frames.csv": "f68ecae5af9eac50c7fe882320c25039cd924b4d7fc86bf87d6b265f32892e17",
+    "cuts.csv": "04cebf26eb0a12e96edc1c04d1104f4ac2826ef348809d4130799b0772e1e5dc"
+   }
+  },
+  {
+   "path": "film/F01e/battle.mp4",
+   "group": "F01",
+   "split": "holdout",
+   "reason": "suffix clip, grouped and censored",
+   "fps": 30.0,
+   "frames": 421,
+   "bytes": 19206559,
+   "sha256": "414006bae6d84a63d0d7cffcd0e4de76235f793783ed6555c16b4111792ac4f6",
+   "sidecars": {
+    "last_run.json": "cd3173bd3b4887caa89c04001700acd40a3a9e4a9eaa6b489cf7f9b61a75900f",
+    "plan.json": "e3ae9df67723d40d4eb1d963d4aa5a50efba532f01ee6bc61ce56903e8bc36ce",
+    "battle.frames.csv": "97d9c3c51053d3785fee2afa349ccef1af405e724a29552cc2b31bafdae2698d",
+    "cuts.csv": "470539d77c3b2da208a0e22f948addd9ffbabd825546ae384b7d9be31e0da089"
+   }
+  },
+  {
+   "path": "film/G01/battle.mp4",
+   "group": "G01",
+   "split": "holdout",
+   "reason": "initial clip",
+   "fps": 30.0,
+   "frames": 8218,
+   "bytes": 607145430,
+   "sha256": "8c1d8db042c26689cf748d4f295689a403ef8981898df0e50985572da953b348",
+   "sidecars": {
+    "last_run.json": "60e54189ce914bd091714926b47c962c3258c6e3ea3272164877ce090f8088b1",
+    "plan.json": "5fa0ace1dfd903e2ef793d60cba59f240c5ffdd09fe374da57b94698a9aab384",
+    "battle.frames.csv": "5918cc36ab58de569ed3547fbf8f1f9391abe88fe7a039cf4af0712d76beb9a7",
+    "cuts.csv": "30c470f2a1a2321f49de379330bb9cbd512dec8d1c05c1a0b77f7da7aa5afa1f"
+   }
+  },
+  {
+   "path": "film/H01/battle.mp4",
+   "group": "H01",
+   "split": "holdout",
+   "reason": "no last_run",
+   "fps": 30.0,
+   "frames": 2615,
+   "bytes": 157757112,
+   "sha256": "8fb4cc07121d610498a90f356e53853dd07f09a94eb937e1612236ff2ededdb8",
+   "sidecars": {
+    "last_run.json": null,
+    "plan.json": "d0e48a66b6c0b4581945d0f390144f6937cc8ca0ed41201b35fab4fa08406308",
+    "battle.frames.csv": "e80c32c0c8248d8450aa1c77dcd2085defc552589a2f9ad120f6bcfb14423736",
+    "cuts.csv": null
+   }
+  },
+  {
+   "path": "first8.mp4",
+   "group": "first8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1803,
+   "bytes": 59018719,
+   "sha256": "bcc876e6a3b2ad35587b6aa38a8d729f09ef907cd35f73db891a1a23921cf786",
+   "sidecars": {
+    "first8.mp4.log": "bba72a99928c527e96ebbf5e0a931b3174b1c2330e0eae9e1d3d56d627244c1e"
+   }
+  },
+  {
+   "path": "flank1.mp4",
+   "group": "flank1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1973,
+   "bytes": 67221663,
+   "sha256": "27c325ae79d841ab534c554799bc56f52ebf37259320aae820fd09ffef409931",
+   "sidecars": {
+    "flank1.mp4.log": "73fa96bcddad3e716bf49c55fb6a5d4276844343c3c17327b39d2b3ab3e79a13"
+   }
+  },
+  {
+   "path": "gain8.mp4",
+   "group": "gain8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1464,
+   "bytes": 45891875,
+   "sha256": "15aac0dfeca9e46fbd4e068762cca979fb156b4a69ad2d946e0443d1d60b6b9d",
+   "sidecars": {
+    "gain8.mp4.log": "73bd72d40663e8e6fd153e203e993375facdcc9e2094d40eca5719e962a55f8e"
+   }
+  },
+  {
+   "path": "gainb8.mp4",
+   "group": "gainb8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1779,
+   "bytes": 57114123,
+   "sha256": "08a9a7e358815d1791325c3ec24a63bc0682f87cbd5c30b75eb0299999a9490c",
+   "sidecars": {
+    "gainb8.mp4.log": "fc872e2dda26895db2b9e7fa82037da393a083c47d077ef34aad17159c8aec4c"
+   }
+  },
+  {
+   "path": "gainc8.mp4",
+   "group": "gainc8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1460,
+   "bytes": 46129497,
+   "sha256": "b48b3185f62c9aa5b3cd3a1ff28ba7fc80f5884ea1b7e2b717f3de240b1aaf43",
+   "sidecars": {
+    "gainc8.mp4.log": "2c4e33a8a53f80aa1ed5c8b1a78ab091c38978a938c8cd3a38e7dca2ce60ce18"
+   }
+  },
+  {
+   "path": "gaind8.mp4",
+   "group": "gaind8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1744,
+   "bytes": 56581636,
+   "sha256": "742728ea8295b2a513ae6ad23ce6cc0d042bb0801ca0a384255893e162072c96",
+   "sidecars": {
+    "gaind8.mp4.log": "5aad4b83fb66b42cb258f918c2e6ed60e4fcbd579c5d2fa4dcd4ecc26ecd528d"
+   }
+  },
+  {
+   "path": "gaine8.mp4",
+   "group": "gaine8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1444,
+   "bytes": 45249761,
+   "sha256": "112eb5ec642023d2cb8451bb06f9d4af1e490d67a890c89cb831c78791ddd26f",
+   "sidecars": {
+    "gaine8.mp4.log": "5de4231005c59ae6401f04619e4ec6aed9cad8596990bc2b14334e87418d0f91"
+   }
+  },
+  {
+   "path": "gainf0.mp4",
+   "group": "gainf0",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1452,
+   "bytes": 45364885,
+   "sha256": "c18efcf210622d1ab89899fef5920c02caeb731d387027190c99f20268094820",
+   "sidecars": {
+    "gainf0.mp4.log": "9a6a1ff374b764f6dd81705262e9529dbe939148911decf32caf94f0b72c6d64"
+   }
+  },
+  {
+   "path": "gainf1.mp4",
+   "group": "gainf1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1817,
+   "bytes": 59280135,
+   "sha256": "ec9e81351e1bcbf3e51a823a6071a86fc05163c456fe19a7d3833da238fa8ff3",
+   "sidecars": {
+    "gainf1.mp4.log": "c5fb4fe6b00090b23ee684fbfed17f8a987b00bbd8c86f78dedf1757e8bb0ad7"
+   }
+  },
+  {
+   "path": "gaing0.mp4",
+   "group": "gaing0",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1806,
+   "bytes": 58932095,
+   "sha256": "bd6102db881c826c0df89ebba1b418fb770908808f924ee9cdb2a0e4f6b9da64",
+   "sidecars": {
+    "gaing0.mp4.log": "cd3790075a9ff36d557de14a320cef3aade5e4beb179b397cfcd5a4278768113"
+   }
+  },
+  {
+   "path": "hold8.mp4",
+   "group": "hold8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2154,
+   "bytes": 72145220,
+   "sha256": "d2658feab21bff02fbf7d8841b37a714bcfb80eb9eb9f0102bc26531a512695b",
+   "sidecars": {
+    "hold8.mp4.log": "466f551df9976a448acfcfa1733ccd219e19ee8bc3f90ba40239b0345a4e7004"
+   }
+  },
+  {
+   "path": "ice1.mp4",
+   "group": "ice1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1734,
+   "bytes": 57861219,
+   "sha256": "6895ede29fab5d9b1f26543971a11c322c17d9b308bd4329bbffd0240cfb6660",
+   "sidecars": {
+    "ice1.mp4.log": "1af2cda359852fe6a62f668c63185638e9e213382b80a883234e8e1351dd798e"
+   }
+  },
+  {
+   "path": "ice2.mp4",
+   "group": "ice2",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1759,
+   "bytes": 59038918,
+   "sha256": "d7003ebc19e7fc22fe8a3c11c30bcdd5b0531a4c6f9998ed2d45d6d1c629f3a6",
+   "sidecars": {
+    "ice2.mp4.log": "478be57b5f7706d6f21e65bd6fbbd8187101283c85aafefb4ef1f4831382326d"
+   }
+  },
+  {
+   "path": "ines_back1.mp4",
+   "group": "ines_back1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2109,
+   "bytes": 69412754,
+   "sha256": "693317d3a767baeb491ddd74035b282de6e3472e12916cf284eda50405394037",
+   "sidecars": {
+    "ines_back1.mp4.log": "e79bcc64365ae425c55ed6ac78e04e50651f5b24372a31fd783d68f1aabc32d2"
+   }
+  },
+  {
+   "path": "ines_back2.mp4",
+   "group": "ines_back2",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2128,
+   "bytes": 70918263,
+   "sha256": "4cc7b42a184a2b22373685388422fdf1cc753018e0dfbe71c62d46fe85c74fc6",
+   "sidecars": {
+    "ines_back2.mp4.log": "0760ee053ee6fe5d0d5d91dcfbdf8b5091402ef2dffd97d3db25a07b5a121b80"
+   }
+  },
+  {
+   "path": "ines_back3.mp4",
+   "group": "ines_back3",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1474,
+   "bytes": 43997807,
+   "sha256": "f0bdd9b932e37ea926b2b7ba5402ebfa22bc81882b103c1500a85d6632b9279c",
+   "sidecars": {
+    "ines_back3.mp4.log": "c23a7622ddd42a25591c54d8f827ea30ab9116dc0634d0abffd756806167c93a"
+   }
+  },
+  {
+   "path": "ines_back4.mp4",
+   "group": "ines_back4",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1469,
+   "bytes": 46537590,
+   "sha256": "a1e1106b9d8b6b301ca203f43931e4bd829204e6253512ec733d79a469974dbf",
+   "sidecars": {
+    "ines_back4.mp4.log": "9e9682c6d8d1b1d8ea9fcac86864de69458966ff0a8ed09c78c103b656397cb2"
+   }
+  },
+  {
+   "path": "ines_back5.mp4",
+   "group": "ines_back5",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2149,
+   "bytes": 71468733,
+   "sha256": "885b0a3c6b964fa2d495d6de53dc1c14ce972fc8e44b384b7909978e7e1f9f30",
+   "sidecars": {
+    "ines_back5.mp4.log": "d9215062c159c407f759efcea055e7d4c2e30d615286e0112279194a768bab92"
+   }
+  },
+  {
+   "path": "latebind8.mp4",
+   "group": "latebind8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2083,
+   "bytes": 68635290,
+   "sha256": "72ce67ba158419a42bf2f723b12237cbe067ddb87978c14fcfaab30aab516650",
+   "sidecars": {
+    "latebind8.mp4.log": "208713f0a08c8e7a5975305ba4d348ed6216250cf8a611570919e82615a2d479"
+   }
+  },
+  {
+   "path": "lateTrago1.mp4",
+   "group": "lateTrago1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1867,
+   "bytes": 60707355,
+   "sha256": "e51b55bcef704cd9b041b8f0b10a4ca785d12197e24a8b1ab9dbd2d257ebb56f",
+   "sidecars": {
+    "lateTrago1.mp4.log": "c0e52922086f290ae2e68c34fe8ff423613f6c2d3e2113fd8426017ceb53b3f0"
+   }
+  },
+  {
+   "path": "left1.mp4",
+   "group": "left1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1327,
+   "bytes": 43077301,
+   "sha256": "1ec454713a33a8055ef39b7c99735b0a57b7d04e0f8e6dc3fffbdfb90f18740b",
+   "sidecars": {
+    "left1.mp4.log": "19c8d0f258b89d91fb632a3f05ddc7fed1d0c6d883064037613a644f641cb912"
+   }
+  },
+  {
+   "path": "left1b.mp4",
+   "group": "left1b",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 53,
+   "bytes": 1904201,
+   "sha256": "f32b2e842bd7cc365639b09d92725d656de6fb7cc97e09a10690732fd9ad7fbb",
+   "sidecars": {
+    "left1b.mp4.log": "9639c664579556de42c006dd9add5cbcb749c63bb10e451d330ffc7099386c7e"
+   }
+  },
+  {
+   "path": "left1c.mp4",
+   "group": "left1c",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 500,
+   "bytes": 16353481,
+   "sha256": "78c5886e2220ecadc0253f3eced712da2b441b9ee20bf7102413ecbad72ac377",
+   "sidecars": {
+    "left1c.mp4.log": "0a41ad0f2bb37d82fe76e570b67ddc98fced4e558b07a3b843fb38f242ed43c9"
+   }
+  },
+  {
+   "path": "middle1.mp4",
+   "group": "middle1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1831,
+   "bytes": 60080514,
+   "sha256": "09c37ab97e509ad293d89dcf627329372f0b203b5eb1787161f01791593ce829",
+   "sidecars": {
+    "middle1.mp4.log": "c96d4bcd507df8ee3c8e597c31351e2fb2b3b6b098959f14b138a940c90508a6"
+   }
+  },
+  {
+   "path": "nocourier8.mp4",
+   "group": "nocourier8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1766,
+   "bytes": 56884344,
+   "sha256": "d9cfe9fe0d1b55a4ca149a36cbb8848fcbdf4983654e0477bc75141da65b6828",
+   "sidecars": {
+    "nocourier8.mp4.log": "dc008dabd0cd4ee1f58f2838f3629d9262a9774be1a3e48c5134c792bc46f157"
+   }
+  },
+  {
+   "path": "pb145.mp4",
+   "group": "pb145",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 4.0,
+   "frames": 963,
+   "bytes": 39694372,
+   "sha256": "8d55e2a1c3959acebc0d6510596cfc91d3dcb55604f3d7ccaf7f41b7b34f7d62",
+   "sidecars": {
+    "pb145.mp4.log": null
+   }
+  },
+  {
+   "path": "prebird1.mp4",
+   "group": "prebird1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1244,
+   "bytes": 37698500,
+   "sha256": "7f6b2e2b67d26adcb22c2300efad0e4e1e81282f9dea94fb56b5c7676813e0b4",
+   "sidecars": {
+    "prebird1.mp4.log": "0b5d52d864615c71ca5be014300b7d76005ebd51dcde29cff61421078acf51f1"
+   }
+  },
+  {
+   "path": "prebird2.mp4",
+   "group": "prebird2",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1505,
+   "bytes": 47403922,
+   "sha256": "dffc1d47a5a610a823552af1261fe801f4a68a17f556f80537d2260e0d586428",
+   "sidecars": {
+    "prebird2.mp4.log": "f0300d41aae16efb98ad010fbc01598d8216aaa0fd29a67a5b7a219b03e7d1a0"
+   }
+  },
+  {
+   "path": "prebird3.mp4",
+   "group": "prebird3",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1467,
+   "bytes": 45944318,
+   "sha256": "68621857463eed9f4f165b2775f1f331f26a1e2e58cb7e129f67aa675a2b15c5",
+   "sidecars": {
+    "prebird3.mp4.log": "6c20033b914fb08206c5f4003c09c00a6cce00b4a21b9543f3b209e65784b8d8"
+   }
+  },
+  {
+   "path": "r39_clip.mp4",
+   "group": "r39_clip",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 30.0,
+   "frames": 780,
+   "bytes": 3849588,
+   "sha256": "5c72ba34dbc030093f4acf7482c9557b8d49663bf640b9cd5faf6a57a0cfe211",
+   "sidecars": {
+    "r39_clip.mp4.log": null
+   }
+  },
+  {
+   "path": "race8.mp4",
+   "group": "race8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2001,
+   "bytes": 67367334,
+   "sha256": "837d9beaefaaa3af1154c25f368e3f811588f5aa295d4b36b3624e6f769ab787",
+   "sidecars": {
+    "race8.mp4.log": "bde9de4fb54aaf4183de70ea5904336472013da9dbef48c2178af2c6a9518e79"
+   }
+  },
+  {
+   "path": "rain1.mp4",
+   "group": "rain1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2165,
+   "bytes": 74188915,
+   "sha256": "69ccc3b7f5763e6dac6e25a6a05d20ff2545f472561bef576bca18b9306a9aa4",
+   "sidecars": {
+    "rain1.mp4.log": "2d4cc79db5be727f35267039c455d4132ffc9fdd161b3acef1b9e75efdf8f756"
+   }
+  },
+  {
+   "path": "reach1.mp4",
+   "group": "reach1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1909,
+   "bytes": 64108352,
+   "sha256": "6aa3d6db826cb695ecdfead965cbf12c54a17260ed761084f070f95d63813b76",
+   "sidecars": {
+    "reach1.mp4.log": "fe65aa2d6e2efb3bf8765be39940e63dc10c923c0805a93ef578909ee83da7ae"
+   }
+  },
+  {
+   "path": "rec/run11.mp4",
+   "group": "run11",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1287,
+   "bytes": 37008425,
+   "sha256": "b0818d7389be20a8b85e85fa999bb774bbd828bc1a446e5d396b56bc657d67da",
+   "sidecars": {
+    "run11.mp4.log": "1807842ba74161d485d81f2fe4e9f3e139292c65596b40a4b1d9c08f2b0da207"
+   }
+  },
+  {
+   "path": "rec/run12.mp4",
+   "group": "run12",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1669,
+   "bytes": 45812152,
+   "sha256": "e100b54afabd9173c14308d38bf1e53a1bf4448adab0f746c9985ae9d5f7a997",
+   "sidecars": {
+    "run12.mp4.log": "93d58e1f2926031e49ba47ed41ab4d834c618257cc264d54abd23f2fb6882127"
+   }
+  },
+  {
+   "path": "rec/run13.mp4",
+   "group": "run13",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 936,
+   "bytes": 31124907,
+   "sha256": "5b9bcebb1085b6bcd8e58e75a80988d2470bf86daa0734cd73296459e3efeb3b",
+   "sidecars": {
+    "run13.mp4.log": "37935804763e24219f58b4360c9bba20fcb85e003d891e12e86af9d51c3ee4c7"
+   }
+  },
+  {
+   "path": "rec/run14.mp4",
+   "group": "run14",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 982,
+   "bytes": 34266001,
+   "sha256": "24ebdac0298f3d7489655f959f1d7d240b99e297758bd89fe596ffb2af0abf21",
+   "sidecars": {
+    "run14.mp4.log": "8f02a205021a15ff7702a71dc4b5bb4bddb7d23ccdd8cd9b44fd2ce46ee08f44"
+   }
+  },
+  {
+   "path": "rec/run15.mp4",
+   "group": "run15",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 580,
+   "bytes": 16918087,
+   "sha256": "10294021b7a8f68a195928beda502f5005ae80308b30cf5f2ae71e7ce57a9949",
+   "sidecars": {
+    "run15.mp4.log": "b44b5a41c5941929a698c02eb0f03149139d4f939a8aa3a105c877eda3367c5b"
+   }
+  },
+  {
+   "path": "rec/run15b.mp4",
+   "group": "run15b",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 999,
+   "bytes": 31562211,
+   "sha256": "b27b3510f566b121ca55ed44c29b1dce5c79bd4101a768e7ba784d84a77bb163",
+   "sidecars": {
+    "run15b.mp4.log": "14bf9d835b49d38d018d6a95992af526756c32edb139fd8bc3309d6a42700534"
+   }
+  },
+  {
+   "path": "rec/run16.mp4",
+   "group": "run16",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1073,
+   "bytes": 32258842,
+   "sha256": "b5686b762d8fe2c7c4e5bafe9e6986ace9b4070ad5dca99570f79dfb0d74e23f",
+   "sidecars": {
+    "run16.mp4.log": "d4cd7b92cd3758a0959dfcc157f121b5b70b53c6d0efcccdfc5360248c757430"
+   }
+  },
+  {
+   "path": "rec/run17.mp4",
+   "group": "run17",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1041,
+   "bytes": 36725937,
+   "sha256": "3b4554de07de36e433cddfeca2682b2ed445c38a62730647f88b0e7f8bd068a5",
+   "sidecars": {
+    "run17.mp4.log": "b1e2e4ba24c4e1fea90f47afe13ac38cf883a2359135f9cb98fcc900ed68abaa"
+   }
+  },
+  {
+   "path": "rec/run18.mp4",
+   "group": "run18",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1186,
+   "bytes": 41740822,
+   "sha256": "88d4759a3b9b84119883755e1b8a1080d1b6b839facf1b7eef36bb43bcda060e",
+   "sidecars": {
+    "run18.mp4.log": "c2cdf147ed2e9d017386612d810c56495f5eca909ee2e71c271cc7bea920b708"
+   }
+  },
+  {
+   "path": "rec/run19.mp4",
+   "group": "run19",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 580,
+   "bytes": 16690905,
+   "sha256": "fc3579674aa11d64557c2de346bce425dc87b0f2aa4bd7393086ca40057892b8",
+   "sidecars": {
+    "run19.mp4.log": "c60136ba0a910e0797425657188ff1abcdc5739aeef4832c8f4d9a3f734d4a2a"
+   }
+  },
+  {
+   "path": "rec/run20.mp4",
+   "group": "run20",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 3121,
+   "bytes": 65420168,
+   "sha256": "be13e8be344f6288684a325ec22760cacb4e59b0bd3bf125dc84e27beb1bcd86",
+   "sidecars": {
+    "run20.mp4.log": "44519f29c1f52e73b76318d8c8f24d2378f5489f5837c0b22d6777a733f1f902"
+   }
+  },
+  {
+   "path": "rec/run21.mp4",
+   "group": "run21",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1239,
+   "bytes": 48081801,
+   "sha256": "36b31021e236661e3bcfac63bf891e02dc5eccd8f60ea6e6930e8d7968806bcb",
+   "sidecars": {
+    "run21.mp4.log": "e9c78764054eaa40d9de7d1d4904427c443f829434a7352dd40dcfb41eedc7bd"
+   }
+  },
+  {
+   "path": "rec/run22.mp4",
+   "group": "run22",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1229,
+   "bytes": 47659959,
+   "sha256": "5a0a6444f458ebb0be6bd27475509e472d09d57440ceea5b412802fa1cdf8411",
+   "sidecars": {
+    "run22.mp4.log": "a3da87e75b73831c424df76236316ccffdd15ee6f909f5cf01ebe17d9512b605"
+   }
+  },
+  {
+   "path": "rec/run23.mp4",
+   "group": "run23",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1269,
+   "bytes": 47965752,
+   "sha256": "5e9fe6519512f4abf7edd32617ba3db2051f1fe79cc04dba695bd94b21ae5bc8",
+   "sidecars": {
+    "run23.mp4.log": "17aa2c091645df6cea0c09f3f91d7224709acc3b35f771c3ce487e27d60646bf"
+   }
+  },
+  {
+   "path": "rec/run24.mp4",
+   "group": "run24",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1119,
+   "bytes": 44651021,
+   "sha256": "44396e54366cd84decbaa2b2d8eca420d4a4e899dd649e059213ea55f0d213fa",
+   "sidecars": {
+    "run24.mp4.log": "770c019cd956286b9c9e313cc40a12b84e3e911786c392e64df409afc81ec61c"
+   }
+  },
+  {
+   "path": "rec/run25.mp4",
+   "group": "run25",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1121,
+   "bytes": 42113265,
+   "sha256": "3ebf3115ddef7436dba1a77a4de17602e5abc0003695adfe129fbe91e94df84e",
+   "sidecars": {
+    "run25.mp4.log": "62895520ecbca87e1a0dbdc0c23d4f18b30ff123ee69bcaef2650483aea1e401"
+   }
+  },
+  {
+   "path": "rec/run26.mp4",
+   "group": "run26",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1247,
+   "bytes": 49284077,
+   "sha256": "1659d716d614c6d952a858d8c0840e47562dc4dfaf83e9bed3d2464ed1a9e4b0",
+   "sidecars": {
+    "run26.mp4.log": "cf5368759aea44665c0157891e4fc4b580698b449775a872a855406c96d3b88b"
+   }
+  },
+  {
+   "path": "rec/run27.mp4",
+   "group": "run27",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 5287,
+   "bytes": 105012782,
+   "sha256": "2ff6d2f1ddbe44163ed4500ff32b292bddabba312665496db964bb6ae7106706",
+   "sidecars": {
+    "run27.mp4.log": "7df18f00abf75edcfb84c3b5243d88da3bad1df8f59311ca1e999219eecea248"
+   }
+  },
+  {
+   "path": "rec/run28.mp4",
+   "group": "run28",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1406,
+   "bytes": 60520777,
+   "sha256": "2a4103219343b310e91ec608abb2cfceab3f3fe78b7c8a4ebd994eb7bbd17d89",
+   "sidecars": {
+    "run28.mp4.log": "bc9c829ad5c599d96d45b57e8a1f9eda9db682d91a93f6a6562c90b37d682422"
+   }
+  },
+  {
+   "path": "rec/run29.mp4",
+   "group": "run29",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1539,
+   "bytes": 66570158,
+   "sha256": "18eb0678d78eb798bd3411b346ddc4ee49b51cb35790c07108285022ed39ea9b",
+   "sidecars": {
+    "run29.mp4.log": "ea0fc52ddb88a91de0fc41fc23a1237ef3824ee12f1669dcbbfec91fb58e9366"
+   }
+  },
+  {
+   "path": "rec/run30.mp4",
+   "group": "run30",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1199,
+   "bytes": 52916137,
+   "sha256": "26a5335a3270f03c195f3738b7a8fb52fd4a56d52a4235e3f7bf8fb8f517a7ef",
+   "sidecars": {
+    "run30.mp4.log": "db1e66b6bfb4a7f9db272d78db4ada2c25a404ae25ab1142eca18b2f8f8bb115"
+   }
+  },
+  {
+   "path": "rec/run30b.mp4",
+   "group": "run30b",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 2824,
+   "bytes": 54061709,
+   "sha256": "d92a87303dc144e21ab13da36e21abd97c25a5b2e22be06a1664d98e4611c714",
+   "sidecars": {
+    "run30b.mp4.log": "f8dc91ad37902a6bd9fb8902d03321d4dba518cc966cd69fcef094d5dfd00ee0"
+   }
+  },
+  {
+   "path": "rec/run31.mp4",
+   "group": "run31",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1436,
+   "bytes": 58499049,
+   "sha256": "46a16284b89a6e480ba2aff742a6a207b1b5bf4916f79799bafd7e630f4f5423",
+   "sidecars": {
+    "run31.mp4.log": "0f707611ca92ccf68bee367a4e0228d36a293147f585695bfb371a1e42bae9eb"
+   }
+  },
+  {
+   "path": "rec/run32.mp4",
+   "group": "run32",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1388,
+   "bytes": 59297634,
+   "sha256": "099d70752e71c8c227e79e756776bbd4e9204cdc6308166a6cd814641818a21f",
+   "sidecars": {
+    "run32.mp4.log": "78178f484e6ce6d9783f59d4bb562d2da4ce11f27a5cb700b924f6cbd040c46b"
+   }
+  },
+  {
+   "path": "rec/run33.mp4",
+   "group": "run33",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1201,
+   "bytes": 48883847,
+   "sha256": "d89b221f339075b16284ca19f9232bc6467d941b712ac7acf9ce952ab93aa5ae",
+   "sidecars": {
+    "run33.mp4.log": "b313c42e9532bbf4766cc7828f047c292db0b560be08be890e687e37bcdff41b"
+   }
+  },
+  {
+   "path": "rec/run34.mp4",
+   "group": "run34",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1510,
+   "bytes": 65550189,
+   "sha256": "0900c266b8b15e862f622f6ed10ed2f5a41b091de93413477a8cacc77371f908",
+   "sidecars": {
+    "run34.mp4.log": "fa004a15faafb73f8b89cc1b87e2cdb0c6fceb58a5b9408114c3b9e6b1dbb404"
+   }
+  },
+  {
+   "path": "rec/run35.mp4",
+   "group": "run35",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1379,
+   "bytes": 59925406,
+   "sha256": "6fab976970b12f2bca9308546a41e9db3e5ba8e2a47c4f85c97f65877d12af17",
+   "sidecars": {
+    "run35.mp4.log": "1ff06eea9f8e7c51434f9c26dd76e1461f1079abb6d8a638b94da589e419769c"
+   }
+  },
+  {
+   "path": "rec/run36.mp4",
+   "group": "run36",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1528,
+   "bytes": 67635676,
+   "sha256": "81e5257ce33485cfb1864271066185e8f0ec89b502bf63fecedd95215b4412a4",
+   "sidecars": {
+    "run36.mp4.log": "3ca9d30d62a3cf1c72133e4d5b0e044bda2fc0a9e775480cb7f6f00bd1fe24cb"
+   }
+  },
+  {
+   "path": "rec/run37.mp4",
+   "group": "run37",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1395,
+   "bytes": 63177885,
+   "sha256": "d01bca4637c032162f8f8d8179586a06a26c7cc0d41c02f7a374d99b1fbc1240",
+   "sidecars": {
+    "run37.mp4.log": "46ff532a451565f024e4763caf6446afa4ff90610d0e617284fafdd98e4719a8"
+   }
+  },
+  {
+   "path": "rec/run37b.mp4",
+   "group": "run37b",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 135,
+   "bytes": 4571778,
+   "sha256": "f9a8c265453b090d67a7d9aa19bb3398426cdcb302b28eacd1c50945d1530871",
+   "sidecars": {
+    "run37b.mp4.log": "a6d50b3c36ce70b875ee7a71d192e4582371500a45b534bc618db38d0b6629c9"
+   }
+  },
+  {
+   "path": "rec/run38.mp4",
+   "group": "run38",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1646,
+   "bytes": 71639068,
+   "sha256": "b387cfaa5c75488056a6935f1bd5f24fdaac8b91234ec35d0fbdffc7db18ebc4",
+   "sidecars": {
+    "run38.mp4.log": "a2a51b37d8326e9c4c78fd6bcb3d7c87f138ff0854584ba53cf38583fac6b874"
+   }
+  },
+  {
+   "path": "rec/run39.mp4",
+   "group": "run39",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1325,
+   "bytes": 57840395,
+   "sha256": "4356e1ec107f2e9c9302d16968468d7c347b4cde4722a2c51164fdeb9d151e7e",
+   "sidecars": {
+    "run39.mp4.log": "100fc539a85503d816a0b2882e88d99031e98c7261c8e7d6be5838073d33a934"
+   }
+  },
+  {
+   "path": "rec/run40.mp4",
+   "group": "run40",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1069,
+   "bytes": 47358990,
+   "sha256": "d7d2939bf4b4b5b777cb5c8a4d2d1e361d4365248beab63e5f197ab0b47b8aa2",
+   "sidecars": {
+    "run40.mp4.log": "b692f592eb8e3b231f0001e9aab301471460c38813e6ddfa75f2cfab91ca6560"
+   }
+  },
+  {
+   "path": "rec/run40b.mp4",
+   "group": "run40b",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 696,
+   "bytes": 25644230,
+   "sha256": "4e49dbd56965e8fd39e962ece0aa3c121e2002ef684d0c32d6c4d37e61de9a15",
+   "sidecars": {
+    "run40b.mp4.log": "57d149a57a7f719262ed5936225bc0dd5bc66ca720fd66a708a4a5b2b4383114"
+   }
+  },
+  {
+   "path": "rec/run41.mp4",
+   "group": "run41",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 2020,
+   "bytes": 80652840,
+   "sha256": "cd7dcecf59735b4795e14604460ac2303495bfd81e2a5779826ed1bd5a7c6b37",
+   "sidecars": {
+    "run41.mp4.log": "a5b76ff265ce01301b79143f20962542ff76ec16512fb6b715c4193d77d35368"
+   }
+  },
+  {
+   "path": "rec/run42.mp4",
+   "group": "run42",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1535,
+   "bytes": 66589792,
+   "sha256": "0114e2c15a9528c565e73c92147dccf7f8d6904d6b81f2677e9fe507352eedf3",
+   "sidecars": {
+    "run42.mp4.log": "c12b35d680d7dfebc0daef0a148147e922d7116fa4a8cca3f26e71097bbb0831"
+   }
+  },
+  {
+   "path": "rec/run43.mp4",
+   "group": "run43",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1503,
+   "bytes": 65867936,
+   "sha256": "716c318a9287b770d7a5664e4aca0d47c98a653aec6668a4e272c48603d3186a",
+   "sidecars": {
+    "run43.mp4.log": "afdaf653929afe77ecd2a798c38b8a5559254d87d85baaae35508314175a52ff"
+   }
+  },
+  {
+   "path": "rec/run44.mp4",
+   "group": "run44",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1614,
+   "bytes": 71128450,
+   "sha256": "e4fc165e42c21f6681e42c9347be88f214a19955392e30a670b6d9e6f3d1ddb1",
+   "sidecars": {
+    "run44.mp4.log": "d5c5463361fffdf5c5f30a98ff9ab589263797f509f732eab6e03d7fd2d98f9a"
+   }
+  },
+  {
+   "path": "rec/run45.mp4",
+   "group": "run45",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1621,
+   "bytes": 70534903,
+   "sha256": "1d47b6fe1a8a722a161feddab99906d6dbc81077fb0db5cd66e5266502e03692",
+   "sidecars": {
+    "run45.mp4.log": "40ae38fad7908dc597f046dce63fda95106305da1718793858c0febe48774b50"
+   }
+  },
+  {
+   "path": "rec/run46.mp4",
+   "group": "run46",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1657,
+   "bytes": 71158273,
+   "sha256": "ad7c2802c76e0a7d9018c8a1f2db13db9d293bdb4a50f4f792c32a77edb81fc3",
+   "sidecars": {
+    "run46.mp4.log": "e1eb38aee220562130e4b39b56c15af0978dcabbf1a46e24744b3628e1398062"
+   }
+  },
+  {
+   "path": "rec/run47.mp4",
+   "group": "run47",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1455,
+   "bytes": 61989899,
+   "sha256": "a1158831273ae6e9b368c4fb541cec852cf38fe83458fe0872b875b2ded9156a",
+   "sidecars": {
+    "run47.mp4.log": "b7b2a99622bf39b61459c67715b5507ccc2b121f87a86f8d6e30581f6c998034"
+   }
+  },
+  {
+   "path": "rec/run48.mp4",
+   "group": "run48",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 2952,
+   "bytes": 127426239,
+   "sha256": "1f977792dda3ab7b24f6e4acbea24a10a3b3e4693588c509b5de92469a1bdc84",
+   "sidecars": {
+    "run48.mp4.log": "6c06a6393cb9f56a18749e60d2ac3136c00c767e60f25966cad012faf2b4870f"
+   }
+  },
+  {
+   "path": "rec/run5.mp4",
+   "group": "run5",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 2233,
+   "bytes": 53914316,
+   "sha256": "882362eb471c9c1c760c781ff543b39645b73d5a0c5059e765f96f6c6aa5394d",
+   "sidecars": {
+    "run5.mp4.log": "b10d33420756aaee118b2066680c40e258d36d22c9ea4f58448fb2c5259f5bdb"
+   }
+  },
+  {
+   "path": "rec/run50.mp4",
+   "group": "run50",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1958,
+   "bytes": 84910147,
+   "sha256": "7c4629ceef51eeef3eb8109162b8c1a609e806e56acf2ff5b4eb7cd495c20122",
+   "sidecars": {
+    "run50.mp4.log": "b5d1fef15847eaa5492ff79efe7d25225891cee4f7b31a571c879f3981c06870"
+   }
+  },
+  {
+   "path": "rec/run51.mp4",
+   "group": "run51",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 413,
+   "bytes": 12541516,
+   "sha256": "0921199908fbe524872136585f0de4a9f578dd4a90b4723582d89243626eaea3",
+   "sidecars": {
+    "run51.mp4.log": "c7d63a47f3a8b595fcc558fc272e31d830837032af0afa45d4f1486c7af8edc2"
+   }
+  },
+  {
+   "path": "rec/run52.mp4",
+   "group": "run52",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 1253,
+   "bytes": 55150007,
+   "sha256": "7dc88417ca1c232e081010124442c834b51a77ad53ad9188f7b693ec4f700e0b",
+   "sidecars": {
+    "run52.mp4.log": "753ceaf835c7313e83dce5989ddbcb17ca72af505384725a8762ee5b954e190b"
+   }
+  },
+  {
+   "path": "rec/run6.mp4",
+   "group": "run6",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 7830,
+   "bytes": 103560955,
+   "sha256": "d6673a5971ca26816a81ce6098cf2d64042db821fe1874ecd03144d375fd486e",
+   "sidecars": {
+    "run6.mp4.log": "2eacd7e78db5ab3f7185d630b407790d8397c8cbc1d5180f1cb844472d4bc2b1"
+   }
+  },
+  {
+   "path": "rec/run8.mp4",
+   "group": "run8",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 6317,
+   "bytes": 156500126,
+   "sha256": "2c81d69438c0f4030439128d8904cec8c9c63a87ade0b724da70d85837baf7f6",
+   "sidecars": {
+    "run8.mp4.log": "98b66052191591e2044bf7de7d2b137828747ee5e9b696fe9c3926d3c38dba58"
+   }
+  },
+  {
+   "path": "rec/test.mp4",
+   "group": "test",
+   "split": "excluded",
+   "reason": "other contract or plan format",
+   "fps": 4.0,
+   "frames": 15,
+   "bytes": 261879,
+   "sha256": "ca3975c1dbd3084e557d7e6bb491704f0b1b72258b024b3ab8b3c8a3de1e3a12",
+   "sidecars": {
+    "test.mp4.log": "927d06953c580a55c8ffefd3d4fa6b9b7de69bc61a8e0c8df90e095296912487"
+   }
+  },
+  {
+   "path": "release146.mp4",
+   "group": "release146",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 4.0,
+   "frames": 1006,
+   "bytes": 42514010,
+   "sha256": "9ae2a0fc07091701d4aebb782a6f7ee29e9fca607df122b7de9d84339e8ff127",
+   "sidecars": {
+    "release146.mp4.log": null
+   }
+  },
+  {
+   "path": "reset89.mp4",
+   "group": "reset89",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 4.0,
+   "frames": 628,
+   "bytes": 24654423,
+   "sha256": "3795dd8c95ffa73d71be340c980ab9e005738fb0a970c9410ef21bdf72080b62",
+   "sidecars": {
+    "reset89.mp4.log": null
+   }
+  },
+  {
+   "path": "right93.mp4",
+   "group": "right93",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 4.0,
+   "frames": 640,
+   "bytes": 25959763,
+   "sha256": "21da84327a6bb66e9f6afe0a98946c5da44cd058ecaa9d19a499f1e3b2fd3a95",
+   "sidecars": {
+    "right93.mp4.log": null
+   }
+  },
+  {
+   "path": "rush1.mp4",
+   "group": "rush1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1347,
+   "bytes": 44190477,
+   "sha256": "e890038e3798116d091a1db44bdf9abc98423f4a3ccf1f39db5a8c750e7e3e9c",
+   "sidecars": {
+    "rush1.mp4.log": "22a0d55e81f5f962d7659157101dbccef79217be893523869d89e836c0e5f489"
+   }
+  },
+  {
+   "path": "rush1b.mp4",
+   "group": "rush1b",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 574,
+   "bytes": 20704431,
+   "sha256": "0c14922f12677c7909ed94caa8b3b1711af671e423712d13278de5f4cd4ea9f6",
+   "sidecars": {
+    "rush1b.mp4.log": "878795d476a032ea9ef30c433f1499ab0e65087a8d0468aed27b9cf2678a34a0"
+   }
+  },
+  {
+   "path": "sevenprobe.mp4",
+   "group": "sevenprobe",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 4.0,
+   "frames": 1025,
+   "bytes": 44681081,
+   "sha256": "294adb4142aead169930a0746b7afb7e138fcab38c65feca47b68e31c50a9621",
+   "sidecars": {
+    "sevenprobe.mp4.log": "26405fc2113d824032cd9a9e4a234683160cffea78cb25ab05bb419ca466d781"
+   }
+  },
+  {
+   "path": "shadow138.mp4",
+   "group": "seven23",
+   "split": "development",
+   "reason": "historical",
+   "fps": 8.0,
+   "frames": 2144,
+   "bytes": 70534503,
+   "sha256": "02e23490fba7086628f2c361ce2b5f8dcb43d2730573ce7542ae2a920dfbef5a",
+   "sidecars": {
+    "shadow138.mp4.log": "55bb394ab784f07f91a217ccc6fd29efc8286b05f523fb62e3f21c5fe57bb628"
+   }
+  },
+  {
+   "path": "silver1.mp4",
+   "group": "silver1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 194,
+   "bytes": 4911059,
+   "sha256": "55ff64a0ae45f3f492cb281bff567fb502996f7174513ad2b4f7c2e735f747f0",
+   "sidecars": {
+    "silver1.mp4.log": "f7924b7978129e5a26c64515fcc91633977e68bf3bb9c2d445fd4594c3d0bf88"
+   }
+  },
+  {
+   "path": "silver10.mp4",
+   "group": "silver10",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1289,
+   "bytes": 43542725,
+   "sha256": "5c43e7df9d11f3924c985e9d9fc6aa1d13e804b4975166843c7daf260d7fbc12",
+   "sidecars": {
+    "silver10.mp4.log": "c7d0129e15e180c7c863d7f1a80c500bc8045d59b159ff2553ecb53cc1a5743f"
+   }
+  },
+  {
+   "path": "silver11.mp4",
+   "group": "silver11",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1980,
+   "bytes": 68493150,
+   "sha256": "d5a20c23aedcab0eaf512f454f87794f23a03e03c3d0662c3846e7200d17cc1b",
+   "sidecars": {
+    "silver11.mp4.log": "76deb2c1d1930ac15b4d85ed9da0412bfa6181b9aa3fc21475093792301a1271"
+   }
+  },
+  {
+   "path": "silver2.mp4",
+   "group": "silver2",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 201,
+   "bytes": 5100790,
+   "sha256": "22518101af1520df8086721a183b35fe20b04f4ceb250f24ed5d2613b1bbac35",
+   "sidecars": {
+    "silver2.mp4.log": "f65f55dd1e52488a868c061741f2468bd5af1482ae653b2293868620b5d0a693"
+   }
+  },
+  {
+   "path": "silver3.mp4",
+   "group": "silver3",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 457,
+   "bytes": 13954563,
+   "sha256": "2c1f03c43d5ba87f13243b0dabdf6778886978b1b0fea5af91c7d407c126dd9f",
+   "sidecars": {
+    "silver3.mp4.log": "e86b225fece1c0d2f5497f1ae6003ecf4c68082b976593b53e4b5c11cd49a846"
+   }
+  },
+  {
+   "path": "silver4.mp4",
+   "group": "silver4",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 332,
+   "bytes": 9167255,
+   "sha256": "0a7aac0f7503b6e3d321d9e0c2721c07260a2d9f37af531c27682e7e5a2083d5",
+   "sidecars": {
+    "silver4.mp4.log": "1f1fa7d26a548678e0ee4d511c88fdf2355fe27157ec0dbca908359b3cbcb626"
+   }
+  },
+  {
+   "path": "silver4b.mp4",
+   "group": "silver4b",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 674,
+   "bytes": 25221709,
+   "sha256": "0b8c7df7ac323e8f638ffa2847d96fef890a92820cccd61105af5a8d31d774f7",
+   "sidecars": {
+    "silver4b.mp4.log": "92c0cdf310a4ff3c86992f3129fb23c095911915689c0a8d39a7a0df8e3e0fba"
+   }
+  },
+  {
+   "path": "silver5.mp4",
+   "group": "silver5",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1091,
+   "bytes": 37096988,
+   "sha256": "f68f48282c772067a8ed30e9e6345989331f643c7d8e78cac5e4c78bb6180783",
+   "sidecars": {
+    "silver5.mp4.log": "41e208871ac2965d030ec39b1d298b24ac1e2d9e26e9d4ba9dca114c977fc479"
+   }
+  },
+  {
+   "path": "silver5b.mp4",
+   "group": "silver5b",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 443,
+   "bytes": 16158762,
+   "sha256": "8ee84e27be09afe28e972f8c33c17117dd8a58a62c985bdcb5baf8ffcfcec6ae",
+   "sidecars": {
+    "silver5b.mp4.log": "2795a01502efab3c9a811ab2ea74c713dc219a701c7897bb50e38a66856aa245"
+   }
+  },
+  {
+   "path": "silver6.mp4",
+   "group": "silver6",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1491,
+   "bytes": 50657733,
+   "sha256": "8c4d5046385b40520fda5823b19777a77faaac6cc1ce5cc3775b11edb3a6f9d6",
+   "sidecars": {
+    "silver6.mp4.log": "8f3a01adec1482dd00fa409f93cab53edd4cf209007a3e5b2847f6237ad71b0a"
+   }
+  },
+  {
+   "path": "silver7.mp4",
+   "group": "silver7",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1496,
+   "bytes": 50518953,
+   "sha256": "13a6ea9c990af0e4e874c2c0acc093ea3e18f1617acfe9463f6104b62743ac6a",
+   "sidecars": {
+    "silver7.mp4.log": "128bcc8d80ba63ab44cb1cff7eab1a8ab0d9dbd350035d425af3c98735f38bcb"
+   }
+  },
+  {
+   "path": "silver8.mp4",
+   "group": "silver8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1501,
+   "bytes": 51046088,
+   "sha256": "d18099c7a27fcf3af63b688f5ffc1345dd0b3b65c92c7bd85d99428716e54cbd",
+   "sidecars": {
+    "silver8.mp4.log": "301a7b51812a8e73e600de0e75173d9930e774b3b8c39eed4c1e5e6bbac12663"
+   }
+  },
+  {
+   "path": "silver9.mp4",
+   "group": "silver9",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1842,
+   "bytes": 63400099,
+   "sha256": "f3a6b94aa6dcff17fd2100c3335f97610b77a1b2b3ea653f09b5d118c2747f50",
+   "sidecars": {
+    "silver9.mp4.log": "e36c2e89480d843fd499291d06bf0d8401b89623d9c233428ea49b693ecd0252"
+   }
+  },
+  {
+   "path": "sixprobe.mp4",
+   "group": "sixprobe",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 4.0,
+   "frames": 232,
+   "bytes": 7703463,
+   "sha256": "710077e160e0a3ad5649c43c41a2e21b7ae737bf95f0364afe49ad6ae97baf08",
+   "sidecars": {
+    "sixprobe.mp4.log": "0df79daa80e7b2b2ad1d02458d8b5ad4a52ba72dfbf51fa8294ae1fb72f3f4c6"
+   }
+  },
+  {
+   "path": "slow8.mp4",
+   "group": "slow8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2031,
+   "bytes": 67848517,
+   "sha256": "5ff1e7d0722203438c3fe242d52e55ed218d15b8ba0e0cda9458c6719908c47f",
+   "sidecars": {
+    "slow8.mp4.log": "07beadb771c9fd9db6091089caccf6cbe948118fd8f618f3aa6b4413be2f3b0f"
+   }
+  },
+  {
+   "path": "slowb8.mp4",
+   "group": "slowb8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2034,
+   "bytes": 67589766,
+   "sha256": "d81696eca6609fbc9694a6db4658eca7861dfe9f55a184dce4b3609d1548a548",
+   "sidecars": {
+    "slowb8.mp4.log": "2537dff833aae265a29913d773ccea178c677093ef6f93aee1ce61d929d86e7d"
+   }
+  },
+  {
+   "path": "slowc8.mp4",
+   "group": "slowc8",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2038,
+   "bytes": 68079843,
+   "sha256": "d1830110b19a1b1022443fa8c952643e03dad90393aa8dbccd5dbf9f811a4b93",
+   "sidecars": {
+    "slowc8.mp4.log": "3f3e7eec5d9dc3748b01c1b50adcf8ec852db9b141e06583bd6696b80061be97"
+   }
+  },
+  {
+   "path": "stamp1.mp4",
+   "group": "stamp1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2234,
+   "bytes": 74681422,
+   "sha256": "7ce2cad33e3eb1b5f5cebc224bb9a3fb96f681a3badc046323494fba13c82eb2",
+   "sidecars": {
+    "stamp1.mp4.log": "685925c0f38a83967e7f646a25830883260fae34ba80597665c9b4a95efd263b"
+   }
+  },
+  {
+   "path": "stamp2.mp4",
+   "group": "stamp2",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2059,
+   "bytes": 68117126,
+   "sha256": "04dc8935dfac9cb16e66e8469ece6c1293a2859c3151f098351348fc928425be",
+   "sidecars": {
+    "stamp2.mp4.log": "d00881c48558345e54342ab6bbfffc8e06a34fca4ffdda25f71c759b6248140d"
+   }
+  },
+  {
+   "path": "stamp3.mp4",
+   "group": "stamp3",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1469,
+   "bytes": 45691284,
+   "sha256": "a1ad03e77d7136f08041fdb9d972e765a4e03814b4ae7ade246101b708effead",
+   "sidecars": {
+    "stamp3.mp4.log": "8a14455ebc4b881f0f5ec5972abac6e547a0b4ab8084f00c6af8fccbbffe2c43"
+   }
+  },
+  {
+   "path": "stamp4.mp4",
+   "group": "stamp4",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2032,
+   "bytes": 67116599,
+   "sha256": "86fdb16bd190eb9b3aef632f066a5a80e84dbe7a67a4cdb3744c79f88a389c77",
+   "sidecars": {
+    "stamp4.mp4.log": "94dff4050d4f9a8b0f9c5e4bec11507c7ccaf08431893ae03136051e693b92f5"
+   }
+  },
+  {
+   "path": "stamp5.mp4",
+   "group": "stamp5",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1476,
+   "bytes": 45703435,
+   "sha256": "ae745a9834c38b0e2f7f60603b70edc4d99ad729379187c3490a4b69962a40d3",
+   "sidecars": {
+    "stamp5.mp4.log": "130e293e13bdcf0a4da2cb795ca65406e88dd6ad7ae78cbefd9b5d14731c6c75"
+   }
+  },
+  {
+   "path": "stamp6.mp4",
+   "group": "stamp6",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1993,
+   "bytes": 65967675,
+   "sha256": "318564c65f04b424534b06ea49e05a1da99896e06fcc5a7a30b2f62f8a99b98b",
+   "sidecars": {
+    "stamp6.mp4.log": "a841c8a5d5b9a8040fc8c813bf8c74ab7ef3d220a969b051cfae53d2db996203"
+   }
+  },
+  {
+   "path": "sync858.mp4",
+   "group": "sync858",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2145,
+   "bytes": 70715882,
+   "sha256": "9127a2688aa6d28341bab4cbc1d38e63406dc7b2f77ac36efc6c6fd321b2049a",
+   "sidecars": {
+    "sync858.mp4.log": "fd5b8e07cd2c43767a258b1e02d0c849d79d26c430bc1235cd572e98abfb799c"
+   }
+  },
+  {
+   "path": "vertical171.mp4",
+   "group": "vertical171",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2142,
+   "bytes": 71177085,
+   "sha256": "a726c0782b1861e086296b569d9a2b8533fd7f89dcfe24c44ec81d3147820f4a",
+   "sidecars": {
+    "vertical171.mp4.log": "9e86fa41b7641226376f75a43f102fc077931b12db62b57c10029d65f5f8ae13"
+   }
+  },
+  {
+   "path": "water1.mp4",
+   "group": "water1",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1876,
+   "bytes": 63492275,
+   "sha256": "f4062032f17b61acd2cd65f5d22ba23c0617a76a50097eff511676fd5accabea",
+   "sidecars": {
+    "water1.mp4.log": "75885cc05ad3eb9f17ea08bcccbb8b7eb63e25080e6974ca0932718d5a3c996d"
+   }
+  },
+  {
+   "path": "water10.mp4",
+   "group": "water10",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2124,
+   "bytes": 73426064,
+   "sha256": "da0824b1aabf335bb71cf7908f70d92c987b77579b61ea23a3b6358485c48340",
+   "sidecars": {
+    "water10.mp4.log": "eb85b33b6772e6f30118d125dfaeb1c333514cce10b1d63c7405ff613abb99e6"
+   }
+  },
+  {
+   "path": "water11.mp4",
+   "group": "water11",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2172,
+   "bytes": 74886785,
+   "sha256": "61ee7ffed67320046ffea899dddc5f13395af9653c7492bf1ef29b65557d1dd4",
+   "sidecars": {
+    "water11.mp4.log": "204dc10dce004f3fbf7529e47a8ebcbbf27fd0975118cfc4413144bf949365dd"
+   }
+  },
+  {
+   "path": "water12.mp4",
+   "group": "water12",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1745,
+   "bytes": 58488467,
+   "sha256": "92e63958bfcf1382fd553faf16a099962fd8e46d775e4f35715298e3ef203ff5",
+   "sidecars": {
+    "water12.mp4.log": "3b63e0225ce4ce4b4d252d7580e78b0cd1bb1f71bcd54dd541c5fe59c025f26c"
+   }
+  },
+  {
+   "path": "water2.mp4",
+   "group": "water2",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1760,
+   "bytes": 59120367,
+   "sha256": "70f4b90e4671beeb10e7160554f8d52e33e9c0b04938a803fd99464b4829e673",
+   "sidecars": {
+    "water2.mp4.log": "b14d62dbe16fd51146d30432a75a8ee8c4004c1ba7f831f009f13eb8426e5247"
+   }
+  },
+  {
+   "path": "water3.mp4",
+   "group": "water3",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2259,
+   "bytes": 77498355,
+   "sha256": "6d978df08de54fd9a92dde6e4517fd3355c72d5d6cd9264117a93f9542f49e41",
+   "sidecars": {
+    "water3.mp4.log": "2a405f4b09afa92b023a9f5a3b8bd927e199301d0fd171ebdb21181719b732d6"
+   }
+  },
+  {
+   "path": "water4.mp4",
+   "group": "water4",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2133,
+   "bytes": 71509522,
+   "sha256": "a1c9a60375db560d2a2f4ce9dc01ee52757f94d80fbd86e7a4f0704250534284",
+   "sidecars": {
+    "water4.mp4.log": "728c92f1c0e6b6a527785b742bc0ab74f13a1014aa94044830c2bbe29218ff51"
+   }
+  },
+  {
+   "path": "water5.mp4",
+   "group": "water5",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1824,
+   "bytes": 62926816,
+   "sha256": "0094dfb55f62d159232b9f074a2eac14e5e0b1ac734c42c3c27d2d863042f40a",
+   "sidecars": {
+    "water5.mp4.log": "f10ac6334adc93f63a042f717da2928b51214ea8a5060b64469f32e85e29efe6"
+   }
+  },
+  {
+   "path": "water6.mp4",
+   "group": "water6",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1587,
+   "bytes": 52093912,
+   "sha256": "50b000fbf0c8924d7a1c83f8009e0c487800217fa3f51534269df730112b807a",
+   "sidecars": {
+    "water6.mp4.log": "551d4e9af38d72ccb878d029837b2c28f3c4b89d75e1d39382f2241bbd9ec809"
+   }
+  },
+  {
+   "path": "water7.mp4",
+   "group": "water7",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 1979,
+   "bytes": 68312853,
+   "sha256": "df9af484c84d6552bad9b59a4288d09745ef75d498db9a266d6b756b57a114c8",
+   "sidecars": {
+    "water7.mp4.log": "61ee277c4fb79eee7b15621ce7c16f7e929a7065fb957f52e0ef201373ad02b3"
+   }
+  },
+  {
+   "path": "water8.mp4",
+   "group": "water8",
+   "split": "development",
+   "reason": "historical",
+   "fps": 8.0,
+   "frames": 2057,
+   "bytes": 71457801,
+   "sha256": "b23e7f7b93d5f781aa450adcfccc53dd38864cb72ec37e238569dfead52080f2",
+   "sidecars": {
+    "water8.mp4.log": "a305bc843cc0ac3c3f12dc7e1e36ab25c2f17ae1f7784fe1ccadef74eab1d9c0"
+   }
+  },
+  {
+   "path": "water9.mp4",
+   "group": "water9",
+   "split": "excluded",
+   "reason": "no paired film plan/log",
+   "fps": 8.0,
+   "frames": 2108,
+   "bytes": 72002718,
+   "sha256": "64e4e6f747a46462e6df46c865fbe9c7d2f36fa655ea5327a9e9db2e19cd325f",
+   "sidecars": {
+    "water9.mp4.log": "aec24e64f352de8d07ddb9fb53402f0ba33db411fe5bde9d8edd431c7ec97553"
+   }
+  }
+ ]
+}

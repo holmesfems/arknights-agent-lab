@@ -1,0 +1,859 @@
+{
+ "クロージャ": {
+  "id": "char_4228_closur",
+  "level": 90,
+  "potential": 1,
+  "job": "先鋒",
+  "tile": "RANGED",
+  "type": "physical",
+  "hp": 1762,
+  "atk": 540,
+  "defense": 151,
+  "res": 0,
+  "block": 1,
+  "speed": 100,
+  "interval": 1,
+  "cd": 70,
+  "cost": 15,
+  "air": true,
+  "grid": "■■■■\n◎■■■\n■■■■",
+  "traits": {
+   "floor": -3
+  },
+  "module": "X",
+  "modules": {
+   "X": {
+    "atk_add": 30,
+    "def_add": 25,
+    "hp_add": 180,
+    "floor": -5
+   }
+  },
+  "skills": [
+   {
+    "initial": 1,
+    "need": 8,
+    "duration": 8,
+    "recovery": "natural",
+    "auto": true,
+    "active": {
+     "dp_total": 3
+    }
+   },
+   {
+    "initial": 34,
+    "need": 40,
+    "duration": 30,
+    "recovery": "natural",
+    "auto": false,
+    "refund": 0.4,
+    "active": {
+     "dp_cast": 10,
+     "dp_total": 15,
+     "atk_mul": 1.8,
+     "targets": 2,
+     "center_def": 1.6,
+     "center_block": 1
+    }
+   },
+   {
+    "initial": 23,
+    "need": 30,
+    "duration": 30,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "dp_total": 18,
+     "atk_mul": 2.5,
+     "interval_delta": -0.5,
+     "slow": 0.94,
+     "slow_time": 3
+    }
+   }
+  ]
+ },
+ "イネス": {
+  "id": "char_4087_ines",
+  "level": 90,
+  "potential": 6,
+  "job": "先鋒",
+  "tile": "MELEE",
+  "type": "physical",
+  "hp": 2121,
+  "atk": 639,
+  "defense": 311,
+  "res": 0,
+  "block": 1,
+  "speed": 108,
+  "interval": 1,
+  "cd": 31,
+  "cost": 9,
+  "air": true,
+  "grid": "◎■■",
+  "traits": {
+   "steal": 100,
+   "aura": 0.7,
+   "bind": 5
+  },
+  "module": "Y",
+  "modules": {
+   "Y": {
+    "atk_add": 35,
+    "hp_add": 300,
+    "steal": 120,
+    "first_cd_factor": 0.65
+   }
+  },
+  "skills": [
+   {
+    "initial": 3,
+    "need": 3,
+    "duration": 0,
+    "recovery": "attack",
+    "auto": true,
+    "active": {
+     "dp_hit": 2
+    }
+   },
+   {
+    "initial": 15,
+    "need": 20,
+    "duration": 12,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "grid": "・■■・\n◎■■■\n・■■・",
+     "dp_hit": 1,
+     "steal_speed": 7,
+     "steal_cap": 70,
+     "stealth": true,
+     "atk_mul": 2.1
+    }
+   },
+   {
+    "initial": 0,
+    "need": 0,
+    "duration": 16,
+    "recovery": "passive",
+    "auto": false,
+    "active": {
+     "atk_mul": 2.6,
+     "dp_hit": 1
+    }
+   }
+  ]
+ },
+ "ウァン": {
+  "id": "char_2027_wang",
+  "level": 90,
+  "potential": 6,
+  "job": "特殊",
+  "tile": "RANGED",
+  "type": "physical",
+  "hp": 1480,
+  "atk": 696,
+  "defense": 174,
+  "res": 0,
+  "block": 1,
+  "speed": 100,
+  "interval": 0.85,
+  "cd": 70,
+  "cost": 10,
+  "air": true,
+  "grid": "■■■■\n◎■■■\n■■■■",
+  "traits": {
+   "stones": 7,
+   "stone_max": 8,
+   "stone_bonus": 0.12,
+   "stone_ignore": 10,
+   "stone_cost": 3
+  },
+  "module": "X",
+  "modules": {
+   "X": {
+    "atk_add": 60,
+    "hp_add": 150,
+    "stone_bonus": 0.15,
+    "stone_ignore": 13,
+    "stone_cost": 2
+   }
+  },
+  "skills": [
+   {
+    "initial": 0,
+    "need": 16,
+    "duration": -1,
+    "recovery": "natural",
+    "auto": true,
+    "active": {}
+   },
+   {
+    "initial": 0,
+    "need": 15,
+    "duration": -1,
+    "recovery": "natural",
+    "auto": true,
+    "stone_scale": 5.8,
+    "stone_slow": 0.5,
+    "stone_time": 6,
+    "active": {}
+   },
+   {
+    "initial": 38,
+    "need": 50,
+    "duration": -1,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "grid": "■■■■■\n■■■■■\n◎■■■■\n■■■■■\n■■■■■",
+     "type": "none"
+    }
+   }
+  ]
+ },
+ "トラゴーディア": {
+  "id": "char_1042_phatm2",
+  "level": 90,
+  "potential": 2,
+  "job": "補助",
+  "tile": "RANGED",
+  "type": "arts",
+  "hp": 1500,
+  "atk": 530,
+  "defense": 104,
+  "res": 15,
+  "block": 1,
+  "speed": 100,
+  "interval": 1.6,
+  "cd": 70,
+  "cost": 15,
+  "air": true,
+  "grid": "■■■■\n■◎■■\n■■■■",
+  "traits": {
+   "element": 0.3,
+   "element_near": 0.2,
+   "element_radius": 1.3,
+   "element_retaliate": 70,
+   "burst_aspd": -12
+  },
+  "module": "X",
+  "modules": {
+   "X": {
+    "atk_add": 42,
+    "hp_add": 200,
+    "element_retaliate": 90,
+    "burst_aspd": -20,
+    "element_elite": 1.18
+   }
+  },
+  "skills": [
+   {
+    "initial": 2,
+    "need": 2,
+    "duration": -1,
+    "recovery": "attack",
+    "auto": true,
+    "active": {
+     "atk_mul": 1.5,
+     "hits": 2,
+     "bind": 3
+    }
+   },
+   {
+    "initial": 0,
+    "need": 25,
+    "duration": -1,
+    "recovery": "natural",
+    "auto": true,
+    "active": {
+     "speed_add": 35,
+     "element_radius": 1.5
+    }
+   },
+   {
+    "initial": 30,
+    "need": 40,
+    "duration": 30,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "grid": "■■■■・\n■■■■■\n■◎■■■\n■■■■■\n■■■■・",
+     "atk_mul": 2.25,
+     "element_tick": 0.1,
+     "cage": true,
+     "burst_rate": 1.5
+    }
+   }
+  ]
+ },
+ "マントラ": {
+  "id": "char_4204_mantra",
+  "level": 90,
+  "potential": 2,
+  "job": "術師",
+  "tile": "RANGED",
+  "type": "arts",
+  "hp": 1608,
+  "atk": 755,
+  "defense": 130,
+  "res": 15,
+  "block": 1,
+  "speed": 100,
+  "interval": 1.6,
+  "cd": 70,
+  "cost": 20,
+  "air": true,
+  "grid": "■■■・\n◎■■■\n■■■・",
+  "traits": {
+   "paralyze": 1.35,
+   "retain": 0.1
+  },
+  "module": "X",
+  "modules": {
+   "X": {
+    "atk_add": 87,
+    "hp_add": 145,
+    "paralyze": 1.6,
+    "retain": 0.15,
+    "burst_scale": 1.1
+   }
+  },
+  "skills": [
+   {
+    "initial": 0,
+    "need": 2,
+    "duration": -1,
+    "recovery": "attack",
+    "auto": true,
+    "active": {
+     "atk_mul": 3.25
+    }
+   },
+   {
+    "initial": 18,
+    "need": 25,
+    "duration": 25,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "atk_mul": 2.4,
+     "interval_delta": -0.8
+    }
+   },
+   {
+    "initial": 31,
+    "need": 40,
+    "duration": 40,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "grid": "・■■■\n■■■■\n◎■■■\n■■■■\n・■■■",
+     "atk_mul": 3.75,
+     "targets": 2,
+     "chain": 1.85,
+     "chain_interval": 1.5,
+     "chain_limit": 3
+    }
+   }
+  ]
+ },
+ "凛御シルバーアッシュ": {
+  "id": "char_1045_svash2",
+  "level": 90,
+  "potential": 2,
+  "job": "先鋒",
+  "tile": "MELEE",
+  "type": "physical",
+  "hp": 2318,
+  "atk": 653,
+  "defense": 437,
+  "res": 15,
+  "block": 2,
+  "speed": 100,
+  "interval": 1.2,
+  "cd": 70,
+  "cost": 12,
+  "air": false,
+  "grid": "◎■",
+  "traits": {
+   "self_sp": 4,
+   "def_add": 60
+  },
+  "module": "",
+  "modules": {},
+  "skills": [
+   {
+    "initial": 19,
+    "need": 29,
+    "duration": -1,
+    "recovery": "natural",
+    "auto": true,
+    "active": {
+     "dp_cast": 10
+    }
+   },
+   {
+    "initial": 9,
+    "need": 17,
+    "duration": 0,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "grid": "■・・・\n■■・・\n■■■・\n◎■■■\n■■■・\n■■・・\n■・・・",
+     "atk_mul": 3.8,
+     "targets": 6
+    }
+   },
+   {
+    "initial": 46,
+    "need": 55,
+    "duration": 48,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "grid": "■■■・\n◎■■■\n■■■・",
+     "atk_mul": 2,
+     "targets": 99,
+     "dp_cast": 9,
+     "dp_total": 24,
+     "swap": true,
+     "fragile": 0.3
+    }
+   }
+  ]
+ },
+ "ミュルジス": {
+  "id": "char_249_mlyss",
+  "level": 90,
+  "potential": 5,
+  "job": "先鋒",
+  "tile": "RANGED",
+  "type": "physical",
+  "hp": 1813,
+  "atk": 562,
+  "defense": 157,
+  "res": 0,
+  "block": 1,
+  "speed": 100,
+  "interval": 1,
+  "cd": 66,
+  "cost": 14,
+  "air": true,
+  "grid": "■■■■\n◎■■■\n■■■■",
+  "traits": {
+   "rhine_discount": 2,
+   "rhine_first": 2
+  },
+  "module": "X",
+  "modules": {
+   "X": {
+    "atk_add": 25,
+    "def_add": 30,
+    "hp_add": 190
+   },
+   "Y": {
+    "atk_add": 28,
+    "def_add": 28,
+    "hp_add": 170
+   }
+  },
+  "skills": [
+   {
+    "initial": 8,
+    "need": 28,
+    "duration": 15,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "atk_mul": 1.5,
+     "speed_add": 50,
+     "dp_total": 13
+    }
+   },
+   {
+    "initial": 18,
+    "need": 35,
+    "duration": 15,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "atk_mul": 1.5,
+     "dp_cast": 15
+    }
+   },
+   {
+    "initial": 18,
+    "need": 35,
+    "duration": 15,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "atk_mul": 1.5,
+     "dp_cast": 15,
+     "clone_bind": 1.5
+    }
+   }
+  ]
+ },
+ "マゼラン": {
+  "id": "char_248_mgllan",
+  "level": 90,
+  "potential": 2,
+  "job": "補助",
+  "tile": "RANGED",
+  "type": "arts",
+  "hp": 1403,
+  "atk": 509,
+  "defense": 140,
+  "res": 20,
+  "block": 1,
+  "speed": 100,
+  "interval": 1.6,
+  "cd": 70,
+  "cost": 11,
+  "air": true,
+  "grid": "■■■・\n◎■■■\n■■■・",
+  "traits": {
+   "drone_stealth": 20
+  },
+  "module": "X",
+  "modules": {
+   "X": {
+    "atk_add": 50,
+    "hp_add": 150,
+    "drone_stealth": 26
+   },
+   "Y": {
+    "atk_add": 40,
+    "def_add": 40
+   }
+  },
+  "skills": [
+   {
+    "initial": 20,
+    "need": 30,
+    "duration": 15,
+    "recovery": "natural",
+    "auto": false,
+    "pulse": 3,
+    "pulse_slow": 0.2,
+    "pulse_time": 1,
+    "active": {
+     "pulse_bind": 2.5,
+     "pulse_slow": 1,
+     "pulse_time": 0
+    }
+   },
+   {
+    "initial": 25,
+    "need": 38,
+    "duration": 15,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "speed_add": 150
+    }
+   },
+   {
+    "initial": 25,
+    "need": 38,
+    "duration": 15,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "atk_mul": 2.5
+    }
+   }
+  ]
+ },
+ "スズラン": {
+  "id": "char_358_lisa",
+  "level": 90,
+  "potential": 2,
+  "job": "補助",
+  "tile": "RANGED",
+  "type": "arts",
+  "hp": 1480,
+  "atk": 596,
+  "defense": 128,
+  "res": 25,
+  "block": 1,
+  "speed": 100,
+  "interval": 1.9,
+  "cd": 70,
+  "cost": 15,
+  "air": true,
+  "grid": "■■■■\n■◎■■\n■■■■",
+  "traits": {
+   "slow": 0.2,
+   "slow_time": 0.8,
+   "fragile": 0.2,
+   "support_sp": 0.4
+  },
+  "module": "Y",
+  "modules": {
+   "X": {
+    "speed_add": 6,
+    "hp_add": 180,
+    "atk_mul": 1.09
+   },
+   "Y": {
+    "atk_add": 46,
+    "hp_add": 120,
+    "slow_time": 1,
+    "fragile": 0.22
+   }
+  },
+  "skills": [
+   {
+    "initial": 0,
+    "need": 20,
+    "duration": 30,
+    "recovery": "natural",
+    "auto": true,
+    "active": {
+     "atk_mul": 1.8,
+     "speed_add": 30
+    }
+   },
+   {
+    "initial": 0,
+    "need": 80,
+    "duration": -1,
+    "recovery": "natural",
+    "auto": true,
+    "active": {
+     "atk_mul": 1.6,
+     "targets": 3
+    }
+   },
+   {
+    "initial": 50,
+    "need": 70,
+    "duration": 35,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "grid": "■■■■・\n■■■■■\n■◎■■■\n■■■■■\n■■■■・",
+     "type": "none",
+     "aura": 0.2,
+     "fragile_mul": 2,
+     "regen": 0.2
+    }
+   }
+  ]
+ },
+ "バグパイプ": {
+  "id": "char_222_bpipe",
+  "level": 90,
+  "potential": 6,
+  "job": "先鋒",
+  "tile": "MELEE",
+  "type": "physical",
+  "hp": 2484,
+  "atk": 696,
+  "defense": 382,
+  "res": 0,
+  "block": 1,
+  "speed": 100,
+  "interval": 1,
+  "cd": 70,
+  "cost": 11,
+  "air": false,
+  "grid": "◎■",
+  "traits": {
+   "vanguard_sp": 8,
+   "dp_kill": 1
+  },
+  "module": "X",
+  "modules": {
+   "X": {
+    "atk_add": 73,
+    "hp_add": 180,
+    "dp_kill": 2,
+    "self_sp": 4,
+    "full_refund": true
+   },
+   "Y": {
+    "atk_add": 85,
+    "def_add": 20
+   }
+  },
+  "skills": [
+   {
+    "initial": 15,
+    "need": 35,
+    "duration": 35,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "atk_mul": 1.45,
+     "speed_add": 45
+    }
+   },
+   {
+    "initial": 0,
+    "need": 4,
+    "duration": 0,
+    "recovery": "natural",
+    "auto": true,
+    "active": {
+     "atk_mul": 2,
+     "hits": 2
+    }
+   },
+   {
+    "initial": 25,
+    "need": 40,
+    "duration": 20,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "atk_mul": 2.2,
+     "def_mul": 2.2,
+     "interval_delta": 0.7,
+     "block_add": 1,
+     "hits": 3
+    }
+   }
+  ]
+ },
+ "Lancet-2": {
+  "id": "char_285_medic2",
+  "level": 30,
+  "potential": 6,
+  "job": "医療",
+  "tile": "RANGED",
+  "type": "heal",
+  "hp": 535,
+  "atk": 110,
+  "defense": 27,
+  "res": 0,
+  "block": 1,
+  "speed": 100,
+  "interval": 2.85,
+  "cd": 200,
+  "cost": 3,
+  "air": true,
+  "grid": "■■■・\n◎■■■\n■■■・",
+  "traits": {
+   "deploy_heal": 500,
+   "free_slot": true
+  },
+  "module": "",
+  "modules": {},
+  "skills": []
+ },
+ "テキサス": {
+  "id": "char_102_texas",
+  "level": 50,
+  "potential": 1,
+  "job": "先鋒",
+  "tile": "MELEE",
+  "type": "physical",
+  "hp": 1728,
+  "atk": 536,
+  "defense": 317,
+  "res": 0,
+  "block": 2,
+  "speed": 100,
+  "interval": 1.05,
+  "cd": 70,
+  "cost": 13,
+  "air": false,
+  "grid": "◎■",
+  "traits": {
+   "opening_bonus": 2
+  },
+  "module": "",
+  "modules": {
+   "Y": {
+    "atk_add": 42,
+    "def_add": 22,
+    "hp_add": 155
+   }
+  },
+  "skills": [
+   {
+    "initial": 20,
+    "need": 35,
+    "duration": 0,
+    "recovery": "natural",
+    "auto": true,
+    "active": {
+     "dp_cast": 12
+    }
+   },
+   {
+    "initial": 30,
+    "need": 40,
+    "duration": 0,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "grid": "・・■・・\n・■■■・\n■■◎■■\n・■■■・\n・・■・・",
+     "dp_cast": 12,
+     "type": "arts",
+     "atk_mul": 1.7,
+     "targets": 99,
+     "hits": 2,
+     "stun": 3
+    }
+   }
+  ]
+ },
+ "ズィマー": {
+  "id": "char_115_headbr",
+  "level": 50,
+  "potential": 1,
+  "job": "先鋒",
+  "tile": "MELEE",
+  "type": "physical",
+  "hp": 1905,
+  "atk": 434,
+  "defense": 397,
+  "res": 0,
+  "block": 2,
+  "speed": 100,
+  "interval": 1.05,
+  "cd": 70,
+  "cost": 13,
+  "air": false,
+  "grid": "◎■",
+  "traits": {
+   "vanguard_discount": 1
+  },
+  "module": "",
+  "modules": {
+   "X": {
+    "def_add": 37,
+    "hp_add": 260
+   }
+  },
+  "skills": [
+   {
+    "initial": 20,
+    "need": 35,
+    "duration": 0,
+    "recovery": "natural",
+    "auto": true,
+    "active": {
+     "dp_cast": 12
+    }
+   },
+   {
+    "initial": 20,
+    "need": 35,
+    "duration": 10,
+    "recovery": "natural",
+    "auto": false,
+    "active": {
+     "atk_mul": 1.6,
+     "def_mul": 1.6,
+     "dp_kill": 1,
+     "dp_total": 12
+    }
+   }
+  ]
+ }
+}

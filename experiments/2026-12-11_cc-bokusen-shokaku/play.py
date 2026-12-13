@@ -515,6 +515,10 @@ class Runner:
         if st.get("life") == 0 or st.get("scene") == "other":
             return warns, f"battle failed or exited (scene={st.get('scene')}, life={st.get('life')})"
         exp = step.get("expect") or {}
+        if "card_count" in exp:
+            count = len(st.get("cards") or [])
+            if count != exp["card_count"]:
+                return warns, f"card_count expected {exp['card_count']}, got {count}; check squad and support"
         if "deploy_left" in exp and st.get("deploy_left") != exp["deploy_left"]:
             # unlucky_deploy: someone died before this point (Runs 47/48: Tragodia or Silver Ash before
             # Kal'tsit's S3); the plan cannot go on, so let autoloop retry instead of stopping for a person.

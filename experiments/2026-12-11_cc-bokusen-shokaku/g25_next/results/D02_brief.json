@@ -1,0 +1,39 @@
+{
+  "D02": {
+    "valid": false,
+    "diagnostic": true,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "UNKNOWN",
+    "error_count": 0,
+    "first_error": null,
+    "through": 175.0,
+    "diagnosis": {
+      "kills": 22,
+      "defense": 140.7,
+      "censored": false,
+      "life": 0,
+      "cause": {
+        "t": 140.7,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 55629.5,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "min_dp": -5,
+      "min_slots": 3,
+      "alive": [
+        "クロージャ",
+        "ウァン",
+        "トラゴーディア",
+        "マゼラン",
+        "マントラ",
+        "指揮センター",
+        "イネス"
+      ]
+    }
+  }
+}

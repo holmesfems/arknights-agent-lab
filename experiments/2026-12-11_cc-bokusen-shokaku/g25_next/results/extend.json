@@ -1,0 +1,462 @@
+[
+ {
+  "seed": 2038,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 354.6,
+    "id": 104,
+    "name": "浪裏玄跳",
+    "hp": 70676.2,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2040,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 350.9,
+    "id": 106,
+    "name": "浪裏玄跳",
+    "hp": 71275.0,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2048,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 347.7,
+    "id": 108,
+    "name": "浪裏玄跳",
+    "hp": 71454.8,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2065,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 347.1,
+    "id": 103,
+    "name": "操戈",
+    "hp": 5947.4,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2069,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 350.9,
+    "id": 106,
+    "name": "浪裏玄跳",
+    "hp": 71275.0,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2087,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 347.0,
+    "id": 102,
+    "name": "操戈",
+    "hp": 5947.4,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2094,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 354.7,
+    "id": 104,
+    "name": "浪裏玄跳",
+    "hp": 64365.8,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2099,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 347.1,
+    "id": 105,
+    "name": "操戈",
+    "hp": 5947.4,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2106,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 347.7,
+    "id": 106,
+    "name": "浪裏玄跳",
+    "hp": 71454.8,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2121,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 347.0,
+    "id": 102,
+    "name": "操戈",
+    "hp": 5947.4,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2144,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 349.5,
+    "id": 96,
+    "name": "浪裏玄跳",
+    "hp": 5940.0,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2154,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 347.1,
+    "id": 105,
+    "name": "操戈",
+    "hp": 5947.4,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2158,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 348.9,
+    "id": 98,
+    "name": "浪裏玄跳",
+    "hp": 5915.3,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2159,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 347.0,
+    "id": 102,
+    "name": "操戈",
+    "hp": 5947.4,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2161,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 350.9,
+    "id": 108,
+    "name": "浪裏玄跳",
+    "hp": 71275.0,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2162,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 354.7,
+    "id": 104,
+    "name": "浪裏玄跳",
+    "hp": 64365.8,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2169,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 347.1,
+    "id": 103,
+    "name": "操戈",
+    "hp": 5947.4,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2174,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 354.6,
+    "id": 104,
+    "name": "浪裏玄跳",
+    "hp": 70676.2,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2181,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 347.1,
+    "id": 103,
+    "name": "操戈",
+    "hp": 5947.4,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2197,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 347.0,
+    "id": 102,
+    "name": "操戈",
+    "hp": 5947.4,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2205,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 347.0,
+    "id": 104,
+    "name": "操戈",
+    "hp": 5947.4,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2211,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 347.1,
+    "id": 103,
+    "name": "操戈",
+    "hp": 5947.4,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ },
+ {
+  "seed": 2241,
+  "outcome": "DEFEAT",
+  "finish": null,
+  "leaks": [
+   {
+    "t": 354.6,
+    "id": 104,
+    "name": "浪裏玄跳",
+    "hp": 70676.2,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "life": 0,
+  "kills": 57,
+  "errors": []
+ }
+]

@@ -1,0 +1,89 @@
+{
+  "operator": {
+    "id": "char_1044_hsgma2",
+    "name": "斬業ホシグマ",
+    "cn_name": "斩业星熊",
+    "appellation": "Hoshiguma the Breacher",
+    "rarity": 6,
+    "profession": "重装",
+    "branch": "術技衛士",
+    "position": "近距離",
+    "damage_type": "物理",
+    "tags": [
+      "火力",
+      "生存"
+    ],
+    "mainland_only": false,
+    "alter_of": {
+      "id": "char_136_hsguma",
+      "name": "ホシグマ"
+    }
+  },
+  "conditions": {
+    "phase": 2,
+    "level": 90,
+    "max_level": 90,
+    "trust": 100,
+    "potential": 1
+  },
+  "talents": [
+    {
+      "index": 1,
+      "name": "業火",
+      "description": "HPが0になると「我執」状態となる。「我執」状態中は味方の治療対象にならず、受けるダメージは蓄積されていき、蓄積値が最大HPの200%に達すると倒される。5秒間ダメージを受けなければ、1秒ごとにHPが最大値の5%回復し、HPが0を超えると「我執」状態を解除する",
+      "blackboard": {
+        "hsgma2_t_1[heal].hp_recovery_per_sec_by_max_hp_ratio": 0.05,
+        "hsgma2_t_1[heal].interval": 5,
+        "interval": 0.03,
+        "max_minus_hp_ratio": 2
+      }
+    },
+    {
+      "index": 2,
+      "name": "鬼の構え",
+      "description": "配置中、最大で術耐性+50と攻撃力の35%の不屈状態を獲得（HPが最大値の70%減少時、効果最大）",
+      "blackboard": {
+        "max_atk": 0,
+        "max_hp_ratio": 1,
+        "max_magic_resistance": 0,
+        "min_atk": 0.35,
+        "min_hp_ratio": 0.3,
+        "min_magic_resistance": 50
+      }
+    }
+  ],
+  "skills": [
+    {
+      "slot": 3,
+      "id": "skchr_hsgma2_3",
+      "name": "地獄変相",
+      "skill_type": "手動発動",
+      "sp_type": "自然回復",
+      "ammo": false,
+      "unlock_phase": 2,
+      "unlocked": true,
+      "levels": [
+        {
+          "level": 10,
+          "label": "特化3",
+          "sp_cost": 45,
+          "init_sp": 37,
+          "duration": 32,
+          "description": "攻撃範囲拡大、最大HP+100%、攻撃力+230%、通常攻撃が最大3体の敵を同時に攻撃する2連撃になる\n手動でスキルを停止すると、11秒間スキル効果を保持し、致命的なダメージを受けても撤退しない。また、通常攻撃が4連撃になり、攻撃範囲内にいる味方オペレーターが受ける致命的なダメージを肩代わりし、11秒後に強制退場となる\n手動でスキルを停止可能",
+          "blackboard": {
+            "atk": 2.3,
+            "attack@max_target": 3,
+            "before_dead_duration": 11,
+            "max_hp": 1
+          },
+          "range": {
+            "id": "x-2",
+            "cells": 21,
+            "grid": "・■■■・\n■■■■■\n■■◎■■\n■■■■■\n・■■■・"
+          }
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

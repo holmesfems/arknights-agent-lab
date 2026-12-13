@@ -1,0 +1,124 @@
+{
+ "N": 800,
+ "seconds": 72.04,
+ "per_trial": 0.09,
+ "valid_rate": 0.52,
+ "fail_reasons": {
+  "clone tile or occupied": 11,
+  "insufficient SP": 21,
+  "insufficient DP": 95,
+  "center tile": 20,
+  "illegal tile": 21,
+  "no free clone": 6,
+  "stone unavailable": 54,
+  "defeat": 22,
+  "glyph unavailable": 37,
+  "absent or wrong slot": 33,
+  "cost mismatch": 5,
+  "enemy on stone tile": 23,
+  "slots": 23,
+  "absent": 11,
+  "locked or automatic": 2
+ },
+ "base_score": 173.83,
+ "base_kills": 23,
+ "score_quantiles": [
+  159.04,
+  173.83,
+  173.83,
+  173.83,
+  173.83,
+  175.23
+ ],
+ "n_better_than_base": 12,
+ "clears": 0,
+ "rank_stability_top60": {
+  "delay0.3": {
+   "spearman": 0.345,
+   "became_invalid": 0,
+   "top1_default_rank_under_perturb": 1
+  },
+  "windup0.9": {
+   "spearman": 0.283,
+   "became_invalid": 0,
+   "top1_default_rank_under_perturb": 1
+  },
+  "paired0.2": {
+   "spearman": 0.026,
+   "became_invalid": 60,
+   "top1_default_rank_under_perturb": 1
+  },
+  "cage1": {
+   "spearman": 0.026,
+   "became_invalid": 60,
+   "top1_default_rank_under_perturb": 1
+  },
+  "hz30": {
+   "spearman": 0.899,
+   "became_invalid": 0,
+   "top1_default_rank_under_perturb": 1
+  }
+ },
+ "top10": [
+  {
+   "tag": "time@28",
+   "score": 175.23,
+   "kills": 23,
+   "status": "ongoing"
+  },
+  {
+   "tag": "facing@20",
+   "score": 175.22,
+   "kills": 22,
+   "status": "ongoing"
+  },
+  {
+   "tag": "facing@9+facing@20",
+   "score": 175.22,
+   "kills": 22,
+   "status": "ongoing"
+  },
+  {
+   "tag": "pos@8+time@12",
+   "score": 174.03,
+   "kills": 23,
+   "status": "defeat"
+  },
+  {
+   "tag": "time@21",
+   "score": 174.03,
+   "kills": 23,
+   "status": "defeat"
+  },
+  {
+   "tag": "time@15+facing@19",
+   "score": 174.03,
+   "kills": 23,
+   "status": "defeat"
+  },
+  {
+   "tag": "time@21",
+   "score": 174.03,
+   "kills": 23,
+   "status": "defeat"
+  },
+  {
+   "tag": "time@34+facing@12",
+   "score": 174.03,
+   "kills": 23,
+   "status": "defeat"
+  },
+  {
+   "tag": "time@24+pos@33",
+   "score": 174.03,
+   "kills": 23,
+   "status": "defeat"
+  },
+  {
+   "tag": "time@44",
+   "score": 173.93,
+   "kills": 23,
+   "status": "defeat"
+  }
+ ]
+}

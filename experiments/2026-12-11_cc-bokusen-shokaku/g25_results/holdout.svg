@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900"><rect width="1600" height="900" fill="#0b1927"/><g font-family="Yu Gothic, sans-serif">
+<text x="78" y="78" fill="#43dfc2" font-size="26">墨染めの書閣   /   870      +      GOAL 2.5      /      未知 4 試行・231 点</text>
+<text x="76" y="160" fill="#edf5fa" font-size="46">撃破数の誤差は半減に近づいた。過去の中央値には届かない。</text>
+<text x="80" y="236" fill="#a8bdce" font-size="25">撃破数の平均絶対誤差（体）    小さいほど良い</text>
+<text x="80" y="315" fill="#edf5fa" font-size="31">Goal 2</text>
+<rect x="345" y="282" width="1020" height="42" fill="#203448" rx="4"/>
+<rect x="345" y="282" width="982.464" height="42" fill="#f4b25e" rx="4"/>
+<text x="1390" y="315" fill="#f4b25e" font-size="35">0.385</text>
+<text x="80" y="405" fill="#edf5fa" font-size="31">Goal 2.5</text>
+<rect x="345" y="372" width="1020" height="42" fill="#203448" rx="4"/>
+<rect x="345" y="372" width="529.8645" height="42" fill="#43dfc2" rx="4"/>
+<text x="1390" y="405" fill="#43dfc2" font-size="35">0.208</text>
+<text x="80" y="495" fill="#edf5fa" font-size="31">類似記録</text>
+<rect x="345" y="462" width="1020" height="42" fill="#203448" rx="4"/>
+<rect x="345" y="462" width="430.5165" height="42" fill="#a8bdce" rx="4"/>
+<text x="1390" y="495" fill="#a8bdce" font-size="35">0.169</text>
+<text x="80" y="585" fill="#edf5fa" font-size="31">過去の中央値</text>
+<rect x="345" y="552" width="1020" height="42" fill="#203448" rx="4"/>
+<rect x="345" y="552" width="331.16850000000005" height="42" fill="#a8bdce" rx="4"/>
+<text x="1390" y="585" fill="#a8bdce" font-size="35">0.130</text>
+<rect x="80" y="677" width="1440" height="2" fill="#355366" rx="4"/>
+<text x="80" y="750" fill="#f4b25e" font-size="37">通常評価で全操作が成立したのは 1 / 4 試行</text>
+<text x="80" y="814" fill="#a8bdce" font-size="25">棒は不成立後も続けた診断値。最終共通時点の撃破数は全6組が実測同数で、順位を判定できない。</text>
+</g></svg>

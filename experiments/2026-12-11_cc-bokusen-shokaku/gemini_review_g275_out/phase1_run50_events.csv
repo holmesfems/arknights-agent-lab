@@ -1,0 +1,32 @@
+gt,err,frame,type,category,summary,evidence
+0.12,0.15,38,battle_start,observed_fact,"戦闘開始。初期文字は4箇所: (0,0)財, (0,4)山, (0,5)財, (9,2)兵（黄黒縞枠・配置不可）。初期配置可能数5、コスト10、耐久1。",run50_full_f0038.png
+0.23,0.15,50,deploy,observed_fact,"サイラッハ配置（右向き, deploy_left 5→4, cost 10→0）、イネス影配置（0.45s頃）。",run50_00_opening_0_25s.png
+4.58,0.15,82,skill,observed_fact,サイラッハS1発動（支援指令γ）。,run50_bing_thieves_0_20s.png
+8.1,0.15,108,deploy,observed_fact,クロージャ配置＋指揮センター＋クロージャS2（deploy_left 4→3）。,run50_00_opening_0_25s.png
+8.77,0.15,128,deploy,observed_fact,"イネス(7,3)右向き配置（deploy_left 3→2）。",run50_00_opening_0_25s.png
+8.93,0.15,144,deploy_skill,observed_fact,"凛御シルバーアッシュ(2,0)右向き配置＋S3発動（deploy_left 2→1）。",run50_00_opening_0_25s.png
+9.65,0.15,162,deploy,observed_fact,"マントラ(6,2)右向き配置（deploy_left 1→0）。直後から右列の雲中墨賊・蝕を攻撃開始。",run50_bing_vanish_f162_181.png
+13.39,0.15,192,gimmick,observed_fact,"書刀で左下(0,4)の「山」を抽出→(3,1)に「山」を設置（f=200 gt=14.38s）。",run50_00_opening_0_25s.png
+18.68,0.15,224,retreat_deploy,observed_fact,"イネス撤退（deploy_left 0→1, cost 13）→ トラゴーディア(8,2)右向き配置（f=240 gt=19.45s, deploy_left 1→0）。",run50_00_opening_0_25s.png
+20.11,0.13,246,print_1,observed_fact,"印字#1発動。0→1/57。(3,1)山が隆起。(0,0)財は(2,0)銀灰生存により抑止（餉事なし）。(0,5)財から餉事出現→約2.5sで自壊。(9,2)初期「兵」から操戈1体出現（f=254 gt=22.06s）、(9,2)兵は消滅せず残存。","run50_thieves_20_29s.png, run50_p1_0_0_wealth_20_27s.png, run50_0_5_all8prints.png"
+27.29,0.13,286,skill_knife,observed_fact,"トラゴーディアS3・マントラS3展開、書刀で(0,0)「財」を抽出して手札保持（cost 15→5）。",run50_thieves_20_29s.png
+32.19,0.13,308,kills,observed_fact,"右列x=9で3170ダメージ炸裂、2→5/57（+3撃破）。雲中墨賊・蝕が撃破されるも(9,2)初期「兵」は依然としてそのまま残存。",run50_bing_9_2_micro_f298_315.png
+36.98,0.13,327,kills,observed_fact,"Route 9雲中墨賊・蝕が36.0s待機終了後に移動開始するも36.98sに3487ダメージで撃破（5→6/57）。(9,2)兵は全く変化なし。",run50_bing_9_2_micro_f315_338.png
+39.68,0.13,356,retreat_deploy,observed_fact,"クロージャ撤退→ホシグマ(6,1)下向き配置（41.88s）。46.45s銀灰撤退→スズラン(5,2)右向き配置。",run50_mid1_22_103s.png
+60.11,0.13,464,print_2,observed_fact,"印字#2発動（12/57）。(0,5)餉事出現→自壊。(9,2)初期「兵」から操戈出現（直後にトラゴーディア等に撃破）。(0,0)は空枠。","run50_prints_1_to_8.png, run50_right_bing_history.png"
+100.11,0.13,633,print_3,observed_fact,"印字#3発動（13/57）。(0,5)餉事出現。(9,2)初期「兵」残存・操戈出現。Wave 3雲中墨賊・蝕が100-102s出現。",run50_wave3_thieves_101_141s.png
+136.7,0.13,804,retreat_deploy,observed_fact,サイラッハ撤退→新約エクシア配置＋配達座標設置（136.8s）。,run50_mid2_107_210s.png
+140.06,0.13,842,print_4,observed_fact,"印字#4発動。23→24/57（直後141.6sに27/57, 142.4sに28/57）。(0,5)餉事出現。(9,2)兵残存。",run50_prints_1_to_8.png
+145.08,0.13,884,skill_swap,observed_fact,エクシアS3→撤退→イネス再配置→スズランS3。,run50_mid2_107_210s.png
+153.29,0.13,948,deploy_wealth,observed_fact,"イネス撤退→アスカロン(5,0)右向き配置→手札の「財」を(6,0)に設置（f=964）。以後「財」は終了311.5sまで消滅せず(6,0)に残存。",run50_wealth_place_153s.png
+180.19,0.13,1088,print_5,observed_fact,"印字#5発動（29→30/57）。(6,0)にトラゴーディアの檻なし→(6,0)「財」発動し餉事出現（181.7s）→186.5s上ゴール到達でDP+5（15→20）→192.0s頃に下赤箱(5,5)から追加魚1体出現！","run50_p5_wealth_cage_zoom.png, run50_p5_after_182_193s.png, run50_extra_fish_p5_p6.png"
+197.86,0.13,1184,burst_swap,observed_fact,"ホシグマ撤退/アスカロンS3/マントラS3→銀灰(6,1)再配置S3→クロージャ＋指揮センター一時展開→ケルシー配置。200.3sに33→40/57（+7大撃破）。",run50_mid2_107_210s.png
+212.9,0.13,1316,redeploy,observed_fact,"ケルシーS3後、マントラ(4,1)右向き・トラゴーディア(3,1山の上)右向きに再配置、218.2sケルシー撤退。",run50_late_215_311s.png
+220.18,0.13,1371,print_6,observed_fact,"印字#6発動（42→43/57）。(6,0)に檻なし→(6,0)「財」発動し餉事出現（222.0s）→226.4s上ゴール到達でDP+5（18→24）→234.9s頃に下赤箱(5,5)から追加魚2体目出現！この時点でx=9の(9,2..5)全4マスが「兵」に。","run50_p6_wealth_cage_zoom.png, run50_p6_after_222_233s.png, run50_extra_fish_p5_p6.png"
+247.17,0.13,1488,frog_bait,observed_fact,"銀灰(6,1)を旺財銅貨直前に撤退→バグパイプ(6,1)配置S3で銅貨2発目を受け249.2s撤退（DP41回収）。252.3sアスカロンS3。",run50_late_215_311s.png
+260.21,0.13,1565,print_7,observed_fact,"【決定的発見】印字#7発動（46/57）。この瞬間、(6,0)にトラゴーディアの紫の檻が存在し占有！結果、(6,0)「財」は発動せず餉事ゼロ・DP+5なし・追加魚ゼロ（(0,5)餉事のみ出現→自壊）。",run50_p7_wealth_cage_zoom.png
+268.66,0.13,1608,endgame_setup,observed_fact,"スズラン(5,1)上向き再配置・マントラS3→272.1sサイラッハ配置S1→278.5sスズランS3→283.0sトラゴーディアS3。46→55/57まで連続撃破。",run50_late_215_311s.png
+300.09,0.13,1797,print_8,observed_fact,"【決定的発見】印字#8発動（55/57）。(6,0)に再びトラゴーディアの紫の檻が占有！結果、(6,0)「財」は発動せず餉事ゼロ・DP+5なし・追加魚ゼロ。(9,2..5)と(5,3)の「兵」群から操戈が大量出現。",run50_p8_wealth_cage_zoom.png
+306.19,0.13,1875,kill_56,observed_fact,"55→56/57。直後308.7-309.7s(f=1885..1889)に(5,3)の操戈を撃破するも敵カウントは56/57のまま増加せず（操戈は57カウント外と直接実証）。",run50_victory_f1872_1903.png
+310.43,0.13,1892,kill_57,observed_fact,"56→57/57到達！最終敵が(6,0)で撃破される。この時点で盤面右下に4体の操戈((6,3),(7,4),(7,5),(8,5))が生存中、(6,0)に「財」残存。","run50_full_f1892.png, run50_victory_f1872_1903.png"
+311.53,0.13,1896,victory,observed_fact,57/57到達から+1.10s後に「作戦終了 MISSION ACCOMPLISHED」表示（4体の操戈が生存したまま勝利確定）。リザルト870確認（f=1920）。,"run50_full_f1896.png, run50_endgame_270_315s.png"

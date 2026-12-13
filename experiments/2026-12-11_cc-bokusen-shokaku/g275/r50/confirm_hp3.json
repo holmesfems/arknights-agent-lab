@@ -1,0 +1,5249 @@
+{
+ "plans": {
+  "full": {
+   "contract": "five",
+   "loadout": {
+    "サイラッハ": 1,
+    "イネス": 3,
+    "クロージャ": 2,
+    "凛御シルバーアッシュ": 3,
+    "マントラ": 3,
+    "トラゴーディア": 3,
+    "斬業ホシグマ": 3,
+    "スズラン": 3,
+    "新約エクシア": 3,
+    "アスカロン": 2,
+    "ケルシー・エスペランタ": 3,
+    "バグパイプ": 3,
+    "エイヤフィヤトラ": 3
+   },
+   "events": [
+    {
+     "op": "deploy",
+     "t": 0.0,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "name": "サイラッハ",
+     "cost": 10
+    },
+    {
+     "op": "deploy",
+     "t": 0.0,
+     "pos": [
+      9,
+      5
+     ],
+     "facing": "left",
+     "name": "イネス",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 4.41,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "deploy",
+     "t": 7.65,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "right",
+     "name": "クロージャ",
+     "cost": 11
+    },
+    {
+     "op": "device",
+     "t": 7.65,
+     "pos": [
+      7,
+      2
+     ],
+     "value": "Center",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 7.76,
+     "name": "クロージャ",
+     "slot": 2
+    },
+    {
+     "op": "deploy",
+     "t": 8.36,
+     "pos": [
+      7,
+      3
+     ],
+     "facing": "right",
+     "name": "イネス",
+     "cost": 9
+    },
+    {
+     "op": "deploy",
+     "t": 8.64,
+     "pos": [
+      2,
+      0
+     ],
+     "facing": "right",
+     "name": "凛御シルバーアッシュ",
+     "cost": 12
+    },
+    {
+     "op": "skill",
+     "t": 8.75,
+     "name": "凛御シルバーアッシュ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 9.25,
+     "pos": [
+      6,
+      2
+     ],
+     "facing": "right",
+     "name": "マントラ",
+     "cost": 11
+    },
+    {
+     "op": "device",
+     "t": 12.75,
+     "pos": [
+      0,
+      4
+     ],
+     "value": "Knife",
+     "cost": 20
+    },
+    {
+     "op": "device",
+     "t": 14.05,
+     "pos": [
+      3,
+      1
+     ],
+     "value": "Highland",
+     "cost": 0
+    },
+    {
+     "op": "retreat",
+     "t": 18.23,
+     "name": "イネス"
+    },
+    {
+     "op": "deploy",
+     "t": 18.98,
+     "pos": [
+      8,
+      2
+     ],
+     "facing": "right",
+     "name": "トラゴーディア",
+     "cost": 15
+    },
+    {
+     "op": "skill",
+     "t": 19.09,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 27.19,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "device",
+     "t": 27.19,
+     "pos": [
+      0,
+      0
+     ],
+     "value": "Knife",
+     "cost": 20
+    },
+    {
+     "op": "skill",
+     "t": 39.02,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "retreat",
+     "t": 39.13,
+     "name": "クロージャ"
+    },
+    {
+     "op": "deploy",
+     "t": 41.36,
+     "pos": [
+      7,
+      0
+     ],
+     "facing": "down",
+     "name": "斬業ホシグマ",
+     "cost": 25
+    },
+    {
+     "op": "retreat",
+     "t": 46.39,
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "op": "deploy",
+     "t": 46.39,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "right",
+     "name": "スズラン",
+     "cost": 15
+    },
+    {
+     "op": "skill",
+     "t": 60.7,
+     "name": "スズラン",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 73.31,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "skill",
+     "t": 105.91,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 111.92,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 112.43,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 113.44,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "skill",
+     "t": 133.15,
+     "stop": true,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 136.56,
+     "name": "サイラッハ"
+    },
+    {
+     "op": "deploy",
+     "t": 136.56,
+     "pos": [
+      4,
+      1
+     ],
+     "facing": "right",
+     "name": "新約エクシア",
+     "cost": 24
+    },
+    {
+     "op": "device",
+     "t": 136.56,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "value": "Delivery",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 145.0,
+     "name": "新約エクシア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 145.61,
+     "name": "新約エクシア"
+    },
+    {
+     "op": "deploy",
+     "t": 145.61,
+     "pos": [
+      6,
+      0
+     ],
+     "facing": "right",
+     "name": "イネス",
+     "cost": 13
+    },
+    {
+     "op": "skill",
+     "t": 145.72,
+     "name": "スズラン",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 153.11,
+     "name": "イネス"
+    },
+    {
+     "op": "deploy",
+     "t": 153.11,
+     "pos": [
+      5,
+      0
+     ],
+     "facing": "right",
+     "name": "アスカロン",
+     "cost": 40
+    },
+    {
+     "op": "device",
+     "t": 153.11,
+     "pos": [
+      6,
+      0
+     ],
+     "value": "Fortune",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 156.82,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 171.58,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 175.99,
+     "name": "スズラン"
+    },
+    {
+     "op": "skill",
+     "t": 185.48,
+     "stop": true,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 196.95,
+     "name": "アスカロン",
+     "slot": 2
+    },
+    {
+     "op": "skill",
+     "t": 197.62,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 197.62,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "name": "凛御シルバーアッシュ",
+     "cost": 18
+    },
+    {
+     "op": "skill",
+     "t": 198.68,
+     "name": "凛御シルバーアッシュ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 199.05,
+     "pos": [
+      8,
+      3
+     ],
+     "facing": "right",
+     "name": "クロージャ",
+     "cost": 19
+    },
+    {
+     "op": "device",
+     "t": 199.05,
+     "pos": [
+      9,
+      3
+     ],
+     "value": "Center",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 199.16,
+     "name": "クロージャ",
+     "slot": 2
+    },
+    {
+     "op": "retreat",
+     "t": 199.74,
+     "name": "クロージャ"
+    },
+    {
+     "op": "deploy",
+     "t": 199.74,
+     "pos": [
+      8,
+      3
+     ],
+     "facing": "left",
+     "name": "ケルシー・エスペランタ",
+     "cost": 18
+    },
+    {
+     "op": "skill",
+     "t": 210.85,
+     "name": "ケルシー・エスペランタ",
+     "slot": 3
+    },
+    {
+     "op": "device",
+     "t": 211.15,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "left",
+     "value": "Anchor",
+     "cost": 3
+    },
+    {
+     "op": "deploy",
+     "t": 212.95,
+     "pos": [
+      4,
+      1
+     ],
+     "facing": "right",
+     "name": "マントラ",
+     "cost": 0
+    },
+    {
+     "op": "deploy",
+     "t": 212.95,
+     "pos": [
+      3,
+      1
+     ],
+     "facing": "right",
+     "name": "トラゴーディア",
+     "cost": 0
+    },
+    {
+     "op": "retreat",
+     "t": 218.08,
+     "name": "ケルシー・エスペランタ"
+    },
+    {
+     "op": "skill",
+     "t": 219.58,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 247.34,
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "op": "deploy",
+     "t": 247.34,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "name": "バグパイプ",
+     "cost": 40
+    },
+    {
+     "op": "skill",
+     "t": 247.45,
+     "name": "バグパイプ",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 249.2,
+     "name": "バグパイプ"
+    },
+    {
+     "op": "skill",
+     "t": 252.4,
+     "name": "アスカロン",
+     "slot": 2
+    },
+    {
+     "op": "deploy",
+     "t": 269.13,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "up",
+     "name": "スズラン",
+     "cost": 22
+    },
+    {
+     "op": "skill",
+     "t": 269.24,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 272.3,
+     "pos": [
+      4,
+      2
+     ],
+     "facing": "left",
+     "name": "サイラッハ",
+     "cost": 15
+    },
+    {
+     "op": "skill",
+     "t": 272.41,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "skill",
+     "t": 281.2,
+     "name": "スズラン",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 284.6,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 299.36,
+     "name": "サイラッハ"
+    },
+    {
+     "op": "deploy",
+     "t": 304.36,
+     "pos": [
+      3,
+      0
+     ],
+     "facing": "right",
+     "name": "イネス",
+     "cost": 18
+    }
+   ]
+  },
+  "remove": {
+   "contract": "five",
+   "loadout": {
+    "サイラッハ": 1,
+    "イネス": 3,
+    "クロージャ": 2,
+    "凛御シルバーアッシュ": 3,
+    "マントラ": 3,
+    "トラゴーディア": 3,
+    "斬業ホシグマ": 3,
+    "スズラン": 3,
+    "新約エクシア": 3,
+    "ケルシー・エスペランタ": 3,
+    "バグパイプ": 3,
+    "エイヤフィヤトラ": 3
+   },
+   "events": [
+    {
+     "op": "deploy",
+     "t": 0.0,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "name": "サイラッハ"
+    },
+    {
+     "op": "deploy",
+     "t": 0.0,
+     "pos": [
+      9,
+      5
+     ],
+     "facing": "left",
+     "name": "イネス"
+    },
+    {
+     "op": "skill",
+     "t": 4.41,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "deploy",
+     "t": 7.65,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "right",
+     "name": "クロージャ"
+    },
+    {
+     "op": "device",
+     "t": 7.65,
+     "pos": [
+      7,
+      2
+     ],
+     "value": "Center",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 7.76,
+     "name": "クロージャ",
+     "slot": 2
+    },
+    {
+     "op": "deploy",
+     "t": 8.36,
+     "pos": [
+      7,
+      3
+     ],
+     "facing": "right",
+     "name": "イネス"
+    },
+    {
+     "op": "deploy",
+     "t": 8.64,
+     "pos": [
+      2,
+      0
+     ],
+     "facing": "right",
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "op": "skill",
+     "t": 8.75,
+     "name": "凛御シルバーアッシュ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 9.25,
+     "pos": [
+      6,
+      2
+     ],
+     "facing": "right",
+     "name": "マントラ"
+    },
+    {
+     "op": "device",
+     "t": 12.75,
+     "pos": [
+      0,
+      4
+     ],
+     "value": "Knife",
+     "cost": 20
+    },
+    {
+     "op": "device",
+     "t": 14.05,
+     "pos": [
+      3,
+      1
+     ],
+     "value": "Highland",
+     "cost": 0
+    },
+    {
+     "op": "retreat",
+     "t": 18.23,
+     "name": "イネス"
+    },
+    {
+     "op": "deploy",
+     "t": 18.98,
+     "pos": [
+      8,
+      2
+     ],
+     "facing": "right",
+     "name": "トラゴーディア"
+    },
+    {
+     "op": "skill",
+     "t": 19.09,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 27.19,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "device",
+     "t": 27.19,
+     "pos": [
+      0,
+      0
+     ],
+     "value": "Knife",
+     "cost": 20
+    },
+    {
+     "op": "skill",
+     "t": 39.02,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "retreat",
+     "t": 39.13,
+     "name": "クロージャ"
+    },
+    {
+     "op": "deploy",
+     "t": 41.36,
+     "pos": [
+      7,
+      0
+     ],
+     "facing": "down",
+     "name": "斬業ホシグマ"
+    },
+    {
+     "op": "retreat",
+     "t": 46.39,
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "op": "deploy",
+     "t": 46.39,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "right",
+     "name": "スズラン"
+    },
+    {
+     "op": "skill",
+     "t": 60.7,
+     "name": "スズラン",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 73.31,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "skill",
+     "t": 105.91,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 111.92,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 112.43,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 113.44,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "skill",
+     "t": 133.15,
+     "stop": true,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 136.56,
+     "name": "サイラッハ"
+    },
+    {
+     "op": "deploy",
+     "t": 136.56,
+     "pos": [
+      4,
+      1
+     ],
+     "facing": "right",
+     "name": "新約エクシア"
+    },
+    {
+     "op": "device",
+     "t": 136.56,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "value": "Delivery",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 145.0,
+     "name": "新約エクシア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 145.61,
+     "name": "新約エクシア"
+    },
+    {
+     "op": "deploy",
+     "t": 145.61,
+     "pos": [
+      6,
+      0
+     ],
+     "facing": "right",
+     "name": "イネス"
+    },
+    {
+     "op": "skill",
+     "t": 145.72,
+     "name": "スズラン",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 153.11,
+     "name": "イネス"
+    },
+    {
+     "op": "device",
+     "t": 153.11,
+     "pos": [
+      6,
+      0
+     ],
+     "value": "Fortune",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 156.82,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 171.58,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 175.99,
+     "name": "スズラン"
+    },
+    {
+     "op": "skill",
+     "t": 185.48,
+     "stop": true,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 197.62,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 197.62,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "op": "skill",
+     "t": 198.68,
+     "name": "凛御シルバーアッシュ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 199.05,
+     "pos": [
+      8,
+      3
+     ],
+     "facing": "right",
+     "name": "クロージャ"
+    },
+    {
+     "op": "device",
+     "t": 199.05,
+     "pos": [
+      9,
+      3
+     ],
+     "value": "Center",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 199.16,
+     "name": "クロージャ",
+     "slot": 2
+    },
+    {
+     "op": "retreat",
+     "t": 199.74,
+     "name": "クロージャ"
+    },
+    {
+     "op": "deploy",
+     "t": 199.74,
+     "pos": [
+      8,
+      3
+     ],
+     "facing": "left",
+     "name": "ケルシー・エスペランタ"
+    },
+    {
+     "op": "skill",
+     "t": 210.85,
+     "name": "ケルシー・エスペランタ",
+     "slot": 3
+    },
+    {
+     "op": "device",
+     "t": 211.15,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "left",
+     "value": "Anchor",
+     "cost": 3
+    },
+    {
+     "op": "deploy",
+     "t": 212.95,
+     "pos": [
+      4,
+      1
+     ],
+     "facing": "right",
+     "name": "マントラ"
+    },
+    {
+     "op": "deploy",
+     "t": 212.95,
+     "pos": [
+      3,
+      1
+     ],
+     "facing": "right",
+     "name": "トラゴーディア"
+    },
+    {
+     "op": "retreat",
+     "t": 218.08,
+     "name": "ケルシー・エスペランタ"
+    },
+    {
+     "op": "skill",
+     "t": 219.58,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 247.34,
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "op": "deploy",
+     "t": 247.34,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "name": "バグパイプ"
+    },
+    {
+     "op": "skill",
+     "t": 247.45,
+     "name": "バグパイプ",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 249.2,
+     "name": "バグパイプ"
+    },
+    {
+     "op": "deploy",
+     "t": 269.13,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "up",
+     "name": "スズラン"
+    },
+    {
+     "op": "skill",
+     "t": 269.24,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 272.3,
+     "pos": [
+      4,
+      2
+     ],
+     "facing": "left",
+     "name": "サイラッハ"
+    },
+    {
+     "op": "skill",
+     "t": 272.41,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "skill",
+     "t": 281.2,
+     "name": "スズラン",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 284.6,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 299.36,
+     "name": "サイラッハ"
+    },
+    {
+     "op": "deploy",
+     "t": 304.36,
+     "pos": [
+      3,
+      0
+     ],
+     "facing": "right",
+     "name": "イネス"
+    }
+   ]
+  },
+  "late": {
+   "contract": "five",
+   "loadout": {
+    "サイラッハ": 1,
+    "イネス": 3,
+    "クロージャ": 2,
+    "凛御シルバーアッシュ": 3,
+    "マントラ": 3,
+    "トラゴーディア": 3,
+    "斬業ホシグマ": 3,
+    "スズラン": 3,
+    "新約エクシア": 3,
+    "ケルシー・エスペランタ": 3,
+    "バグパイプ": 3,
+    "エイヤフィヤトラ": 3
+   },
+   "events": [
+    {
+     "op": "deploy",
+     "t": 0.0,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "name": "サイラッハ"
+    },
+    {
+     "op": "deploy",
+     "t": 0.0,
+     "pos": [
+      9,
+      5
+     ],
+     "facing": "left",
+     "name": "イネス"
+    },
+    {
+     "op": "skill",
+     "t": 4.41,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "deploy",
+     "t": 7.65,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "right",
+     "name": "クロージャ"
+    },
+    {
+     "op": "device",
+     "t": 7.65,
+     "pos": [
+      7,
+      2
+     ],
+     "value": "Center",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 7.76,
+     "name": "クロージャ",
+     "slot": 2
+    },
+    {
+     "op": "deploy",
+     "t": 8.36,
+     "pos": [
+      7,
+      3
+     ],
+     "facing": "right",
+     "name": "イネス"
+    },
+    {
+     "op": "deploy",
+     "t": 8.64,
+     "pos": [
+      2,
+      0
+     ],
+     "facing": "right",
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "op": "skill",
+     "t": 8.75,
+     "name": "凛御シルバーアッシュ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 9.25,
+     "pos": [
+      6,
+      2
+     ],
+     "facing": "right",
+     "name": "マントラ"
+    },
+    {
+     "op": "device",
+     "t": 12.75,
+     "pos": [
+      0,
+      4
+     ],
+     "value": "Knife",
+     "cost": 20
+    },
+    {
+     "op": "device",
+     "t": 14.05,
+     "pos": [
+      3,
+      1
+     ],
+     "value": "Highland",
+     "cost": 0
+    },
+    {
+     "op": "retreat",
+     "t": 18.23,
+     "name": "イネス"
+    },
+    {
+     "op": "deploy",
+     "t": 18.98,
+     "pos": [
+      8,
+      2
+     ],
+     "facing": "right",
+     "name": "トラゴーディア"
+    },
+    {
+     "op": "skill",
+     "t": 19.09,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 27.19,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "device",
+     "t": 27.19,
+     "pos": [
+      0,
+      0
+     ],
+     "value": "Knife",
+     "cost": 20
+    },
+    {
+     "op": "skill",
+     "t": 39.02,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "retreat",
+     "t": 39.13,
+     "name": "クロージャ"
+    },
+    {
+     "op": "deploy",
+     "t": 41.36,
+     "pos": [
+      7,
+      0
+     ],
+     "facing": "down",
+     "name": "斬業ホシグマ"
+    },
+    {
+     "op": "retreat",
+     "t": 46.39,
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "op": "deploy",
+     "t": 46.39,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "right",
+     "name": "スズラン"
+    },
+    {
+     "op": "skill",
+     "t": 60.7,
+     "name": "スズラン",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 73.31,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "skill",
+     "t": 105.91,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 111.92,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 112.43,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 113.44,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "skill",
+     "t": 133.15,
+     "stop": true,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 136.56,
+     "name": "サイラッハ"
+    },
+    {
+     "op": "deploy",
+     "t": 136.56,
+     "pos": [
+      4,
+      1
+     ],
+     "facing": "right",
+     "name": "新約エクシア"
+    },
+    {
+     "op": "device",
+     "t": 136.56,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "value": "Delivery",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 145.0,
+     "name": "新約エクシア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 145.61,
+     "name": "新約エクシア"
+    },
+    {
+     "op": "deploy",
+     "t": 145.61,
+     "pos": [
+      6,
+      0
+     ],
+     "facing": "right",
+     "name": "イネス"
+    },
+    {
+     "op": "skill",
+     "t": 145.72,
+     "name": "スズラン",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 153.11,
+     "name": "イネス"
+    },
+    {
+     "op": "device",
+     "t": 153.11,
+     "pos": [
+      6,
+      0
+     ],
+     "value": "Fortune",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 156.82,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 171.58,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 180.49,
+     "name": "スズラン"
+    },
+    {
+     "op": "skill",
+     "t": 182.6,
+     "stop": true,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 197.62,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 197.62,
+     "pos": [
+      5,
+      0
+     ],
+     "facing": "right",
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "op": "skill",
+     "t": 198.68,
+     "name": "凛御シルバーアッシュ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 199.05,
+     "pos": [
+      8,
+      3
+     ],
+     "facing": "right",
+     "name": "クロージャ"
+    },
+    {
+     "op": "device",
+     "t": 199.05,
+     "pos": [
+      9,
+      3
+     ],
+     "value": "Center",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 199.16,
+     "name": "クロージャ",
+     "slot": 2
+    },
+    {
+     "op": "retreat",
+     "t": 199.74,
+     "name": "クロージャ"
+    },
+    {
+     "op": "deploy",
+     "t": 199.74,
+     "pos": [
+      8,
+      3
+     ],
+     "facing": "left",
+     "name": "ケルシー・エスペランタ"
+    },
+    {
+     "op": "skill",
+     "t": 210.85,
+     "name": "ケルシー・エスペランタ",
+     "slot": 3
+    },
+    {
+     "op": "device",
+     "t": 211.15,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "left",
+     "value": "Anchor",
+     "cost": 3
+    },
+    {
+     "op": "deploy",
+     "t": 212.95,
+     "pos": [
+      4,
+      1
+     ],
+     "facing": "right",
+     "name": "マントラ"
+    },
+    {
+     "op": "deploy",
+     "t": 212.95,
+     "pos": [
+      3,
+      1
+     ],
+     "facing": "right",
+     "name": "トラゴーディア"
+    },
+    {
+     "op": "retreat",
+     "t": 218.08,
+     "name": "ケルシー・エスペランタ"
+    },
+    {
+     "op": "skill",
+     "t": 219.58,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 247.34,
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "op": "deploy",
+     "t": 247.34,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "name": "バグパイプ"
+    },
+    {
+     "op": "skill",
+     "t": 247.45,
+     "name": "バグパイプ",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 249.2,
+     "name": "バグパイプ"
+    },
+    {
+     "op": "skill",
+     "t": 269.24,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 272.3,
+     "pos": [
+      4,
+      2
+     ],
+     "facing": "left",
+     "name": "サイラッハ"
+    },
+    {
+     "op": "skill",
+     "t": 272.41,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "deploy",
+     "t": 273.63,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "up",
+     "name": "スズラン"
+    },
+    {
+     "op": "skill",
+     "t": 284.6,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 285.7,
+     "name": "スズラン",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 299.36,
+     "name": "サイラッハ"
+    },
+    {
+     "op": "deploy",
+     "t": 304.36,
+     "pos": [
+      3,
+      0
+     ],
+     "facing": "right",
+     "name": "イネス"
+    }
+   ]
+  },
+  "full_late": {
+   "contract": "five",
+   "loadout": {
+    "サイラッハ": 1,
+    "イネス": 3,
+    "クロージャ": 2,
+    "凛御シルバーアッシュ": 3,
+    "マントラ": 3,
+    "トラゴーディア": 3,
+    "斬業ホシグマ": 3,
+    "スズラン": 3,
+    "新約エクシア": 3,
+    "アスカロン": 2,
+    "ケルシー・エスペランタ": 3,
+    "バグパイプ": 3,
+    "エイヤフィヤトラ": 3
+   },
+   "events": [
+    {
+     "op": "deploy",
+     "t": 0.0,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "name": "サイラッハ"
+    },
+    {
+     "op": "deploy",
+     "t": 0.0,
+     "pos": [
+      9,
+      5
+     ],
+     "facing": "left",
+     "name": "イネス"
+    },
+    {
+     "op": "skill",
+     "t": 4.41,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "deploy",
+     "t": 7.65,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "right",
+     "name": "クロージャ"
+    },
+    {
+     "op": "device",
+     "t": 7.65,
+     "pos": [
+      7,
+      2
+     ],
+     "value": "Center",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 7.76,
+     "name": "クロージャ",
+     "slot": 2
+    },
+    {
+     "op": "deploy",
+     "t": 8.36,
+     "pos": [
+      7,
+      3
+     ],
+     "facing": "right",
+     "name": "イネス"
+    },
+    {
+     "op": "deploy",
+     "t": 8.64,
+     "pos": [
+      2,
+      0
+     ],
+     "facing": "right",
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "op": "skill",
+     "t": 8.75,
+     "name": "凛御シルバーアッシュ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 9.25,
+     "pos": [
+      6,
+      2
+     ],
+     "facing": "right",
+     "name": "マントラ"
+    },
+    {
+     "op": "device",
+     "t": 12.75,
+     "pos": [
+      0,
+      4
+     ],
+     "value": "Knife",
+     "cost": 20
+    },
+    {
+     "op": "device",
+     "t": 14.05,
+     "pos": [
+      3,
+      1
+     ],
+     "value": "Highland",
+     "cost": 0
+    },
+    {
+     "op": "retreat",
+     "t": 18.23,
+     "name": "イネス"
+    },
+    {
+     "op": "deploy",
+     "t": 18.98,
+     "pos": [
+      8,
+      2
+     ],
+     "facing": "right",
+     "name": "トラゴーディア"
+    },
+    {
+     "op": "skill",
+     "t": 19.09,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 27.19,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "device",
+     "t": 27.19,
+     "pos": [
+      0,
+      0
+     ],
+     "value": "Knife",
+     "cost": 20
+    },
+    {
+     "op": "skill",
+     "t": 39.02,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "retreat",
+     "t": 39.13,
+     "name": "クロージャ"
+    },
+    {
+     "op": "deploy",
+     "t": 41.36,
+     "pos": [
+      7,
+      0
+     ],
+     "facing": "down",
+     "name": "斬業ホシグマ"
+    },
+    {
+     "op": "retreat",
+     "t": 46.39,
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "op": "deploy",
+     "t": 46.39,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "right",
+     "name": "スズラン"
+    },
+    {
+     "op": "skill",
+     "t": 60.7,
+     "name": "スズラン",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 73.31,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "skill",
+     "t": 105.91,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 111.92,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 112.43,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 113.44,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "skill",
+     "t": 133.15,
+     "stop": true,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 136.56,
+     "name": "サイラッハ"
+    },
+    {
+     "op": "deploy",
+     "t": 136.56,
+     "pos": [
+      4,
+      1
+     ],
+     "facing": "right",
+     "name": "新約エクシア"
+    },
+    {
+     "op": "device",
+     "t": 136.56,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "value": "Delivery",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 145.0,
+     "name": "新約エクシア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 145.61,
+     "name": "新約エクシア"
+    },
+    {
+     "op": "deploy",
+     "t": 145.61,
+     "pos": [
+      6,
+      0
+     ],
+     "facing": "right",
+     "name": "イネス"
+    },
+    {
+     "op": "skill",
+     "t": 145.72,
+     "name": "スズラン",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 153.11,
+     "name": "イネス"
+    },
+    {
+     "op": "deploy",
+     "t": 153.11,
+     "pos": [
+      5,
+      0
+     ],
+     "facing": "right",
+     "name": "アスカロン"
+    },
+    {
+     "op": "device",
+     "t": 153.11,
+     "pos": [
+      6,
+      0
+     ],
+     "value": "Fortune",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 156.82,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 171.58,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 177.99,
+     "name": "スズラン"
+    },
+    {
+     "op": "skill",
+     "t": 182.1,
+     "stop": true,
+     "name": "斬業ホシグマ",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 196.95,
+     "name": "アスカロン",
+     "slot": 2
+    },
+    {
+     "op": "skill",
+     "t": 197.62,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 197.62,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "op": "skill",
+     "t": 198.68,
+     "name": "凛御シルバーアッシュ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 199.05,
+     "pos": [
+      8,
+      3
+     ],
+     "facing": "right",
+     "name": "クロージャ"
+    },
+    {
+     "op": "device",
+     "t": 199.05,
+     "pos": [
+      9,
+      3
+     ],
+     "value": "Center",
+     "cost": 0
+    },
+    {
+     "op": "skill",
+     "t": 199.16,
+     "name": "クロージャ",
+     "slot": 2
+    },
+    {
+     "op": "retreat",
+     "t": 199.74,
+     "name": "クロージャ"
+    },
+    {
+     "op": "deploy",
+     "t": 199.74,
+     "pos": [
+      8,
+      3
+     ],
+     "facing": "left",
+     "name": "ケルシー・エスペランタ"
+    },
+    {
+     "op": "skill",
+     "t": 210.85,
+     "name": "ケルシー・エスペランタ",
+     "slot": 3
+    },
+    {
+     "op": "device",
+     "t": 211.15,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "left",
+     "value": "Anchor",
+     "cost": 3
+    },
+    {
+     "op": "deploy",
+     "t": 212.95,
+     "pos": [
+      4,
+      1
+     ],
+     "facing": "right",
+     "name": "マントラ"
+    },
+    {
+     "op": "deploy",
+     "t": 212.95,
+     "pos": [
+      3,
+      1
+     ],
+     "facing": "right",
+     "name": "トラゴーディア"
+    },
+    {
+     "op": "retreat",
+     "t": 218.08,
+     "name": "ケルシー・エスペランタ"
+    },
+    {
+     "op": "skill",
+     "t": 219.58,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 247.34,
+     "name": "凛御シルバーアッシュ"
+    },
+    {
+     "op": "deploy",
+     "t": 247.34,
+     "pos": [
+      6,
+      1
+     ],
+     "facing": "right",
+     "name": "バグパイプ"
+    },
+    {
+     "op": "skill",
+     "t": 247.45,
+     "name": "バグパイプ",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 249.2,
+     "name": "バグパイプ"
+    },
+    {
+     "op": "skill",
+     "t": 252.4,
+     "name": "アスカロン",
+     "slot": 2
+    },
+    {
+     "op": "skill",
+     "t": 269.24,
+     "name": "マントラ",
+     "slot": 3
+    },
+    {
+     "op": "deploy",
+     "t": 271.13,
+     "pos": [
+      5,
+      2
+     ],
+     "facing": "up",
+     "name": "スズラン"
+    },
+    {
+     "op": "deploy",
+     "t": 272.3,
+     "pos": [
+      4,
+      2
+     ],
+     "facing": "left",
+     "name": "サイラッハ"
+    },
+    {
+     "op": "skill",
+     "t": 272.41,
+     "name": "サイラッハ",
+     "slot": 1
+    },
+    {
+     "op": "skill",
+     "t": 283.2,
+     "name": "スズラン",
+     "slot": 3
+    },
+    {
+     "op": "skill",
+     "t": 284.6,
+     "name": "トラゴーディア",
+     "slot": 3
+    },
+    {
+     "op": "retreat",
+     "t": 299.36,
+     "name": "サイラッハ"
+    },
+    {
+     "op": "deploy",
+     "t": 304.36,
+     "pos": [
+      3,
+      0
+     ],
+     "facing": "right",
+     "name": "イネス"
+    }
+   ]
+  }
+ },
+ "results": {
+  "full": [
+   {
+    "seed": 28000,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 40,
+    "total": 71,
+    "kills": 26,
+    "life": 1,
+    "finish": null,
+    "end": 171.58,
+    "leak": [],
+    "errors": [
+     {
+      "t": 171.58,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 171.58,
+       "name": "トラゴーディア",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 5,
+    "slots": 1,
+    "n": 49,
+    "abs_error": [
+     52,
+     22,
+     7
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28001,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 44,
+    "total": 71,
+    "kills": 28,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 4,
+    "n": 57,
+    "abs_error": [
+     80,
+     50,
+     12
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "操戈": 2,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28002,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 44,
+    "total": 71,
+    "kills": 28,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 4,
+    "n": 57,
+    "abs_error": [
+     78,
+     50,
+     12
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "操戈": 2,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28003,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 52,
+    "total": 71,
+    "kills": 37,
+    "life": 0,
+    "finish": null,
+    "end": 206.4,
+    "leak": [
+     {
+      "t": 206.4,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 28107.4,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 4,
+    "slots": 1,
+    "n": 63,
+    "abs_error": [
+     95,
+     21,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28004,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 52,
+    "total": 71,
+    "kills": 36,
+    "life": 0,
+    "finish": null,
+    "end": 205.7,
+    "leak": [
+     {
+      "t": 205.7,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 28478.3,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 4,
+    "slots": 1,
+    "n": 63,
+    "abs_error": [
+     90,
+     22,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28005,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 52,
+    "total": 71,
+    "kills": 36,
+    "life": 0,
+    "finish": null,
+    "end": 205.7,
+    "leak": [
+     {
+      "t": 205.7,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 28478.3,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 4,
+    "slots": 1,
+    "n": 63,
+    "abs_error": [
+     90,
+     22,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28006,
+    "strict": "INVALID",
+    "prefix": "VICTORY",
+    "executed": 69,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 299.1,
+    "end": 299.1,
+    "leak": [],
+    "errors": [
+     {
+      "t": 299.36,
+      "reason": "operation after clear",
+      "action": {
+       "op": "retreat",
+       "t": 299.36,
+       "name": "サイラッハ"
+      }
+     }
+    ],
+    "dp": 25,
+    "slots": 0,
+    "n": 87,
+    "abs_error": [
+     91,
+     44,
+     5
+    ],
+    "t56": 296.7,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 10,
+     "操戈": 36,
+     "浪裏玄跳": 3
+    },
+    "remaining": {
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28007,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 35,
+    "total": 71,
+    "kills": 23,
+    "life": 0,
+    "finish": null,
+    "end": 145.7,
+    "leak": [
+     {
+      "t": 145.7,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 1565.8,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 25,
+    "slots": 0,
+    "n": 42,
+    "abs_error": [
+     34,
+     15,
+     1
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28008,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 33,
+    "total": 71,
+    "kills": 23,
+    "life": 0,
+    "finish": null,
+    "end": 145.5,
+    "leak": [
+     {
+      "t": 145.5,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 2044.7,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 36,
+    "slots": 0,
+    "n": 41,
+    "abs_error": [
+     29,
+     15,
+     1
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28009,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 40,
+    "total": 71,
+    "kills": 26,
+    "life": 1,
+    "finish": null,
+    "end": 171.58,
+    "leak": [],
+    "errors": [
+     {
+      "t": 171.58,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 171.58,
+       "name": "トラゴーディア",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 5,
+    "slots": 1,
+    "n": 49,
+    "abs_error": [
+     52,
+     22,
+     7
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28010,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 52,
+    "total": 71,
+    "kills": 36,
+    "life": 0,
+    "finish": null,
+    "end": 205.7,
+    "leak": [
+     {
+      "t": 205.7,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 28478.3,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 4,
+    "slots": 1,
+    "n": 63,
+    "abs_error": [
+     82,
+     22,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28011,
+    "strict": "INVALID",
+    "prefix": "VICTORY",
+    "executed": 70,
+    "total": 71,
+    "kills": 57,
+    "life": 1,
+    "finish": 300.0,
+    "end": 300.0,
+    "leak": [],
+    "errors": [
+     {
+      "t": 304.36,
+      "reason": "operation after clear",
+      "action": {
+       "op": "deploy",
+       "t": 304.36,
+       "pos": [
+        3,
+        0
+       ],
+       "facing": "right",
+       "name": "イネス",
+       "cost": 18
+      }
+     }
+    ],
+    "dp": 31,
+    "slots": 1,
+    "n": 89,
+    "abs_error": [
+     83,
+     39,
+     5
+    ],
+    "t56": 296.3,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 9,
+     "操戈": 34,
+     "浪裏玄跳": 2
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28012,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 52,
+    "total": 71,
+    "kills": 36,
+    "life": 0,
+    "finish": null,
+    "end": 205.7,
+    "leak": [
+     {
+      "t": 205.7,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 28478.3,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 4,
+    "slots": 1,
+    "n": 63,
+    "abs_error": [
+     96,
+     22,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28013,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 40,
+    "total": 71,
+    "kills": 26,
+    "life": 1,
+    "finish": null,
+    "end": 171.58,
+    "leak": [],
+    "errors": [
+     {
+      "t": 171.58,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 171.58,
+       "name": "トラゴーディア",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 5,
+    "slots": 1,
+    "n": 49,
+    "abs_error": [
+     52,
+     22,
+     7
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28014,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 52,
+    "total": 71,
+    "kills": 36,
+    "life": 0,
+    "finish": null,
+    "end": 205.7,
+    "leak": [
+     {
+      "t": 205.7,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 28478.3,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 4,
+    "slots": 1,
+    "n": 63,
+    "abs_error": [
+     90,
+     22,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28015,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 52,
+    "total": 71,
+    "kills": 36,
+    "life": 0,
+    "finish": null,
+    "end": 205.7,
+    "leak": [
+     {
+      "t": 205.7,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 28478.3,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 4,
+    "slots": 1,
+    "n": 63,
+    "abs_error": [
+     82,
+     22,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   }
+  ],
+  "remove": [
+   {
+    "seed": 28000,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 39,
+    "total": 68,
+    "kills": 26,
+    "life": 1,
+    "finish": null,
+    "end": 171.58,
+    "leak": [],
+    "errors": [
+     {
+      "t": 171.58,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 171.58,
+       "name": "トラゴーディア",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 2,
+    "n": 49,
+    "abs_error": [
+     52,
+     202,
+     12
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28001,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 41,
+    "total": 68,
+    "kills": 26,
+    "life": 0,
+    "finish": null,
+    "end": 184.8,
+    "leak": [
+     {
+      "t": 184.8,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 41993.6,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 51,
+    "slots": 3,
+    "n": 51,
+    "abs_error": [
+     58,
+     274,
+     8
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 6,
+     "操戈": 20
+    },
+    "remaining": {
+     "餉事": 1,
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28002,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 41,
+    "total": 68,
+    "kills": 26,
+    "life": 0,
+    "finish": null,
+    "end": 185.0,
+    "leak": [
+     {
+      "t": 185.0,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 41993.6,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 51,
+    "slots": 3,
+    "n": 51,
+    "abs_error": [
+     56,
+     274,
+     8
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 6,
+     "操戈": 20
+    },
+    "remaining": {
+     "餉事": 1,
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28003,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 41,
+    "total": 68,
+    "kills": 26,
+    "life": 0,
+    "finish": null,
+    "end": 184.9,
+    "leak": [
+     {
+      "t": 184.9,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 41993.6,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 48,
+    "slots": 3,
+    "n": 51,
+    "abs_error": [
+     54,
+     252,
+     8
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 6,
+     "操戈": 20
+    },
+    "remaining": {
+     "餉事": 1,
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28004,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 41,
+    "total": 68,
+    "kills": 28,
+    "life": 0,
+    "finish": null,
+    "end": 184.8,
+    "leak": [
+     {
+      "t": 184.8,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 41993.6,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 51,
+    "slots": 3,
+    "n": 51,
+    "abs_error": [
+     58,
+     274,
+     8
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 6,
+     "操戈": 20
+    },
+    "remaining": {
+     "餉事": 1,
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28005,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 41,
+    "total": 68,
+    "kills": 28,
+    "life": 0,
+    "finish": null,
+    "end": 184.8,
+    "leak": [
+     {
+      "t": 184.8,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 41993.6,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 51,
+    "slots": 3,
+    "n": 51,
+    "abs_error": [
+     58,
+     274,
+     8
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 6,
+     "操戈": 20
+    },
+    "remaining": {
+     "餉事": 1,
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28006,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 50,
+    "total": 68,
+    "kills": 39,
+    "life": 0,
+    "finish": null,
+    "end": 209.8,
+    "leak": [
+     {
+      "t": 209.8,
+      "id": 38,
+      "name": "浪裏玄跳",
+      "hp": 46907.5,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 13,
+    "slots": 1,
+    "n": 63,
+    "abs_error": [
+     59,
+     583,
+     22
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 5,
+     "操戈": 20
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": false,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28007,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 35,
+    "total": 68,
+    "kills": 23,
+    "life": 0,
+    "finish": null,
+    "end": 145.7,
+    "leak": [
+     {
+      "t": 145.7,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 1565.8,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 25,
+    "slots": 0,
+    "n": 42,
+    "abs_error": [
+     34,
+     15,
+     1
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28008,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 33,
+    "total": 68,
+    "kills": 23,
+    "life": 0,
+    "finish": null,
+    "end": 145.5,
+    "leak": [
+     {
+      "t": 145.5,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 2044.7,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 36,
+    "slots": 0,
+    "n": 41,
+    "abs_error": [
+     29,
+     15,
+     1
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28009,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 39,
+    "total": 68,
+    "kills": 26,
+    "life": 1,
+    "finish": null,
+    "end": 171.58,
+    "leak": [],
+    "errors": [
+     {
+      "t": 171.58,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 171.58,
+       "name": "トラゴーディア",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 2,
+    "n": 49,
+    "abs_error": [
+     52,
+     202,
+     12
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28010,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 41,
+    "total": 68,
+    "kills": 28,
+    "life": 0,
+    "finish": null,
+    "end": 185.2,
+    "leak": [
+     {
+      "t": 185.2,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 41993.6,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 51,
+    "slots": 3,
+    "n": 51,
+    "abs_error": [
+     50,
+     274,
+     8
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 6,
+     "操戈": 20
+    },
+    "remaining": {
+     "餉事": 1,
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28011,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 52,
+    "total": 68,
+    "kills": 40,
+    "life": 0,
+    "finish": null,
+    "end": 211.3,
+    "leak": [
+     {
+      "t": 211.3,
+      "id": 38,
+      "name": "浪裏玄跳",
+      "hp": 37664.7,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 2,
+    "slots": 3,
+    "n": 66,
+    "abs_error": [
+     65,
+     598,
+     27
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 5,
+     "操戈": 20
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": false,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28012,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 41,
+    "total": 68,
+    "kills": 29,
+    "life": 0,
+    "finish": null,
+    "end": 184.8,
+    "leak": [
+     {
+      "t": 184.8,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 41993.6,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 51,
+    "slots": 3,
+    "n": 51,
+    "abs_error": [
+     64,
+     274,
+     8
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 6,
+     "操戈": 20
+    },
+    "remaining": {
+     "餉事": 1,
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28013,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 39,
+    "total": 68,
+    "kills": 26,
+    "life": 1,
+    "finish": null,
+    "end": 171.58,
+    "leak": [],
+    "errors": [
+     {
+      "t": 171.58,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 171.58,
+       "name": "トラゴーディア",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 2,
+    "n": 49,
+    "abs_error": [
+     52,
+     202,
+     12
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28014,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 41,
+    "total": 68,
+    "kills": 28,
+    "life": 0,
+    "finish": null,
+    "end": 185.0,
+    "leak": [
+     {
+      "t": 185.0,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 41993.6,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 51,
+    "slots": 3,
+    "n": 51,
+    "abs_error": [
+     58,
+     274,
+     8
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 6,
+     "操戈": 20
+    },
+    "remaining": {
+     "餉事": 1,
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28015,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 41,
+    "total": 68,
+    "kills": 28,
+    "life": 0,
+    "finish": null,
+    "end": 184.9,
+    "leak": [
+     {
+      "t": 184.9,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 41993.6,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 51,
+    "slots": 3,
+    "n": 51,
+    "abs_error": [
+     50,
+     274,
+     8
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 6,
+     "操戈": 20
+    },
+    "remaining": {
+     "餉事": 1,
+     "操戈": 8
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   }
+  ],
+  "late": [
+   {
+    "seed": 28000,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 39,
+    "total": 68,
+    "kills": 26,
+    "life": 1,
+    "finish": null,
+    "end": 171.58,
+    "leak": [],
+    "errors": [
+     {
+      "t": 171.58,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 171.58,
+       "name": "トラゴーディア",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 2,
+    "n": 49,
+    "abs_error": [
+     52,
+     202,
+     12
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28001,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 43,
+    "total": 68,
+    "kills": 32,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "occupied or duplicate",
+      "action": {
+       "op": "deploy",
+       "t": 197.62,
+       "pos": [
+        5,
+        0
+       ],
+       "facing": "right",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "dp": 72,
+    "slots": 3,
+    "n": 57,
+    "abs_error": [
+     67,
+     491,
+     16
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 5,
+     "操戈": 20
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": false,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28002,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 54,
+    "total": 68,
+    "kills": 38,
+    "life": 0,
+    "finish": null,
+    "end": 214.5,
+    "leak": [
+     {
+      "t": 214.5,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 7830.5,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 0,
+    "slots": 2,
+    "n": 67,
+    "abs_error": [
+     88,
+     588,
+     31
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 5,
+     "操戈": 20
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": false,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28003,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 54,
+    "total": 68,
+    "kills": 39,
+    "life": 0,
+    "finish": null,
+    "end": 216.4,
+    "leak": [
+     {
+      "t": 216.4,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 12497.0,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 1,
+    "slots": 2,
+    "n": 67,
+    "abs_error": [
+     83,
+     525,
+     28
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 5,
+     "操戈": 20
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": false,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28004,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 43,
+    "total": 68,
+    "kills": 34,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "occupied or duplicate",
+      "action": {
+       "op": "deploy",
+       "t": 197.62,
+       "pos": [
+        5,
+        0
+       ],
+       "facing": "right",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "dp": 72,
+    "slots": 3,
+    "n": 57,
+    "abs_error": [
+     66,
+     491,
+     16
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 5,
+     "操戈": 20
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": false,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28005,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 43,
+    "total": 68,
+    "kills": 33,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "occupied or duplicate",
+      "action": {
+       "op": "deploy",
+       "t": 197.62,
+       "pos": [
+        5,
+        0
+       ],
+       "facing": "right",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "dp": 72,
+    "slots": 3,
+    "n": 57,
+    "abs_error": [
+     65,
+     491,
+     16
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 5,
+     "操戈": 20
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": false,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28006,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 42,
+    "total": 68,
+    "kills": 32,
+    "life": 0,
+    "finish": null,
+    "end": 196.3,
+    "leak": [
+     {
+      "t": 196.3,
+      "id": 34,
+      "name": "浪裏玄跳",
+      "hp": 24123.5,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 72,
+    "slots": 4,
+    "n": 53,
+    "abs_error": [
+     62,
+     339,
+     9
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 5,
+     "操戈": 20
+    },
+    "remaining": {
+     "操戈": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": false,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28007,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 35,
+    "total": 68,
+    "kills": 23,
+    "life": 0,
+    "finish": null,
+    "end": 145.7,
+    "leak": [
+     {
+      "t": 145.7,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 1565.8,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 25,
+    "slots": 0,
+    "n": 42,
+    "abs_error": [
+     34,
+     15,
+     1
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28008,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 33,
+    "total": 68,
+    "kills": 23,
+    "life": 0,
+    "finish": null,
+    "end": 145.5,
+    "leak": [
+     {
+      "t": 145.5,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 2044.7,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 36,
+    "slots": 0,
+    "n": 41,
+    "abs_error": [
+     29,
+     15,
+     1
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28009,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 39,
+    "total": 68,
+    "kills": 26,
+    "life": 1,
+    "finish": null,
+    "end": 171.58,
+    "leak": [],
+    "errors": [
+     {
+      "t": 171.58,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 171.58,
+       "name": "トラゴーディア",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 2,
+    "n": 49,
+    "abs_error": [
+     52,
+     202,
+     12
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28010,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 43,
+    "total": 68,
+    "kills": 33,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "occupied or duplicate",
+      "action": {
+       "op": "deploy",
+       "t": 197.62,
+       "pos": [
+        5,
+        0
+       ],
+       "facing": "right",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "dp": 72,
+    "slots": 3,
+    "n": 57,
+    "abs_error": [
+     55,
+     491,
+     16
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 5,
+     "操戈": 20
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": false,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28011,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 43,
+    "total": 68,
+    "kills": 33,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "occupied or duplicate",
+      "action": {
+       "op": "deploy",
+       "t": 197.62,
+       "pos": [
+        5,
+        0
+       ],
+       "facing": "right",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "dp": 72,
+    "slots": 3,
+    "n": 57,
+    "abs_error": [
+     63,
+     491,
+     16
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 5,
+     "操戈": 20
+    },
+    "remaining": {
+     "操戈": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": false,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28012,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 42,
+    "total": 68,
+    "kills": 30,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 72,
+    "slots": 5,
+    "n": 57,
+    "abs_error": [
+     78,
+     491,
+     24
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 5,
+     "操戈": 20
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": false,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28013,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 39,
+    "total": 68,
+    "kills": 26,
+    "life": 1,
+    "finish": null,
+    "end": 171.58,
+    "leak": [],
+    "errors": [
+     {
+      "t": 171.58,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 171.58,
+       "name": "トラゴーディア",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 2,
+    "n": 49,
+    "abs_error": [
+     52,
+     202,
+     12
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28014,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 43,
+    "total": 68,
+    "kills": 34,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "occupied or duplicate",
+      "action": {
+       "op": "deploy",
+       "t": 197.62,
+       "pos": [
+        5,
+        0
+       ],
+       "facing": "right",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "dp": 72,
+    "slots": 3,
+    "n": 57,
+    "abs_error": [
+     66,
+     491,
+     16
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 5,
+     "操戈": 20
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": false,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28015,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 54,
+    "total": 68,
+    "kills": 38,
+    "life": 0,
+    "finish": null,
+    "end": 216.55,
+    "leak": [
+     {
+      "t": 216.55,
+      "id": 45,
+      "name": "浪裏玄跳",
+      "hp": 65586.9,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 1,
+    "slots": 2,
+    "n": 67,
+    "abs_error": [
+     77,
+     591,
+     28
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 5,
+     "操戈": 20
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": false,
+      "frog": false
+     }
+    ]
+   }
+  ],
+  "full_late": [
+   {
+    "seed": 28000,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 40,
+    "total": 71,
+    "kills": 26,
+    "life": 1,
+    "finish": null,
+    "end": 171.58,
+    "leak": [],
+    "errors": [
+     {
+      "t": 171.58,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 171.58,
+       "name": "トラゴーディア",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 5,
+    "slots": 1,
+    "n": 49,
+    "abs_error": [
+     52,
+     22,
+     7
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28001,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 44,
+    "total": 71,
+    "kills": 29,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 4,
+    "n": 57,
+    "abs_error": [
+     76,
+     57,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28002,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 44,
+    "total": 71,
+    "kills": 29,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 4,
+    "n": 57,
+    "abs_error": [
+     74,
+     57,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28003,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 44,
+    "total": 71,
+    "kills": 30,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 4,
+    "n": 57,
+    "abs_error": [
+     66,
+     56,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "操戈": 1,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28004,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 44,
+    "total": 71,
+    "kills": 30,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 4,
+    "n": 57,
+    "abs_error": [
+     68,
+     57,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "操戈": 2,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28005,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 44,
+    "total": 71,
+    "kills": 30,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 4,
+    "n": 57,
+    "abs_error": [
+     68,
+     57,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "操戈": 2,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28006,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 67,
+    "total": 71,
+    "kills": 52,
+    "life": 0,
+    "finish": null,
+    "end": 279.4,
+    "leak": [
+     {
+      "t": 279.4,
+      "id": 92,
+      "name": "浪裏玄跳",
+      "hp": 23245.9,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 16,
+    "slots": 0,
+    "n": 84,
+    "abs_error": [
+     90,
+     103,
+     8
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 9,
+     "操戈": 34,
+     "浪裏玄跳": 2
+    },
+    "remaining": {
+     "操戈": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28007,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 35,
+    "total": 71,
+    "kills": 23,
+    "life": 0,
+    "finish": null,
+    "end": 145.7,
+    "leak": [
+     {
+      "t": 145.7,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 1565.8,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 25,
+    "slots": 0,
+    "n": 42,
+    "abs_error": [
+     34,
+     15,
+     1
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28008,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 33,
+    "total": 71,
+    "kills": 23,
+    "life": 0,
+    "finish": null,
+    "end": 145.5,
+    "leak": [
+     {
+      "t": 145.5,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 2044.7,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 36,
+    "slots": 0,
+    "n": 41,
+    "abs_error": [
+     29,
+     15,
+     1
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28009,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 40,
+    "total": 71,
+    "kills": 26,
+    "life": 1,
+    "finish": null,
+    "end": 171.58,
+    "leak": [],
+    "errors": [
+     {
+      "t": 171.58,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 171.58,
+       "name": "トラゴーディア",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 5,
+    "slots": 1,
+    "n": 49,
+    "abs_error": [
+     52,
+     22,
+     7
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28010,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 44,
+    "total": 71,
+    "kills": 30,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 4,
+    "n": 57,
+    "abs_error": [
+     60,
+     57,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "操戈": 2,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28011,
+    "strict": "DEFEAT",
+    "prefix": "DEFEAT",
+    "executed": 67,
+    "total": 71,
+    "kills": 51,
+    "life": 0,
+    "finish": null,
+    "end": 281.1,
+    "leak": [
+     {
+      "t": 281.1,
+      "id": 92,
+      "name": "浪裏玄跳",
+      "hp": 23093.6,
+      "pos": [
+       4,
+       -1
+      ]
+     }
+    ],
+    "errors": [],
+    "dp": 19,
+    "slots": 0,
+    "n": 84,
+    "abs_error": [
+     80,
+     103,
+     8
+    ],
+    "t56": null,
+    "alive192": [
+     "トラゴーディア",
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 9,
+     "操戈": 34,
+     "浪裏玄跳": 2
+    },
+    "remaining": {},
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28012,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 44,
+    "total": 71,
+    "kills": 30,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 4,
+    "n": 57,
+    "abs_error": [
+     76,
+     57,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "操戈": 2,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28013,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 40,
+    "total": 71,
+    "kills": 26,
+    "life": 1,
+    "finish": null,
+    "end": 171.58,
+    "leak": [],
+    "errors": [
+     {
+      "t": 171.58,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 171.58,
+       "name": "トラゴーディア",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 5,
+    "slots": 1,
+    "n": 49,
+    "abs_error": [
+     52,
+     22,
+     7
+    ],
+    "t56": null,
+    "alive192": null,
+    "extra": {
+     "餉事": 4,
+     "操戈": 12
+    },
+    "remaining": {},
+    "stamps": []
+   },
+   {
+    "seed": 28014,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 44,
+    "total": 71,
+    "kills": 30,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 4,
+    "n": 57,
+    "abs_error": [
+     68,
+     57,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "操戈": 2,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   },
+   {
+    "seed": 28015,
+    "strict": "INVALID",
+    "prefix": "INVALID",
+    "executed": 44,
+    "total": 71,
+    "kills": 30,
+    "life": 1,
+    "finish": null,
+    "end": 197.62,
+    "leak": [],
+    "errors": [
+     {
+      "t": 197.62,
+      "reason": "absent or wrong slot",
+      "action": {
+       "op": "skill",
+       "t": 197.62,
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "dp": 41,
+    "slots": 4,
+    "n": 57,
+    "abs_error": [
+     60,
+     57,
+     15
+    ],
+    "t56": null,
+    "alive192": [
+     "斬業ホシグマ"
+    ],
+    "extra": {
+     "餉事": 6,
+     "操戈": 20,
+     "浪裏玄跳": 1
+    },
+    "remaining": {
+     "操戈": 2,
+     "浪裏玄跳": 1
+    },
+    "stamps": [
+     {
+      "t": 180.0,
+      "upper": true,
+      "frog": false
+     }
+    ]
+   }
+  ]
+ },
+ "options": {
+  "cage_contract": false
+ }
+}

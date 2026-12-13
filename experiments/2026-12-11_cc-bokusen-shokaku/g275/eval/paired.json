@@ -1,0 +1,1922 @@
+{
+ "development": {
+  "A": {
+   "total": 10,
+   "matched": 10,
+   "different": 6,
+   "hit": 1,
+   "valid": {
+    "n": 1,
+    "mean": 1
+   },
+   "groups": {
+    "配置者集合": {
+     "n": 4,
+     "mean": 0.25
+    },
+    "スキル・時刻": {
+     "n": 2,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 4,
+     "eligible": 1,
+     "top": 2,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 4,
+     "eligible": 1,
+     "top": 2,
+     "rho": 0.7746,
+     "retained": 1,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "140": {
+     "n": 4,
+     "eligible": 1,
+     "top": 2,
+     "rho": null,
+     "retained": 0.5,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "150": {
+     "n": 3,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": 0.33333,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "160": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "AR": {
+   "total": 10,
+   "matched": 10,
+   "different": 6,
+   "hit": 1,
+   "valid": {
+    "n": 1,
+    "mean": 1
+   },
+   "groups": {
+    "配置者集合": {
+     "n": 4,
+     "mean": 0.25
+    },
+    "スキル・時刻": {
+     "n": 2,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 4,
+     "eligible": 1,
+     "top": 2,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 4,
+     "eligible": 1,
+     "top": 2,
+     "rho": 0.7746,
+     "retained": 1,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "140": {
+     "n": 4,
+     "eligible": 1,
+     "top": 2,
+     "rho": null,
+     "retained": 0.5,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "150": {
+     "n": 3,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": 0.33333,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "160": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "B": {
+   "total": 10,
+   "matched": 10,
+   "different": 6,
+   "hit": 0,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {
+    "配置者集合": {
+     "n": 4,
+     "mean": 0
+    },
+    "スキル・時刻": {
+     "n": 2,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 4,
+     "eligible": 0,
+     "top": 2,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 4,
+     "eligible": 0,
+     "top": 2,
+     "rho": null,
+     "retained": 0.5,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "140": {
+     "n": 4,
+     "eligible": 0,
+     "top": 2,
+     "rho": null,
+     "retained": 0.5,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "150": {
+     "n": 3,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": 0.33333,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "160": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "C": {
+   "total": 10,
+   "matched": 10,
+   "different": 6,
+   "hit": 2,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {
+    "配置者集合": {
+     "n": 4,
+     "mean": 0.5
+    },
+    "スキル・時刻": {
+     "n": 2,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 4,
+     "eligible": 1,
+     "top": 2,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 4,
+     "eligible": 0,
+     "top": 2,
+     "rho": 0.33333,
+     "retained": 0.66667,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "140": {
+     "n": 4,
+     "eligible": 0,
+     "top": 2,
+     "rho": 0.33333,
+     "retained": 0.66667,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "150": {
+     "n": 3,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": 0.33333,
+     "retained_valid": 0,
+     "best": [
+      "seven23"
+     ]
+    },
+    "160": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "中央値": {
+   "total": 10,
+   "matched": 10,
+   "different": 6,
+   "hit": 0,
+   "valid": null,
+   "groups": {
+    "配置者集合": {
+     "n": 4,
+     "mean": 0
+    },
+    "スキル・時刻": {
+     "n": 2,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 4,
+     "eligible": null,
+     "top": 2,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 4,
+     "eligible": null,
+     "top": 2,
+     "rho": null,
+     "retained": 0.5,
+     "retained_valid": null,
+     "best": [
+      "seven23"
+     ]
+    },
+    "140": {
+     "n": 4,
+     "eligible": null,
+     "top": 2,
+     "rho": -0.33333,
+     "retained": 0.33333,
+     "retained_valid": null,
+     "best": [
+      "seven23"
+     ]
+    },
+    "150": {
+     "n": 3,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": 0.33333,
+     "retained_valid": null,
+     "best": [
+      "seven23"
+     ]
+    },
+    "160": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "最近傍": {
+   "total": 10,
+   "matched": 10,
+   "different": 6,
+   "hit": 1,
+   "valid": null,
+   "groups": {
+    "配置者集合": {
+     "n": 4,
+     "mean": 0.25
+    },
+    "スキル・時刻": {
+     "n": 2,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 4,
+     "eligible": null,
+     "top": 2,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 4,
+     "eligible": null,
+     "top": 2,
+     "rho": null,
+     "retained": 0.5,
+     "retained_valid": null,
+     "best": [
+      "seven23"
+     ]
+    },
+    "140": {
+     "n": 4,
+     "eligible": null,
+     "top": 2,
+     "rho": 0.33333,
+     "retained": 0.66667,
+     "retained_valid": null,
+     "best": [
+      "seven23"
+     ]
+    },
+    "150": {
+     "n": 3,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": 0.33333,
+     "retained_valid": null,
+     "best": [
+      "seven23"
+     ]
+    },
+    "160": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "平均": {
+   "total": 10,
+   "matched": 10,
+   "different": 6,
+   "hit": 0,
+   "valid": null,
+   "groups": {
+    "配置者集合": {
+     "n": 4,
+     "mean": 0
+    },
+    "スキル・時刻": {
+     "n": 2,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 4,
+     "eligible": null,
+     "top": 2,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 4,
+     "eligible": null,
+     "top": 2,
+     "rho": -1.0,
+     "retained": 0,
+     "retained_valid": null,
+     "best": [
+      "seven23"
+     ]
+    },
+    "140": {
+     "n": 4,
+     "eligible": null,
+     "top": 2,
+     "rho": -0.8165,
+     "retained": 0,
+     "retained_valid": null,
+     "best": [
+      "seven23"
+     ]
+    },
+    "150": {
+     "n": 3,
+     "eligible": null,
+     "top": 1,
+     "rho": -1.0,
+     "retained": 0,
+     "retained_valid": null,
+     "best": [
+      "seven23"
+     ]
+    },
+    "160": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  }
+ },
+ "validation": {
+  "A": {
+   "total": 55,
+   "matched": 45,
+   "different": 27,
+   "hit": 17,
+   "valid": {
+    "n": 9,
+    "mean": 0.77778
+   },
+   "groups": {
+    "スキル・時刻": {
+     "n": 6,
+     "mean": 0.33333
+    },
+    "配置者集合": {
+     "n": 18,
+     "mean": 0.72222
+    },
+    "座標・向き": {
+     "n": 3,
+     "mean": 0.66667
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 9,
+     "eligible": 5,
+     "top": 3,
+     "rho": 1.0,
+     "retained": 0.375,
+     "retained_valid": 0.375,
+     "best": [
+      "A01",
+      "A03",
+      "A05",
+      "D01",
+      "D03",
+      "E02",
+      "E04",
+      "E06"
+     ]
+    },
+    "120": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "B": {
+   "total": 55,
+   "matched": 45,
+   "different": 27,
+   "hit": 0,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {
+    "スキル・時刻": {
+     "n": 6,
+     "mean": 0
+    },
+    "配置者集合": {
+     "n": 18,
+     "mean": 0
+    },
+    "座標・向き": {
+     "n": 3,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 9,
+     "eligible": 0,
+     "top": 3,
+     "rho": null,
+     "retained": 0.33333,
+     "retained_valid": 0,
+     "best": [
+      "A01",
+      "A03",
+      "A05",
+      "D01",
+      "D03",
+      "E02",
+      "E04",
+      "E06"
+     ]
+    },
+    "120": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "C": {
+   "total": 55,
+   "matched": 45,
+   "different": 27,
+   "hit": 17,
+   "valid": {
+    "n": 13,
+    "mean": 0.76923
+   },
+   "groups": {
+    "スキル・時刻": {
+     "n": 6,
+     "mean": 0.33333
+    },
+    "配置者集合": {
+     "n": 18,
+     "mean": 0.72222
+    },
+    "座標・向き": {
+     "n": 3,
+     "mean": 0.66667
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 9,
+     "eligible": 6,
+     "top": 3,
+     "rho": 1.0,
+     "retained": 0.375,
+     "retained_valid": 0.375,
+     "best": [
+      "A01",
+      "A03",
+      "A05",
+      "D01",
+      "D03",
+      "E02",
+      "E04",
+      "E06"
+     ]
+    },
+    "120": {
+     "n": 2,
+     "eligible": 1,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 2,
+     "eligible": 1,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "中央値": {
+   "total": 55,
+   "matched": 45,
+   "different": 27,
+   "hit": 0,
+   "valid": null,
+   "groups": {
+    "スキル・時刻": {
+     "n": 6,
+     "mean": 0
+    },
+    "配置者集合": {
+     "n": 18,
+     "mean": 0
+    },
+    "座標・向き": {
+     "n": 3,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 9,
+     "eligible": null,
+     "top": 3,
+     "rho": null,
+     "retained": 0.33333,
+     "retained_valid": null,
+     "best": [
+      "A01",
+      "A03",
+      "A05",
+      "D01",
+      "D03",
+      "E02",
+      "E04",
+      "E06"
+     ]
+    },
+    "120": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "最近傍": {
+   "total": 55,
+   "matched": 45,
+   "different": 27,
+   "hit": 5,
+   "valid": null,
+   "groups": {
+    "スキル・時刻": {
+     "n": 6,
+     "mean": 0
+    },
+    "配置者集合": {
+     "n": 18,
+     "mean": 0.27778
+    },
+    "座標・向き": {
+     "n": 3,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 9,
+     "eligible": null,
+     "top": 3,
+     "rho": null,
+     "retained": 0.33333,
+     "retained_valid": null,
+     "best": [
+      "A01",
+      "A03",
+      "A05",
+      "D01",
+      "D03",
+      "E02",
+      "E04",
+      "E06"
+     ]
+    },
+    "120": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "平均": {
+   "total": 55,
+   "matched": 45,
+   "different": 27,
+   "hit": 0,
+   "valid": null,
+   "groups": {
+    "スキル・時刻": {
+     "n": 6,
+     "mean": 0
+    },
+    "配置者集合": {
+     "n": 18,
+     "mean": 0
+    },
+    "座標・向き": {
+     "n": 3,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 9,
+     "eligible": null,
+     "top": 3,
+     "rho": null,
+     "retained": 0.33333,
+     "retained_valid": null,
+     "best": [
+      "A01",
+      "A03",
+      "A05",
+      "D01",
+      "D03",
+      "E02",
+      "E04",
+      "E06"
+     ]
+    },
+    "120": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  }
+ },
+ "holdout": {
+  "A": {
+   "total": 6,
+   "matched": 6,
+   "different": 0,
+   "hit": 0,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {},
+   "landmarks": {
+    "95": {
+     "n": 3,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "B": {
+   "total": 6,
+   "matched": 6,
+   "different": 0,
+   "hit": 0,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {},
+   "landmarks": {
+    "95": {
+     "n": 3,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "C": {
+   "total": 6,
+   "matched": 6,
+   "different": 0,
+   "hit": 0,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {},
+   "landmarks": {
+    "95": {
+     "n": 3,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "中央値": {
+   "total": 6,
+   "matched": 6,
+   "different": 0,
+   "hit": 0,
+   "valid": null,
+   "groups": {},
+   "landmarks": {
+    "95": {
+     "n": 3,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "最近傍": {
+   "total": 6,
+   "matched": 6,
+   "different": 0,
+   "hit": 0,
+   "valid": null,
+   "groups": {},
+   "landmarks": {
+    "95": {
+     "n": 3,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "平均": {
+   "total": 6,
+   "matched": 6,
+   "different": 0,
+   "hit": 0,
+   "valid": null,
+   "groups": {},
+   "landmarks": {
+    "95": {
+     "n": 3,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  }
+ },
+ "secondary": {
+  "A": {
+   "total": 45,
+   "matched": 21,
+   "different": 0,
+   "hit": 0,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {},
+   "landmarks": {
+    "95": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 2,
+     "eligible": 1,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 1,
+     "eligible": 1,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": 1,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "B": {
+   "total": 45,
+   "matched": 21,
+   "different": 0,
+   "hit": 0,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {},
+   "landmarks": {
+    "95": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "C": {
+   "total": 45,
+   "matched": 21,
+   "different": 0,
+   "hit": 0,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {},
+   "landmarks": {
+    "95": {
+     "n": 2,
+     "eligible": 1,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "中央値": {
+   "total": 45,
+   "matched": 21,
+   "different": 0,
+   "hit": 0,
+   "valid": null,
+   "groups": {},
+   "landmarks": {
+    "95": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "最近傍": {
+   "total": 45,
+   "matched": 21,
+   "different": 0,
+   "hit": 0,
+   "valid": null,
+   "groups": {},
+   "landmarks": {
+    "95": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "平均": {
+   "total": 45,
+   "matched": 21,
+   "different": 0,
+   "hit": 0,
+   "valid": null,
+   "groups": {},
+   "landmarks": {
+    "95": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "150": {
+     "n": 1,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  }
+ },
+ "ice": {
+  "A": {
+   "total": 28,
+   "matched": 28,
+   "different": 1,
+   "hit": 0,
+   "valid": {
+    "n": 1,
+    "mean": 0
+   },
+   "groups": {
+    "配置者集合": {
+     "n": 1,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 7,
+     "eligible": 4,
+     "top": 3,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 2,
+     "eligible": 2,
+     "top": 1,
+     "rho": null,
+     "retained": 0.5,
+     "retained_valid": 0.5,
+     "best": [
+      "ice_9cde063ea2726906_1797069722810259900"
+     ]
+    },
+    "150": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "B": {
+   "total": 28,
+   "matched": 28,
+   "different": 1,
+   "hit": 0,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {
+    "配置者集合": {
+     "n": 1,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 7,
+     "eligible": 0,
+     "top": 3,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": 0.5,
+     "retained_valid": 0,
+     "best": [
+      "ice_9cde063ea2726906_1797069722810259900"
+     ]
+    },
+    "150": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "C": {
+   "total": 28,
+   "matched": 28,
+   "different": 1,
+   "hit": 0,
+   "valid": {
+    "n": 0,
+    "mean": null
+   },
+   "groups": {
+    "配置者集合": {
+     "n": 1,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 7,
+     "eligible": 1,
+     "top": 3,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": -1.0,
+     "retained": 0,
+     "retained_valid": 0,
+     "best": [
+      "ice_9cde063ea2726906_1797069722810259900"
+     ]
+    },
+    "150": {
+     "n": 2,
+     "eligible": 0,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": 0,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "中央値": {
+   "total": 28,
+   "matched": 28,
+   "different": 1,
+   "hit": 0,
+   "valid": null,
+   "groups": {
+    "配置者集合": {
+     "n": 1,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 7,
+     "eligible": null,
+     "top": 3,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": 0.5,
+     "retained_valid": null,
+     "best": [
+      "ice_9cde063ea2726906_1797069722810259900"
+     ]
+    },
+    "150": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "最近傍": {
+   "total": 28,
+   "matched": 28,
+   "different": 1,
+   "hit": 0,
+   "valid": null,
+   "groups": {
+    "配置者集合": {
+     "n": 1,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 7,
+     "eligible": null,
+     "top": 3,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": -1.0,
+     "retained": 0,
+     "retained_valid": null,
+     "best": [
+      "ice_9cde063ea2726906_1797069722810259900"
+     ]
+    },
+    "150": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  },
+  "平均": {
+   "total": 28,
+   "matched": 28,
+   "different": 1,
+   "hit": 0,
+   "valid": null,
+   "groups": {
+    "配置者集合": {
+     "n": 1,
+     "mean": 0
+    }
+   },
+   "landmarks": {
+    "95": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "120": {
+     "n": 7,
+     "eligible": null,
+     "top": 3,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "140": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": -1.0,
+     "retained": 0,
+     "retained_valid": null,
+     "best": [
+      "ice_9cde063ea2726906_1797069722810259900"
+     ]
+    },
+    "150": {
+     "n": 2,
+     "eligible": null,
+     "top": 1,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    },
+    "160": {
+     "n": 0,
+     "eligible": null,
+     "top": 0,
+     "rho": null,
+     "retained": null,
+     "retained_valid": null
+    }
+   }
+  }
+ }
+}

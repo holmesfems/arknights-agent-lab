@@ -1,0 +1,80 @@
+{
+  "divergences": [
+    {
+      "id": "DIV-01",
+      "case": "Run 50 (13-op clear) — 0/384 collapse in C+ & Q",
+      "first_divergence_t": "33.7s - 38.0s (run50 f=314..329)",
+      "real_video_fact": "Initial (9,2) Camp spawns 2 Caoge at 21.4s. They walk (9,2)->(9,5)->(7,5)->(7,4) and are killed around (7,4) by ~34.4s (f=317, 3498 dmg). Meanwhile Tragodia (8,2) attacks Tidal Writer #7 on (9,2) at 33.67s, bursts Nervous Impairment at 34.39s/35.44s, and all 3 Tidal Writers (#7,#9,#11) die by 41.55s (f=375) with ZERO Camp written on (9,3) or (9,4) (both tiles remain visibly empty red-X through 110.43s f=679).",
+      "sim_behavior": "In C+ (seed 27597) and Q, (9,2) Caoge #60/#61 reach (7,3)/(7,2) at 36.9s/38.5s and steal Tragodia's target priority away from #7/#9. Tidal Writers survive until 48.1s-49.7s, writing Camp on (9,3) at 38.0s and (9,4) at 48.0s -> 60s/100s print spawns 8 Caoge instead of 4 -> 2 Caoge leak at 110.5s across all 384 seeds.",
+      "evidence": [
+        "phase4_sync/run50_20_36s_caoge_trace.png",
+        "phase4_sync/run50_right_lane_zoom_20_110s.png",
+        "phase4_sync/run50_t20_110s_overview.png"
+      ]
+    },
+    {
+      "id": "DIV-02",
+      "case": "Flying Enemy (Cloud Thief) Deceleration & Detonation Delay",
+      "first_divergence_t": "22.5s - 41.0s (D02/H01) and 124s - 139s (D02 Wave 3)",
+      "real_video_fact": "Across all 9 altitude-calibrated tracks (D02x3, H01x3, D02 Wave 3x3), Cloud Thieves move at a razor-constant 0.04977 +- 0.0016 tiles/s (= Arknights minimum floor 0.10 x 0.50 = 0.0500 tiles/s, R2=0.9995, RMSE=0.0070 tiles) even during 2-stone-only non-overlapping windows (32.65-34.95s: 0.0506/0.0510; 37.00-39.15s: 0.0477/0.0514 tiles/s). Stone detonation delay is 1.35-1.40s.",
+      "sim_behavior": "Model B (pure 1-layer multiplicative 0.5^n) predicts 0.1625 tiles/s during 2-stone windows (RMSE=0.68 tiles) and collapses all dev trials. Models C/C+/P/Q introduce an ad-hoc air-only cap 0.075 (0.075x0.65=0.04875) while keeping stone_delay=1.25s and treating 0.075 as unverified.",
+      "evidence": [
+        "phase2_flying/phase2_altitude_calibrated_plot.png",
+        "phase2_flying/D02_stones_22_42s.png",
+        "phase2_flying/phase2_piecewise_windows.json"
+      ]
+    },
+    {
+      "id": "DIV-03",
+      "case": "D02 & water8 Fish Invasion Timing & 112-122s Paralysis/Cage Cluster",
+      "first_divergence_t": "116.5s - 119.7s (same kill count = 15, completely different board!)",
+      "real_video_fact": "D02: Right cage (6,3) holds 5 enemies including a fish (BLK 6) at 119.68s; (3,1) is empty at 133.01s; both fish held at (5,3) until 140.46s; leak at 169.37s. water8: All 3 Tidal Writers paralyzed at 119.6s (W8-10), right cage holds fish at 122.05s, Muelsyse water clone alive; leak at 156.72s (surfaced fish from (3,1)->(3,0)->(4,0)).",
+      "sim_behavior": "Q under-models Tidal Writer paralysis (1 vs 2-3), letting #7/#9 destroy right cage (6,3) prematurely at 117.3s/119.7s. D02 fish #19 escapes at 116.5s, surfaces at (3,0) at 132.5s, leaks at 157.5s (-11.9s). water8 loses water clone at 119.98s -> INVALID no free clone at 122.33s, Tragodia/Closure die at 125.5-125.8s, #76 leaks at 134.0s (-22.7s).",
+      "evidence": [
+        "phase4_sync/sync_D02_video_vs_Q.png",
+        "phase4_sync/sync_water8_video_vs_Q.png"
+      ]
+    },
+    {
+      "id": "DIV-04",
+      "case": "SilverAsh-first Strategy Early Death (33.1s in Q vs Alive past 39s in silver7)",
+      "first_divergence_t": "29.1s - 33.1s (silver7 f=545..660)",
+      "real_video_fact": "In silver7.mp4, SilverAsh on (3,0) takes minor damage under Closure S2 (f=545, f=558), gains blue shield/heal at f=560, takes ~737-757 dmg after Closure S2 ends (f=620), and survives past f=660 (~39s).",
+      "sim_behavior": "P & Q switched Caoge ATK transfer to base_transfer=False (buffed ATK), inflating Quhitsum ATK from 1200 to ~1740 and killing SilverAsh at 33.1s in all 6 long silver_* trials (INVALID absent at 67.51s).",
+      "evidence": [
+        "phase4_sync/silver7_silverash_28_38s.png"
+      ]
+    },
+    {
+      "id": "DIV-05",
+      "case": "New 8 Reserved Trials (ice cohort) — 0/8 Valid in Q (1/8 in C)",
+      "first_divergence_t": "116.12s - 120.54s (6/8 trials), 133.3s (2/8 trials)",
+      "real_video_fact": "All 8 ice trials share the same 5-slot Muelsyse water-clone archetype and continued past 120s on real device.",
+      "sim_behavior": "Q fails 8/8: 3x missing right cage @(6,3) at 119.55-119.66s, 3x no free clone at 116.12-120.54s, 2x early fish #19 leak at 133.3s — identical root cause to DIV-03 (112-120s Tidal Writer paralysis & right cage survival).",
+      "evidence": [
+        "g275/eval/FINAL.md"
+      ]
+    },
+    {
+      "id": "DIV-06",
+      "case": "Tragodia Cage Suppression of Fortune (Run 50 Prints #5-6 vs #7-8)",
+      "first_divergence_t": "260.2s & 300.1s in Run 50",
+      "real_video_fact": "Run 50 (6,0) Fortune activated on Prints #5 (180.2s) and #6 (220.2s) when unoccupied (+5 DP, extra fish from (5,5)), and was SUPPRESSED on BOTH Prints #7 (260.2s) and #8 (300.1s) when Tragodia's cage occupied (6,0).",
+      "sim_behavior": "Low-op simulator (g275/SPEC.md) keeps cage suppression OFF by default (only enabled conditionally in 13-op C/C+).",
+      "evidence": [
+        "run50_evidence/run50_p5_p6_wealth_cage_zoom.png",
+        "run50_evidence/run50_p7_p8_wealth_cage_zoom.png"
+      ]
+    },
+    {
+      "id": "DIV-07",
+      "case": "Fish Movement Rule Q Counterexample (Unused HD G01)",
+      "first_divergence_t": "150.04s & 153.90s (G01 f=7666..7882)",
+      "real_video_fact": "Submerged fish on (4,2) backtracked to (4,3) when (3,2) had only Magallan drone + frozen physical fish, then surfaced left to (3,3) at 153.90s despite (4,2) being 100% empty.",
+      "sim_behavior": "Q's (weight, glyph is None, order, q) tie-breaker mathematically forces (4,3)->(4,2) loop and cannot reproduce (4,3)->(3,3) surfacing; Q also fails G01 as DEFEAT @ 144.8s (#18 leak) vs real survival to 161.95s.",
+      "evidence": [
+        "phase3_fish/G01_FIND02_superzoom_lifecycle.png"
+      ]
+    }
+  ]
+}
