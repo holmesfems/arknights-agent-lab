@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>戦闘比較室  /  参考動画 × 実機</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10151d;color:#e5edf7;font:14px/1.5 system-ui,"Yu Gothic UI",sans-serif;--line:#313e50;--mint:#61e6cf;--gold:#ffc775}
+main{max-width:1800px;margin:auto;padding:16px clamp(10px,2vw,36px)}
+header,.row,.tools,.panelhead{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header{margin-bottom:16px}h1{font-size:20px;margin:0;letter-spacing:.08em}h2{font-size:15px;margin:0}
+.logo{width:23px;height:21px;background:linear-gradient(90deg,var(--mint) 43%,transparent 43% 57%,var(--gold) 57%);transform:skew(-12deg);margin-right:4px}
+small,.muted,footer{color:#a6b6cb;font-size:12px}.space{flex:1}.mono,time{font:13px ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
+button,select,input,textarea{background:#222e3e;color:inherit;font:inherit;border:1px solid #39495f;border-radius:6px;padding:6px 10px;min-width:0}
+button,select,input[type=range],input[type=checkbox]{cursor:pointer}button:hover{background:#34465e;border-color:#8296af}
+button:disabled{opacity:.45;cursor:default}.primary{background:var(--mint);color:#09221e;font-weight:bold;border-color:transparent}.primary:hover{background:#a2f5e5}
+:focus-visible{outline:2px solid var(--mint)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+section,article,.tools{min-width:0;background:#19222f;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+article{--accent:var(--mint)}article+article{--accent:var(--gold)}
+.panelhead{padding:9px 12px;flex-wrap:nowrap}.tag{font-weight:bold;color:var(--accent);white-space:nowrap}
+.name{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#b6c5d9;font-size:12px}
+.view{position:relative;background:black;cursor:crosshair;overflow:hidden;aspect-ratio:16/9}
+.view img{display:block;width:100%;height:100%;user-select:none}
+.pin{position:absolute;transform:translate(-50%,-50%);height:28px;width:28px;border-radius:50%;border:3px solid var(--accent);box-shadow:0 0 0 2px #000b,inset 0 0 0 2px #000b;pointer-events:none}
+.view.loading{opacity:.64}.track{padding:6px 11px 11px}.track input[type=range]{width:100%;margin:3px 0 8px;padding:0;accent-color:var(--accent)}
+.track .row{gap:5px}.track select{flex:1;max-width:100%;width:130px}.track button{padding:5px 9px}.seconds{width:85px;text-align:right;background:#101923}
+.tools{margin:12px 0;padding:10px 12px}label{display:flex;align-items:center;gap:5px}input{accent-color:var(--mint)}
+#anchors{display:flex;gap:5px;flex-wrap:wrap}#anchors span{display:inline-flex}#anchors button{font-size:12px;padding:5px 7px}
+section{padding:14px}textarea{display:block;resize:vertical;width:100%;background:#101923;min-height:70px;margin:10px 0}
+#entries{max-height:285px;overflow:auto;margin-top:10px}.entry{padding:9px 0;border-top:1px solid var(--line);display:flex;align-items:start;gap:6px}
+.entry button{font-size:12px;padding:4px 7px}.entry .jump{flex:1;text-align:left;background:none;border:none;overflow-wrap:anywhere;white-space:pre-wrap;font-size:14px}.entry .jump:hover{background:#223244}.jump small{display:block;color:var(--mint)}
+footer{overflow-wrap:anywhere;padding:12px 0}#message{color:var(--gold);font-size:13px}
+#saveState{color:var(--mint)}#play{min-width:90px}.danger{color:#ffc1b2}
+@media(max-width:950px){.track select{flex-basis:100%}.panelhead{flex-wrap:wrap}.name{display:none}.grid.bottom{grid-template-columns:1fr}.mono{font-size:11px}}
+@media(max-width:660px){.grid{grid-template-columns:1fr}}
+</style>
+<main>
+<header><span class="logo"></span><h1>戦闘比較室</h1><span class="muted">参考動画 × 実機録画</span><span class="space"></span><span id="saveState">読込中…</span><button id="export">指摘を Markdown で出力</button></header>
+<div class="grid" id="panels"></div>
+<style>
+.view .lens{position:absolute;pointer-events:none;border:2px solid var(--accent);border-radius:8px;box-shadow:0 2px 14px #000a;background:#10151d;max-width:48%;height:auto}
+.view.loading .lens{display:none}
+#chapters{margin:0 0 10px;gap:5px}
+#chapters button{font-size:13px;padding:5px 9px}
+#chapters button[aria-current=true]{color:var(--mint);border-color:var(--mint)}
+#chapters:empty{display:none}
+#syncList{max-width:100%}
+#syncList summary{font-size:13px;cursor:pointer}
+#syncList[open] summary{margin-bottom:6px}
+</style>
+<div class="row" id="chapters" aria-label="場面を比較"></div>
+<div class="tools">
+<button id="play">▶ 再生</button><select id="speed" aria-label="再生速度"><option value=".25">0.25×</option><option value=".5" selected>0.5×</option><option value="1">1×</option><option value="2">2×</option></select>
+<label><input type="checkbox" id="sync">連動</label>
+<label><input type="checkbox" id="zoom">拡大鏡</label>
+<button id="anchor">＋ 同じ場面として同期</button>
+<details id="syncList"><summary id="numSync">同期点</summary><span id="anchors"></span></details><span class="space"></span><small id="mode"></small>
+</div>
+<div class="grid bottom">
+<section>
+<div class="row"><h2 id="formTitle">違いを記録</h2><select id="kind" aria-label="分類"></select><span class="space"></span><button id="clear">印を消す</button></div>
+<textarea id="note" maxlength="2000" placeholder="例　参考では飛行敵3体に神経損傷が発生。実機では先頭の1体が右端へ抜けた。"></textarea>
+<div class="row"><button class="primary" id="save">指摘を保存</button><button id="cancel" hidden>編集をやめる</button><span id="message" role="status"></span><span class="space"></span><small>Ctrl + Enter</small></div>
+</section>
+<section><div class="row"><h2>指摘一覧</h2><span class="mono" id="count"></span><span class="space"></span><small>クリックで両方のコマに戻る</small></div><div id="entries"></div></section>
+</div>
+<footer>画面をクリックして印を付けます。時刻欄は動画秒で入力し Enter。左右を別々に合わせてから同期点を追加してください。<br>
+← → 選択側を1コマ送り　Shift で10コマ　1 / 2 で左右選択　Space で再生・停止　｜　録画ログの位置は目安です。<br><span id="path"></span></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id)
+const el=(tag,text,cls)=>{let a=document.createElement(tag);a.textContent=text;if(cls)a.className=cls;return a}
+const btn=(text,fn,cls)=>{let a=el('button',text,cls);a.onclick=fn;return a}
+let meta,doc,active=0,pos=[0,0],pins=[null,null],editing=-1,busy=false,playing=false,clock=0,base=0,timer
+const views=[],format=t=>Math.floor(Math.round(t*1000)/60000)+':'+(Math.round(t*1000)%60000/1000).toFixed(3).padStart(6,'0')
+function sec(i,n=pos[i]){let m=meta.movies[i];return m.times.length?m.times[n]:n/m.fps}
+function clamp(i,n){return Math.min(meta.movies[i].count-1,Math.max(0,Math.round(n)))}
+function frame(i,t){
+ const m=meta.movies[i];if(!m.times.length)return clamp(i,t*m.fps)
+ let a=0,b=m.count-1;while(a<b){let h=(a+b)>>1;if(sec(i,h)<t)a=h+1;else b=h}
+ return a&&Math.abs(t-sec(i,a-1))<Math.abs(t-sec(i,a))?a-1:a
+}
+function mapped(i,n){
+ const t=sec(i,n),j=1-i,pts=doc.anchors
+ if(!pts.length)return frame(j,t)
+ let h=pts.findIndex(p=>p[i]>=n)
+ if(h<1){const p=pts[h===0?0:pts.length-1];return frame(j,t-sec(i,p[i])+sec(j,p[j]))}
+ const l=pts[h-1],r=pts[h],u=(t-sec(i,l[i]))/(sec(i,r[i])-sec(i,l[i]))
+ return frame(j,sec(j,l[j])+(sec(j,r[j])-sec(j,l[j]))*u)
+}
+function msg(s=''){$('message').textContent=s}
+function mark(i){
+ const p=pins[i],v=views[i];v.pin.hidden=!p
+ if(p){v.pin.style.left=p[0]*100+'%';v.pin.style.top=p[1]*100+'%'}
+}
+function focusSide(i){
+ active=i;views.forEach((v,j)=>v.tag.textContent=(i===j?'● ':'○ ')+(j?'実機':'参考'))
+ $('mode').textContent=$('sync').checked?(doc.anchors.length>1?'同期点の間を補間':'同じ秒数だけ移動'):(i?'実機のみ操作':'参考のみ操作')
+}
+function ready(){return views.length===2&&views.every((v,i)=>v.shown===pos[i])}
+function show(i){
+ let v=views[i],n=pos[i];v.range.value=n;mark(i)
+ if(document.activeElement!==v.input)v.input.value=sec(i).toFixed(3)
+ if(v.shown===n){v.view.classList.remove('loading');return}
+ v.view.classList.add('loading')
+ if(v.pending)return
+ v.pending=true
+ let image=new Image()
+ image.onload=()=>{
+   v.pending=false
+   if(pos[i]!==n){show(i);return}
+   image.draggable=false;image.alt=i?'実機録画':'参考動画';v.img.replaceWith(image);v.img=image
+   v.view.style.aspectRatio=image.naturalWidth+'/'+image.naturalHeight
+   v.shown=n;v.view.classList.remove('loading');v.magnify()
+   v.time.textContent=format(sec(i,n))+'  /  '+n+' F'
+ }
+ image.onerror=()=>{v.pending=false;stop();msg('フレームを取得できません。サーバーと録画を確認してください。');if(pos[i]!==n)show(i)}
+ image.src='frame/'+i+'/'+n
+}
+function stop(){playing=false;clearTimeout(timer);$('play').textContent='▶ 再生'}
+function move(i,n,auto=false){
+ if(!auto){stop();focusSide(i)}
+ const next=pos.slice();next[i]=clamp(i,n)
+ if($('sync').checked)next[1-i]=mapped(i,next[i])
+ next.forEach((f,j)=>{if(f!==pos[j])pins[j]=null})
+ pos=next;show(0);show(1)
+}
+function jump(pair,points=[null,null]){
+ stop();pos=pair.slice();pins=points.slice();show(0);show(1)
+}
+function toggle(){
+ if(playing){stop();return}
+ if(!ready())return
+ clock=performance.now();base=sec(active);playing=true;$('play').textContent='Ⅱ 停止'
+ function tick(){
+   if(ready()){
+     let target=frame(active,base+(performance.now()-clock)/1000*Number($('speed').value))
+     if(target!==pos[active])move(active,target,true)
+     if(target===meta.movies[active].count-1){stop();return}
+   }
+   timer=setTimeout(tick,15)
+ }
+ tick()
+}
+function panel(i){
+ let m=meta.movies[i],box=el('article','')
+ box.innerHTML='<div class="panelhead"><span class="tag"></span><span class="name"></span><time></time></div><div class="view"><img><span class="pin" hidden></span></div><div class="track"><input type="range" min="0" value="0"><div class="row"><input class="seconds" type="number" min="0" step="0.001"><span class="muted">秒</span><select></select></div></div>'
+ $('panels').append(box)
+ const q=s=>box.querySelector(s)
+ let v={img:q('img'),view:q('.view'),pin:q('.pin'),tag:q('.tag'),input:q('.seconds'),range:q('[type=range]'),time:q('time'),shown:-1}
+ views.push(v)
+ const lens=el('canvas','', 'lens');lens.width=300;lens.height=174;lens.hidden=true;v.view.append(lens)
+ v.magnify=()=>{
+   lens.hidden=!$('zoom').checked||!v.cursor||v.shown!==pos[i]
+   if(lens.hidden)return
+   const [x,y]=v.cursor,w=v.img.naturalWidth,h=v.img.naturalHeight
+   const s=w/v.view.clientWidth/3,ctx=lens.getContext('2d')
+   lens.style.left=x>.5?'8px':'auto';lens.style.right=x>.5?'auto':'8px';lens.style.top='8px'
+   ctx.clearRect(0,0,300,174);ctx.drawImage(v.img,x*w-150*s,y*h-87*s,300*s,174*s,0,0,300,174)
+   ctx.strokeStyle=i?'#ffc775':'#61e6cf';ctx.beginPath();ctx.arc(150,87,8,0,Math.PI*2);ctx.stroke()
+ }
+ v.view.onpointermove=e=>{const r=v.view.getBoundingClientRect();v.cursor=[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height];v.magnify()}
+ v.view.onpointerleave=()=>{v.cursor=null;v.magnify()}
+ q('.name').textContent=m.name;q('.name').title=m.name+' / '+m.fps.toFixed(3)+' fps'
+ v.range.max=m.count-1;v.range.setAttribute('aria-label',i?'実機フレーム':'参考フレーム')
+ v.input.setAttribute('aria-label',i?'実機秒':'参考秒')
+ v.range.oninput=()=>move(i,+v.range.value)
+ v.input.onchange=()=>{move(i,frame(i,+v.input.value));v.input.value=sec(i).toFixed(3)}
+ v.input.onkeydown=e=>{if(e.key==='Enter')v.input.blur()}
+ v.view.onclick=e=>{
+   stop();focusSide(i);if(!ready())return
+   let r=v.view.getBoundingClientRect()
+   pins[i]=[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height];mark(i)
+ }
+ box.onpointerdown=()=>{stop();focusSide(i)}
+ let list=q('select')
+ for(const d of [-10,-1,1,10])list.before(btn(d>0?'+'+d:''+d,()=>move(i,pos[i]+d)))
+ list.add(new Option(i?'操作ログへ移動':'見どころへ移動',''))
+ for(const [n,label] of meta.cues[i])list.add(new Option(format(sec(i,n))+'  '+label,n))
+ if(!meta.cues[i].length)list.hidden=true
+ list.onchange=()=>{if(list.value!=='')move(i,+list.value);list.selectedIndex=0;list.blur()}
+}
+function labels(pair){return pair.map((n,i)=>(i?'実機 ':'参考 ')+format(sec(i,n))+' #'+n).join('   /   ')}
+function render(){
+ $('anchors').replaceChildren()
+ $('numSync').textContent='同期点 '+doc.anchors.length+'件'
+ doc.anchors.forEach((p,k)=>{
+  const s=el('span','')
+  let link=btn('同期 '+(k+1),()=>jump(p));link.title=labels(p)
+  const remove=btn('×',()=>commit(d=>d.anchors.splice(k,1)));remove.title='同期点を外す'
+  s.append(link,remove);$('anchors').append(s)
+ })
+ $('entries').replaceChildren();$('count').textContent=doc.notes.length+'件'
+ if(!doc.notes.length)$('entries').append(el('p','まだ指摘はありません。片方だけに印を付けても保存できます。','muted'))
+ doc.notes.forEach((o,k)=>{
+   const r=el('div','','entry'),link=btn('',()=>jump(o.at,o.pins),'jump')
+   link.append(el('small',o.kind+'　'+labels(o.at)),document.createTextNode(o.text))
+   r.append(link,btn('編集',()=>{
+     if($('note').value&&!confirm('入力中の内容を置き換えますか？'))return
+     editing=k;$('note').value=o.text;$('kind').value=o.kind;jump(o.at,o.pins)
+     $('formTitle').textContent='指摘を編集';$('save').textContent='更新';$('cancel').hidden=false
+   }),btn('削除',async()=>{if(confirm('この指摘を削除しますか？')&&await commit(d=>d.notes.splice(k,1)))reset()},'danger'))
+   $('entries').append(r)
+ })
+ focusSide(active)
+}
+async function commit(change){
+ if(busy)return false
+ let updated=structuredClone(doc);change(updated);busy=true;stop();$('saveState').textContent='保存中…'
+ try{
+   const res=await fetch('save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(updated)})
+   if(!res.ok)throw Error(res.status===409?'別画面で更新されました。入力を控えて再読込してください。':'保存できません。接続と入力を確認してください。')
+   doc=await res.json();render();$('saveState').textContent='保存済み';msg();return true
+ }catch(e){$('saveState').textContent='未保存';msg(e.message);return false}
+ finally{busy=false}
+}
+function reset(){
+ editing=-1;$('note').value='';$('formTitle').textContent='違いを記録';$('save').textContent='指摘を保存';$('cancel').hidden=true
+ pins=[null,null];mark(0);mark(1)
+}
+function wire(){
+ $('play').onclick=toggle;$('speed').onchange=stop;$('sync').onchange=()=>{
+   stop()
+   if($('sync').checked&&!doc.anchors.length){$('sync').checked=false;$('anchor').click()}
+   focusSide(active)
+ }
+ $('zoom').onchange=()=>views.forEach(v=>v.magnify())
+ $('anchor').onclick=async()=>{
+   stop();if(!ready())return msg('両方のコマが表示されるまでお待ちください。')
+   if(doc.anchors.some(a=>(a[0]-pos[0])*(a[1]-pos[1])<=0))return msg('同期点の重複・順序の逆転があります。連動を外して調整してください。')
+   if(await commit(d=>{d.anchors.push(pos.slice());d.anchors.sort((a,b)=>a[0]-b[0])})){
+     $('sync').checked=true;focusSide(active);msg('同期しました。次の目印を合わせるときは連動を外してください。')
+   }
+ }
+ $('clear').onclick=()=>{pins=[null,null];mark(0);mark(1)}
+ $('cancel').onclick=reset
+ $('save').onclick=async()=>{
+   stop();if(!ready())return msg('表示が完了してから保存してください。')
+   const text=$('note').value.trim();if(!text)return msg('気づいたことを入力してください。')
+   let o={at:pos.slice(),pins:pins.slice(),kind:$('kind').value,text}
+   if(await commit(d=>{if(editing<0)d.notes.push(o);else d.notes[editing]=o}))reset()
+ }
+ $('export').onclick=()=>{
+   let lines=['# 戦闘比較',...meta.movies.map((m,i)=>(i?'実機　':'参考　')+m.name+'  '),'','## 同期点',...doc.anchors.map(a=>'- '+labels(a))]
+   doc.notes.forEach((o,k)=>{
+     lines.push('','## '+(k+1)+'　'+o.kind,labels(o.at)+'  ')
+     o.pins.forEach((p,i)=>{if(p)lines.push((i?'実機':'参考')+'の印（左上基準）　'+p.map(x=>(100*x).toFixed(1)+'%').join(', ')+'  ')})
+     lines.push('',o.text)
+   })
+   let a=el('a','');a.href=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/markdown'}));a.download='review-'+meta.movies[1].name+'.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+ }
+ document.onkeydown=e=>{
+   if(e.ctrlKey&&e.key==='Enter'){$('save').click();return}
+   if(e.target.matches('textarea,select,input:not([type=range])')||e.ctrlKey||e.altKey||e.metaKey)return
+   if(e.key==='1'||e.key==='2'){stop();focusSide(+e.key-1)}
+   if(e.key===' '){e.preventDefault();toggle()}
+   if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(active,pos[active]+(e.key==='ArrowLeft'?-1:1)*(e.shiftKey?10:1))}
+ }
+ window.onbeforeunload=e=>{if(busy||$('note').value){e.preventDefault();e.returnValue=''}}
+}
+async function start(){
+ meta=await (await fetch('meta')).json();doc=meta.state
+ for(const k of meta.categories)$('kind').add(new Option(k,k))
+ panel(0);panel(1);wire();render()
+ const marks=meta.chapters||[]
+ const choose=k=>{
+   const mark=marks[k];if(!mark)return
+   Array.from($('chapters').children).forEach((b,n)=>b.setAttribute('aria-current',String(n===k)))
+   $('sync').checked=doc.anchors.length>0
+   focusSide(1);jump(mark.at)
+   history.replaceState(null,'','#scene-'+(k+1))
+ }
+ marks.forEach((m,k)=>{
+   const b=btn(m.label,()=>choose(k));b.title=labels(m.at);$('chapters').append(b)
+ })
+ $('path').textContent='ローカル保存先　'+meta.folder+'\\review.json'
+ $('saveState').textContent=doc.revision?'保存済み':'ローカル'
+ const chapter=Number(location.hash.match(/^#scene-(\d+)$/)?.[1])-1
+ if(marks[chapter])choose(chapter)
+ else if(doc.notes.length){const last=doc.notes.at(-1);jump(last.at,last.pins)}
+ else if(marks.length)choose(0)
+ else jump(doc.anchors.at(-1)||meta.cues.map(a=>a[0]?.[0]||0))
+}
+start().catch(e=>msg('読込失敗　'+e.message))
+</script>
+</html>
