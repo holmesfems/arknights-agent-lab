@@ -1,0 +1,45 @@
+{
+ "steps": [
+  {
+   "id": "flame",
+   "op": "deploy",
+   "card_x": 865,
+   "tx": 1140,
+   "ty": 280,
+   "dir": "down"
+  },
+  {
+   "id": "flame_pos",
+   "op": "shot",
+   "name": "flame_pos"
+  },
+  {
+   "id": "redpine",
+   "op": "skill",
+   "x": 1060,
+   "y": 269
+  },
+  {
+   "id": "flame_income",
+   "op": "until",
+   "cost": 8,
+   "timeout": 0.97
+  },
+  {
+   "id": "flame_buff",
+   "op": "shot",
+   "name": "flame_buff"
+  },
+  {
+   "id": "give_back",
+   "op": "retreat",
+   "x": 1060,
+   "y": 269
+  },
+  {
+   "id": "credit_ft",
+   "op": "shot",
+   "name": "credit_ft"
+  }
+ ]
+}

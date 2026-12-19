@@ -1,0 +1,21 @@
+[
+  {
+    "id": "s25b_chil_cut",
+    "op": "until",
+    "cost": 16,
+    "timeout": 0.15,
+    "on_timeout": "unlucky",
+    "note": "試験用。17.6秒の下限19を維持。16なら碁石1の見送りを許す。"
+  },
+  {
+    "id": "s31b_wait_stone1_dp",
+    "op": "until",
+    "cost": -3,
+    "timeout": 0.15,
+    "optional": true,
+    "skip_on_fail": [
+      "s32_stone1"
+    ],
+    "note": "即置きできる回は碁石1を維持。不足時は碁石2から合流。"
+  }
+]

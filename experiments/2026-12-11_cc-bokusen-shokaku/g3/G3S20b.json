@@ -1,0 +1,33 @@
+{
+  "trial": "G3S20b",
+  "battle": "G3S20",
+  "arguments": [
+    "--from",
+    "s678_tragodia_s3"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": null,
+  "game_s": 0.54,
+  "last_seen_kills": null,
+  "kills_at_s": null,
+  "first_error": {
+    "id": "s678_tragodia_s3",
+    "game_t": 0.54,
+    "error": "deploy_left expected 1, got None",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "black"
+  },
+  "last_frame": 224,
+  "screen": "fail_s678_tragodia_s3.jpg",
+  "estimated_frames": [
+    [
+      "s678_tragodia_s3",
+      164
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

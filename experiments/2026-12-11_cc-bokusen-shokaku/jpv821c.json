@@ -1,0 +1,52 @@
+{
+ "steps": [
+  {
+   "id": "tx_rescue",
+   "op": "deploy",
+   "card_x": 507,
+   "tx": 747,
+   "ty": 227,
+   "dir": "right"
+  },
+  {
+   "id": "income_last",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 146.64,
+    "range": [
+     143.7,
+     146.55
+    ]
+   }
+  },
+  {
+   "id": "tx_emergency",
+   "op": "skill",
+   "x": 648,
+   "y": 195
+  },
+  {
+   "id": "income2",
+   "op": "run",
+   "ms": 652
+  },
+  {
+   "id": "m_hands",
+   "op": "shot",
+   "name": "m_hands"
+  },
+  {
+   "id": "flag_ret",
+   "op": "retreat",
+   "x": 1081,
+   "y": 448
+  },
+  {
+   "id": "spare_cost",
+   "op": "shot",
+   "name": "spare_cost"
+  }
+ ]
+}

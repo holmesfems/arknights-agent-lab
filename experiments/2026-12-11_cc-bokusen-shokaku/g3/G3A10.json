@@ -1,0 +1,104 @@
+{
+  "trial": "G3A10",
+  "battle": "G3A10",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.672,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.964,
+      88.0
+    ],
+    [
+      "align99",
+      95.823,
+      99.7
+    ],
+    [
+      "flock",
+      109.463,
+      113.55
+    ],
+    [
+      "before_print",
+      135.823,
+      139.1
+    ],
+    [
+      "to_pipe",
+      142.959,
+      148.6
+    ],
+    [
+      "to_lower",
+      151.723,
+      154.44
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "ines5",
+  "game_s": 160.01,
+  "last_seen_kills": 21,
+  "kills_at_s": 160.01,
+  "first_error": {
+    "id": "strike",
+    "game_t": 160.01,
+    "error": "card_count expected 4, got 5; check squad and support",
+    "cost": 0,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 8172,
+  "screen": "fail_strike.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2028
+    ],
+    [
+      "mountain",
+      4959
+    ],
+    [
+      "ines4",
+      6115
+    ],
+    [
+      "retire_ines",
+      6282
+    ],
+    [
+      "after_stamp",
+      7031
+    ],
+    [
+      "decoy",
+      7496
+    ],
+    [
+      "aim",
+      7532
+    ],
+    [
+      "retreat_decoy",
+      7666
+    ],
+    [
+      "ines_return",
+      7998
+    ],
+    [
+      "strike",
+      8112
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,22 @@
+{
+ "steps": [
+  {
+   "id": "after2",
+   "op": "run",
+   "ms": 1510
+  },
+  {
+   "id": "fortune",
+   "op": "device",
+   "card_x": 67,
+   "tx": 589,
+   "ty": 266,
+   "expect_deploy_drop": false
+  },
+  {
+   "id": "moved",
+   "op": "shot",
+   "name": "moved"
+  }
+ ]
+}

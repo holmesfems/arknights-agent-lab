@@ -1,0 +1,41 @@
+{
+ "steps": [
+  {
+   "id": "fortune",
+   "op": "device",
+   "card_x": 67,
+   "tx": 589,
+   "ty": 266,
+   "expect_deploy_drop": false
+  },
+  {
+   "id": "moved",
+   "op": "shot",
+   "name": "moved"
+  },
+  {
+   "id": "ines_next",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 2,
+    "target": 71.44,
+    "range": [
+     62.2,
+     71.24
+    ]
+   }
+  },
+  {
+   "id": "ines3",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "income3",
+   "op": "shot",
+   "name": "income3"
+  }
+ ]
+}

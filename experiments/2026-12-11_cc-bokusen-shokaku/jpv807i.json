@@ -1,0 +1,27 @@
+{
+ "steps": [
+  {
+   "id": "cat_cd",
+   "op": "run",
+   "ms": 811
+  },
+  {
+   "id": "cat2",
+   "op": "device",
+   "card_x": 199,
+   "tx": 1140,
+   "ty": 451,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "observe2",
+   "op": "run",
+   "ms": 5200
+  },
+  {
+   "id": "second_cat",
+   "op": "shot",
+   "name": "second_cat"
+  }
+ ]
+}

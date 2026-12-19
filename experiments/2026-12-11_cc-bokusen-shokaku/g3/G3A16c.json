@@ -1,0 +1,47 @@
+{
+  "trial": "G3A16c",
+  "battle": "G3A16",
+  "arguments": [
+    "--from",
+    "to_lower"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to_lower",
+      152.75,
+      154.44
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "replace168",
+  "game_s": 172.45,
+  "last_seen_kills": 22,
+  "kills_at_s": 168.35,
+  "first_error": {
+    "id": "next",
+    "game_t": 172.45,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 1166,
+  "screen": "fail_next.jpg",
+  "estimated_frames": [
+    [
+      "ines_return",
+      360
+    ],
+    [
+      "upper160",
+      516
+    ],
+    [
+      "next",
+      1106
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

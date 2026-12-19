@@ -1,0 +1,33 @@
+{
+  "trial": "G3A10c",
+  "battle": "G3A10",
+  "arguments": [
+    "--from",
+    "upper164"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "upper164",
+  "game_s": 4.15,
+  "last_seen_kills": 21,
+  "kills_at_s": 0.0,
+  "first_error": {
+    "id": "hold168",
+    "game_t": 4.15,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 310,
+  "screen": "fail_hold168.jpg",
+  "estimated_frames": [
+    [
+      "hold168",
+      250
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

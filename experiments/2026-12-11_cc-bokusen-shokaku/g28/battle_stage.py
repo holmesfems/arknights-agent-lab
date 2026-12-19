@@ -65,6 +65,54 @@ def shortcuts(nodes, walls):
     return tuple(result)
 
 
+def bend(steps,origin,advance,trimmed=False,local=False):
+    # Preserve checkpoint indices. Approach a long straight leg on the tangent
+    # to the inner obstacle, keeping 0.5-advance clearance at the first corner.
+    before=origin
+    delta=0.
+    for j in range(len(steps)-1):
+        op,p,done=steps[j]
+        kind,q,_=steps[j+1]
+        if op!='MOVE':
+            before=None
+            continue
+        if before is not None and done is None and kind=='MOVE':
+            incoming=tuple(b-a for a,b in zip(before,p))
+            outgoing=tuple(b-a for a,b in zip(p,q))
+            if (dist(before,p)==1 and dist(p,q)==1 and 0 in incoming and 0 in outgoing
+                    and sum(x*y for x,y in zip(incoming,outgoing))==0):
+                end=j+1
+                while end+1<len(steps) and steps[end][2] is None and steps[end+1][0]=='MOVE':
+                    vector=tuple(b-a for a,b in zip(steps[end][1],steps[end+1][1]))
+                    if not all(0<=a*b<=1 for a,b in zip(vector,outgoing)) or not all(
+                            (a==0)==(b==0) for a,b in zip(vector,outgoing)):break
+                    end+=1
+                target=steps[end][1]
+                length=dist(p,target)
+                # A nominal two-cell leg can be shortened by diagonal entry.
+                # Keep the original tangent clearance on that cropped leg.
+                # On a cropped two-cell run, test steering toward the next
+                # full tile instead of extending a tangent to the far bend.
+                if local and abs(length-(2-advance))<EPS:
+                    start=tuple(x-advance*d for x,d in zip(p,incoming))
+                    steps[j]=("MOVE",start,None)
+                    delta+=dist(start,q)-advance-dist(p,q)
+                    before=start
+                    continue
+                if length < (2-advance-EPS if trimmed else 2):
+                    before=p
+                    continue
+                entry=advance*length/(length-advance)
+                start=tuple(x-entry*d for x,d in zip(p,incoming))
+                delta+=dist(start,target)-entry-length
+                for h in range(j,end):
+                    old=steps[h][1]
+                    f=dist(old,target)/length
+                    steps[h]=('MOVE',tuple(x-entry*d*f for x,d in zip(old,incoming)),None)
+        before=steps[j][1]
+    return delta
+
+
 class BaseStage:
     """State belongs to one run. Spawn order breaks simultaneous occupancy ties."""
 
@@ -131,7 +179,13 @@ class BaseStage:
         u["hp"] = max(0, u["hp"] - amount)
         self._log(t, "wall_hit", id=enemy, pos=p, amount=amount, remaining=u["hp"])
         if not u["hp"]:
+            glyph = self.glyphs.get(p)
             self._erase(p, t)
+            # A destroyed ridge and an extracted/stolen glyph are distinct.
+            # Opt in from R7 only; frozen replays keep the old rule.
+            if getattr(self, 'keep_mountain_glyph', False) and glyph == 'Highland':
+                self.glyphs[p] = glyph
+                self._log(t, "glyph_retained", pos=p, glyph=glyph)
 
     def device(self, pos, glyph, t=None):
         """Validate glyph/inventory. The caller separately checks DP and tile occupants."""
@@ -174,6 +228,116 @@ class BaseStage:
                  _wait=0, _lock=0, _swim=False, _last=None, _scan=e.get("t", 0)+1)
         self._rebuild(e)
 
+    # Optional continuous entry into an open diagonal. Keep checkpoints,
+    # waits and the starting point of a resumed partial edge intact.
+    diagonal_entry = 0.
+    diagonal_exit = False
+    open_leg = False
+    inset_turn = False
+    trimmed_leg = False
+    local_turn = False
+    continuous_turns = False
+    rejoin_motion = False
+
+
+    def _early_diagonals(self, steps, origin):
+        advance = self.diagonal_entry
+        adjustment = 0.
+        previous = origin
+        for j in range(len(steps)-1):
+            op, corner, done = steps[j]
+            if op != "MOVE":
+                previous = None
+                continue
+            kind, target, _ = steps[j+1]
+            if previous and done is None and kind == "MOVE" and dist(previous,corner) == 1:
+                incoming = tuple(y-x for x,y in zip(previous,corner))
+                outgoing = tuple(y-x for x,y in zip(corner,target))
+                if (all(abs(d)==1 for d in outgoing)
+                        and sum(a*b for a,b in zip(incoming,outgoing))==1):
+                    start = tuple(y-d*advance for y,d in zip(corner,incoming))
+                    steps[j] = ("MOVE", start, None)
+                    adjustment += dist(start,target)-advance-dist(corner,target)
+            previous = steps[j][1]
+        return adjustment
+
+    @staticmethod
+    def _leave_diagonals(steps, origin, diagonals, margin, open_walls=None, inset_turn=False, local=False):
+        """Turn inside the last diagonal cell and aim along the next straight run."""
+        delta = 0.
+        if not 0 < margin < .5:
+            return delta
+        for j in diagonals:
+            op, corner, done = steps[j]
+            if done is not None or j+1 == len(steps) or steps[j+1][0] != "MOVE":
+                continue
+            prev = steps[j-1][1] if j else origin
+            incoming = tuple(a-b for a,b in zip(corner,prev))
+            direction = tuple(a-b for a,b in zip(steps[j+1][1],corner))
+            if (sorted(map(abs,direction)) != [0,1] or
+                    sum(a*b for a,b in zip(direction,incoming)) <= 0):
+                continue
+            end = j+1
+            while end+1 < len(steps) and steps[end][2] is None and steps[end+1][0] == "MOVE":
+                if tuple(a-b for a,b in zip(steps[end+1][1],steps[end][1])) != direction:
+                    break
+                end += 1
+            target = steps[end][1]
+            # A single straight tile between a diagonal and another bend.
+            # Test the chord only inside a completely open 2x3 rectangle.
+            if (open_walls is not None and j and end == j+1 and steps[end][2] is None
+                    and end+1 < len(steps) and steps[end+1][0] == "MOVE"
+                    and abs(sum(map(abs,incoming))-2-margin) < EPS
+                    and abs(sum(a*b for a,b in zip(direction,incoming))-1) < EPS):
+                turn = tuple(a-b for a,b in zip(steps[end+1][1],target))
+                start_tile = cell(prev)
+                if (sorted(map(abs,turn)) == [0,1]
+                        and sum(a*b for a,b in zip(turn,direction)) == 0
+                        and sum(a*b for a,b in zip(turn,incoming)) > 0
+                        and all((x,y) not in open_walls
+                                and TILES.get((x,y),{}).get("passableMask") == "ALL"
+                                and TILES[x,y]["tileKey"] not in ("tile_hole","tile_forbidden")
+                                for x in range(min(start_tile[0],target[0]),max(start_tile[0],target[0])+1)
+                                for y in range(min(start_tile[1],target[1]),max(start_tile[1],target[1])+1))):
+                    # Experimental second turn inside the open rectangle.
+                    # Follow the outgoing edge toward the next mandatory cell,
+                    # keeping the same clearance as on diagonal entry.
+                    if inset_turn:
+                        exit_point = steps[end+1][1]
+                        apex = tuple(x + margin*(a-b) for x,a,b in zip(corner,direction,turn))
+                        steps[j] = ("MOVE",apex,None)
+                        # Extend only through a free, collinear partial leg.
+                        # Never shift a checkpoint or cross a terrain boundary.
+                        if (local and steps[end+1][2] is None and end+2<len(steps)
+                                and steps[end+2][0]=="MOVE"
+                                and all(abs(y-x-(1-margin)*d)<EPS for x,y,d in
+                                        zip(exit_point,steps[end+2][1],turn))
+                                and all(tile not in open_walls
+                                        and TILES.get(tile,{}).get("passableMask")=="ALL"
+                                        and TILES[tile]["tileKey"] not in ("tile_hole","tile_forbidden")
+                                        for tile in (cell(exit_point),cell(steps[end+2][1])))):
+                            far=steps[end+2][1]
+                            for h in (1,2):
+                                steps[j+h]=("MOVE",tuple(a+(b-a)*h/3 for a,b in zip(apex,far)),None)
+                            delta+=dist(apex,far)-dist(apex,exit_point)-dist(exit_point,far)
+                        else:
+                            steps[end] = ("MOVE",tuple((a+b)/2 for a,b in zip(apex,exit_point)),None)
+                        delta += (dist(prev,apex)+dist(apex,exit_point)
+                                  -dist(prev,corner)-dist(corner,target)-dist(target,exit_point))
+                        continue
+                    steps[j] = ("MOVE",tuple((a+b)/2 for a,b in zip(prev,target)),None)
+                    delta += dist(prev,target)-dist(prev,corner)-dist(corner,target)
+                    continue
+            fraction = margin/max(map(abs,incoming))
+            start = tuple(a-fraction*b for a,b in zip(corner,incoming))
+            delta += dist(start,target)-dist(start,corner)-dist(corner,target)
+            steps[j] = ("MOVE",start,None)
+            # Preserve intermediate cells for terrain changes and pull bookkeeping.
+            for h in range(j+1,end):
+                weight = (h-j)/(end-j)
+                steps[h] = ("MOVE",tuple(a+(b-a)*weight for a,b in zip(start,target)),None)
+        return delta
+
     def _rebuild(self, e):
         """Compile remaining checkpoints. Newly placed ridges can invalidate waypoints."""
         p = cell(e["pos"])
@@ -210,6 +374,17 @@ class BaseStage:
                 steps.append((kind, v, i))
                 if kind == "APPEAR_AT_POS":
                     p = tuple(v)
+        if self.diagonal_entry and self.cfg["ground_shortcuts"] and not e["air"]:
+            if self.diagonal_exit:
+                diagonals = [i for i,(op,q,_) in enumerate(steps)
+                             if op == "MOVE" and (not i or steps[i-1][0] == "MOVE")
+                             and all(abs(x-y)==1 for x,y in zip(q,steps[i-1][1] if i else e["pos"]))]
+            remaining += self._early_diagonals(steps,e["pos"])
+            if self.diagonal_exit:
+                remaining += self._leave_diagonals(steps,e["pos"],diagonals,self.diagonal_entry,
+                                                    self.walls if self.open_leg else None, self.inset_turn, self.local_turn)
+            if self.continuous_turns:
+                remaining += bend(steps, e["pos"], self.diagonal_entry, self.trimmed_leg, self.local_turn)
         e.update(_path=steps[::-1], remaining=remaining, _walls=self.walls, _done=-1)
 
     def _reroute(self, e):
@@ -236,6 +411,33 @@ class BaseStage:
                 e["_walls"] = self.walls
                 return
         self._reroute(e)
+        if self.continuous_turns:
+            self._resume_edge(e, self.rejoin_motion)
+
+    @staticmethod
+    def _resume_edge(e, rejoin=False):
+        # Rerouting back down the current edge must not visit its far end.
+        path = e["_path"]
+        if len(path) < 2 or path[-1][2] is not None:
+            return
+        op, p, _ = path[-1]
+        kind, q, _ = path[-2]
+        if op != "MOVE" or kind != "MOVE" or p != cell(e["pos"]):
+            return
+        d = dist(e["pos"], p)
+        if d > EPS and d + dist(e["pos"], q) <= dist(p, q) + EPS:
+            path.pop()
+            e["remaining"] -= 2*d
+        elif rejoin and not e.get("air"):
+            # A diagonal approach can leave the actor off the new axis.
+            # The shortcut stays within two adjacent cells and preserves q.
+            dx, dy = q[0]-p[0], q[1]-p[1]
+            if (abs(dx), abs(dy)) not in ((1, 0), (0, 1)):
+                return
+            x, y = e["pos"]
+            if (x-p[0])*dx + (y-p[1])*dy > EPS:
+                path.pop()
+                e["remaining"] += dist(e["pos"], q) - d - 1
 
     def _enter(self, e, p, now):
         if e["name"] == WRITER and dist(e["pos"], p) > self.cfg["write_radius"] + EPS:
@@ -465,6 +667,8 @@ class BaseStage:
                     damage *= self.cfg["heavy_factor"]
                 effects.append(dict(op="damage", id=e["id"], amount=damage))
 
+    absorb_radius = .8
+
     def tick(self, t, enemies, allies):
         self.now = t
         es, allies = list(enemies), list(allies)
@@ -497,7 +701,7 @@ class BaseStage:
                 continue
             for e in es:
                 if (e["name"] in (SOLDIER, COURIER) or e["air"] or e["hidden"]
-                        or e.get("stacks", 0) >= 3 or dist(s["pos"], e["pos"]) > .8):
+                        or e.get("stacks", 0) >= 3 or dist(s["pos"], e["pos"]) > self.absorb_radius):
                     continue
                 power = DATA["enemies"][KEY[SOLDIER]]["base"]["atk"] if self.cfg["base_transfer"] else s["atk"]
                 bonus = e.setdefault("_bonus", dict(atk=.3*power, defense=s["defense"], res=s["res"]))

@@ -1,0 +1,71 @@
+{
+  "trial": "G3A33",
+  "battle": "G3A33",
+  "arguments": [
+    "--retry",
+    "--to",
+    "wait_closure"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.124,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.416,
+      87.14
+    ],
+    [
+      "to107",
+      98.357,
+      99.7
+    ],
+    [
+      "flock",
+      109.6,
+      113.75
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "cashA",
+  "game_s": 113.75,
+  "last_seen_kills": 15,
+  "kills_at_s": 113.75,
+  "first_error": {
+    "id": "flock",
+    "game_t": 113.75,
+    "error": "card_count expected 5, got 6; check squad and support",
+    "cost": 4,
+    "deploy_left": 5,
+    "scene": "battle_paused"
+  },
+  "last_frame": 6082,
+  "screen": "fail_flock.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2054
+    ],
+    [
+      "mountain",
+      4907
+    ],
+    [
+      "retire_ines",
+      5578
+    ],
+    [
+      "cashA",
+      5885
+    ],
+    [
+      "flock",
+      6022
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

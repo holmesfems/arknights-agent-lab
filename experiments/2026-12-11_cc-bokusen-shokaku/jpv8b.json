@@ -1,0 +1,157 @@
+{
+ "steps": [
+  {
+   "id": "a0",
+   "op": "shot",
+   "name": "start"
+  },
+  {
+   "id": "a1",
+   "op": "deploy",
+   "card_x": 740,
+   "tx": 650,
+   "ty": 360,
+   "dir": "right"
+  },
+  {
+   "id": "a2",
+   "op": "device",
+   "card_x": 62,
+   "tx": 840,
+   "ty": 393
+  },
+  {
+   "id": "a3",
+   "op": "shot",
+   "name": "center"
+  },
+  {
+   "id": "a4",
+   "op": "skill",
+   "x": 540,
+   "y": 350
+  },
+  {
+   "id": "a5",
+   "op": "until",
+   "cost": 7,
+   "timeout": 2
+  },
+  {
+   "id": "a6",
+   "op": "shot",
+   "name": "income"
+  },
+  {
+   "id": "a7",
+   "op": "deploy",
+   "card_x": 172,
+   "tx": 737,
+   "ty": 467,
+   "dir": "up"
+  },
+  {
+   "id": "a8",
+   "op": "until",
+   "cost": 3,
+   "timeout": 2
+  },
+  {
+   "id": "a9",
+   "op": "deploy",
+   "card_x": 200,
+   "tx": 1140,
+   "ty": 533,
+   "dir": "right"
+  },
+  {
+   "id": "a10",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "a11",
+   "op": "skill",
+   "x": 640,
+   "y": 450
+  },
+  {
+   "id": "a12",
+   "op": "until",
+   "cost": 6,
+   "timeout": 6
+  },
+  {
+   "id": "a13",
+   "op": "shot",
+   "name": "ash"
+  },
+  {
+   "id": "a14",
+   "op": "deploy",
+   "card_x": 506,
+   "tx": 936,
+   "ty": 221,
+   "dir": "right",
+   "card_cost": 11
+  },
+  {
+   "id": "a15",
+   "op": "skill",
+   "x": 839,
+   "y": 195
+  },
+  {
+   "id": "a16",
+   "op": "until",
+   "cost": 5,
+   "timeout": 3
+  },
+  {
+   "id": "a17",
+   "op": "shot",
+   "name": "hand"
+  },
+  {
+   "id": "a18",
+   "op": "deploy",
+   "card_x": 357,
+   "tx": 839,
+   "ty": 452,
+   "dir": "right",
+   "card_cost": 10
+  },
+  {
+   "id": "a19",
+   "op": "run",
+   "ms": 230
+  },
+  {
+   "id": "a20",
+   "op": "retreat",
+   "x": 749,
+   "y": 450
+  },
+  {
+   "id": "a21",
+   "op": "until",
+   "cost": 23,
+   "timeout": 6
+  },
+  {
+   "id": "a22",
+   "op": "deploy",
+   "card_x": 1520,
+   "tx": 937,
+   "ty": 350,
+   "dir": "up"
+  },
+  {
+   "id": "knife_wait",
+   "op": "until",
+   "cost": 17,
+   "timeout": 5
+  }
+ ]
+}

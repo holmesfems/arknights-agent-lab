@@ -1,0 +1,125 @@
+{
+ "steps": [
+  {
+   "id": "stamp3_new",
+   "op": "run",
+   "ms": 4500
+  },
+  {
+   "id": "kal2_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 105.37,
+    "range": [
+     102.36,
+     105.2
+    ]
+   }
+  },
+  {
+   "id": "kal2",
+   "op": "skill",
+   "x": 743,
+   "y": 268
+  },
+  {
+   "id": "ines4_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 109.16,
+    "range": [
+     105,
+     109.15
+    ]
+   }
+  },
+  {
+   "id": "ines4",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "knife_now",
+   "op": "until",
+   "cost": 15,
+   "timeout": 2.6
+  },
+  {
+   "id": "cut_hand",
+   "op": "shot",
+   "name": "cut_hand"
+  },
+  {
+   "id": "knife_late",
+   "op": "device",
+   "card_x": 1384,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true,
+   "drag_ms": 854
+  },
+  {
+   "id": "extract_wait",
+   "op": "run",
+   "ms": 1110
+  },
+  {
+   "id": "late_camp",
+   "op": "shot",
+   "name": "late_camp"
+  },
+  {
+   "id": "camp",
+   "op": "device",
+   "card_x": 67,
+   "tx": 1031,
+   "ty": 221,
+   "expect_deploy_drop": false,
+   "drag_ms": 874
+  },
+  {
+   "id": "check_top",
+   "op": "shot",
+   "name": "check_top"
+  },
+  {
+   "id": "late_kal",
+   "op": "run",
+   "ms": 5600
+  },
+  {
+   "id": "flock",
+   "op": "shot",
+   "name": "flock"
+  },
+  {
+   "id": "ines_end",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 121.12,
+    "range": [
+     114,
+     121.0
+    ]
+   }
+  },
+  {
+   "id": "ines_out",
+   "op": "retreat",
+   "x": 1086,
+   "y": 551
+  },
+  {
+   "id": "bag_hand",
+   "op": "shot",
+   "name": "bag_hand"
+  }
+ ]
+}

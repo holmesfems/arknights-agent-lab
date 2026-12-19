@@ -1,0 +1,59 @@
+{
+ "clips": {
+  "char_102_texas": {
+   "Attack_End": 15.0
+  },
+  "char_1042_phatm2": {
+   "Skill_2_Begin": 10.0,
+   "Skill_3_Begin": 10.0,
+   "Skill_3_End": 10.0
+  },
+  "char_1045_svash2": {
+   "Attack_Begin": 4.0,
+   "Attack_End": 30,
+   "Skill_3_Begin": 4.0,
+   "Skill_3_End": 30
+  },
+  "char_115_headbr": {},
+  "char_2027_wang": {
+   "Skill_3_Begin": 5.0,
+   "Skill_3_End": 8.0
+  },
+  "char_222_bpipe": {
+   "Attack_Begin": 5.0,
+   "Attack_End": 5.0,
+   "Skill_2_Begin": 3.0,
+   "Skill_2_End": 3.0
+  },
+  "char_248_mgllan": {},
+  "char_249_mlyss": {
+   "Skill_2_Begin": 5.0,
+   "Skill_2_End": 5.0,
+   "Skill_3_Begin": 5.0,
+   "Skill_3_End": 5.0
+  },
+  "char_285_medic2": {},
+  "char_358_lisa": {},
+  "char_4087_ines": {
+   "Skill_2_Begin": 5.0,
+   "Skill_2_End": 20.0
+  },
+  "char_4204_mantra": {
+   "Skill_2_Begin": 8.0,
+   "Skill_2_End": 10.0,
+   "Skill_3_Begin": 10.0,
+   "Skill_3_End": 10.0
+  },
+  "char_4228_closur": {
+   "Attack_Begin": 6.0,
+   "Attack_End": 8.0,
+   "Skill_2_Begin": 10.0,
+   "Skill_2_End": 10.0,
+   "Skill_3_Begin": 15.0,
+   "Skill_3_End": 10.0
+  }
+ },
+ "hz": 30,
+ "source": "com.hypergryph.arknights",
+ "version": "26-12-04-09-48-45-58069949"
+}

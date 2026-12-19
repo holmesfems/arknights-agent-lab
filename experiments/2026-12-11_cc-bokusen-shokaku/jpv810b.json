@@ -1,0 +1,65 @@
+{
+ "steps": [
+  {
+   "id": "asc",
+   "op": "deploy",
+   "card_x": 1245,
+   "tx": 1040,
+   "ty": 280,
+   "dir": "down"
+  },
+  {
+   "id": "asc_sp",
+   "op": "run",
+   "ms": 4840
+  },
+  {
+   "id": "asc_s2",
+   "op": "skill",
+   "x": 958,
+   "y": 261
+  },
+  {
+   "id": "s2_wave",
+   "op": "shot",
+   "name": "s2_wave"
+  },
+  {
+   "id": "ines_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 2,
+    "target": 71.58,
+    "range": [
+     64,
+     71.5
+    ]
+   }
+  },
+  {
+   "id": "ines3",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "wait_cat2",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 2,
+    "target": 77.52,
+    "range": [
+     70,
+     76
+    ]
+   }
+  },
+  {
+   "id": "before_cat2",
+   "op": "shot",
+   "name": "before_cat2"
+  }
+ ]
+}

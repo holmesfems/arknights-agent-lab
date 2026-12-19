@@ -1,0 +1,33 @@
+{
+  "trial": "G3A39b",
+  "battle": "G3A39",
+  "arguments": [
+    "--from",
+    "remove_right"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "replace168",
+  "game_s": 4.21,
+  "last_seen_kills": 22,
+  "kills_at_s": 0.11,
+  "first_error": {
+    "id": "next",
+    "game_t": 4.21,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 333,
+  "screen": "fail_next.jpg",
+  "estimated_frames": [
+    [
+      "next",
+      273
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,39 @@
+{
+  "trial": "G3A45b",
+  "battle": "G3A45",
+  "arguments": [
+    "--from",
+    "pay5"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to6",
+      131.373,
+      139.75
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "wave2f",
+  "game_s": 144.51,
+  "last_seen_kills": 19,
+  "kills_at_s": 141.68,
+  "first_error": {
+    "id": "to_mag2",
+    "game_t": 144.51,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 766,
+  "screen": "fail_to_mag2.jpg",
+  "estimated_frames": [
+    [
+      "to_mag2",
+      706
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

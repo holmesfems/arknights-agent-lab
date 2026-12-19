@@ -1,0 +1,93 @@
+{
+ "steps": [
+  {
+   "id": "kal3_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 168.89,
+    "range": [
+     164,
+     168.8
+    ]
+   }
+  },
+  {
+   "id": "kal3",
+   "op": "skill",
+   "x": 743,
+   "y": 268,
+   "wait_ready_ms": 5000
+  },
+  {
+   "id": "kal3_field",
+   "op": "shot",
+   "name": "kal3_field"
+  },
+  {
+   "id": "cat4_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 172.33,
+    "range": [
+     168,
+     172.3
+    ]
+   }
+  },
+  {
+   "id": "cat4_hand",
+   "op": "shot",
+   "name": "cat4_hand"
+  },
+  {
+   "id": "cat4",
+   "op": "device",
+   "card_x": 68,
+   "tx": 1140,
+   "ty": 450,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "see4",
+   "op": "run",
+   "ms": 3250
+  },
+  {
+   "id": "lured4",
+   "op": "shot",
+   "name": "lured4"
+  },
+  {
+   "id": "pre5",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 179.08,
+    "range": [
+     171.2,
+     178.9
+    ]
+   }
+  },
+  {
+   "id": "pre_fifth",
+   "op": "shot",
+   "name": "pre_fifth"
+  },
+  {
+   "id": "print5",
+   "op": "run",
+   "ms": 4120
+  },
+  {
+   "id": "fifth",
+   "op": "shot",
+   "name": "fifth"
+  }
+ ]
+}

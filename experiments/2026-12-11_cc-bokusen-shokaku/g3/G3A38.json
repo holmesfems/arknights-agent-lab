@@ -1,0 +1,85 @@
+{
+  "trial": "G3A38",
+  "battle": "G3A38",
+  "arguments": [
+    "--start",
+    "--to",
+    "fetch"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.193,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.485,
+      87.14
+    ],
+    [
+      "to107",
+      98.425,
+      99.7
+    ],
+    [
+      "flock",
+      109.6,
+      113.75
+    ],
+    [
+      "to_coin",
+      133.838,
+      138.36
+    ],
+    [
+      "to_pipe",
+      147.204,
+      149.13
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "to_lower",
+  "game_s": 155.64,
+  "last_seen_kills": 21,
+  "kills_at_s": 154.44,
+  "first_error": {
+    "id": "fly156",
+    "game_t": 155.64,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 7929,
+  "screen": "fail_fly156.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2001
+    ],
+    [
+      "mountain",
+      4890
+    ],
+    [
+      "ines4",
+      6268
+    ],
+    [
+      "retire_ines",
+      6332
+    ],
+    [
+      "to_print",
+      7174
+    ],
+    [
+      "fly156",
+      7869
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

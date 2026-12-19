@@ -1,0 +1,40 @@
+{
+ "steps": [
+  {
+   "id": "closure2",
+   "op": "deploy",
+   "card_x": 689,
+   "tx": 1040,
+   "ty": 352,
+   "dir": "right"
+  },
+  {
+   "id": "confirm_closure",
+   "op": "shot",
+   "name": "confirm_closure"
+  },
+  {
+   "id": "center2",
+   "op": "device",
+   "card_x": 61,
+   "tx": 1141,
+   "ty": 356
+  },
+  {
+   "id": "closure2_s2",
+   "op": "skill",
+   "x": 959,
+   "y": 359
+  },
+  {
+   "id": "center_holds",
+   "op": "run",
+   "ms": 2480
+  },
+  {
+   "id": "watch5",
+   "op": "shot",
+   "name": "watch5"
+  }
+ ]
+}

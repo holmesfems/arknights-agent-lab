@@ -1,0 +1,126 @@
+{
+ "steps": [
+  {
+   "id": "texas2",
+   "op": "deploy",
+   "card_x": 640,
+   "tx": 747,
+   "ty": 227,
+   "dir": "right"
+  },
+  {
+   "id": "texas_tile",
+   "op": "shot",
+   "name": "texas_tile"
+  },
+  {
+   "id": "stun_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 156.53,
+    "range": [
+     148,
+     156.4
+    ]
+   }
+  },
+  {
+   "id": "texas_stun",
+   "op": "skill",
+   "x": 628,
+   "y": 199
+  },
+  {
+   "id": "income",
+   "op": "run",
+   "ms": 850
+  },
+  {
+   "id": "after_stun",
+   "op": "shot",
+   "name": "after_stun"
+  },
+  {
+   "id": "to_ash",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 159.23,
+    "range": [
+     156,
+     159.18
+    ]
+   }
+  },
+  {
+   "id": "check_slots",
+   "op": "shot",
+   "name": "check_slots"
+  },
+  {
+   "id": "stun_end",
+   "op": "retreat",
+   "x": 646,
+   "y": 192
+  },
+  {
+   "id": "ash_ready",
+   "op": "shot",
+   "name": "ash_ready"
+  },
+  {
+   "id": "ash2",
+   "op": "deploy",
+   "card_x": 501,
+   "tx": 747,
+   "ty": 227,
+   "dir": "right"
+  },
+  {
+   "id": "ash_s3",
+   "op": "skill",
+   "x": 646,
+   "y": 192
+  },
+  {
+   "id": "to_bind",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 161.6,
+    "range": [
+     158,
+     161.55
+    ]
+   }
+  },
+  {
+   "id": "ethan_s2",
+   "op": "skill",
+   "x": 847,
+   "y": 191
+  },
+  {
+   "id": "to_knife",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 165.35,
+    "range": [
+     159,
+     165.3
+    ]
+   }
+  },
+  {
+   "id": "check_tiles",
+   "op": "shot",
+   "name": "check_tiles"
+  }
+ ]
+}

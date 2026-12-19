@@ -1,0 +1,107 @@
+{
+  "trial": "G3A18",
+  "battle": "G3A18",
+  "arguments": [
+    "--retry"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.056,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.485,
+      87.14
+    ],
+    [
+      "to107",
+      98.357,
+      99.7
+    ],
+    [
+      "flock",
+      109.668,
+      113.75
+    ],
+    [
+      "to_pipe",
+      144.396,
+      149.13
+    ],
+    [
+      "to_lower",
+      152.065,
+      154.44
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "replace172",
+  "game_s": 174.78,
+  "last_seen_kills": 23,
+  "kills_at_s": 172.56,
+  "first_error": {
+    "id": "to_mantra2",
+    "game_t": 174.78,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 9125,
+  "screen": "fail_to_mantra2.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2042
+    ],
+    [
+      "mountain",
+      4912
+    ],
+    [
+      "ines4",
+      6287
+    ],
+    [
+      "release_middle",
+      6315
+    ],
+    [
+      "retire_ines",
+      6375
+    ],
+    [
+      "to_print",
+      7201
+    ],
+    [
+      "decoy",
+      7711
+    ],
+    [
+      "aim",
+      7764
+    ],
+    [
+      "retreat_decoy",
+      7838
+    ],
+    [
+      "ines_return",
+      8131
+    ],
+    [
+      "upper160",
+      8326
+    ],
+    [
+      "to_mantra2",
+      9065
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,746 @@
+{
+ "source": "AstesiaBot operator_profile",
+ "stage": "CE-6",
+ "assumptions": [
+  "信頼度はステータス補正上限の100%を仮定。",
+  "本体はmodules[0].levels[0].stats_with_moduleを使用。素質の同じindexはモジュール側で置換。",
+  "リィン S1特化3、清平。モジュール補正はactions.jsonに別記。"
+ ],
+ "operators": [
+  {
+   "query": {
+    "name": "ホルン",
+    "phase": 2,
+    "level": 90,
+    "skill": 2,
+    "skill_levels": "10",
+    "module": "X",
+    "module_levels": "3",
+    "trust": 100,
+    "potential": 6
+   },
+   "profile": {
+    "operator": {
+     "id": "char_4039_horn",
+     "name": "ホルン",
+     "cn_name": "号角",
+     "appellation": "Horn",
+     "rarity": 6,
+     "profession": "重装",
+     "branch": "堅城砲手",
+     "position": "近距離",
+     "damage_type": "物理",
+     "tags": [
+      "火力",
+      "防御"
+     ],
+     "mainland_only": false
+    },
+    "conditions": {
+     "phase": 2,
+     "level": 90,
+     "max_level": 90,
+     "trust": 100,
+     "potential": 6
+    },
+    "stats": {
+     "base": {
+      "max_hp": 3067,
+      "atk": 936,
+      "def": 620,
+      "magic_resistance": 0,
+      "cost": 28,
+      "block_cnt": 3,
+      "attack_speed": 100,
+      "base_attack_time": 2.8,
+      "respawn_time": 70,
+      "hp_recovery_per_sec": 0,
+      "sp_recovery_per_sec": 1,
+      "move_speed": 1,
+      "taunt_level": 0,
+      "max_deploy_count": 1
+     },
+     "trust_bonus": {
+      "max_hp": 300,
+      "atk": 70,
+      "def": 0,
+      "magic_resistance": 0,
+      "cost": 0,
+      "block_cnt": 0,
+      "attack_speed": 0,
+      "base_attack_time": 0,
+      "respawn_time": 0,
+      "hp_recovery_per_sec": 0,
+      "sp_recovery_per_sec": 0,
+      "move_speed": 0,
+      "taunt_level": 0,
+      "max_deploy_count": 0
+     },
+     "potential_bonus": {
+      "max_hp": 0,
+      "atk": 30,
+      "def": 0,
+      "magic_resistance": 0,
+      "cost": -2,
+      "block_cnt": 0,
+      "attack_speed": 0,
+      "base_attack_time": 0,
+      "respawn_time": 0,
+      "hp_recovery_per_sec": 0,
+      "sp_recovery_per_sec": 0,
+      "move_speed": 0,
+      "taunt_level": 0,
+      "max_deploy_count": 0
+     },
+     "total": {
+      "max_hp": 3367,
+      "atk": 1036,
+      "def": 620,
+      "magic_resistance": 0,
+      "cost": 26,
+      "block_cnt": 3,
+      "attack_speed": 100,
+      "base_attack_time": 2.8,
+      "respawn_time": 70,
+      "hp_recovery_per_sec": 0,
+      "sp_recovery_per_sec": 1,
+      "move_speed": 1,
+      "taunt_level": 0,
+      "max_deploy_count": 1
+     },
+     "attack_interval": 2.8,
+     "potentials": [
+      "潜在2: 配置コスト-1",
+      "潜在3: 第一素質強化",
+      "潜在4: 攻撃力+30",
+      "潜在5: 第二素質強化",
+      "潜在6: 配置コスト-1"
+     ]
+    },
+    "range": {
+     "id": "4-6",
+     "cells": 7,
+     "grid": "・・・■■・\n＠・・■■■\n・・・■■・"
+    },
+    "trait": "未ブロック時、遠距離範囲物理攻撃を行う",
+    "talents": [
+     {
+      "index": 1,
+      "name": "軍事要塞",
+      "description": "配置中、味方【重装】の攻撃力+23%（+3%）",
+      "blackboard": {
+       "atk": 0.23
+      }
+     },
+     {
+      "index": 2,
+      "name": "血戦",
+      "description": "致命的なダメージを受けても撤退せず、最大HP-50%、HPが全回復して、攻撃速度+21（+3）、防御力+21%（+3%）（1回の配置につき、1回のみ発動可能）",
+      "blackboard": {
+       "attack_speed": 21,
+       "def": 0.21,
+       "hp_ratio": 1,
+       "max_hp": 0.5
+      }
+     }
+    ],
+    "skills": [
+     {
+      "slot": 2,
+      "id": "skchr_horn_2",
+      "name": "テンペストオーダー",
+      "skill_type": "手動発動",
+      "sp_type": "自然回復",
+      "ammo": true,
+      "unlock_phase": 1,
+      "unlocked": true,
+      "levels": [
+       {
+        "level": 10,
+        "label": "特化3",
+        "sp_cost": 25,
+        "init_sp": 18,
+        "duration": -1,
+        "description": "通常攻撃が敵に攻撃力の240%の物理範囲ダメージを与える\nオーバードライブ：通常攻撃時、追加で敵に攻撃力の60%の術範囲ダメージを与え、手動でスキルを停止すると残り全ての弾薬を発射し、HPが最大値の60%減少\n弾薬数は10発、手動でスキルを停止可能",
+        "blackboard": {
+         "attack@s2.atk_scale": 2.4,
+         "attack@s2.hp_ratio": 0.6,
+         "attack@s2.magic_atk_scale": 0.6,
+         "attack@s2.trigger_time": 10,
+         "hp_ratio": 0.6
+        }
+       }
+      ]
+     }
+    ],
+    "modules": [
+     {
+      "id": "uniequip_002_horn",
+      "name": "「模範たる人」",
+      "type": "X",
+      "unlock_phase": 2,
+      "unlock_level": 60,
+      "levels": [
+       {
+        "level": 3,
+        "attributes": {
+         "atk": 100,
+         "def": 70
+        },
+        "stats_with_module": {
+         "max_hp": 3367,
+         "atk": 1136,
+         "def": 690,
+         "magic_resistance": 0,
+         "cost": 26,
+         "block_cnt": 3,
+         "attack_speed": 100,
+         "base_attack_time": 2.8,
+         "respawn_time": 70,
+         "hp_recovery_per_sec": 0,
+         "sp_recovery_per_sec": 1,
+         "move_speed": 1,
+         "taunt_level": 0,
+         "max_deploy_count": 1
+        },
+        "trait": [
+         "追加: ブロックされている敵を攻撃時、攻撃力が110%まで上昇"
+        ],
+        "talents": [
+         {
+          "index": 1,
+          "name": "軍事要塞",
+          "description": "配置中、味方【重装】の攻撃力+31%（+3%）",
+          "blackboard": {
+           "atk": 0.31
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "tokens": [],
+    "notes": [
+     "trait・talents はモジュールなしの値。モジュールでの変化は modules の各段に書いた"
+    ]
+   }
+  },
+  {
+   "query": {
+    "name": "リィン",
+    "phase": 2,
+    "level": 90,
+    "skill": 1,
+    "skill_levels": "10",
+    "module": "Y",
+    "module_levels": "3",
+    "trust": 100,
+    "potential": 6
+   },
+   "profile": {
+    "operator": {
+     "id": "char_2023_ling",
+     "name": "リィン",
+     "cn_name": "令",
+     "appellation": "Ling",
+     "rarity": 6,
+     "profession": "補助",
+     "branch": "召喚師",
+     "position": "遠距離",
+     "damage_type": "術",
+     "tags": [
+      "召喚",
+      "支援",
+      "牽制"
+     ],
+     "mainland_only": false
+    },
+    "conditions": {
+     "phase": 2,
+     "level": 90,
+     "max_level": 90,
+     "trust": 100,
+     "potential": 6
+    },
+    "stats": {
+     "base": {
+      "max_hp": 1079,
+      "atk": 473,
+      "def": 138,
+      "magic_resistance": 20,
+      "cost": 12,
+      "block_cnt": 1,
+      "attack_speed": 100,
+      "base_attack_time": 1.6,
+      "respawn_time": 70,
+      "hp_recovery_per_sec": 0,
+      "sp_recovery_per_sec": 1,
+      "move_speed": 1,
+      "taunt_level": 0,
+      "max_deploy_count": 1
+     },
+     "trust_bonus": {
+      "max_hp": 350,
+      "atk": 35,
+      "def": 0,
+      "magic_resistance": 0,
+      "cost": 0,
+      "block_cnt": 0,
+      "attack_speed": 0,
+      "base_attack_time": 0,
+      "respawn_time": 0,
+      "hp_recovery_per_sec": 0,
+      "sp_recovery_per_sec": 0,
+      "move_speed": 0,
+      "taunt_level": 0,
+      "max_deploy_count": 0
+     },
+     "potential_bonus": {
+      "max_hp": 0,
+      "atk": 24,
+      "def": 0,
+      "magic_resistance": 0,
+      "cost": -2,
+      "block_cnt": 0,
+      "attack_speed": 0,
+      "base_attack_time": 0,
+      "respawn_time": -4,
+      "hp_recovery_per_sec": 0,
+      "sp_recovery_per_sec": 0,
+      "move_speed": 0,
+      "taunt_level": 0,
+      "max_deploy_count": 0
+     },
+     "total": {
+      "max_hp": 1429,
+      "atk": 532,
+      "def": 138,
+      "magic_resistance": 20,
+      "cost": 10,
+      "block_cnt": 1,
+      "attack_speed": 100,
+      "base_attack_time": 1.6,
+      "respawn_time": 66,
+      "hp_recovery_per_sec": 0,
+      "sp_recovery_per_sec": 1,
+      "move_speed": 1,
+      "taunt_level": 0,
+      "max_deploy_count": 1
+     },
+     "attack_interval": 1.6,
+     "potentials": [
+      "潜在2: 配置コスト-1",
+      "潜在3: 再配置時間-4秒",
+      "潜在4: 攻撃力+24",
+      "潜在5: 第二素質強化",
+      "潜在6: 配置コスト-1"
+     ]
+    },
+    "range": {
+     "id": "3-1",
+     "cells": 10,
+     "grid": "■■■・\n◎■■■\n■■■・"
+    },
+    "trait": "敵に術ダメージを与える\n召喚物を使用可能",
+    "talents": [
+     {
+      "index": 1,
+      "name": "灯を挑げ夢に問い",
+      "description": "召喚物を使用可能（配置時に5体獲得、最大3体まで同時配置可能）、装着中のスキルによって召喚物が変化",
+      "blackboard": {
+       "cnt": 5
+      }
+     },
+     {
+      "index": 2,
+      "name": "酔吟の興、ここに極まれり",
+      "description": "自身の召喚物が撃破/吸収/回収されるたび、リィンのSPが4（+1）回復し、攻撃力+3%（攻撃力上昇効果は最大5回まで重複可能）",
+      "blackboard": {
+       "atk": 0.03,
+       "max_stack_cnt": 5,
+       "sp": 4
+      }
+     }
+    ],
+    "skills": [
+     {
+      "slot": 1,
+      "id": "skchr_ling_1",
+      "name": "重ねて酒を進み",
+      "skill_type": "手動発動",
+      "sp_type": "自然回復",
+      "ammo": false,
+      "unlock_phase": 0,
+      "unlocked": true,
+      "levels": [
+       {
+        "level": 10,
+        "label": "特化3",
+        "sp_cost": 25,
+        "init_sp": 15,
+        "duration": 25,
+        "description": "パッシブ：召喚物を近距離ユニットとして配置可能\nアクティブ：自身と召喚物の攻撃力+50%、攻撃速度+50、召喚物の通常攻撃が術攻撃になる\nスキル発動時、召喚物を1体獲得",
+        "blackboard": {
+         "atk": 0.5,
+         "attack_speed": 50,
+         "cnt": 1
+        }
+       }
+      ],
+      "changes": [
+       {
+        "from": "Lv1",
+        "to": "Lv2",
+        "diffs": [
+         {
+          "key": "atk",
+          "from": 0.2,
+          "to": 0.23
+         },
+         {
+          "key": "attack_speed",
+          "from": 20,
+          "to": 23
+         }
+        ]
+       },
+       {
+        "from": "Lv2",
+        "to": "Lv3",
+        "diffs": [
+         {
+          "key": "atk",
+          "from": 0.23,
+          "to": 0.26
+         },
+         {
+          "key": "attack_speed",
+          "from": 23,
+          "to": 26
+         }
+        ]
+       },
+       {
+        "from": "Lv3",
+        "to": "Lv4",
+        "diffs": [
+         {
+          "key": "sp_cost",
+          "from": 40,
+          "to": 35
+         },
+         {
+          "key": "init_sp",
+          "from": 5,
+          "to": 10
+         },
+         {
+          "key": "atk",
+          "from": 0.26,
+          "to": 0.29
+         },
+         {
+          "key": "attack_speed",
+          "from": 26,
+          "to": 29
+         }
+        ]
+       },
+       {
+        "from": "Lv4",
+        "to": "Lv5",
+        "diffs": [
+         {
+          "key": "atk",
+          "from": 0.29,
+          "to": 0.32
+         },
+         {
+          "key": "attack_speed",
+          "from": 29,
+          "to": 32
+         }
+        ]
+       },
+       {
+        "from": "Lv5",
+        "to": "Lv6",
+        "diffs": [
+         {
+          "key": "atk",
+          "from": 0.32,
+          "to": 0.35
+         },
+         {
+          "key": "attack_speed",
+          "from": 32,
+          "to": 35
+         }
+        ]
+       },
+       {
+        "from": "Lv6",
+        "to": "Lv7",
+        "diffs": [
+         {
+          "key": "sp_cost",
+          "from": 35,
+          "to": 30
+         },
+         {
+          "key": "atk",
+          "from": 0.35,
+          "to": 0.38
+         },
+         {
+          "key": "attack_speed",
+          "from": 35,
+          "to": 38
+         }
+        ]
+       },
+       {
+        "from": "Lv7",
+        "to": "特化1",
+        "diffs": [
+         {
+          "key": "init_sp",
+          "from": 10,
+          "to": 15
+         },
+         {
+          "key": "atk",
+          "from": 0.38,
+          "to": 0.42
+         },
+         {
+          "key": "attack_speed",
+          "from": 38,
+          "to": 42
+         }
+        ]
+       },
+       {
+        "from": "特化1",
+        "to": "特化2",
+        "diffs": [
+         {
+          "key": "atk",
+          "from": 0.42,
+          "to": 0.46
+         },
+         {
+          "key": "attack_speed",
+          "from": 42,
+          "to": 46
+         }
+        ]
+       },
+       {
+        "from": "特化2",
+        "to": "特化3",
+        "diffs": [
+         {
+          "key": "sp_cost",
+          "from": 30,
+          "to": 25
+         },
+         {
+          "key": "atk",
+          "from": 0.46,
+          "to": 0.5
+         },
+         {
+          "key": "attack_speed",
+          "from": 46,
+          "to": 50
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "modules": [
+     {
+      "id": "uniequip_002_ling",
+      "name": "詩は短く、夢は長く",
+      "type": "Y",
+      "unlock_phase": 2,
+      "unlock_level": 60,
+      "levels": [
+       {
+        "level": 3,
+        "attributes": {
+         "atk": 50,
+         "max_hp": 150
+        },
+        "stats_with_module": {
+         "max_hp": 1579,
+         "atk": 582,
+         "def": 138,
+         "magic_resistance": 20,
+         "cost": 10,
+         "block_cnt": 1,
+         "attack_speed": 100,
+         "base_attack_time": 1.6,
+         "respawn_time": 66,
+         "hp_recovery_per_sec": 0,
+         "sp_recovery_per_sec": 1,
+         "move_speed": 1,
+         "taunt_level": 0,
+         "max_deploy_count": 1
+        },
+        "trait": [
+         "追加: 召喚物の最大所持数+3、召喚物の配置コスト減少"
+        ],
+        "talents": [
+         {
+          "index": 1,
+          "name": "灯を挑げ夢に問い",
+          "description": "より強力な召喚物を使用可能（配置時に5体獲得、最大4体まで同時配置可能）、装着中のスキルによって召喚物が変化",
+          "blackboard": {
+           "max_deck_stack_cnt": 5,
+           "max_deploy_count": 3
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "tokens": [
+     {
+      "id": "token_10020_ling_soul1",
+      "name": "「清平」",
+      "description": "敵を1体までブロック",
+      "profession": "召喚物",
+      "stats": {
+       "max_hp": 2500,
+       "atk": 549,
+       "def": 351,
+       "magic_resistance": 0,
+       "cost": 12,
+       "block_cnt": 1,
+       "attack_speed": 100,
+       "base_attack_time": 1.25,
+       "respawn_time": 10,
+       "hp_recovery_per_sec": 0,
+       "sp_recovery_per_sec": 1,
+       "move_speed": 1,
+       "taunt_level": 0,
+       "max_deploy_count": 1
+      },
+      "range": {
+       "id": "1-1",
+       "cells": 2,
+       "grid": "◎■"
+      },
+      "talents": [],
+      "skills": [
+       {
+        "id": "sktok_ling_soul1",
+        "name": "Missing"
+       },
+       {
+        "id": "sktok_ling_soul1",
+        "name": "Missing"
+       },
+       {
+        "id": "sktok_ling_soul1",
+        "name": "Missing"
+       }
+      ]
+     },
+     {
+      "id": "token_10020_ling_soul2",
+      "name": "「逍遥」",
+      "description": "敵に術ダメージを与える",
+      "profession": "召喚物",
+      "stats": {
+       "max_hp": 1217,
+       "atk": 406,
+       "def": 124,
+       "magic_resistance": 20,
+       "cost": 9,
+       "block_cnt": 1,
+       "attack_speed": 100,
+       "base_attack_time": 1.6,
+       "respawn_time": 10,
+       "hp_recovery_per_sec": 0,
+       "sp_recovery_per_sec": 1,
+       "move_speed": 1,
+       "taunt_level": 0,
+       "max_deploy_count": 1
+      },
+      "range": {
+       "id": "3-1",
+       "cells": 10,
+       "grid": "■■■・\n◎■■■\n■■■・"
+      },
+      "talents": [],
+      "skills": [
+       {
+        "id": "sktok_ling_soul2",
+        "name": "笑いて瑟を鼓せ"
+       },
+       {
+        "id": "sktok_ling_soul2",
+        "name": "笑いて瑟を鼓せ"
+       },
+       {
+        "id": "sktok_ling_soul2",
+        "name": "笑いて瑟を鼓せ"
+       }
+      ]
+     },
+     {
+      "id": "token_10020_ling_soul3",
+      "name": "「弦驚」",
+      "description": "ブロック中の敵全員を同時に攻撃",
+      "profession": "召喚物",
+      "stats": {
+       "max_hp": 3607,
+       "atk": 823,
+       "def": 423,
+       "magic_resistance": 10,
+       "cost": 23,
+       "block_cnt": 2,
+       "attack_speed": 100,
+       "base_attack_time": 1.5,
+       "respawn_time": 20,
+       "hp_recovery_per_sec": 0,
+       "sp_recovery_per_sec": 1,
+       "move_speed": 1,
+       "taunt_level": 0,
+       "max_deploy_count": 1
+      },
+      "range": {
+       "id": "1-1",
+       "cells": 2,
+       "grid": "◎■"
+      },
+      "talents": [],
+      "skills": [
+       {
+        "id": "sktok_ling_soul3",
+        "name": "寧ろ吾をなさん"
+       },
+       {
+        "id": "sktok_ling_soul3",
+        "name": "寧ろ吾をなさん"
+       },
+       {
+        "id": "sktok_ling_soul3",
+        "name": "寧ろ吾をなさん"
+       }
+      ]
+     }
+    ],
+    "notes": [
+     "trait・talents はモジュールなしの値。モジュールでの変化は modules の各段に書いた"
+    ]
+   }
+  }
+ ]
+}

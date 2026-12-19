@@ -1,0 +1,46 @@
+{
+ "steps": [
+  {
+   "id": "closure2",
+   "op": "deploy",
+   "card_x": 1380,
+   "tx": 1040,
+   "ty": 352,
+   "dir": "right"
+  },
+  {
+   "id": "closure_pos",
+   "op": "shot",
+   "name": "closure_pos"
+  },
+  {
+   "id": "center2",
+   "op": "device",
+   "card_x": 62,
+   "tx": 1360,
+   "ty": 438,
+   "drag_ms": 800
+  },
+  {
+   "id": "center2_pos",
+   "op": "shot",
+   "name": "center2_pos"
+  },
+  {
+   "id": "closure_s2",
+   "op": "skill",
+   "x": 955,
+   "y": 358
+  },
+  {
+   "id": "coin_check",
+   "op": "run",
+   "ms": 2060
+  },
+  {
+   "id": "after_center",
+   "op": "shot",
+   "name": "after_center"
+  }
+ ]
+}

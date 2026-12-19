@@ -54,14 +54,20 @@ EXTRA[ASC]["slot"]=2
 
 class Run50(Battle):
     """Roster extension of the common Goal 2.8 engine, adapted from g25_run50/engine.py."""
+    # Allow a replay to supply a private roster without replacing inputs()
+    # or changing the prices / skills of other replays in this process.
+    roster_costs = COST
+    roster_extra = EXTRA
+    roster_skills = None
+
     def __init__(self,plan,diagnostic=False):
-        require(plan["contract"]=="five" and plan["loadout"].keys() <= COST.keys(), "Run 50 roster")
+        require(plan["contract"]=="five" and plan["loadout"].keys() <= self.roster_costs.keys(), "Run 50 roster")
         roster=plan["loadout"]
-        skills=inputs()["loadout"]
+        skills=self.roster_skills if self.roster_skills is not None else inputs()["loadout"]
         require(all(skills[n]==s for n,s in roster.items()),"wrong skill")
         require(all(a.get("name") in roster for a in plan["events"] if "name" in a), "missing operator")
         require(not plan.keys()-{"events","seed","phase","stage","model","contract","loadout","modules"}, "plan fields")
-        super().__init__(dict(plan,operators={k:v.copy() for k,v in EXTRA.items()}), diagnostic)
+        super().__init__(dict(plan,operators={k:v.copy() for k,v in self.roster_extra.items()}), diagnostic)
         self.dp = self.min_dp = 10
         self.rebate = 0
         self.delivery = None
@@ -87,7 +93,7 @@ class Run50(Battle):
             return 0
         if n==INES and self.beacon is None and not self.used[n]:
             return 0
-        base = self.prices.get(n,COST[n])
+        base = self.prices.get(n,self.roster_costs[n])
         return max(0,base*(2+min(self.used[n],2))//2-self.rebate)
 
     def create(self,n,pos,facing,base,price=0,token=False):

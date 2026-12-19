@@ -1,0 +1,33 @@
+{
+  "trial": "G3A07c",
+  "battle": "G3A07",
+  "arguments": [
+    "--from",
+    "fortune_side"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "stop_top",
+  "game_s": 4.16,
+  "last_seen_kills": 21,
+  "kills_at_s": 0.0,
+  "first_error": {
+    "id": "watch156",
+    "game_t": 4.16,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 361,
+  "screen": "fail_watch156.jpg",
+  "estimated_frames": [
+    [
+      "watch156",
+      301
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

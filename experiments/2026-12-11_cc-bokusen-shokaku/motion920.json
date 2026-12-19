@@ -1,0 +1,1267 @@
+{
+ "pkg": "com.YoStarJP.Arknights",
+ "version": "26-12-02-09-30-43_0b971b",
+ "sources": {
+  "anon/2a4423f7b5184290168447234913bbce.bin": [
+   "split_unityStreamingAssetPack.apk",
+   "9e93b360d6992a7a6274853e8cc458ce53bce5041a3b28bfe46d51ef89a99237"
+  ],
+  "anon/c03f1dee9d71e2fd82361139b0853e15.bin": [
+   "split_unityStreamingAssetPack.apk",
+   "e7980d179035aaef040094993378edbc59d504087641a640ae77ff0e361e5f42"
+  ],
+  "charpack/char_355_ethan.ab": [
+   "split_unityStreamingAssetPack.apk",
+   "f725f425e1e1fbebb1dfe19a1e4506b76676a9474ed72516162ed892d54b6780"
+  ],
+  "chararts/char_355_ethan.ab": [
+   "Bundles",
+   "99c21084530178d5c2130a5baba3f724d4a5e1abface6819345108f20972aadc"
+  ],
+  "charpack/char_1042_phatm2.ab": [
+   "split_unityStreamingAssetPack.apk",
+   "1a6e44094f50052886d578be63791776875328b24160e3aa5ebedd9bd5a65045"
+  ],
+  "chararts/char_1042_phatm2.ab": [
+   "Bundles",
+   "f7ad4f186ea4ef929a31b875ff5e2e89cd728ce6b48bdc663beb4718626ee0fb"
+  ],
+  "charpack/char_218_cuttle.ab": [
+   "split_unityStreamingAssetPack.apk",
+   "5efe35d2190f5a09d7df88206a8d19f727a6e033a815e525dc6191e195d84925"
+  ],
+  "chararts/char_218_cuttle.ab": [
+   "Bundles",
+   "d99d721bafe76f7c47c2d437be022a516a27e03cf7dfeb8ceff502f8238dbd23"
+  ],
+  "charpack/char_4132_ascln.ab": [
+   "split_unityStreamingAssetPack.apk",
+   "03c1b20fc89ab814341b57c234df35b56311665c8b1b6f5909ba37825494860a"
+  ],
+  "chararts/char_4132_ascln.ab": [
+   "Bundles",
+   "60c4b44e6e94a60b88705cbe5fecb2cf64ebcb3dae15b6ec383e6a00738e6744"
+  ],
+  "charpack/char_4204_mantra.ab": [
+   "split_unityStreamingAssetPack.apk",
+   "e8f74212f0f1b4d9bd4e06ef35db22261dc0b57d9f3f819ebd3722e9c885ca33"
+  ],
+  "chararts/char_4204_mantra.ab": [
+   "Bundles",
+   "0e2ed9bed933ad0bf7b95c007303a4cc42b848044547761d59c0c6a8c41f143e"
+  ]
+ },
+ "actors": {
+  "char_355_ethan": {
+   "logic": [
+    {
+     "path": "char_355_ethan/Modes/S2/Body/Attack",
+     "fields": {
+      "_waitForAttackEvent": 1,
+      "_selectTargetTiming": 0,
+      "_timeMode": 0,
+      "_animKey": "Attack",
+      "_preDelay": 0.0,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": 1.0,
+      "_affectedBySlowDown": 0
+     }
+    },
+    {
+     "path": "char_355_ethan/Modes/S1/Body/Attack",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    },
+    {
+     "path": "char_355_ethan/Modes/S2/Body/Attack",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    },
+    {
+     "path": "char_355_ethan/Modes/S1/Body/Attack",
+     "fields": {
+      "_waitForAttackEvent": 1,
+      "_selectTargetTiming": 0,
+      "_timeMode": 0,
+      "_animKey": "Attack",
+      "_preDelay": 0.0,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": 1.0,
+      "_affectedBySlowDown": 0
+     }
+    },
+    {
+     "path": "char_355_ethan/Modes/Default/Body/Attack",
+     "fields": {
+      "_waitForAttackEvent": 1,
+      "_selectTargetTiming": 0,
+      "_timeMode": 0,
+      "_animKey": "Attack",
+      "_preDelay": 0.0,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": 1.0,
+      "_affectedBySlowDown": 0
+     }
+    },
+    {
+     "path": "char_355_ethan/Modes/Default/Body/Attack",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    }
+   ],
+   "events": [
+    {
+     "mode": "Front",
+     "animation": "Attack",
+     "event": "OnAttack",
+     "seconds": 0.6333333,
+     "frames": 19.0
+    },
+    {
+     "mode": "Back",
+     "animation": "Attack",
+     "event": "OnAttack",
+     "seconds": 0.6333333,
+     "frames": 19.0
+    }
+   ],
+   "spine": [
+    {
+     "animations": [
+      {
+       "name": "Attack",
+       "duration": 3.5,
+       "events": [
+        [
+         "OnAttack",
+         0.6333333253860474
+        ]
+       ]
+      },
+      {
+       "name": "Default",
+       "duration": 0,
+       "events": []
+      },
+      {
+       "name": "Idle",
+       "duration": 1,
+       "events": []
+      },
+      {
+       "name": "Start",
+       "duration": 1,
+       "events": []
+      }
+     ]
+    },
+    {
+     "animations": [
+      {
+       "name": "Attack",
+       "duration": 3.5,
+       "events": [
+        [
+         "OnAttack",
+         0.6333333253860474
+        ]
+       ]
+      },
+      {
+       "name": "Default",
+       "duration": 0,
+       "events": []
+      },
+      {
+       "name": "Die",
+       "duration": 1,
+       "events": []
+      },
+      {
+       "name": "Idle",
+       "duration": 3,
+       "events": []
+      },
+      {
+       "name": "Start",
+       "duration": 1,
+       "events": []
+      }
+     ]
+    }
+   ],
+   "clips": {
+    "Attack": {
+     "event": 19.0,
+     "length": 105.0
+    }
+   }
+  },
+  "char_1042_phatm2": {
+   "logic": [
+    {
+     "path": "char_1042_phatm2/Modes/Default/Body/Attack",
+     "fields": {
+      "_waitForAttackEvent": 1,
+      "_selectTargetTiming": 0,
+      "_timeMode": 0,
+      "_animKey": "Attack_1",
+      "_preDelay": 0.0,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": 1.0,
+      "_affectedBySlowDown": 0
+     }
+    },
+    {
+     "path": "char_1042_phatm2/Modes/Default/Body/Attack",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    },
+    {
+     "path": "char_1042_phatm2/Modes/S2/Body/Attack",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    },
+    {
+     "path": "char_1042_phatm2/Modes/S3/Body/Attack",
+     "fields": {
+      "_waitForAttackEvent": 0,
+      "_selectTargetTiming": 0,
+      "_timeMode": 0,
+      "_animKey": "",
+      "_preDelay": 0.20000000298023224,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": -1.0,
+      "_affectedBySlowDown": 0
+     }
+    },
+    {
+     "path": "char_1042_phatm2/Modes/S2/Body/Attack",
+     "fields": {
+      "_waitForAttackEvent": 1,
+      "_selectTargetTiming": 0,
+      "_timeMode": 0,
+      "_animKey": "Skill_2_Loop_1",
+      "_preDelay": 0.0,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": 1.0,
+      "_affectedBySlowDown": 0
+     }
+    },
+    {
+     "path": "char_1042_phatm2/Modes/S3/Body/Attack",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    },
+    {
+     "path": "char_1042_phatm2/Modes/S3/Body/GeneralAbilities/SpawnToken",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    }
+   ],
+   "events": [],
+   "spine": [
+    {
+     "animations": [
+      {
+       "name": "Attack_1",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.5
+        ]
+       ]
+      },
+      {
+       "name": "Attack_2",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.5
+        ]
+       ]
+      },
+      {
+       "name": "Default",
+       "duration": 0,
+       "events": []
+      },
+      {
+       "name": "Die",
+       "duration": 1,
+       "events": []
+      },
+      {
+       "name": "Idle",
+       "duration": 3.3333332538604736,
+       "events": []
+      },
+      {
+       "name": "Skill_1",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.5
+        ]
+       ]
+      },
+      {
+       "name": "Skill_2_Begin",
+       "duration": 0.3333333432674408,
+       "events": []
+      },
+      {
+       "name": "Skill_2_Idle",
+       "duration": 3.3333332538604736,
+       "events": []
+      },
+      {
+       "name": "Skill_2_Loop_1",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.8999999761581421
+        ]
+       ]
+      },
+      {
+       "name": "Skill_2_Loop_2",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.8999999761581421
+        ]
+       ]
+      },
+      {
+       "name": "Skill_3_Begin",
+       "duration": 0.3333333432674408,
+       "events": []
+      },
+      {
+       "name": "Skill_3_End",
+       "duration": 0.3333333432674408,
+       "events": []
+      },
+      {
+       "name": "Skill_3_Loop",
+       "duration": 10,
+       "events": [
+        [
+         "OnAttack",
+         0
+        ]
+       ]
+      },
+      {
+       "name": "Start",
+       "duration": 1,
+       "events": [
+        [
+         "OnStart",
+         0.5
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "animations": [
+      {
+       "name": "Attack_1",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.5
+        ]
+       ]
+      },
+      {
+       "name": "Attack_2",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.5
+        ]
+       ]
+      },
+      {
+       "name": "Default",
+       "duration": 0,
+       "events": []
+      },
+      {
+       "name": "Idle",
+       "duration": 3.3333332538604736,
+       "events": []
+      },
+      {
+       "name": "Skill_1",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.5
+        ]
+       ]
+      },
+      {
+       "name": "Skill_2_Begin",
+       "duration": 0.3333333432674408,
+       "events": []
+      },
+      {
+       "name": "Skill_2_Idle",
+       "duration": 3.3333332538604736,
+       "events": []
+      },
+      {
+       "name": "Skill_2_Loop_1",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.8999999761581421
+        ]
+       ]
+      },
+      {
+       "name": "Skill_2_Loop_2",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.8999999761581421
+        ]
+       ]
+      },
+      {
+       "name": "Skill_3_Begin",
+       "duration": 0.3333333432674408,
+       "events": []
+      },
+      {
+       "name": "Skill_3_End",
+       "duration": 0.3333333432674408,
+       "events": []
+      },
+      {
+       "name": "Skill_3_Loop",
+       "duration": 10,
+       "events": [
+        [
+         "OnAttack",
+         0
+        ]
+       ]
+      },
+      {
+       "name": "Start",
+       "duration": 1,
+       "events": [
+        [
+         "OnStart",
+         0.5
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "clips": {}
+  },
+  "char_218_cuttle": {
+   "logic": [
+    {
+     "path": "char_218_cuttle/Modes/Default/Body/Attack",
+     "fields": {
+      "_waitForAttackEvent": 1,
+      "_selectTargetTiming": 0,
+      "_timeMode": 0,
+      "_animKey": "Attack",
+      "_preDelay": 0.0,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": 1.0,
+      "_affectedBySlowDown": 0,
+      "_projectileKey": "projectile_chr_cuttle",
+      "_mountPointType": 2
+     }
+    },
+    {
+     "path": "char_218_cuttle/Modes/S2/Body/Attack",
+     "fields": {
+      "_waitForAttackEvent": 1,
+      "_selectTargetTiming": 0,
+      "_timeMode": 0,
+      "_animKey": "Skill2_Loop",
+      "_preDelay": 0.0,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": 1.0,
+      "_affectedBySlowDown": 0,
+      "_projectileKey": "projectile_chr_cuttle_s2",
+      "_mountPointType": 2
+     }
+    },
+    {
+     "path": "char_218_cuttle/Modes/S2/Body/Attack",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    },
+    {
+     "path": "char_218_cuttle/Modes/Default/Body/Attack",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    }
+   ],
+   "events": [
+    {
+     "mode": "Front",
+     "animation": "Attack",
+     "event": "OnAttack",
+     "seconds": 0.7,
+     "frames": 21.0
+    },
+    {
+     "mode": "Front",
+     "animation": "Start",
+     "event": "OnStart",
+     "seconds": 0.2666667,
+     "frames": 8.0
+    },
+    {
+     "mode": "Front",
+     "animation": "Skill2_Loop",
+     "event": "OnAttack",
+     "seconds": 0.7,
+     "frames": 21.0
+    },
+    {
+     "mode": "Back",
+     "animation": "Attack",
+     "event": "OnAttack",
+     "seconds": 0.7,
+     "frames": 21.0
+    },
+    {
+     "mode": "Back",
+     "animation": "Start",
+     "event": "OnStart",
+     "seconds": 0.2666667,
+     "frames": 8.0
+    },
+    {
+     "mode": "Back",
+     "animation": "Skill2_Loop",
+     "event": "OnAttack",
+     "seconds": 0.7,
+     "frames": 21.0
+    }
+   ],
+   "spine": [
+    {
+     "animations": [
+      {
+       "name": "Attack",
+       "duration": 1.6666666269302368,
+       "events": [
+        [
+         "OnAttack",
+         0.699999988079071
+        ]
+       ]
+      },
+      {
+       "name": "Default",
+       "duration": 0,
+       "events": []
+      },
+      {
+       "name": "Die",
+       "duration": 0.9333333373069763,
+       "events": []
+      },
+      {
+       "name": "Idle",
+       "duration": 5.333333492279053,
+       "events": []
+      },
+      {
+       "name": "Skill2_Begin",
+       "duration": 0.6666666865348816,
+       "events": []
+      },
+      {
+       "name": "Skill2_End",
+       "duration": 0.6666666865348816,
+       "events": []
+      },
+      {
+       "name": "Skill2_Idle",
+       "duration": 2.6666667461395264,
+       "events": []
+      },
+      {
+       "name": "Skill2_Loop",
+       "duration": 1.6666666269302368,
+       "events": [
+        [
+         "OnAttack",
+         0.699999988079071
+        ]
+       ]
+      },
+      {
+       "name": "Start",
+       "duration": 1,
+       "events": [
+        [
+         "OnStart",
+         0.2666666805744171
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "animations": [
+      {
+       "name": "Attack",
+       "duration": 1.6666666269302368,
+       "events": [
+        [
+         "OnAttack",
+         0.699999988079071
+        ]
+       ]
+      },
+      {
+       "name": "Default",
+       "duration": 0,
+       "events": []
+      },
+      {
+       "name": "Idle",
+       "duration": 5.333333492279053,
+       "events": []
+      },
+      {
+       "name": "Skill2_Begin",
+       "duration": 0.6666666865348816,
+       "events": []
+      },
+      {
+       "name": "Skill2_End",
+       "duration": 0.6666666865348816,
+       "events": []
+      },
+      {
+       "name": "Skill2_Idle",
+       "duration": 2.6666667461395264,
+       "events": []
+      },
+      {
+       "name": "Skill2_Loop",
+       "duration": 1.6666666269302368,
+       "events": [
+        [
+         "OnAttack",
+         0.699999988079071
+        ]
+       ]
+      },
+      {
+       "name": "Start",
+       "duration": 1,
+       "events": [
+        [
+         "OnStart",
+         0.2666666805744171
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "clips": {
+    "Attack": {
+     "event": 21.0,
+     "length": 50.0
+    },
+    "Skill2_Loop": {
+     "event": 21.0,
+     "length": 50.0
+    }
+   }
+  },
+  "char_4132_ascln": {
+   "logic": [
+    {
+     "path": "char_4132_ascln/Modes/Default/Body/Attack",
+     "fields": {
+      "_timeMode": 0
+     }
+    },
+    {
+     "path": "char_4132_ascln/Modes/Default/Body/Attack/Attack_B",
+     "fields": {
+      "_waitForAttackEvent": 1,
+      "_selectTargetTiming": 0,
+      "_timeMode": 0,
+      "_animKey": "Attack_B",
+      "_preDelay": 0.0,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": 1.0,
+      "_affectedBySlowDown": 0
+     }
+    },
+    {
+     "path": "char_4132_ascln/Modes/Default/Body/Attack/Attack_A",
+     "fields": {
+      "_waitForAttackEvent": 1,
+      "_selectTargetTiming": 0,
+      "_timeMode": 0,
+      "_animKey": "Attack_A",
+      "_preDelay": 0.0,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": 1.0,
+      "_affectedBySlowDown": 0
+     }
+    },
+    {
+     "path": "char_4132_ascln/Modes/S2/Body/Attack",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    },
+    {
+     "path": "char_4132_ascln/Modes/S3/Body/Attack",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    },
+    {
+     "path": "char_4132_ascln/Modes/S3/Body/Attack",
+     "fields": {
+      "_waitForAttackEvent": 1,
+      "_selectTargetTiming": 0,
+      "_timeMode": 0,
+      "_animKey": "Attack",
+      "_preDelay": 0.0,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": 1.0,
+      "_affectedBySlowDown": 0
+     }
+    },
+    {
+     "path": "char_4132_ascln/Modes/S2/Body/Attack",
+     "fields": {
+      "_waitForAttackEvent": 1,
+      "_selectTargetTiming": 0,
+      "_timeMode": 0,
+      "_animKey": "Skill_2",
+      "_preDelay": 0.0,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": 1.0,
+      "_affectedBySlowDown": 0
+     }
+    },
+    {
+     "path": "char_4132_ascln/Modes/Default/Body/Attack/Attack_B",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    },
+    {
+     "path": "char_4132_ascln/Modes/Default/Body/Attack/Attack_A",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    }
+   ],
+   "events": [],
+   "spine": [
+    {
+     "animations": [
+      {
+       "name": "Attack_A",
+       "duration": 1.5,
+       "events": [
+        [
+         "OnAttack",
+         0.699999988079071
+        ]
+       ]
+      },
+      {
+       "name": "Attack_B",
+       "duration": 1.5,
+       "events": [
+        [
+         "OnAttack",
+         0.699999988079071
+        ]
+       ]
+      },
+      {
+       "name": "Default",
+       "duration": 0,
+       "events": []
+      },
+      {
+       "name": "Idle",
+       "duration": 4,
+       "events": []
+      },
+      {
+       "name": "Skill_1",
+       "duration": 1.5,
+       "events": [
+        [
+         "OnAttack",
+         0.699999988079071
+        ],
+        [
+         "OnAttack",
+         0.9666666388511658
+        ]
+       ]
+      },
+      {
+       "name": "Skill_2",
+       "duration": 1.6666666269302368,
+       "events": [
+        [
+         "OnAttack",
+         0.9333333373069763
+        ]
+       ]
+      },
+      {
+       "name": "Skill_3_Begin",
+       "duration": 0.5,
+       "events": []
+      },
+      {
+       "name": "Skill_3_End",
+       "duration": 0.5,
+       "events": []
+      },
+      {
+       "name": "Skill_3_Idle",
+       "duration": 4,
+       "events": []
+      },
+      {
+       "name": "Skill_3_Loop",
+       "duration": 1.8333333730697632,
+       "events": [
+        [
+         "OnAttack",
+         0.9333333373069763
+        ]
+       ]
+      },
+      {
+       "name": "Start",
+       "duration": 1,
+       "events": [
+        [
+         "OnStart",
+         0.06666667014360428
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "animations": [
+      {
+       "name": "Attack_A",
+       "duration": 1.5,
+       "events": [
+        [
+         "OnAttack",
+         0.699999988079071
+        ]
+       ]
+      },
+      {
+       "name": "Attack_B",
+       "duration": 1.5,
+       "events": [
+        [
+         "OnAttack",
+         0.699999988079071
+        ]
+       ]
+      },
+      {
+       "name": "Default",
+       "duration": 0,
+       "events": []
+      },
+      {
+       "name": "Die",
+       "duration": 1,
+       "events": []
+      },
+      {
+       "name": "Idle",
+       "duration": 4,
+       "events": []
+      },
+      {
+       "name": "Skill_1",
+       "duration": 1.5,
+       "events": [
+        [
+         "OnAttack",
+         0.699999988079071
+        ],
+        [
+         "OnAttack",
+         0.9666666388511658
+        ]
+       ]
+      },
+      {
+       "name": "Skill_2",
+       "duration": 1.6666666269302368,
+       "events": [
+        [
+         "OnAttack",
+         0.9333333373069763
+        ]
+       ]
+      },
+      {
+       "name": "Skill_3_Begin",
+       "duration": 0.5,
+       "events": []
+      },
+      {
+       "name": "Skill_3_End",
+       "duration": 0.5,
+       "events": []
+      },
+      {
+       "name": "Skill_3_Idle",
+       "duration": 4,
+       "events": []
+      },
+      {
+       "name": "Skill_3_Loop",
+       "duration": 1.8333333730697632,
+       "events": [
+        [
+         "OnAttack",
+         0.9333333373069763
+        ]
+       ]
+      },
+      {
+       "name": "Start",
+       "duration": 1,
+       "events": [
+        [
+         "OnStart",
+         0.06666667014360428
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "clips": {}
+  },
+  "char_4204_mantra": {
+   "logic": [
+    {
+     "path": "char_4204_mantra/Modes/S3/Body/Attack",
+     "fields": {
+      "_waitForAttackEvent": 1,
+      "_selectTargetTiming": 1,
+      "_timeMode": 0,
+      "_animKey": "Attack",
+      "_preDelay": 0.0,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": 1.0,
+      "_affectedBySlowDown": 0,
+      "_projectileKey": "projectile_chr_mantra_s3",
+      "_mountPointType": 2
+     }
+    },
+    {
+     "path": "char_4204_mantra/Modes/S3/Body/Attack",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    },
+    {
+     "path": "char_4204_mantra/Others/Direction/Talents/2/TileListener",
+     "fields": {
+      "_waitForAttackEvent": 1,
+      "_selectTargetTiming": 1,
+      "_timeMode": 2,
+      "_animKey": "",
+      "_preDelay": 0.0,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": -1.0,
+      "_affectedBySlowDown": 0
+     }
+    },
+    {
+     "path": "char_4204_mantra/Modes/S2/Body/Attack",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    },
+    {
+     "path": "char_4204_mantra/Modes/Default/Body/Attack",
+     "fields": {
+      "_recalculatePlaybackSpeed": 0,
+      "_preDelayFactor": 0.0
+     }
+    },
+    {
+     "path": "char_4204_mantra/Modes/S2/Body/Attack",
+     "fields": {
+      "_waitForAttackEvent": 0,
+      "_selectTargetTiming": 0,
+      "_timeMode": 0,
+      "_animKey": "",
+      "_preDelay": 0.699999988079071,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": -1.0,
+      "_affectedBySlowDown": 0,
+      "_projectileKey": "projectile_chr_mantra_s2",
+      "_mountPointType": 2
+     }
+    },
+    {
+     "path": "char_4204_mantra/Modes/Default/Body/Attack",
+     "fields": {
+      "_waitForAttackEvent": 1,
+      "_selectTargetTiming": 0,
+      "_timeMode": 0,
+      "_animKey": "Attack",
+      "_preDelay": 0.0,
+      "_escapeTime": 0.0,
+      "_maxAnimScale": 1.0,
+      "_affectedBySlowDown": 0,
+      "_projectileKey": "projectile_chr_mantra",
+      "_mountPointType": 2
+     }
+    }
+   ],
+   "events": [],
+   "spine": [
+    {
+     "animations": [
+      {
+       "name": "Attack",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.4333333373069763
+        ]
+       ]
+      },
+      {
+       "name": "Default",
+       "duration": 0,
+       "events": []
+      },
+      {
+       "name": "Die",
+       "duration": 1,
+       "events": []
+      },
+      {
+       "name": "Idle",
+       "duration": 3.3333332538604736,
+       "events": []
+      },
+      {
+       "name": "Skill_1",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.4333333373069763
+        ]
+       ]
+      },
+      {
+       "name": "Skill_2_Begin",
+       "duration": 0.2666666805744171,
+       "events": []
+      },
+      {
+       "name": "Skill_2_End",
+       "duration": 0.3333333432674408,
+       "events": []
+      },
+      {
+       "name": "Skill_2_Loop",
+       "duration": 2.6666667461395264,
+       "events": []
+      },
+      {
+       "name": "Skill_3_Begin",
+       "duration": 0.3333333432674408,
+       "events": []
+      },
+      {
+       "name": "Skill_3_End",
+       "duration": 0.3333333432674408,
+       "events": []
+      },
+      {
+       "name": "Skill_3_Idle",
+       "duration": 2.3333332538604736,
+       "events": []
+      },
+      {
+       "name": "Skill_3_Loop",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.46666666865348816
+        ]
+       ]
+      },
+      {
+       "name": "Start",
+       "duration": 1,
+       "events": [
+        [
+         "OnStart",
+         0.5
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "animations": [
+      {
+       "name": "Attack",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.4333333373069763
+        ]
+       ]
+      },
+      {
+       "name": "Default",
+       "duration": 0,
+       "events": []
+      },
+      {
+       "name": "Idle",
+       "duration": 3.3333332538604736,
+       "events": []
+      },
+      {
+       "name": "Skill_1",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.4333333373069763
+        ]
+       ]
+      },
+      {
+       "name": "Skill_2_Begin",
+       "duration": 0.2666666805744171,
+       "events": []
+      },
+      {
+       "name": "Skill_2_End",
+       "duration": 0.3333333432674408,
+       "events": []
+      },
+      {
+       "name": "Skill_2_Loop",
+       "duration": 2.6666667461395264,
+       "events": []
+      },
+      {
+       "name": "Skill_3_Begin",
+       "duration": 0.3333333432674408,
+       "events": []
+      },
+      {
+       "name": "Skill_3_End",
+       "duration": 0.3333333432674408,
+       "events": []
+      },
+      {
+       "name": "Skill_3_Idle",
+       "duration": 2.3333332538604736,
+       "events": []
+      },
+      {
+       "name": "Skill_3_Loop",
+       "duration": 1.600000023841858,
+       "events": [
+        [
+         "OnAttack",
+         0.46666666865348816
+        ]
+       ]
+      },
+      {
+       "name": "Start",
+       "duration": 1,
+       "events": [
+        [
+         "OnStart",
+         0.5
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "clips": {}
+  }
+ }
+}

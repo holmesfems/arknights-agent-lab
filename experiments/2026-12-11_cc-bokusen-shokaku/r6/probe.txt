@@ -1,0 +1,40 @@
+R5 radius 0.2
+G3A02 6 first error None
+  20.73s d=4.3456 radius04=False same_tile=False
+  25.15s d=2.2192 radius04=False same_tile=False
+  29.57s d=1.9982 radius04=False same_tile=False
+  33.99s d=1.7772 radius04=False same_tile=False
+  38.41s d=0.5695 radius04=False same_tile=False
+  42.83s d=0.3485 radius04=True same_tile=True
+G3A03 6 first error None
+  20.69s d=4.3243 radius04=False same_tile=False
+  24.84s d=2.2497 radius04=False same_tile=False
+  28.89s d=2.0472 radius04=False same_tile=False
+  32.94s d=1.8447 radius04=False same_tile=False
+  37.11s d=0.8412 radius04=False same_tile=False
+  41.16s d=0.5553 radius04=False same_tile=False
+water8 10 first error {'t': 122.33, 'reason': 'no free clone', 'action': {'t': 122.33, 'op': 'device', 'pos': [5, 2], 'value': 'Copy', 'cost': 0, 'facing': 'left'}}
+  107.29s d=0.2692 radius04=True same_tile=True
+seven23 7 first error {'t': 88.68, 'reason': 'glyph unavailable', 'action': {'t': 88.68, 'op': 'device', 'pos': [6, 0], 'value': 'Highland', 'cost': 0}}
+A04 7 first error {'t': 94.34, 'reason': 'insufficient SP', 'action': {'t': 94.34, 'op': 'skill', 'name': 'マントラ', 'slot': 3}}
+D02 14 first error None
+  107.29s d=0.2692 radius04=True same_tile=True
+E05 9 first error None
+A01 7 first error {'t': 94.46, 'reason': 'insufficient SP', 'action': {'t': 94.46, 'op': 'skill', 'name': 'マントラ', 'slot': 3}}
+A02 7 first error None
+A03 7 first error {'t': 94.46, 'reason': 'insufficient SP', 'action': {'t': 94.46, 'op': 'skill', 'name': 'マントラ', 'slot': 3}}
+A05 7 first error {'t': 94.38, 'reason': 'insufficient SP', 'action': {'t': 94.38, 'op': 'skill', 'name': 'マントラ', 'slot': 3}}
+D01 7 first error None
+D03 14 first error None
+  107.29s d=0.2625 radius04=True same_tile=True
+E01 0 first error None
+E02 7 first error None
+E03 7 first error None
+E04 7 first error None
+E06 7 first error None
+B01 7 first error None
+C01 7 first error {'t': 94.34, 'reason': 'insufficient SP', 'action': {'t': 94.34, 'op': 'skill', 'name': 'マントラ', 'slot': 3}}
+F01 7 first error {'t': 94.41, 'reason': 'insufficient SP', 'action': {'t': 94.41, 'op': 'skill', 'name': 'マントラ', 'slot': 3}}
+G01 14 first error {'t': 141.32, 'reason': 'insufficient DP', 'action': {'t': 141.32, 'op': 'device', 'pos': [3, 1], 'value': 'Drone', 'cost': 3}}
+  107.29s d=0.2692 radius04=True same_tile=True
+Historical accepted 159 radius04 rejects 4 same tile rejects 4

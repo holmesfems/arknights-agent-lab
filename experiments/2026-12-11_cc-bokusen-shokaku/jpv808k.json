@@ -1,0 +1,22 @@
+{
+ "steps": [
+  {
+   "id": "bag2",
+   "op": "deploy",
+   "card_x": 733,
+   "tx": 1031,
+   "ty": 221,
+   "dir": "right"
+  },
+  {
+   "id": "go_cat3",
+   "op": "run",
+   "ms": 4210
+  },
+  {
+   "id": "cat3_hand",
+   "op": "shot",
+   "name": "cat3_hand"
+  }
+ ]
+}

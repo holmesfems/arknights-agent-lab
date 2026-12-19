@@ -1,0 +1,153 @@
+{
+ "steps": [
+  {
+   "id": "wave5",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 185.73,
+    "range": [
+     182.0,
+     185.66
+    ]
+   }
+  },
+  {
+   "id": "compare5",
+   "op": "shot",
+   "name": "compare5"
+  },
+  {
+   "id": "credit_center",
+   "op": "until",
+   "cost": 8,
+   "timeout": 1.78
+  },
+  {
+   "id": "ash_exit2",
+   "op": "retreat",
+   "x": 645,
+   "y": 190
+  },
+  {
+   "id": "closure_hand",
+   "op": "shot",
+   "name": "closure_hand"
+  },
+  {
+   "id": "closure2",
+   "op": "deploy",
+   "card_x": 1380,
+   "tx": 1040,
+   "ty": 352,
+   "dir": "right"
+  },
+  {
+   "id": "closure_pos",
+   "op": "shot",
+   "name": "closure_pos"
+  },
+  {
+   "id": "center2",
+   "op": "device",
+   "card_x": 62,
+   "tx": 1360,
+   "ty": 438,
+   "drag_ms": 800
+  },
+  {
+   "id": "center2_pos",
+   "op": "shot",
+   "name": "center2_pos"
+  },
+  {
+   "id": "closure_s2",
+   "op": "skill",
+   "x": 955,
+   "y": 358
+  },
+  {
+   "id": "coin_check",
+   "op": "run",
+   "ms": 1350
+  },
+  {
+   "id": "after_center",
+   "op": "shot",
+   "name": "after_center"
+  },
+  {
+   "id": "last_money",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 188.59,
+    "range": [
+     186.0,
+     188.55
+    ]
+   }
+  },
+  {
+   "id": "coin2",
+   "op": "shot",
+   "name": "coin2"
+  },
+  {
+   "id": "closure_out2",
+   "op": "retreat",
+   "x": 954,
+   "y": 350
+  },
+  {
+   "id": "ines_hand",
+   "op": "shot",
+   "name": "ines_hand"
+  },
+  {
+   "id": "closure_credit",
+   "op": "until",
+   "cost": 16,
+   "timeout": 0.12
+  },
+  {
+   "id": "ines2",
+   "op": "deploy",
+   "card_x": 334,
+   "tx": 747,
+   "ty": 227,
+   "dir": "right"
+  },
+  {
+   "id": "ines2_pl",
+   "op": "shot",
+   "name": "ines2_pl"
+  },
+  {
+   "id": "ines5",
+   "op": "skill",
+   "x": 645,
+   "y": 191
+  },
+  {
+   "id": "check_back",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 190.52,
+    "range": [
+     188.1,
+     190.44
+    ]
+   }
+  },
+  {
+   "id": "after_ines5",
+   "op": "shot",
+   "name": "after_ines5"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "steps": [
+  {
+   "id": "s2_ines_next",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 2,
+    "target": 71.04,
+    "range": [
+     62.3,
+     67
+    ]
+   }
+  },
+  {
+   "id": "ines3",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "reach",
+   "op": "run",
+   "ms": 6050
+  },
+  {
+   "id": "precat2",
+   "op": "shot",
+   "name": "precat2"
+  }
+ ]
+}

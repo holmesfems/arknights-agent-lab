@@ -1,0 +1,33 @@
+{
+ "steps": [
+  {
+   "id": "ines_fin",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 121.06,
+    "range": [
+     114,
+     120
+    ]
+   }
+  },
+  {
+   "id": "mantra_hp",
+   "op": "shot",
+   "name": "mantra_hp"
+  },
+  {
+   "id": "ines_out",
+   "op": "retreat",
+   "x": 1086,
+   "y": 551
+  },
+  {
+   "id": "bag_hand",
+   "op": "shot",
+   "name": "bag_hand"
+  }
+ ]
+}

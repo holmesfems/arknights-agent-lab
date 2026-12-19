@@ -1,0 +1,42 @@
+{
+  "trial": "G3A16b",
+  "battle": "G3A16",
+  "arguments": [
+    "--from",
+    "air_dp",
+    "--to",
+    "after_decoy"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to_pipe",
+      145.15,
+      149.13
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "after_decoy",
+  "game_s": 152.79,
+  "last_seen_kills": 21,
+  "kills_at_s": 152.79,
+  "first_error": null,
+  "last_frame": 770,
+  "screen": "end.jpg",
+  "estimated_frames": [
+    [
+      "decoy",
+      562
+    ],
+    [
+      "aim",
+      615
+    ],
+    [
+      "retreat_decoy",
+      689
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,52 @@
+{
+ "steps": [
+  {
+   "id": "camp",
+   "op": "device",
+   "card_x": 67,
+   "tx": 1031,
+   "ty": 221,
+   "expect_deploy_drop": false,
+   "drag_ms": 874
+  },
+  {
+   "id": "check_top",
+   "op": "shot",
+   "name": "check_top"
+  },
+  {
+   "id": "late_kal",
+   "op": "run",
+   "ms": 5600
+  },
+  {
+   "id": "flock",
+   "op": "shot",
+   "name": "flock"
+  },
+  {
+   "id": "ines_end",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 119.96,
+    "range": [
+     114,
+     119.8
+    ]
+   }
+  },
+  {
+   "id": "ines_out",
+   "op": "retreat",
+   "x": 1086,
+   "y": 551
+  },
+  {
+   "id": "bag_hand",
+   "op": "shot",
+   "name": "bag_hand"
+  }
+ ]
+}

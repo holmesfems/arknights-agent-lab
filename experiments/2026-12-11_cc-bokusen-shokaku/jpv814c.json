@@ -1,0 +1,77 @@
+{
+ "steps": [
+  {
+   "id": "stamp3_new",
+   "op": "run",
+   "ms": 4500
+  },
+  {
+   "id": "kal2_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 105.93,
+    "range": [
+     102.4,
+     105.9
+    ]
+   }
+  },
+  {
+   "id": "kal2",
+   "op": "skill",
+   "x": 743,
+   "y": 268
+  },
+  {
+   "id": "ines4_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 107.96,
+    "range": [
+     105,
+     107.9
+    ]
+   }
+  },
+  {
+   "id": "ines4",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "knife_now",
+   "op": "until",
+   "cost": 15,
+   "timeout": 2.6
+  },
+  {
+   "id": "cut_hand",
+   "op": "shot",
+   "name": "cut_hand"
+  },
+  {
+   "id": "knife_late",
+   "op": "device",
+   "card_x": 1384,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true,
+   "drag_ms": 854
+  },
+  {
+   "id": "extract_wait",
+   "op": "run",
+   "ms": 1320
+  },
+  {
+   "id": "late_camp",
+   "op": "shot",
+   "name": "late_camp"
+  }
+ ]
+}

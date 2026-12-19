@@ -1,0 +1,807 @@
+[
+  {
+    "prediction": {
+      "t": 0.0,
+      "op": "deploy",
+      "name": "クロージャ",
+      "pos": [
+        2,
+        3
+      ],
+      "cost": 15,
+      "facing": "up"
+    },
+    "gesture": {
+      "id": "closure",
+      "op": "deploy",
+      "card_x": 1088,
+      "tx": 630,
+      "ty": 463,
+      "dir": "up",
+      "expect": {
+        "deploy_left": 8
+      }
+    }
+  },
+  {
+    "prediction": {
+      "t": 0.0,
+      "op": "device",
+      "pos": [
+        2,
+        0
+      ],
+      "value": "Center",
+      "cost": 0
+    },
+    "gesture": {
+      "id": "center",
+      "op": "device",
+      "card_x": 493,
+      "tx": 665,
+      "ty": 245,
+      "dir": "none"
+    }
+  },
+  {
+    "prediction": {
+      "t": 0.26,
+      "op": "skill",
+      "name": "クロージャ",
+      "slot": 2
+    },
+    "gesture": {
+      "id": "closure_s2",
+      "op": "skill",
+      "x": 515,
+      "y": 423
+    }
+  },
+  {
+    "prediction": {
+      "t": 2.64,
+      "op": "deploy",
+      "name": "バグパイプ",
+      "pos": [
+        3,
+        0
+      ],
+      "cost": 11,
+      "facing": "up"
+    },
+    "gesture": {
+      "id": "pipe",
+      "op": "deploy",
+      "card_x": 920,
+      "tx": 762,
+      "ty": 246,
+      "dir": "up",
+      "expect": {
+        "deploy_left": 7
+      }
+    }
+  },
+  {
+    "prediction": {
+      "t": 3.1,
+      "op": "retreat",
+      "name": "バグパイプ"
+    },
+    "gesture": {
+      "id": "withdraw_pipe",
+      "op": "retreat",
+      "x": 641,
+      "y": 190,
+      "expect": {
+        "deploy_left": 8
+      }
+    }
+  },
+  {
+    "prediction": {
+      "t": 3.1,
+      "op": "deploy",
+      "name": "イネス",
+      "pos": [
+        3,
+        0
+      ],
+      "cost": 9,
+      "facing": "down"
+    },
+    "gesture": {
+      "id": "ines",
+      "op": "deploy",
+      "card_x": 628,
+      "tx": 762,
+      "ty": 246,
+      "dir": "down",
+      "expect": {
+        "deploy_left": 7
+      }
+    }
+  },
+  {
+    "prediction": {
+      "t": 12.42,
+      "op": "skill",
+      "name": "イネス",
+      "slot": 2
+    },
+    "gesture": {
+      "id": "ines_s2",
+      "op": "skill",
+      "x": 650,
+      "y": 193
+    }
+  },
+  {
+    "prediction": {
+      "t": 16.1,
+      "op": "deploy",
+      "name": "ウァン",
+      "pos": [
+        1,
+        1
+      ],
+      "cost": 20,
+      "facing": "right"
+    },
+    "gesture": {
+      "id": "wang",
+      "op": "deploy",
+      "card_x": 1380,
+      "tx": 563,
+      "ty": 321,
+      "dir": "right",
+      "expect": {
+        "deploy_left": 6
+      }
+    }
+  },
+  {
+    "prediction": {
+      "t": 19.1,
+      "op": "deploy",
+      "name": "トラゴーディア",
+      "pos": [
+        4,
+        1
+      ],
+      "cost": 15,
+      "facing": "right"
+    },
+    "gesture": {
+      "id": "trago",
+      "op": "deploy",
+      "card_x": 1230,
+      "tx": 845,
+      "ty": 295,
+      "dir": "right",
+      "expect": {
+        "deploy_left": 5
+      }
+    }
+  },
+  {
+    "prediction": {
+      "t": 20.35,
+      "op": "device",
+      "pos": [
+        9,
+        5
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    "gesture": {
+      "id": "stone",
+      "op": "device",
+      "card_x": 925,
+      "tx": 1420,
+      "ty": 638,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    }
+  },
+  {
+    "prediction": {
+      "t": 22.34,
+      "op": "device",
+      "pos": [
+        2,
+        0
+      ],
+      "value": "ResetCenter",
+      "cost": 0
+    },
+    "gesture": {
+      "id": "reset_center",
+      "op": "withdraw_token",
+      "x": 539,
+      "y": 189,
+      "expect": {
+        "deploy_left": 5
+      }
+    }
+  },
+  {
+    "prediction": {
+      "t": 24.77,
+      "op": "device",
+      "pos": [
+        9,
+        5
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    "gesture": {
+      "id": "stone2",
+      "op": "device",
+      "card_x": 925,
+      "tx": 1420,
+      "ty": 638,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    }
+  },
+  {
+    "prediction": {
+      "t": 29.19,
+      "op": "device",
+      "pos": [
+        9,
+        5
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    "gesture": {
+      "id": "stone3",
+      "op": "device",
+      "card_x": 925,
+      "tx": 1420,
+      "ty": 638,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    }
+  },
+  {
+    "prediction": {
+      "t": 33.61,
+      "op": "device",
+      "pos": [
+        9,
+        5
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    "gesture": {
+      "id": "stone4",
+      "op": "device",
+      "card_x": 925,
+      "tx": 1420,
+      "ty": 638,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    }
+  },
+  {
+    "prediction": {
+      "t": 34.84,
+      "op": "skill",
+      "name": "トラゴーディア",
+      "slot": 3
+    },
+    "gesture": {
+      "id": "trago_s3",
+      "op": "skill",
+      "x": 748,
+      "y": 249,
+      "wait_ready_ms": 2500
+    }
+  },
+  {
+    "prediction": {
+      "t": 38.03,
+      "op": "device",
+      "pos": [
+        9,
+        3
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    "gesture": {
+      "id": "stone5",
+      "op": "device",
+      "card_x": 925,
+      "tx": 1360,
+      "ty": 425,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    }
+  },
+  {
+    "prediction": {
+      "t": 42.45,
+      "op": "device",
+      "pos": [
+        9,
+        3
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    "gesture": {
+      "id": "stone6",
+      "op": "device",
+      "card_x": 925,
+      "tx": 1360,
+      "ty": 425,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    }
+  },
+  {
+    "prediction": {
+      "t": 46.41,
+      "op": "skill",
+      "name": "イネス",
+      "slot": 2
+    },
+    "gesture": {
+      "id": "ines_again",
+      "op": "skill",
+      "x": 650,
+      "y": 193,
+      "wait_ready_ms": 3900
+    }
+  },
+  {
+    "prediction": {
+      "t": 51.5,
+      "op": "device",
+      "pos": [
+        7,
+        2
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    "gesture": {
+      "id": "horse_start",
+      "op": "device",
+      "card_x": 925,
+      "tx": 1145,
+      "ty": 401,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    }
+  },
+  {
+    "prediction": {
+      "t": 56.82,
+      "op": "deploy",
+      "name": "マゼラン",
+      "pos": [
+        2,
+        2
+      ],
+      "cost": 11,
+      "facing": "up"
+    },
+    "gesture": {
+      "id": "mag",
+      "op": "deploy",
+      "card_x": 1085,
+      "tx": 647,
+      "ty": 389,
+      "dir": "up",
+      "expect": {
+        "deploy_left": 4
+      }
+    }
+  },
+  {
+    "prediction": {
+      "t": 62.52,
+      "op": "device",
+      "pos": [
+        2,
+        0
+      ],
+      "value": "ResetCenter",
+      "cost": 0
+    },
+    "gesture": {
+      "id": "reset_center2",
+      "op": "withdraw_token",
+      "x": 539,
+      "y": 189,
+      "expect": {
+        "deploy_left": 4
+      }
+    }
+  },
+  {
+    "prediction": {
+      "t": 70.97,
+      "op": "skill",
+      "name": "クロージャ",
+      "slot": 2
+    },
+    "gesture": {
+      "id": "closure_again",
+      "op": "skill",
+      "x": 515,
+      "y": 423,
+      "wait_ready_ms": 3000
+    }
+  },
+  {
+    "prediction": {
+      "t": 75.96,
+      "op": "skill",
+      "name": "マゼラン",
+      "slot": 1
+    },
+    "gesture": {
+      "id": "mag_s1",
+      "op": "skill",
+      "x": 520,
+      "y": 330
+    }
+  },
+  {
+    "prediction": {
+      "t": 78.9,
+      "op": "skill",
+      "name": "イネス",
+      "slot": 2
+    },
+    "gesture": {
+      "id": "ines3",
+      "op": "skill",
+      "x": 650,
+      "y": 193,
+      "wait_ready_ms": 3900
+    }
+  },
+  {
+    "prediction": {
+      "t": 86.25,
+      "op": "deploy",
+      "name": "マントラ",
+      "pos": [
+        2,
+        1
+      ],
+      "cost": 40,
+      "facing": "right"
+    },
+    "gesture": {
+      "id": "mantra",
+      "op": "deploy",
+      "card_x": 1380,
+      "tx": 652,
+      "ty": 312,
+      "dir": "right",
+      "expect": {
+        "deploy_left": 3
+      }
+    }
+  },
+  {
+    "prediction": {
+      "t": 88,
+      "op": "device",
+      "pos": [
+        0,
+        4
+      ],
+      "value": "Knife",
+      "cost": 20
+    },
+    "gesture": {
+      "id": "knife",
+      "op": "device",
+      "card_x": 1540,
+      "tx": 455,
+      "ty": 580,
+      "dir": "none",
+      "expect_cost_drop": true,
+      "select_first": true
+    }
+  },
+  {
+    "prediction": {
+      "t": 90.5,
+      "op": "device",
+      "pos": [
+        6,
+        0
+      ],
+      "value": "Highland",
+      "cost": 0
+    },
+    "gesture": {
+      "id": "mountain",
+      "op": "device",
+      "card_x": 1381,
+      "tx": 1033,
+      "ty": 209,
+      "dir": "none",
+      "select_first": true,
+      "expect_hand_drop": true,
+      "shot": "trace_wall"
+    }
+  },
+  {
+    "prediction": {
+      "t": 95.8,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+    },
+    "gesture": {
+      "id": "mantra_s3",
+      "op": "skill",
+      "x": 517,
+      "y": 246,
+      "wait_ready_ms": 3200
+    }
+  },
+  {
+    "prediction": {
+      "t": 109.58,
+      "op": "device",
+      "pos": [
+        3,
+        2
+      ],
+      "value": "Drone",
+      "cost": 3
+    },
+    "gesture": {
+      "card_x": 1230,
+      "dir": "none",
+      "expect_cost_drop": true,
+      "id": "drone",
+      "op": "device",
+      "select_first": true,
+      "tx": 750,
+      "ty": 386,
+      "shot": "trace_drone"
+    }
+  },
+  {
+    "prediction": {
+      "t": 113.55,
+      "op": "device",
+      "pos": [
+        9,
+        5
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    "gesture": {
+      "id": "wave2a",
+      "op": "device",
+      "card_x": 1085,
+      "tx": 1420,
+      "ty": 638,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    }
+  },
+  {
+    "prediction": {
+      "t": 116.7,
+      "op": "skill",
+      "name": "トラゴーディア",
+      "slot": 3
+    },
+    "gesture": {
+      "id": "trago_again",
+      "op": "skill",
+      "x": 748,
+      "y": 249,
+      "wait_ready_ms": 2000
+    }
+  },
+  {
+    "prediction": {
+      "t": 117.99,
+      "op": "device",
+      "pos": [
+        9,
+        5
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    "gesture": {
+      "id": "wave2b",
+      "op": "device",
+      "card_x": 1085,
+      "tx": 1420,
+      "ty": 638,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    }
+  },
+  {
+    "prediction": {
+      "t": 119.55,
+      "op": "skill",
+      "name": "イネス",
+      "slot": 2
+    },
+    "gesture": {
+      "id": "ines4",
+      "op": "skill",
+      "x": 650,
+      "y": 193,
+      "wait_ready_ms": 1000,
+      "shot": "trace_right"
+    }
+  },
+  {
+    "prediction": {
+      "t": 122.43,
+      "op": "device",
+      "pos": [
+        9,
+        5
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    "gesture": {
+      "id": "wave2c",
+      "op": "device",
+      "card_x": 1085,
+      "tx": 1420,
+      "ty": 638,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    }
+  },
+  {
+    "prediction": {
+      "t": 124.75,
+      "op": "skill",
+      "name": "マゼラン",
+      "slot": 1
+    },
+    "gesture": {
+      "id": "mag2",
+      "op": "skill",
+      "x": 520,
+      "y": 330
+    }
+  },
+  {
+    "prediction": {
+      "t": 126.87,
+      "op": "device",
+      "pos": [
+        9,
+        3
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    "gesture": {
+      "id": "wave2d",
+      "op": "device",
+      "card_x": 1085,
+      "tx": 1375,
+      "ty": 458,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    }
+  },
+  {
+    "prediction": {
+      "t": 127.5,
+      "op": "retreat",
+      "name": "イネス"
+    },
+    "gesture": {
+      "id": "retire_ines",
+      "op": "retreat",
+      "x": 650,
+      "y": 193,
+      "expect": {
+        "deploy_left": 4
+      }
+    }
+  },
+  {
+    "prediction": {
+      "t": 131.31,
+      "op": "device",
+      "pos": [
+        9,
+        3
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    "gesture": {
+      "id": "wave2e",
+      "op": "device",
+      "card_x": 929,
+      "tx": 1375,
+      "ty": 458,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    }
+  },
+  {
+    "prediction": {
+      "t": 135.75,
+      "op": "device",
+      "pos": [
+        9,
+        3
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    "gesture": {
+      "id": "wave2f",
+      "op": "device",
+      "card_x": 929,
+      "tx": 1375,
+      "ty": 458,
+      "dir": "none",
+      "expect_stone_cooldown": true
+    }
+  },
+  {
+    "decoy_only": {
+      "t": 141.55,
+      "op": "skill",
+      "name": "クロージャ",
+      "slot": 2
+    }
+  },
+  {
+    "decoy_only": {
+      "t": 148.6,
+      "op": "deploy",
+      "name": "バグパイプ",
+      "pos": [
+        7,
+        1
+      ],
+      "cost": 16,
+      "facing": "up"
+    }
+  },
+  {
+    "decoy_only": {
+      "t": 149.45,
+      "op": "device",
+      "pos": [
+        7,
+        0
+      ],
+      "value": "Stone",
+      "cost": 2
+    }
+  },
+  {
+    "decoy_only": {
+      "t": 150.25,
+      "op": "retreat",
+      "name": "バグパイプ"
+    }
+  }
+]

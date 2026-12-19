@@ -1,0 +1,70 @@
+test_beats_leave_one_out_median_on_every_trial (__main__.suite.<locals>.Strict.test_beats_leave_one_out_median_on_every_trial)
+Model kill-MAE must beat the median of the other 4 recordings (same time axis). ... FAIL
+test_late_slots_exact_rate (__main__.suite.<locals>.Strict.test_late_slots_exact_rate)
+After 140 s (where survival matters) slots must match >= 80 %. ... FAIL
+test_center_hypothesis_independent_of_tick_rate (__main__.suite.<locals>.Strict.test_center_hypothesis_independent_of_tick_rate)
+D02 without ResetCenter loses Ines by 99.7 s at every supported Hz. ... FAIL
+test_score_is_censored_at_until (review_goal2_out.test_goal2_acceptance.Robustness.test_score_is_censored_at_until)
+Documented behaviour: a plan surviving to `until` reports defense == until. ... ok
+test_valid_plan_stays_valid_under_plausible_hypotheses (__main__.suite.<locals>.Strict.test_valid_plan_stays_valid_under_plausible_hypotheses)
+A plan ranked as valid must not become invalid when one uncertain stage ... FAIL
+test_deterministic (review_goal2_out.test_goal2_acceptance.Sanity.test_deterministic) ... ok
+test_empty_plan_loses_without_kills (review_goal2_out.test_goal2_acceptance.Sanity.test_empty_plan_loses_without_kills) ... ok
+test_observation_fields_rejected (review_goal2_out.test_goal2_acceptance.Sanity.test_observation_fields_rejected) ... ok
+
+======================================================================
+FAIL: test_beats_leave_one_out_median_on_every_trial (__main__.suite.<locals>.Strict.test_beats_leave_one_out_median_on_every_trial)
+Model kill-MAE must beat the median of the other 4 recordings (same time axis).
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g25_accept.py", line 16, in check
+    original(self)
+    ~~~~~~~~^^^^^^
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\review_goal2_out\test_goal2_acceptance.py", line 63, in test_beats_leave_one_out_median_on_every_trial
+    self.assertLess(m, b, lab)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: 0.4931506849315068 not less than 0.410958904109589 : seven23
+
+======================================================================
+FAIL: test_late_slots_exact_rate (__main__.suite.<locals>.Strict.test_late_slots_exact_rate)
+After 140 s (where survival matters) slots must match >= 80 %.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g25_accept.py", line 16, in check
+    original(self)
+    ~~~~~~~~^^^^^^
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\review_goal2_out\test_goal2_acceptance.py", line 69, in test_late_slots_exact_rate
+    self.assertGreaterEqual(sum(o[2] == p[2] for _, o, p in late) / len(late), 0.8)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0.5272727272727272 not greater than or equal to 0.8
+
+======================================================================
+FAIL: test_center_hypothesis_independent_of_tick_rate (__main__.suite.<locals>.Strict.test_center_hypothesis_independent_of_tick_rate)
+D02 without ResetCenter loses Ines by 99.7 s at every supported Hz.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g25_accept.py", line 16, in check
+    original(self)
+    ~~~~~~~~^^^^^^
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\review_goal2_out\test_goal2_acceptance.py", line 90, in test_center_hypothesis_independent_of_tick_rate
+    self.assertNotIn("イネス", f["units"], hz)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'イネス' unexpectedly found in {'クロージャ': {'hp': 971.0, 'max_hp': 971.0, 'pos': [2, 3], 'active': True, 'sp': 0, 'need': 40, 'facing': 'up'}, 'イネス': {'hp': 1210.5, 'max_hp': 1210.5, 'pos': [3, 0], 'active': False, 'sp': 8.7, 'need': 20, 'facing': 'down'}, 'ウァン': {'hp': 815.0, 'max_hp': 815.0, 'pos': [1, 1], 'active': False, 'sp': 8.6, 'need': 15, 'facing': 'right'}, 'トラゴーディア': {'hp': 850.0, 'max_hp': 850.0, 'pos': [4, 1], 'active': False, 'sp': 34.76, 'need': 40, 'facing': 'right'}, 'マゼラン': {'hp': 776.5, 'max_hp': 776.5, 'pos': [2, 2], 'active': False, 'sp': 8.64, 'need': 30, 'facing': 'up'}, '指揮センター': {'hp': 1637.5, 'max_hp': 1637.5, 'pos': [2, 0], 'active': False, 'sp': 0, 'need': 0, 'facing': 'up'}, 'マントラ': {'hp': 876.5, 'max_hp': 876.5, 'pos': [2, 1], 'active': True, 'sp': 0, 'need': 40, 'facing': 'right'}} : 5
+
+======================================================================
+FAIL: test_valid_plan_stays_valid_under_plausible_hypotheses (__main__.suite.<locals>.Strict.test_valid_plan_stays_valid_under_plausible_hypotheses)
+A plan ranked as valid must not become invalid when one uncertain stage
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g25_accept.py", line 16, in check
+    original(self)
+    ~~~~~~~~^^^^^^
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\review_goal2_out\test_goal2_acceptance.py", line 80, in test_valid_plan_stays_valid_under_plausible_hypotheses
+    self.assertTrue(r["valid"], (mdl, r["errors"][:1]))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : ({'paired_slow': 0.2}, [{'t': 50.26, 'reason': 'stone unavailable', 'action': {'t': 50.26, 'op': 'device', 'pos': [7, 2], 'value': 'Stone', 'cost': 2}}])
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.396s
+
+FAILED (failures=4)

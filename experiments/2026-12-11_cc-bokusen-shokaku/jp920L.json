@@ -1,0 +1,1 @@
+{"steps":[{"id":"a0","op":"run","ms":4450},{"id":"a1","op":"shot","name":"hand"},{"id":"a2","op":"tap","x":560,"y":195},{"id":"a3","op":"shot","name":"hp"},{"id":"a4","op":"tap","x":1366,"y":410}]}

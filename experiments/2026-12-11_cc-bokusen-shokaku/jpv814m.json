@@ -1,0 +1,44 @@
+{
+ "steps": [
+  {
+   "id": "wave5",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 185.2,
+    "range": [
+     182,
+     185.1
+    ]
+   }
+  },
+  {
+   "id": "compare5",
+   "op": "shot",
+   "name": "compare5"
+  },
+  {
+   "id": "credit_center",
+   "op": "until",
+   "cost": 6,
+   "timeout": 13.64
+  },
+  {
+   "id": "ash_for_closure",
+   "op": "shot",
+   "name": "ash_for_closure"
+  },
+  {
+   "id": "ash_exit2",
+   "op": "retreat",
+   "x": 645,
+   "y": 190
+  },
+  {
+   "id": "closure_hand",
+   "op": "shot",
+   "name": "closure_hand"
+  }
+ ]
+}

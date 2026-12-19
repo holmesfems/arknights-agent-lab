@@ -1,0 +1,2271 @@
+[
+  {
+    "label": "R50",
+    "seed": 0,
+    "split": false,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "VICTORY",
+    "t": 306.9333333,
+    "kills": 57,
+    "leaks": [],
+    "errors": []
+  },
+  {
+    "label": "S17",
+    "seed": 16,
+    "split": false,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "VICTORY",
+    "t": 329.6,
+    "kills": 57,
+    "leaks": [],
+    "errors": []
+  },
+  {
+    "label": "S27",
+    "seed": 16,
+    "split": false,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "VICTORY",
+    "t": 333.8,
+    "kills": 57,
+    "leaks": [],
+    "errors": []
+  },
+  {
+    "label": "A18",
+    "seed": 0,
+    "split": false,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "INVALID",
+    "t": 141.32,
+    "kills": 22,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 141.32,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 141.32,
+          "op": "device",
+          "pos": [
+            3,
+            1
+          ],
+          "value": "Drone",
+          "cost": 3
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 136,
+    "split": false,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 210.6666667,
+    "kills": 34,
+    "leaks": [
+      {
+        "t": 210.6666667,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 20883.2,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 137,
+    "split": false,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 208.0333333,
+    "kills": 33,
+    "leaks": [
+      {
+        "t": 208.0333333,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 33122.9,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 138,
+    "split": false,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 212.7,
+    "kills": 34,
+    "leaks": [
+      {
+        "t": 212.7,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 42953.7,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 139,
+    "split": false,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 213.3333333,
+    "kills": 34,
+    "leaks": [
+      {
+        "t": 213.3333333,
+        "id": 37,
+        "name": "浪裏玄跳",
+        "hp": 31423.1,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 140,
+    "split": false,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 213.1,
+    "kills": 31,
+    "leaks": [
+      {
+        "t": 213.1,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 10973.1,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 141,
+    "split": false,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 208.0333333,
+    "kills": 33,
+    "leaks": [
+      {
+        "t": 208.0333333,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 33074.9,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 142,
+    "split": false,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 213.4,
+    "kills": 34,
+    "leaks": [
+      {
+        "t": 213.4,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 11968.4,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 143,
+    "split": false,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 208.3,
+    "kills": 33,
+    "leaks": [
+      {
+        "t": 208.3,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 29793.6,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "R50",
+    "seed": 0,
+    "split": false,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "DEFEAT",
+    "t": 266.4666667,
+    "kills": 45,
+    "leaks": [
+      {
+        "t": 266.4666667,
+        "id": 82,
+        "name": "浪裏玄跳",
+        "hp": 61696.0,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "S17",
+    "seed": 16,
+    "split": false,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "DEFEAT",
+    "t": 116.8666667,
+    "kills": 21,
+    "leaks": [
+      {
+        "t": 116.8666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 69684.0,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "S27",
+    "seed": 16,
+    "split": false,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "VICTORY",
+    "t": 330.5333333,
+    "kills": 57,
+    "leaks": [],
+    "errors": []
+  },
+  {
+    "label": "A18",
+    "seed": 0,
+    "split": false,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 141.32,
+    "kills": 22,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 141.32,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 141.32,
+          "op": "device",
+          "pos": [
+            3,
+            1
+          ],
+          "value": "Drone",
+          "cost": 3
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 136,
+    "split": false,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 137,
+    "split": false,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 138,
+    "split": false,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 139,
+    "split": false,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 140,
+    "split": false,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 141,
+    "split": false,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 142,
+    "split": false,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 143,
+    "split": false,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "R50",
+    "seed": 0,
+    "split": false,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "VICTORY",
+    "t": 306.9333333,
+    "kills": 57,
+    "leaks": [],
+    "errors": []
+  },
+  {
+    "label": "S17",
+    "seed": 16,
+    "split": false,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 342.5333333,
+    "kills": 56,
+    "leaks": [
+      {
+        "t": 342.5333333,
+        "id": 55,
+        "name": "旺財",
+        "hp": 4684.3,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "S27",
+    "seed": 16,
+    "split": false,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 268.2,
+    "kills": 47,
+    "leaks": [
+      {
+        "t": 268.2,
+        "id": 78,
+        "name": "浪裏玄跳",
+        "hp": 59664.6,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "A18",
+    "seed": 0,
+    "split": false,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "INVALID",
+    "t": 141.32,
+    "kills": 22,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 141.32,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 141.32,
+          "op": "device",
+          "pos": [
+            3,
+            1
+          ],
+          "value": "Drone",
+          "cost": 3
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 136,
+    "split": false,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 208.5666667,
+    "kills": 33,
+    "leaks": [
+      {
+        "t": 208.5666667,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 26764.1,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 137,
+    "split": false,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 198.5416667,
+    "kills": 32,
+    "leaks": [
+      {
+        "t": 198.5416667,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 55554.1,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 138,
+    "split": false,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 213.1666667,
+    "kills": 35,
+    "leaks": [
+      {
+        "t": 213.1666667,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 19378.9,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 139,
+    "split": false,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 212.5,
+    "kills": 35,
+    "leaks": [
+      {
+        "t": 212.5,
+        "id": 37,
+        "name": "浪裏玄跳",
+        "hp": 29990.3,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 140,
+    "split": false,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 213.5666667,
+    "kills": 33,
+    "leaks": [
+      {
+        "t": 213.5666667,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 11520.6,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 141,
+    "split": false,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 208.3666667,
+    "kills": 33,
+    "leaks": [
+      {
+        "t": 208.3666667,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 33329.8,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 142,
+    "split": false,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 213.2666667,
+    "kills": 36,
+    "leaks": [
+      {
+        "t": 213.2666667,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 9273.4,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 143,
+    "split": false,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 215.8666667,
+    "kills": 37,
+    "leaks": [
+      {
+        "t": 215.8666667,
+        "id": 37,
+        "name": "浪裏玄跳",
+        "hp": 26828.9,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "R50",
+    "seed": 0,
+    "split": false,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "VICTORY",
+    "t": 308.4333333,
+    "kills": 57,
+    "leaks": [],
+    "errors": []
+  },
+  {
+    "label": "S17",
+    "seed": 16,
+    "split": false,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "DEFEAT",
+    "t": 116.8666667,
+    "kills": 21,
+    "leaks": [
+      {
+        "t": 116.8666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 69684.0,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "S27",
+    "seed": 16,
+    "split": false,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "DEFEAT",
+    "t": 263.2333333,
+    "kills": 46,
+    "leaks": [
+      {
+        "t": 263.2333333,
+        "id": 45,
+        "name": "浪裏玄跳",
+        "hp": 41336.8,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "A18",
+    "seed": 0,
+    "split": false,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 141.32,
+    "kills": 22,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 141.32,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 141.32,
+          "op": "device",
+          "pos": [
+            3,
+            1
+          ],
+          "value": "Drone",
+          "cost": 3
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 136,
+    "split": false,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 137,
+    "split": false,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 138,
+    "split": false,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 139,
+    "split": false,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 140,
+    "split": false,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 141,
+    "split": false,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 142,
+    "split": false,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 143,
+    "split": false,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "R50",
+    "seed": 0,
+    "split": true,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "VICTORY",
+    "t": 315.1666667,
+    "kills": 57,
+    "leaks": [],
+    "errors": []
+  },
+  {
+    "label": "S17",
+    "seed": 16,
+    "split": true,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 348.6,
+    "kills": 56,
+    "leaks": [
+      {
+        "t": 348.6,
+        "id": 55,
+        "name": "旺財",
+        "hp": 1399.4,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "S27",
+    "seed": 16,
+    "split": true,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 348.3333333,
+    "kills": 56,
+    "leaks": [
+      {
+        "t": 348.3333333,
+        "id": 55,
+        "name": "旺財",
+        "hp": 3229.7,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "A18",
+    "seed": 0,
+    "split": true,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "INVALID",
+    "t": 141.32,
+    "kills": 22,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 141.32,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 141.32,
+          "op": "device",
+          "pos": [
+            3,
+            1
+          ],
+          "value": "Drone",
+          "cost": 3
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 136,
+    "split": true,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 147.9666667,
+    "kills": 23,
+    "leaks": [
+      {
+        "t": 147.9666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 56808.8,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 137,
+    "split": true,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 147.9666667,
+    "kills": 23,
+    "leaks": [
+      {
+        "t": 147.9666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 56808.8,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 138,
+    "split": true,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 147.9666667,
+    "kills": 22,
+    "leaks": [
+      {
+        "t": 147.9666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 56808.8,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 139,
+    "split": true,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 147.9666667,
+    "kills": 22,
+    "leaks": [
+      {
+        "t": 147.9666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 56808.8,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 140,
+    "split": true,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 213.1,
+    "kills": 31,
+    "leaks": [
+      {
+        "t": 213.1,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 10770.8,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 141,
+    "split": true,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 208.0333333,
+    "kills": 33,
+    "leaks": [
+      {
+        "t": 208.0333333,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 36602.3,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 142,
+    "split": true,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 164.5,
+    "kills": 23,
+    "leaks": [
+      {
+        "t": 164.5,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 47137.3,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 143,
+    "split": true,
+    "splash": false,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 147.9666667,
+    "kills": 22,
+    "leaks": [
+      {
+        "t": 147.9666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 56808.8,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "R50",
+    "seed": 0,
+    "split": true,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "VICTORY",
+    "t": 305.2333333,
+    "kills": 57,
+    "leaks": [],
+    "errors": []
+  },
+  {
+    "label": "S17",
+    "seed": 16,
+    "split": true,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "DEFEAT",
+    "t": 116.8666667,
+    "kills": 21,
+    "leaks": [
+      {
+        "t": 116.8666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 69684.0,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "S27",
+    "seed": 16,
+    "split": true,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "DEFEAT",
+    "t": 349.0666667,
+    "kills": 56,
+    "leaks": [
+      {
+        "t": 349.0666667,
+        "id": 55,
+        "name": "旺財",
+        "hp": 2797.6,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "A18",
+    "seed": 0,
+    "split": true,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 141.32,
+    "kills": 22,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 141.32,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 141.32,
+          "op": "device",
+          "pos": [
+            3,
+            1
+          ],
+          "value": "Drone",
+          "cost": 3
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 136,
+    "split": true,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 137,
+    "split": true,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 138,
+    "split": true,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 139,
+    "split": true,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 140,
+    "split": true,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 141,
+    "split": true,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 142,
+    "split": true,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 143,
+    "split": true,
+    "splash": false,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "R50",
+    "seed": 0,
+    "split": true,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "VICTORY",
+    "t": 305.9,
+    "kills": 57,
+    "leaks": [],
+    "errors": []
+  },
+  {
+    "label": "S17",
+    "seed": 16,
+    "split": true,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 343.6,
+    "kills": 56,
+    "leaks": [
+      {
+        "t": 343.6,
+        "id": 55,
+        "name": "旺財",
+        "hp": 4773.3,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "S27",
+    "seed": 16,
+    "split": true,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 268.0666667,
+    "kills": 47,
+    "leaks": [
+      {
+        "t": 268.0666667,
+        "id": 78,
+        "name": "浪裏玄跳",
+        "hp": 60300.4,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "A18",
+    "seed": 0,
+    "split": true,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "INVALID",
+    "t": 141.32,
+    "kills": 22,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 141.32,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 141.32,
+          "op": "device",
+          "pos": [
+            3,
+            1
+          ],
+          "value": "Drone",
+          "cost": 3
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 136,
+    "split": true,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 147.9666667,
+    "kills": 23,
+    "leaks": [
+      {
+        "t": 147.9666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 56808.8,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 137,
+    "split": true,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 147.9666667,
+    "kills": 23,
+    "leaks": [
+      {
+        "t": 147.9666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 56808.8,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 138,
+    "split": true,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 147.9666667,
+    "kills": 22,
+    "leaks": [
+      {
+        "t": 147.9666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 56808.8,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 139,
+    "split": true,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 147.9666667,
+    "kills": 22,
+    "leaks": [
+      {
+        "t": 147.9666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 56808.8,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 140,
+    "split": true,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 213.1,
+    "kills": 32,
+    "leaks": [
+      {
+        "t": 213.1,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 17237.4,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 141,
+    "split": true,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 208.3666667,
+    "kills": 33,
+    "leaks": [
+      {
+        "t": 208.3666667,
+        "id": 38,
+        "name": "浪裏玄跳",
+        "hp": 27314.7,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 142,
+    "split": true,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 164.5,
+    "kills": 23,
+    "leaks": [
+      {
+        "t": 164.5,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 47137.3,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "cycle",
+    "seed": 143,
+    "split": true,
+    "splash": true,
+    "radius": 1.6,
+    "outcome": "DEFEAT",
+    "t": 147.9666667,
+    "kills": 22,
+    "leaks": [
+      {
+        "t": 147.9666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 56808.8,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "R50",
+    "seed": 0,
+    "split": true,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "DEFEAT",
+    "t": 258.5,
+    "kills": 44,
+    "leaks": [
+      {
+        "t": 258.5,
+        "id": 37,
+        "name": "浪裏玄跳",
+        "hp": 11600.2,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "S17",
+    "seed": 16,
+    "split": true,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "DEFEAT",
+    "t": 116.8666667,
+    "kills": 21,
+    "leaks": [
+      {
+        "t": 116.8666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 69684.0,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "S27",
+    "seed": 16,
+    "split": true,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "DEFEAT",
+    "t": 349.0666667,
+    "kills": 56,
+    "leaks": [
+      {
+        "t": 349.0666667,
+        "id": 55,
+        "name": "旺財",
+        "hp": 2797.6,
+        "pos": [
+          4,
+          -1
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "label": "A18",
+    "seed": 0,
+    "split": true,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 141.32,
+    "kills": 22,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 141.32,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 141.32,
+          "op": "device",
+          "pos": [
+            3,
+            1
+          ],
+          "value": "Drone",
+          "cost": 3
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 136,
+    "split": true,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 137,
+    "split": true,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 138,
+    "split": true,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 139,
+    "split": true,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 140,
+    "split": true,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 141,
+    "split": true,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 142,
+    "split": true,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  },
+  {
+    "label": "cycle",
+    "seed": 143,
+    "split": true,
+    "splash": true,
+    "radius": 1.3,
+    "outcome": "INVALID",
+    "t": 88.64,
+    "kills": 8,
+    "leaks": [],
+    "errors": [
+      {
+        "t": 88.64,
+        "reason": "glyph unavailable",
+        "action": {
+          "t": 88.64,
+          "op": "device",
+          "pos": [
+            6,
+            0
+          ],
+          "value": "Highland",
+          "cost": 0
+        }
+      }
+    ]
+  }
+]

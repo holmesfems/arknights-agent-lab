@@ -1,0 +1,129 @@
+{
+ "steps": [
+  {
+   "id": "a18",
+   "op": "deploy",
+   "card_x": 218,
+   "tx": 839,
+   "ty": 452,
+   "dir": "right"
+  },
+  {
+   "id": "a19",
+   "op": "run",
+   "ms": 230
+  },
+  {
+   "id": "a20",
+   "op": "retreat",
+   "x": 749,
+   "y": 450
+  },
+  {
+   "id": "a21",
+   "op": "until",
+   "cost": 23,
+   "timeout": 6
+  },
+  {
+   "id": "a22",
+   "op": "deploy",
+   "card_x": 1525,
+   "tx": 937,
+   "ty": 350,
+   "dir": "up"
+  },
+  {
+   "id": "knife_wait",
+   "op": "until",
+   "cost": 16,
+   "timeout": 6
+  },
+  {
+   "id": "a25",
+   "op": "device",
+   "card_x": 1525,
+   "tx": 440,
+   "ty": 590,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "high_wait",
+   "op": "until",
+   "cost": 15,
+   "timeout": 8.6
+  },
+  {
+   "id": "a29",
+   "op": "device",
+   "card_x": 1520,
+   "tx": 840,
+   "ty": 463,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "first_stamp_ready",
+   "op": "shot",
+   "name": "first_stamp_ready"
+  },
+  {
+   "id": "flag_hold",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 0,
+    "target": 18.48,
+    "range": [
+     13,
+     18.4
+    ]
+   }
+  },
+  {
+   "id": "a28",
+   "op": "retreat",
+   "x": 640,
+   "y": 451
+  },
+  {
+   "id": "at_stamp",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 0,
+    "target": 19.49,
+    "range": [
+     18,
+     19.85
+    ]
+   }
+  },
+  {
+   "id": "center_reset",
+   "op": "withdraw_token",
+   "x": 750,
+   "y": 352
+  },
+  {
+   "id": "stamp",
+   "op": "run",
+   "ms": 1950
+  },
+  {
+   "id": "first_stamp",
+   "op": "shot",
+   "name": "first_stamp"
+  },
+  {
+   "id": "kal_wait",
+   "op": "until",
+   "cost": 13,
+   "timeout": 13
+  },
+  {
+   "id": "pre_kal",
+   "op": "shot",
+   "name": "pre_kal"
+  }
+ ]
+}

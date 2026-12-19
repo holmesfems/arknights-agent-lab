@@ -1,0 +1,122 @@
+{
+ "steps": [
+  {
+   "id": "ash_cd",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 158.91,
+    "range": [
+     156.41,
+     158.77
+    ]
+   }
+  },
+  {
+   "id": "ash_again",
+   "op": "shot",
+   "name": "ash_again"
+  },
+  {
+   "id": "ash2",
+   "op": "deploy",
+   "card_x": 655,
+   "tx": 747,
+   "ty": 227,
+   "dir": "right"
+  },
+  {
+   "id": "ash2_place",
+   "op": "shot",
+   "name": "ash2_place"
+  },
+  {
+   "id": "ash_s3",
+   "op": "skill",
+   "x": 646,
+   "y": 192
+  },
+  {
+   "id": "to_bind",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 161.58,
+    "range": [
+     156.35,
+     161.5
+    ]
+   }
+  },
+  {
+   "id": "ethan_s2",
+   "op": "skill",
+   "x": 847,
+   "y": 191,
+   "wait_ready_ms": 3400
+  },
+  {
+   "id": "to_knife",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 167.83,
+    "range": [
+     160,
+     167.16
+    ]
+   }
+  },
+  {
+   "id": "check_tiles",
+   "op": "shot",
+   "name": "check_tiles"
+  },
+  {
+   "id": "kal3_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 171.01,
+    "range": [
+     166.6,
+     170.98
+    ]
+   }
+  },
+  {
+   "id": "kal3",
+   "op": "skill",
+   "x": 743,
+   "y": 268,
+   "wait_ready_ms": 5000
+  },
+  {
+   "id": "kal3_field",
+   "op": "shot",
+   "name": "kal3_field"
+  },
+  {
+   "id": "cat4_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 172.01,
+    "range": [
+     170,
+     171.92
+    ]
+   }
+  },
+  {
+   "id": "cat4_hand",
+   "op": "shot",
+   "name": "cat4_hand"
+  }
+ ]
+}

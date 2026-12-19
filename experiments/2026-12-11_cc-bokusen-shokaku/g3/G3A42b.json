@@ -1,0 +1,45 @@
+{
+  "trial": "G3A42b",
+  "battle": "G3A42",
+  "arguments": [
+    "--from",
+    "block138",
+    "--to",
+    "to_lower"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to_pipe",
+      144.259,
+      149.13
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "to_mag2",
+  "game_s": 149.13,
+  "last_seen_kills": 21,
+  "kills_at_s": 5.9,
+  "first_error": {
+    "id": "to_pipe",
+    "game_t": 149.13,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 565,
+  "screen": "fail_to_pipe.jpg",
+  "estimated_frames": [
+    [
+      "to_print",
+      179
+    ],
+    [
+      "to_pipe",
+      505
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,28 @@
+{
+ "steps": [
+  {
+   "id": "cat3",
+   "op": "device",
+   "card_x": 67,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "bag2s",
+   "op": "skill",
+   "x": 939,
+   "y": 201
+  },
+  {
+   "id": "burst3",
+   "op": "run",
+   "ms": 6150
+  },
+  {
+   "id": "attack3",
+   "op": "shot",
+   "name": "attack3"
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+  "contract": "five",
+  "loadout": {
+    "テンニンカ": 1,
+    "クロージャ": 2,
+    "イネス": 2,
+    "凛御シルバーアッシュ": 3,
+    "トラゴーディア": 2,
+    "バグパイプ": 3,
+    "マントラ": 3,
+    "ケルシー・エスペランタ": 3,
+    "アスカロン": 2,
+    "エイヤフィヤトラ": 3,
+    "テキサス": 1,
+    "ズィマー": 1
+  },
+  "events": [
+    {
+      "t": 0,
+      "name": "クロージャ",
+      "op": "deploy",
+      "pos": [
+        2,
+        2
+      ],
+      "facing": "right"
+    },
+    {
+      "op": "device",
+      "value": "Center",
+      "t": 0,
+      "pos": [
+        4,
+        2
+      ]
+    },
+    {
+      "t": 0.2,
+      "name": "クロージャ",
+      "op": "skill",
+      "slot": 2
+    },
+    {
+      "t": 0.45,
+      "name": "テンニンカ",
+      "op": "deploy",
+      "pos": [
+        3,
+        3
+      ],
+      "facing": "up"
+    },
+    {
+      "t": 1.1,
+      "name": "イネス",
+      "op": "deploy",
+      "pos": [
+        7,
+        4
+      ],
+      "facing": "right"
+    },
+    {
+      "t": 1.25,
+      "name": "イネス",
+      "op": "skill",
+      "slot": 2
+    },
+    {
+      "t": 1.6,
+      "name": "テンニンカ",
+      "op": "skill",
+      "slot": 1
+    },
+    {
+      "t": 5,
+      "name": "凛御シルバーアッシュ",
+      "op": "deploy",
+      "pos": [
+        3,
+        0
+      ],
+      "facing": "right"
+    },
+    {
+      "t": 5.15,
+      "name": "凛御シルバーアッシュ",
+      "op": "skill",
+      "slot": 3
+    },
+    {
+      "t": 5.5,
+      "name": "バグパイプ",
+      "op": "deploy",
+      "pos": [
+        4,
+        3
+      ],
+      "facing": "right"
+    },
+    {
+      "t": 5.7,
+      "name": "バグパイプ",
+      "op": "retreat"
+    },
+    {
+      "t": 8.65,
+      "name": "トラゴーディア",
+      "op": "deploy",
+      "pos": [
+        5,
+        2
+      ],
+      "facing": "left"
+    },
+    {
+      "t": 21.6,
+      "name": "テンニンカ",
+      "op": "retreat"
+    },
+    {
+      "t": 21.8,
+      "name": "ケルシー・エスペランタ",
+      "op": "deploy",
+      "pos": [
+        4,
+        1
+      ],
+      "facing": "right"
+    },
+    {
+      "t": 24.3,
+      "name": "クロージャ",
+      "op": "retreat"
+    },
+    {
+      "t": 24.4,
+      "name": "マントラ",
+      "op": "deploy",
+      "pos": [
+        6,
+        2
+      ],
+      "facing": "right"
+    },
+    {
+      "t": 29.9,
+      "name": "マントラ",
+      "op": "skill",
+      "slot": 3
+    },
+    {
+      "t": 33.4,
+      "name": "イネス",
+      "op": "skill",
+      "slot": 2
+    },
+    {
+      "op": "device",
+      "value": "Cat",
+      "t": 33.9,
+      "pos": [
+        9,
+        3
+      ]
+    },
+    {
+      "t": 40,
+      "name": "イネス",
+      "op": "retreat"
+    },
+    {
+      "t": 40.2,
+      "name": "アスカロン",
+      "op": "deploy",
+      "pos": [
+        3,
+        1
+      ],
+      "facing": "right"
+    },
+    {
+      "t": 40.35,
+      "name": "ケルシー・エスペランタ",
+      "op": "skill",
+      "slot": 3
+    },
+    {
+      "t": 45.4,
+      "name": "アスカロン",
+      "op": "skill",
+      "slot": 2
+    }
+  ],
+  "model": {
+    "trago_potential": 6
+  }
+}

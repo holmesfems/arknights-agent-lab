@@ -1,0 +1,28 @@
+{
+  "trial": "G3A27c",
+  "battle": "G3A27",
+  "arguments": [
+    "--from",
+    "cashA",
+    "--to",
+    "gap2b"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "plan_end",
+  "last_ok": "gap2b",
+  "game_s": 4.05,
+  "last_seen_kills": 15,
+  "kills_at_s": 4.05,
+  "first_error": null,
+  "last_frame": 359,
+  "screen": "end.jpg",
+  "estimated_frames": [
+    [
+      "cashA",
+      122
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

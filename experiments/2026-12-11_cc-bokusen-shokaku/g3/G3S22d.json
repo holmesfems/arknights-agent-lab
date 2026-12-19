@@ -1,0 +1,33 @@
+{
+  "trial": "G3S22d",
+  "battle": "G3S22",
+  "arguments": [
+    "--from",
+    "backup"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "backup",
+  "game_s": 9.0,
+  "last_seen_kills": 56,
+  "kills_at_s": 0.0,
+  "first_error": {
+    "id": "watch",
+    "game_t": 9.0,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 492,
+  "screen": "fail_watch.jpg",
+  "estimated_frames": [
+    [
+      "watch",
+      432
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

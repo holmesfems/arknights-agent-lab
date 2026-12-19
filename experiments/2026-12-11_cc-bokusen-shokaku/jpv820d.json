@@ -1,0 +1,94 @@
+{
+ "steps": [
+  {
+   "id": "wave5",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 185.17,
+    "range": [
+     182,
+     185.09
+    ]
+   }
+  },
+  {
+   "id": "compare5",
+   "op": "shot",
+   "name": "compare5"
+  },
+  {
+   "id": "credit_center2",
+   "op": "until",
+   "cost": 16,
+   "timeout": 1
+  },
+  {
+   "id": "closure2",
+   "op": "deploy",
+   "card_x": 1236,
+   "tx": 1040,
+   "ty": 352,
+   "dir": "right"
+  },
+  {
+   "id": "closure_pos",
+   "op": "shot",
+   "name": "closure_pos"
+  },
+  {
+   "id": "center2",
+   "op": "device",
+   "card_x": 62,
+   "tx": 1360,
+   "ty": 438,
+   "drag_ms": 800
+  },
+  {
+   "id": "center2_pos",
+   "op": "shot",
+   "name": "center2_pos"
+  },
+  {
+   "id": "closure_s2",
+   "op": "skill",
+   "x": 955,
+   "y": 358
+  },
+  {
+   "id": "coin_check",
+   "op": "run",
+   "ms": 2060
+  },
+  {
+   "id": "after_center",
+   "op": "shot",
+   "name": "after_center"
+  },
+  {
+   "id": "last_money",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 188.58,
+    "range": [
+     186.7,
+     188.57
+    ]
+   }
+  },
+  {
+   "id": "coin2",
+   "op": "shot",
+   "name": "coin2"
+  },
+  {
+   "id": "closure_out2",
+   "op": "retreat",
+   "x": 954,
+   "y": 350
+  }
+ ]
+}

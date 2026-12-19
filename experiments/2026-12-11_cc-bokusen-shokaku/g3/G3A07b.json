@@ -1,0 +1,44 @@
+{
+  "trial": "G3A07b",
+  "battle": "G3A07",
+  "arguments": [
+    "--from",
+    "settle"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to_pipe",
+      142.89,
+      148.6
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "fetch",
+  "game_s": 152.02,
+  "last_seen_kills": 21,
+  "kills_at_s": 152.02,
+  "first_error": null,
+  "last_frame": 748,
+  "screen": "end.jpg",
+  "estimated_frames": [
+    [
+      "decoy",
+      380
+    ],
+    [
+      "aim",
+      416
+    ],
+    [
+      "retreat_decoy",
+      550
+    ],
+    [
+      "fetch",
+      688
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

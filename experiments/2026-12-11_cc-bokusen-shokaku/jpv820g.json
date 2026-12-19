@@ -1,0 +1,33 @@
+{
+ "steps": [
+  {
+   "id": "texas3",
+   "op": "deploy",
+   "card_x": 68,
+   "tx": 1031,
+   "ty": 222,
+   "dir": "right"
+  },
+  {
+   "id": "stun3",
+   "op": "skill",
+   "x": 941,
+   "y": 197
+  },
+  {
+   "id": "stun_test",
+   "op": "shot",
+   "name": "stun_test"
+  },
+  {
+   "id": "wave6",
+   "op": "run",
+   "ms": 14160
+  },
+  {
+   "id": "at_end5",
+   "op": "shot",
+   "name": "at_end5"
+  }
+ ]
+}

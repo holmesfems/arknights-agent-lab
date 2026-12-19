@@ -1,0 +1,35 @@
+{
+  "trial": "G3A29c",
+  "battle": "G3A29",
+  "arguments": [
+    "--from",
+    "to_trago",
+    "--to",
+    "keep_cage"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": null,
+  "game_s": 5.49,
+  "last_seen_kills": null,
+  "kills_at_s": null,
+  "first_error": {
+    "id": "to_trago",
+    "game_t": 5.49,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 306,
+  "screen": "fail_to_trago.jpg",
+  "estimated_frames": [
+    [
+      "to_trago",
+      246
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

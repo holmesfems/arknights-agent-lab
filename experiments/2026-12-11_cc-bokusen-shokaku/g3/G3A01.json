@@ -1,0 +1,32 @@
+{
+  "trial": "G3A01",
+  "battle": "G3A01",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "charge_ines",
+  "game_s": 12.64,
+  "last_seen_kills": 0,
+  "kills_at_s": 12.64,
+  "first_error": {
+    "id": "ines_s2",
+    "game_t": 12.64,
+    "error": "skill failed to activate at (650,193)",
+    "cost": 9,
+    "deploy_left": 8,
+    "scene": "battle_paused"
+  },
+  "last_frame": 1226,
+  "screen": "fail_ines_s2.jpg",
+  "estimated_frames": [
+    [
+      "ines_s2",
+      1166
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

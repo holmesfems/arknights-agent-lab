@@ -1,0 +1,59 @@
+{
+ "audit": [
+  {
+   "name": "マントラ",
+   "indices": [
+    24,
+    27
+   ],
+   "raw": [
+    85.46,
+    94.4
+   ],
+   "gauge": [
+    85.41621621621621,
+    94.45405405405405
+   ],
+   "ready": true,
+   "frames": [
+    [
+     "G3A20",
+     4674
+    ],
+    [
+     "G3A20",
+     5195
+    ]
+   ],
+   "required": 9,
+   "missing": 0.06,
+   "aligned": [
+    85.4333333,
+    94.4333333
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "part": "G3A20",
+   "offset": 0,
+   "input_hash": "b37c32ef06208c279be1ef4ebc18dee59d530383771a19b561fb5af22c06d9c2",
+   "log_hash": "eda5b0763024e6abaa7c144ade57a4cb1f4700caf00fb7aa0a69e7fe7f85f671",
+   "planned": 125,
+   "logged": 115,
+   "unexecuted": [
+    "remove_right",
+    "replace168",
+    "next",
+    "remove172",
+    "replace172",
+    "to_mantra2",
+    "mantra2",
+    "to176",
+    "trago3",
+    "print180"
+   ]
+  }
+ ],
+ "last": 168.25
+}

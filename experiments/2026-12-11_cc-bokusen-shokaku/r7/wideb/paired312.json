@@ -1,0 +1,2978 @@
+[
+  {
+    "seed": 800,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 290.6333333,
+      "kills": 47,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 45
+    },
+    "original": {
+      "end": 279.9,
+      "kills": 44,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 290.6333333,
+      "kills": 47,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 801,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 264.0333333,
+      "kills": 42,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 19
+    },
+    "original": {
+      "end": 240.8333333,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 38,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 802,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.6333333,
+      "kills": 30,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.6333333,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6333333,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 803,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.5666667,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.5666667,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.5666667,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 804,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 212.2333333,
+      "kills": 35,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 214.7333333,
+      "kills": 35,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 212.2333333,
+      "kills": 35,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 805,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 263.5333333,
+      "kills": 42,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 19
+    },
+    "original": {
+      "end": 240.8333333,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 806,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 284.4333333,
+      "kills": 48,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 279.9,
+      "kills": 44,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 284.4333333,
+      "kills": 48,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 807,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 808,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 263.9666667,
+      "kills": 42,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 19
+    },
+    "original": {
+      "end": 240.8333333,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 809,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 264.0333333,
+      "kills": 42,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 19
+    },
+    "original": {
+      "end": 240.8333333,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 810,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 201.5333333,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.5333333,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.5333333,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 811,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 228.4,
+      "kills": 39,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 49
+    },
+    "original": {
+      "end": 212.3,
+      "kills": 37,
+      "outcome": "INVALID"
+    },
+    "always_horizontal": {
+      "end": 228.4,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 812,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 263.8666667,
+      "kills": 42,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 19
+    },
+    "original": {
+      "end": 240.8333333,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 813,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 213.4666667,
+      "kills": 35,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 213.4666667,
+      "kills": 35,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 213.4666667,
+      "kills": 35,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 814,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.5333333,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.5333333,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.5333333,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 815,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 289.4333333,
+      "kills": 47,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 45
+    },
+    "original": {
+      "end": 279.9,
+      "kills": 45,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 289.4333333,
+      "kills": 47,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 816,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "011",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "other",
+    "policy": {
+      "end": 201.5333333,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.5333333,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.5333333,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 817,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "011",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "other",
+    "policy": {
+      "end": 201.3,
+      "kills": 27,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 201.3,
+      "kills": 27,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.3,
+      "kills": 27,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 818,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 212.2666667,
+      "kills": 36,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 282.4,
+      "kills": 46,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 212.2666667,
+      "kills": 36,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 819,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 820,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 201.8,
+      "kills": 30,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 34
+    },
+    "original": {
+      "end": 201.8,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.8,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 821,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 822,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 201.5666667,
+      "kills": 30,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.5666667,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.5666667,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 823,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 215.0666667,
+      "kills": 36,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 215.0666667,
+      "kills": 36,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 212.5666667,
+      "kills": 36,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 824,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 231.1666667,
+      "kills": 38,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 39
+    },
+    "original": {
+      "end": 231.1666667,
+      "kills": 38,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 825,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 263.9666667,
+      "kills": 42,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 19
+    },
+    "original": {
+      "end": 240.8333333,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 826,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "011",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "other",
+    "policy": {
+      "end": 201.5,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.5,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.5,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 827,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 263.9333333,
+      "kills": 42,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 19
+    },
+    "original": {
+      "end": 240.8333333,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 828,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "011",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "other",
+    "policy": {
+      "end": 201.5,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.5,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.5,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 829,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 201.8333333,
+      "kills": 30,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 34
+    },
+    "original": {
+      "end": 201.8333333,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.8333333,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 830,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 231.1666667,
+      "kills": 38,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 39
+    },
+    "original": {
+      "end": 231.1666667,
+      "kills": 38,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 831,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 832,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 213.1333333,
+      "kills": 35,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 213.1333333,
+      "kills": 35,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 213.1333333,
+      "kills": 35,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 833,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.3666667,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.3666667,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.3666667,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 834,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 213.1333333,
+      "kills": 36,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 213.1333333,
+      "kills": 36,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 38,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 835,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 836,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 228.4,
+      "kills": 40,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 49
+    },
+    "original": {
+      "end": 212.3,
+      "kills": 37,
+      "outcome": "INVALID"
+    },
+    "always_horizontal": {
+      "end": 228.4,
+      "kills": 40,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 837,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 838,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 284.7333333,
+      "kills": 48,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 282.3,
+      "kills": 47,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 284.7333333,
+      "kills": 48,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 839,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 297.6,
+      "kills": 53,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 290.5666667,
+      "kills": 50,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 297.6,
+      "kills": 53,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 840,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.2666667,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.2666667,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.2666667,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 841,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.3,
+      "kills": 28,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 201.3,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.3,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 842,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 263.8666667,
+      "kills": 42,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 19
+    },
+    "original": {
+      "end": 240.8333333,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 843,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 201.8,
+      "kills": 30,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 34
+    },
+    "original": {
+      "end": 201.8,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.8,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 844,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "011",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "other",
+    "policy": {
+      "end": 201.6666667,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.6666667,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6666667,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 845,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 201.9333333,
+      "kills": 30,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 34
+    },
+    "original": {
+      "end": 201.9333333,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.9333333,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 846,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 320.3333333,
+      "kills": 55,
+      "outcome": "DEFEAT",
+      "late": true,
+      "cause": 55
+    },
+    "original": {
+      "end": 279.9,
+      "kills": 46,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 320.3333333,
+      "kills": 55,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 847,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 201.9,
+      "kills": 30,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 34
+    },
+    "original": {
+      "end": 201.9,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.9,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 848,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 849,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.4333333,
+      "kills": 30,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.4333333,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.4333333,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 850,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 851,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 263.8666667,
+      "kills": 42,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 19
+    },
+    "original": {
+      "end": 240.8333333,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 852,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 291.5333333,
+      "kills": 49,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 50
+    },
+    "original": {
+      "end": 282.4,
+      "kills": 45,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 291.5333333,
+      "kills": 49,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 853,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 358.3,
+      "kills": 57,
+      "outcome": "VICTORY",
+      "late": true,
+      "cause": null
+    },
+    "original": {
+      "end": 314.9333333,
+      "kills": 55,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 358.3,
+      "kills": 57,
+      "outcome": "VICTORY"
+    }
+  },
+  {
+    "seed": 854,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 284.3666667,
+      "kills": 48,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 279.9,
+      "kills": 46,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 284.3666667,
+      "kills": 48,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 855,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.5333333,
+      "kills": 30,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.5333333,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.5333333,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 856,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 857,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 282.3333333,
+      "kills": 46,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 49
+    },
+    "original": {
+      "end": 290.3,
+      "kills": 49,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 282.3333333,
+      "kills": 46,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 858,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 228.4,
+      "kills": 40,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 49
+    },
+    "original": {
+      "end": 212.3,
+      "kills": 37,
+      "outcome": "INVALID"
+    },
+    "always_horizontal": {
+      "end": 228.4,
+      "kills": 40,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 859,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.4666667,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.4666667,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.4666667,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 860,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "111",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "other",
+    "policy": {
+      "end": 201.6,
+      "kills": 30,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 861,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 231.1666667,
+      "kills": 38,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 39
+    },
+    "original": {
+      "end": 231.1666667,
+      "kills": 38,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 862,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 863,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 289.6666667,
+      "kills": 49,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 45
+    },
+    "original": {
+      "end": 282.4,
+      "kills": 47,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 289.6666667,
+      "kills": 49,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 864,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 284.5,
+      "kills": 46,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 279.9,
+      "kills": 46,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 284.5,
+      "kills": 46,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 865,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.5,
+      "kills": 28,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 201.5,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.5,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 866,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 248.0333333,
+      "kills": 39,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 19
+    },
+    "original": {
+      "end": 240.8333333,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 867,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 868,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "111",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "other",
+    "policy": {
+      "end": 201.3,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 201.3,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.3,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 869,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 231.1333333,
+      "kills": 38,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 39
+    },
+    "original": {
+      "end": 248.3333333,
+      "kills": 40,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 231.1333333,
+      "kills": 38,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 870,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 294.3,
+      "kills": 51,
+      "outcome": "INVALID",
+      "late": false,
+      "cause": "occupied or duplicate"
+    },
+    "original": {
+      "end": 282.2,
+      "kills": 47,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 294.3,
+      "kills": 51,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 871,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 231.1666667,
+      "kills": 38,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 39
+    },
+    "original": {
+      "end": 231.1666667,
+      "kills": 38,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 872,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.3333333,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.3333333,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.3333333,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 873,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 291.1666667,
+      "kills": 49,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 50
+    },
+    "original": {
+      "end": 279.9,
+      "kills": 46,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 291.1666667,
+      "kills": 49,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 874,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 358.0333333,
+      "kills": 57,
+      "outcome": "VICTORY",
+      "late": true,
+      "cause": null
+    },
+    "original": {
+      "end": 282.2666667,
+      "kills": 45,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 358.0333333,
+      "kills": 57,
+      "outcome": "VICTORY"
+    }
+  },
+  {
+    "seed": 875,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "011",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "other",
+    "policy": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 876,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.3,
+      "kills": 28,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 201.3,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.3,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 877,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.5333333,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.5333333,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.5333333,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 878,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 248.0333333,
+      "kills": 39,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 19
+    },
+    "original": {
+      "end": 240.8333333,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 879,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 285.4333333,
+      "kills": 45,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 279.9,
+      "kills": 44,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 285.4333333,
+      "kills": 45,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 880,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 291.0333333,
+      "kills": 49,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 297.7333333,
+      "kills": 52,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 291.0333333,
+      "kills": 49,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 881,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 882,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 883,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.3333333,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.3333333,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.3333333,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 884,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 30
+    },
+    "original": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.6,
+      "kills": 29,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 885,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 202.3333333,
+      "kills": 31,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 202.3333333,
+      "kills": 31,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 202.3333333,
+      "kills": 31,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 886,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 201.5333333,
+      "kills": 30,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 201.5333333,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.5333333,
+      "kills": 30,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 887,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 312.0,
+      "kills": 55,
+      "outcome": "INVALID",
+      "late": true,
+      "cause": "stone tile"
+    },
+    "original": {
+      "end": 282.4,
+      "kills": 46,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 312.0,
+      "kills": 55,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 888,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.3,
+      "kills": 28,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 201.3,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.3,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 889,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 231.1666667,
+      "kills": 38,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 39
+    },
+    "original": {
+      "end": 231.1666667,
+      "kills": 38,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 890,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 289.4333333,
+      "kills": 48,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 45
+    },
+    "original": {
+      "end": 279.9,
+      "kills": 46,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 289.4333333,
+      "kills": 48,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 891,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 290.4333333,
+      "kills": 47,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 279.9,
+      "kills": 45,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 290.4333333,
+      "kills": 47,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 892,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "110",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "horizontal",
+    "policy": {
+      "end": 202.3666667,
+      "kills": 31,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 38
+    },
+    "original": {
+      "end": 202.3666667,
+      "kills": 31,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 202.3666667,
+      "kills": 31,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 893,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 201.3,
+      "kills": 28,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 26
+    },
+    "original": {
+      "end": 201.3,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 201.3,
+      "kills": 28,
+      "outcome": "DEFEAT"
+    }
+  },
+  {
+    "seed": 894,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "101",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "diagonal",
+    "policy": {
+      "end": 264.0333333,
+      "kills": 42,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 19
+    },
+    "original": {
+      "end": 240.8333333,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 229.6,
+      "kills": 39,
+      "outcome": "INVALID"
+    }
+  },
+  {
+    "seed": 895,
+    "observation": {
+      "kills": 23,
+      "dp": 0,
+      "fish": "011",
+      "cages": [
+        "3,0",
+        "4,0"
+      ],
+      "bag": false
+    },
+    "route": "other",
+    "policy": {
+      "end": 241.5333333,
+      "kills": 39,
+      "outcome": "DEFEAT",
+      "late": false,
+      "cause": 37
+    },
+    "original": {
+      "end": 241.5333333,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    },
+    "always_horizontal": {
+      "end": 241.5333333,
+      "kills": 39,
+      "outcome": "DEFEAT"
+    }
+  }
+]

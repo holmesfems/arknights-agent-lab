@@ -1,0 +1,15 @@
+{
+ "steps": [
+  {
+   "id": "knife2_wait",
+   "op": "until",
+   "cost": 20,
+   "timeout": 7
+  },
+  {
+   "id": "pre_knife2",
+   "op": "shot",
+   "name": "pre_knife2"
+  }
+ ]
+}

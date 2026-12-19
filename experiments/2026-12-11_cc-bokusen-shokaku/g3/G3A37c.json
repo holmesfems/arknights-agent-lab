@@ -1,0 +1,34 @@
+{
+  "trial": "G3A37c",
+  "battle": "G3A37",
+  "arguments": [
+    "--from",
+    "to5",
+    "--to",
+    "air_dp"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to_coin",
+      133.975,
+      138.36
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "air_dp",
+  "game_s": 142.0,
+  "last_seen_kills": 18,
+  "kills_at_s": 142.0,
+  "first_error": null,
+  "last_frame": 684,
+  "screen": "end.jpg",
+  "estimated_frames": [
+    [
+      "to_print",
+      501
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

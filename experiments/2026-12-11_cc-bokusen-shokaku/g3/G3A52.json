@@ -1,0 +1,36 @@
+{
+  "trial": "G3A52",
+  "battle": "G3A52",
+  "arguments": [
+    "--retry"
+  ],
+  "initial_clock": "battle",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "ines_again",
+  "game_s": 48.61,
+  "last_seen_kills": 4,
+  "kills_at_s": 48.61,
+  "first_error": {
+    "id": "post_birds",
+    "game_t": 48.61,
+    "error": "unlucky: enemies 4 < 6",
+    "cost": -4,
+    "deploy_left": 5,
+    "scene": "battle_paused"
+  },
+  "last_frame": 2942,
+  "screen": "fail_post_birds.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2052
+    ],
+    [
+      "post_birds",
+      2882
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

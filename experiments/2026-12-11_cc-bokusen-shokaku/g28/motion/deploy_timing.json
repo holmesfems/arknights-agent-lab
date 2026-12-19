@@ -1,0 +1,99 @@
+{
+ "clips": {
+  "char_102_texas": {
+   "events": {
+    "onstart": 10.0
+   },
+   "length": 30,
+   "verified_baked": true
+  },
+  "char_1042_phatm2": {
+   "events": {
+    "onstart": 15.0
+   },
+   "length": 30,
+   "verified_baked": true
+  },
+  "char_1045_svash2": {
+   "events": {
+    "onstart": 8.0
+   },
+   "length": 30,
+   "verified_baked": true
+  },
+  "char_115_headbr": {
+   "events": {
+    "onstart": 4.0
+   },
+   "length": 30,
+   "verified_baked": true
+  },
+  "char_2027_wang": {
+   "events": {
+    "onstart": 20.0
+   },
+   "length": 30,
+   "verified_baked": true
+  },
+  "char_222_bpipe": {
+   "events": {
+    "onattack": 5.0
+   },
+   "length": 30,
+   "verified_baked": false
+  },
+  "char_248_mgllan": {
+   "events": {
+    "onstart": 5.0
+   },
+   "length": 30,
+   "verified_baked": true
+  },
+  "char_249_mlyss": {
+   "events": {
+    "onstart": 7.0
+   },
+   "length": 30,
+   "verified_baked": true
+  },
+  "char_285_medic2": {
+   "events": {
+    "onstart": 4.0
+   },
+   "length": 30,
+   "verified_baked": true
+  },
+  "char_358_lisa": {
+   "events": {
+    "onstart": 7.0
+   },
+   "length": 30,
+   "verified_baked": true
+  },
+  "char_4087_ines": {
+   "events": {
+    "onattack": 6.0,
+    "onstart": 6.0
+   },
+   "length": 30,
+   "verified_baked": true
+  },
+  "char_4204_mantra": {
+   "events": {
+    "onstart": 15.0
+   },
+   "length": 30,
+   "verified_baked": true
+  },
+  "char_4228_closur": {
+   "events": {
+    "onstart": 6.0
+   },
+   "length": 30,
+   "verified_baked": true
+  }
+ },
+ "hz": 30,
+ "source": "com.hypergryph.arknights",
+ "version": "26-12-04-09-48-45-58069949"
+}

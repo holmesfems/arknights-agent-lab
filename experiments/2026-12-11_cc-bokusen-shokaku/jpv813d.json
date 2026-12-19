@@ -1,0 +1,38 @@
+{
+ "steps": [
+  {
+   "id": "flaglast",
+   "op": "run",
+   "ms": 1660
+  },
+  {
+   "id": "flagout",
+   "op": "retreat",
+   "x": 1086,
+   "y": 448
+  },
+  {
+   "id": "post_flag",
+   "op": "shot",
+   "name": "post_flag"
+  },
+  {
+   "id": "ash_back",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 159.24,
+    "range": [
+     151,
+     158
+    ]
+   }
+  },
+  {
+   "id": "ash_hand",
+   "op": "shot",
+   "name": "ash_hand"
+  }
+ ]
+}

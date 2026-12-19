@@ -1,0 +1,29 @@
+{
+  "trial": "G3A36b",
+  "battle": "G3A36",
+  "arguments": [
+    "--from",
+    "closure3",
+    "--to",
+    "watch_coin"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to_pipe",
+      145.492,
+      149.13
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "watch_coin",
+  "game_s": 158.85,
+  "last_seen_kills": 21,
+  "kills_at_s": 158.85,
+  "first_error": null,
+  "last_frame": 733,
+  "screen": "end.jpg",
+  "estimated_frames": [],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

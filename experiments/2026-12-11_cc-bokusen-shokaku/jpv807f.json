@@ -1,0 +1,22 @@
+{
+ "steps": [
+  {
+   "id": "ascalon",
+   "op": "deploy",
+   "card_x": 1265,
+   "tx": 1040,
+   "ty": 280,
+   "dir": "down"
+  },
+  {
+   "id": "look_asc",
+   "op": "run",
+   "ms": 4900
+  },
+  {
+   "id": "before_s2",
+   "op": "shot",
+   "name": "before_s2"
+  }
+ ]
+}

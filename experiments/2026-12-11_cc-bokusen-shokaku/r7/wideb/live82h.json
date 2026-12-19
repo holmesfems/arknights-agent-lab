@@ -1,0 +1,126 @@
+{
+  "name": "astra-seven-live",
+  "steps": [
+    {
+      "id": "wait_space",
+      "op": "run",
+      "sync": {
+        "cycle": 4,
+        "range": [
+          167.29999999999998,
+          168.1
+        ],
+        "target": 169.65
+      },
+      "ms": 1950,
+      "shot": "space"
+    },
+    {
+      "id": "gate_second",
+      "op": "device",
+      "card_x": 1085,
+      "tx": 762,
+      "ty": 209,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "shot": "gate_second"
+    },
+    {
+      "id": "to_trago3",
+      "op": "run",
+      "ms": 8590,
+      "sync": {
+        "cycle": 4,
+        "range": [
+          166.25,
+          175.35
+        ],
+        "target": 175.39
+      },
+      "shot": "frame_to_trago3"
+    },
+    {
+      "id": "trago3",
+      "op": "skill",
+      "x": 748,
+      "y": 249,
+      "wait_ready_ms": 2500,
+      "shot": "trace_trago3"
+    },
+    {
+      "id": "to_right",
+      "op": "run",
+      "ms": 3200,
+      "sync": {
+        "cycle": 4,
+        "range": [
+          174.8,
+          176.2
+        ],
+        "target": 178.7
+      },
+      "shot": "frame_to_right"
+    },
+    {
+      "card_x": 1230,
+      "dir": "none",
+      "id": "right_drone",
+      "op": "device",
+      "tx": 1126,
+      "ty": 212,
+      "shot": "right_drone",
+      "select_first": true,
+      "expect_cost_drop": true
+    },
+    {
+      "id": "to_mantra2",
+      "op": "run",
+      "ms": 2190,
+      "sync": {
+        "cycle": 4,
+        "range": [
+          178.0,
+          179.39999999999998
+        ],
+        "target": 180.89
+      },
+      "shot": "frame_to_mantra2"
+    },
+    {
+      "id": "mantra2",
+      "op": "skill",
+      "x": 517,
+      "y": 246,
+      "wait_ready_ms": 1700,
+      "shot": "trace_mantra2"
+    },
+    {
+      "id": "past_stamp",
+      "op": "run",
+      "ms": 3900,
+      "shot": "after_stamp"
+    },
+    {
+      "id": "to_ines6",
+      "op": "run",
+      "ms": 4190,
+      "sync": {
+        "cycle": 5,
+        "range": [
+          184.20000000000002,
+          185.6
+        ],
+        "target": 189.09
+      },
+      "shot": "frame_to_ines6"
+    },
+    {
+      "id": "ines6",
+      "op": "skill",
+      "wait_ready_ms": 1100,
+      "x": 850,
+      "y": 192,
+      "shot": "ines6"
+    }
+  ]
+}

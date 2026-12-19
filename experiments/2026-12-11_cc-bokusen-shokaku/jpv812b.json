@@ -1,0 +1,100 @@
+{
+ "steps": [
+  {
+   "id": "camp",
+   "op": "device",
+   "card_x": 67,
+   "tx": 1031,
+   "ty": 221,
+   "expect_deploy_drop": false,
+   "drag_ms": 874
+  },
+  {
+   "id": "check_top",
+   "op": "shot",
+   "name": "check_top"
+  },
+  {
+   "id": "arrive3",
+   "op": "run",
+   "ms": 1770
+  },
+  {
+   "id": "kal2_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 105.93,
+    "range": [
+     102.3,
+     105.9
+    ]
+   }
+  },
+  {
+   "id": "kal2",
+   "op": "skill",
+   "x": 743,
+   "y": 268
+  },
+  {
+   "id": "ines4_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 108.27,
+    "range": [
+     105,
+     108.25
+    ]
+   }
+  },
+  {
+   "id": "ines4",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "burst3",
+   "op": "shot",
+   "name": "burst3"
+  },
+  {
+   "id": "observe3",
+   "op": "run",
+   "ms": 6830
+  },
+  {
+   "id": "pre_bag",
+   "op": "shot",
+   "name": "pre_bag"
+  },
+  {
+   "id": "ines_end",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 120.04,
+    "range": [
+     114,
+     119.99
+    ]
+   }
+  },
+  {
+   "id": "ines_out",
+   "op": "retreat",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "bag_hand",
+   "op": "shot",
+   "name": "bag_hand"
+  }
+ ]
+}

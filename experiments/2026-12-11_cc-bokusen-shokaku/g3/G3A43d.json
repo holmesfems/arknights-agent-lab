@@ -1,0 +1,26 @@
+{
+  "trial": "G3A43d",
+  "battle": "G3A43",
+  "arguments": [
+    "--from",
+    "closure3"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "plan_end",
+  "last_ok": "after_ines",
+  "game_s": 8.17,
+  "last_seen_kills": 19,
+  "kills_at_s": 8.17,
+  "first_error": null,
+  "last_frame": 525,
+  "screen": "end.jpg",
+  "estimated_frames": [
+    [
+      "ines_return",
+      313
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

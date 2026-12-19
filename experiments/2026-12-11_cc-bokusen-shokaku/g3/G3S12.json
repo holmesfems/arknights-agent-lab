@@ -1,0 +1,48 @@
+{
+  "trial": "G3S12",
+  "battle": "G3S12",
+  "arguments": [
+    "--retry"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "s040_align",
+      72.75,
+      105.8
+    ],
+    [
+      "s292_approach",
+      136.371,
+      143.85
+    ],
+    [
+      "s326_align",
+      145.629,
+      153.0
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "s653_deploy_saileach",
+  "game_s": 271.03,
+  "last_seen_kills": 46,
+  "kills_at_s": 269.27,
+  "first_error": {
+    "id": "s672_wait",
+    "game_t": 271.03,
+    "error": "battle exited during wait",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 12533,
+  "screen": "fail_s672_wait.jpg",
+  "estimated_frames": [
+    [
+      "s672_wait",
+      12473
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

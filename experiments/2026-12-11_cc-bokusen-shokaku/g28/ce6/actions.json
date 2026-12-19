@@ -1,0 +1,55 @@
+{
+ "source": "Recorded manual skill inputs estimated from UI colour edges (60fps), within 1–several frames. Horn stops provisional.",
+ "events": [
+  {
+   "key": "horn",
+   "video": 2300,
+   "op": "start"
+  },
+  {
+   "key": "horn",
+   "video": 3556,
+   "op": "stop"
+  },
+  {
+   "key": "horn",
+   "video": 6430,
+   "op": "start"
+  },
+  {
+   "key": "horn",
+   "video": 7956,
+   "op": "stop"
+  },
+  {
+   "key": "horn",
+   "video": 9694,
+   "op": "start"
+  },
+  {
+   "key": "ling",
+   "video": 9889,
+   "op": "start"
+  },
+  {
+   "key": "horn",
+   "video": 10892,
+   "op": "stop"
+  },
+  {
+   "key": "soul1",
+   "op": "withdraw",
+   "video": 10638,
+   "pos": [
+    6,
+    1
+   ]
+  }
+ ],
+ "module_source": "ja_JP/gamedata/excel/battle_equip_table.json uniequip_002_ling phases[2].tokenAttributeBlackboard.token_10020_ling_soul1",
+ "token": {
+  "max_hp": 150,
+  "atk": 45,
+  "cost": -3
+ }
+}

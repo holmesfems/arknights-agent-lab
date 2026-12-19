@@ -1,0 +1,24 @@
+{
+ "steps": [
+  {
+   "id": "check",
+   "op": "run",
+   "ms": 6500
+  },
+  {
+   "id": "at90",
+   "op": "shot",
+   "name": "at90"
+  },
+  {
+   "id": "to_knife3",
+   "op": "run",
+   "ms": 6920
+  },
+  {
+   "id": "at97",
+   "op": "shot",
+   "name": "at97"
+  }
+ ]
+}

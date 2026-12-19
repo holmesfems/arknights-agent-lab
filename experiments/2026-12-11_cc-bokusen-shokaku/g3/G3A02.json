@@ -1,0 +1,36 @@
+{
+  "trial": "G3A02",
+  "battle": "G3A02",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "gap6",
+  "game_s": 42.83,
+  "last_seen_kills": 3,
+  "kills_at_s": 42.83,
+  "first_error": {
+    "id": "stone6",
+    "game_t": 42.83,
+    "error": "deploy/device did not take effect (cost=-2, deploy_left=5)",
+    "cost": -2,
+    "deploy_left": 5,
+    "scene": "battle_paused"
+  },
+  "last_frame": 2694,
+  "screen": "fail_stone6.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2041
+    ],
+    [
+      "stone6",
+      2634
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

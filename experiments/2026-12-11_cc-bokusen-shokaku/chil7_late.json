@@ -1,0 +1,328 @@
+{
+  "loadout": {
+    "クロージャ": 2,
+    "凛御シルバーアッシュ": 3,
+    "イネス": 3,
+    "テキサス": 2,
+    "ケルシー・エスペランタ": 3,
+    "サイラッハ": 3,
+    "チルチャック": 1,
+    "トラゴーディア": 3,
+    "ウァン": 2,
+    "マントラ": 3,
+    "バグパイプ": 2,
+    "アスカロン": 2,
+    "イーサン": 2
+  },
+  "events": [
+    {
+      "t": 0,
+      "name": "クロージャ",
+      "op": "deploy",
+      "pos": [
+        2,
+        1
+      ],
+      "facing": "right"
+    },
+    {
+      "op": "device",
+      "value": "Center",
+      "t": 0,
+      "pos": [
+        4,
+        2
+      ]
+    },
+    {
+      "t": 0.1,
+      "name": "クロージャ",
+      "op": "skill",
+      "slot": 2
+    },
+    {
+      "t": 0.25,
+      "name": "凛御シルバーアッシュ",
+      "op": "deploy",
+      "pos": [
+        3,
+        1
+      ],
+      "facing": "down"
+    },
+    {
+      "t": 0.3,
+      "name": "イネス",
+      "op": "deploy",
+      "pos": [
+        9,
+        3
+      ],
+      "facing": "down"
+    },
+    {
+      "t": 0.5,
+      "name": "凛御シルバーアッシュ",
+      "op": "skill",
+      "slot": 3
+    },
+    {
+      "t": 2.6,
+      "name": "テキサス",
+      "op": "deploy",
+      "pos": [
+        4,
+        3
+      ],
+      "facing": "right"
+    },
+    {
+      "t": 2.8000000000000003,
+      "name": "テキサス",
+      "op": "skill",
+      "slot": 2
+    },
+    {
+      "t": 3.0,
+      "name": "ケルシー・エスペランタ",
+      "op": "deploy",
+      "pos": [
+        4,
+        1
+      ],
+      "facing": "down"
+    },
+    {
+      "t": 3.0500000000000003,
+      "name": "テキサス",
+      "op": "retreat"
+    },
+    {
+      "t": 3.15,
+      "name": "サイラッハ",
+      "op": "deploy",
+      "pos": [
+        3,
+        2
+      ],
+      "facing": "down"
+    },
+    {
+      "t": 3.65,
+      "name": "チルチャック",
+      "op": "deploy",
+      "pos": [
+        4,
+        3
+      ],
+      "facing": "right"
+    },
+    {
+      "t": 4.75,
+      "name": "サイラッハ",
+      "op": "skill",
+      "slot": 3
+    },
+    {
+      "op": "device",
+      "value": "Knife",
+      "t": 6.3,
+      "pos": [
+        0,
+        4
+      ]
+    },
+    {
+      "t": 18.599999999999998,
+      "name": "サイラッハ",
+      "op": "retreat"
+    },
+    {
+      "t": 18.7,
+      "name": "トラゴーディア",
+      "op": "deploy",
+      "pos": [
+        5,
+        2
+      ],
+      "facing": "right"
+    },
+    {
+      "op": "device",
+      "value": "Highland",
+      "t": 19.5666667,
+      "pos": [
+        3,
+        2
+      ]
+    },
+    {
+      "t": 19.6,
+      "name": "チルチャック",
+      "op": "retreat"
+    },
+    {
+      "t": 19.6333333,
+      "name": "ケルシー・エスペランタ",
+      "op": "skill",
+      "slot": 3
+    },
+    {
+      "t": 24.6,
+      "name": "ウァン",
+      "op": "deploy",
+      "pos": [
+        2,
+        2
+      ],
+      "facing": "right"
+    },
+    {
+      "t": 24.75,
+      "op": "device",
+      "value": "Stone",
+      "pos": [
+        9,
+        4
+      ]
+    },
+    {
+      "t": 29.6,
+      "op": "device",
+      "value": "Stone",
+      "pos": [
+        9,
+        3
+      ]
+    },
+    {
+      "t": 29.65,
+      "name": "ケルシー・エスペランタ",
+      "op": "retreat"
+    },
+    {
+      "t": 29.7,
+      "name": "マントラ",
+      "op": "deploy",
+      "pos": [
+        6,
+        2
+      ],
+      "facing": "right"
+    },
+    {
+      "t": 30.3,
+      "name": "クロージャ",
+      "op": "retreat"
+    },
+    {
+      "t": 33,
+      "name": "イネス",
+      "op": "deploy",
+      "pos": [
+        7,
+        4
+      ],
+      "facing": "left"
+    },
+    {
+      "t": 34.4,
+      "name": "トラゴーディア",
+      "op": "skill",
+      "slot": 3
+    },
+    {
+      "t": 36.5,
+      "op": "device",
+      "value": "Stone",
+      "pos": [
+        9,
+        3
+      ]
+    },
+    {
+      "t": 38.3,
+      "name": "マントラ",
+      "op": "skill",
+      "slot": 3
+    },
+    {
+      "t": 39,
+      "name": "イネス",
+      "op": "retreat"
+    },
+    {
+      "t": 39.2,
+      "name": "バグパイプ",
+      "op": "deploy",
+      "pos": [
+        9,
+        3
+      ],
+      "facing": "up"
+    },
+    {
+      "t": 42.3,
+      "op": "device",
+      "value": "Stone",
+      "pos": [
+        8,
+        2
+      ]
+    },
+    {
+      "t": 47.3,
+      "op": "device",
+      "value": "Stone",
+      "pos": [
+        7,
+        1
+      ]
+    },
+    {
+      "t": 52,
+      "op": "device",
+      "value": "Stone",
+      "pos": [
+        4,
+        3
+      ]
+    },
+    {
+      "t": 53,
+      "name": "バグパイプ",
+      "op": "retreat"
+    },
+    {
+      "t": 57,
+      "name": "凛御シルバーアッシュ",
+      "op": "retreat"
+    },
+    {
+      "t": 68.9,
+      "name": "チルチャック",
+      "op": "deploy",
+      "pos": [
+        7,
+        0
+      ],
+      "facing": "left"
+    },
+    {
+      "t": 73,
+      "name": "アスカロン",
+      "op": "deploy",
+      "pos": [
+        7,
+        4
+      ],
+      "facing": "left"
+    },
+    {
+      "t": 78.2,
+      "name": "アスカロン",
+      "op": "skill",
+      "slot": 2
+    }
+  ]
+}

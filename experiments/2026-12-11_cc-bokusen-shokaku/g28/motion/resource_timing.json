@@ -1,0 +1,58 @@
+{
+ "enemies": {
+  "enemy_10058_cjfrog": {
+   "animations": [
+    "Attack_a",
+    "Attack_b"
+   ],
+   "event": 17.0,
+   "length": 49.0
+  },
+  "enemy_10164_tjgxb": {
+   "animations": [
+    "Attack"
+   ],
+   "event": 11.0,
+   "length": 30
+  },
+  "enemy_10166_tjgdlb": {
+   "animations": [
+    "Attack"
+   ],
+   "event": 17.0,
+   "length": 40.0
+  },
+  "enemy_10167_tjgsfj_2": {
+   "animations": [
+    "Black_Attack"
+   ],
+   "event": 20.0,
+   "length": 35.0
+  },
+  "enemy_10168_tjgly": {
+   "animations": [
+    "F_Attack"
+   ],
+   "event": 11.0,
+   "length": 30
+  },
+  "enemy_10169_tjgtsz_2": {
+   "animations": [
+    "A_Attack",
+    "B_Attack"
+   ],
+   "event": 15.0,
+   "length": 30
+  },
+  "enemy_1123_spsbr_2": {
+   "animations": [
+    "Attack"
+   ],
+   "event": 12.0,
+   "length": 30
+  }
+ },
+ "hz": 30,
+ "source": "com.hypergryph.arknights",
+ "version": "26-12-04-09-48-45-58069949"
+}

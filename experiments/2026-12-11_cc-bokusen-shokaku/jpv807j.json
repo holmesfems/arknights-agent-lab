@@ -1,0 +1,24 @@
+{
+ "steps": [
+  {
+   "id": "fly",
+   "op": "run",
+   "ms": 5680
+  },
+  {
+   "id": "left_gate",
+   "op": "shot",
+   "name": "left_gate"
+  },
+  {
+   "id": "mid",
+   "op": "run",
+   "ms": 7030
+  },
+  {
+   "id": "before3",
+   "op": "shot",
+   "name": "before3"
+  }
+ ]
+}

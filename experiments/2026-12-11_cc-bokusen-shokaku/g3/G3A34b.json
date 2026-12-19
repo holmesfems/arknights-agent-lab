@@ -1,0 +1,29 @@
+{
+  "trial": "G3A34b",
+  "battle": "G3A34",
+  "arguments": [
+    "--from",
+    "dp_wave2e",
+    "--to",
+    "air_dp"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to6",
+      133.769,
+      139.75
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "air_dp",
+  "game_s": 141.89,
+  "last_seen_kills": 19,
+  "kills_at_s": 141.89,
+  "first_error": null,
+  "last_frame": 553,
+  "screen": "end.jpg",
+  "estimated_frames": [],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

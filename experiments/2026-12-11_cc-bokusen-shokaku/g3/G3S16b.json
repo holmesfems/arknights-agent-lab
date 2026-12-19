@@ -1,0 +1,33 @@
+{
+  "trial": "G3S16b",
+  "battle": "G3S16",
+  "arguments": [
+    "--from",
+    "s692_deploy_ines"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "s678_tragodia_s3",
+  "game_s": 43.82,
+  "last_seen_kills": 50,
+  "kills_at_s": 14.32,
+  "first_error": {
+    "id": "finish",
+    "game_t": 43.82,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 1872,
+  "screen": "fail_finish.jpg",
+  "estimated_frames": [
+    [
+      "finish",
+      1812
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

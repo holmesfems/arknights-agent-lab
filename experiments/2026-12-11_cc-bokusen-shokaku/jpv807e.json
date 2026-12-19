@@ -1,0 +1,39 @@
+{
+ "steps": [
+  {
+   "id": "ash_end",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 1,
+    "target": 51.45,
+    "range": [
+     47,
+     51.25
+    ]
+   }
+  },
+  {
+   "id": "ash_out",
+   "op": "retreat",
+   "x": 560,
+   "y": 195
+  },
+  {
+   "id": "pre_asc",
+   "op": "shot",
+   "name": "pre_asc"
+  },
+  {
+   "id": "asc_wait",
+   "op": "until",
+   "cost": 15,
+   "timeout": 12
+  },
+  {
+   "id": "asc_ready",
+   "op": "shot",
+   "name": "asc_ready"
+  }
+ ]
+}

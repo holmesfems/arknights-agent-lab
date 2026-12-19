@@ -1,0 +1,22 @@
+{
+ "steps": [
+  {
+   "id": "coinsgone",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 193.24,
+    "range": [
+     187,
+     193.15
+    ]
+   }
+  },
+  {
+   "id": "ines_hand",
+   "op": "shot",
+   "name": "ines_hand"
+  }
+ ]
+}

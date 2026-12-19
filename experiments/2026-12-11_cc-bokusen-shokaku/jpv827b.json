@@ -1,0 +1,49 @@
+{
+ "steps": [
+  {
+   "id": "observe",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 139.47,
+    "range": [
+     135.8,
+     139.4
+    ]
+   }
+  },
+  {
+   "id": "after_loss",
+   "op": "shot",
+   "name": "after_loss"
+  },
+  {
+   "id": "stall_stamp",
+   "op": "run",
+   "ms": 2800
+  },
+  {
+   "id": "mantra_late",
+   "op": "retreat",
+   "x": 955,
+   "y": 351
+  },
+  {
+   "id": "hand",
+   "op": "shot",
+   "name": "hand"
+  },
+  {
+   "id": "silver_fund",
+   "op": "until",
+   "cost": 11,
+   "timeout": 10
+  },
+  {
+   "id": "ash_check",
+   "op": "shot",
+   "name": "ash_check"
+  }
+ ]
+}

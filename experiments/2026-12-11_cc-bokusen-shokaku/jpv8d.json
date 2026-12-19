@@ -1,0 +1,31 @@
+{
+ "steps": [
+  {
+   "id": "a22",
+   "op": "deploy",
+   "card_x": 1525,
+   "tx": 937,
+   "ty": 350,
+   "dir": "up"
+  },
+  {
+   "id": "knife_wait",
+   "op": "until",
+   "cost": 18,
+   "timeout": 6
+  },
+  {
+   "id": "knife",
+   "op": "device",
+   "card_x": 1525,
+   "tx": 425,
+   "ty": 535,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "take",
+   "op": "run",
+   "ms": 1300
+  }
+ ]
+}

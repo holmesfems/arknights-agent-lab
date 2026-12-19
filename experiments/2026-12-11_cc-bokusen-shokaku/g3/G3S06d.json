@@ -1,0 +1,33 @@
+{
+  "trial": "G3S06d",
+  "battle": "G3S06",
+  "arguments": [
+    "--from",
+    "s549_tragodia_s3"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "s645_mantra_s3",
+  "game_s": 43.88,
+  "last_seen_kills": 46,
+  "kills_at_s": 35.69,
+  "first_error": {
+    "id": "s644_wait",
+    "game_t": 43.88,
+    "error": "battle exited during wait",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 1742,
+  "screen": "fail_s644_wait.jpg",
+  "estimated_frames": [
+    [
+      "s644_wait",
+      1682
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

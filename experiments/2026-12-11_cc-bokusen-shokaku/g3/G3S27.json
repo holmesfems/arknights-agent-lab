@@ -1,0 +1,48 @@
+{
+  "trial": "G3S27",
+  "battle": "G3S27",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "s040_align",
+      72.681,
+      105.8
+    ],
+    [
+      "s292_approach",
+      136.44,
+      143.85
+    ],
+    [
+      "s326_align",
+      145.697,
+      153.0
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "last_ascalon",
+  "game_s": 321.44,
+  "last_seen_kills": 56,
+  "kills_at_s": 312.44,
+  "first_error": {
+    "id": "watch",
+    "game_t": 321.44,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 14526,
+  "screen": "fail_watch.jpg",
+  "estimated_frames": [
+    [
+      "watch",
+      14466
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

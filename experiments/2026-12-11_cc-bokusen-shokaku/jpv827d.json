@@ -1,0 +1,65 @@
+{
+ "steps": [
+  {
+   "id": "ethan_again",
+   "op": "until",
+   "cost": 12,
+   "timeout": 3
+  },
+  {
+   "id": "ethan",
+   "op": "deploy",
+   "card_x": 600,
+   "tx": 935,
+   "ty": 222,
+   "dir": "right"
+  },
+  {
+   "id": "ethan_in",
+   "op": "shot",
+   "name": "ethan_in"
+  },
+  {
+   "id": "kal3_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 168.92,
+    "range": [
+     156,
+     168.75
+    ]
+   }
+  },
+  {
+   "id": "kal3",
+   "op": "skill",
+   "x": 752,
+   "y": 263
+  },
+  {
+   "id": "kal3_post",
+   "op": "shot",
+   "name": "kal3_post"
+  },
+  {
+   "id": "cat4_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 172.33,
+    "range": [
+     168,
+     172.26
+    ]
+   }
+  },
+  {
+   "id": "see_cat4",
+   "op": "shot",
+   "name": "see_cat4"
+  }
+ ]
+}

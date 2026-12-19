@@ -1,0 +1,29 @@
+{
+  "trial": "G3A37d",
+  "battle": "G3A37",
+  "arguments": [
+    "--from",
+    "wave2f",
+    "--to",
+    "after157"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to_pipe",
+      147.204,
+      149.13
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "after157",
+  "game_s": 157.78,
+  "last_seen_kills": 21,
+  "kills_at_s": 157.78,
+  "first_error": null,
+  "last_frame": 773,
+  "screen": "end.jpg",
+  "estimated_frames": [],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

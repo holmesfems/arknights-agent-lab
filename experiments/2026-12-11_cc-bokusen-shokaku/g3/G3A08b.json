@@ -1,0 +1,21 @@
+{
+  "trial": "G3A08b",
+  "battle": "G3A08",
+  "arguments": [
+    "--from",
+    "stone5top"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "plan_end",
+  "last_ok": "watchA",
+  "game_s": 4.11,
+  "last_seen_kills": 22,
+  "kills_at_s": 4.11,
+  "first_error": null,
+  "last_frame": 308,
+  "screen": "end.jpg",
+  "estimated_frames": [],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

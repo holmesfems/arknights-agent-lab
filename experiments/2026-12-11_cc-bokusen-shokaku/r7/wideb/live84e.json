@@ -1,0 +1,21 @@
+{
+  "name": "astra-seven-live",
+  "steps": [
+    {
+      "id": "wait_tile",
+      "op": "run",
+      "ms": 1800,
+      "shot": "check_tile"
+    },
+    {
+      "id": "gate_second",
+      "op": "device",
+      "card_x": 1085,
+      "tx": 740,
+      "ty": 247,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "shot": "gate_second"
+    }
+  ]
+}

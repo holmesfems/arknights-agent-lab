@@ -1,0 +1,70 @@
+{
+ "steps": [
+  {
+   "id": "a18",
+   "op": "deploy",
+   "card_x": 218,
+   "tx": 839,
+   "ty": 452,
+   "dir": "right"
+  },
+  {
+   "id": "a19",
+   "op": "run",
+   "ms": 230
+  },
+  {
+   "id": "a20",
+   "op": "retreat",
+   "x": 749,
+   "y": 450
+  },
+  {
+   "id": "a21",
+   "op": "until",
+   "cost": 23,
+   "timeout": 6
+  },
+  {
+   "id": "a22",
+   "op": "deploy",
+   "card_x": 1525,
+   "tx": 937,
+   "ty": 350,
+   "dir": "up"
+  },
+  {
+   "id": "knife_wait",
+   "op": "until",
+   "cost": 16,
+   "timeout": 6
+  },
+  {
+   "id": "a25",
+   "op": "device",
+   "card_x": 1525,
+   "tx": 440,
+   "ty": 590,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "high_wait",
+   "op": "until",
+   "cost": 15,
+   "timeout": 8.6
+  },
+  {
+   "id": "a29",
+   "op": "device",
+   "card_x": 1520,
+   "tx": 840,
+   "ty": 463,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "first_stamp_ready",
+   "op": "shot",
+   "name": "first_stamp_ready"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+FFFF.....F..EF...........................................F........................................................................................
+======================================================================
+ERROR: test_score_is_censored_at_until (review_goal2_out.test_goal2_acceptance.Robustness.test_score_is_censored_at_until)
+Documented behaviour: a plan surviving to `until` reports defense == until.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\review_goal2_out\test_goal2_acceptance.py", line 96, in test_score_is_censored_at_until
+    a = simulate(tp, until=175)["metrics"]["defense"]
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+======================================================================
+FAIL: test_beacon (__main__.Research.test_beacon)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g275\check.py", line 53, in test_beacon
+    self.assertEqual((b.dp,b.slots()),initial)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: (12, 4) != (12, 5)
+
+First differing element 1:
+4
+5
+
+- (12, 4)
+?      ^
+
++ (12, 5)
+?      ^
+
+
+======================================================================
+FAIL: test_cage_capacity (__main__.Research.test_cage_capacity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g275\check.py", line 74, in test_cage_capacity
+    self.assertEqual(len(u["caught"]),6)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+AssertionError: 7 != 6
+
+======================================================================
+FAIL: test_late_coin_targets (__main__.Research.test_late_coin_targets)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g275\check.py", line 106, in test_late_coin_targets
+    self.assertIn(TRAG,r["frames"][-1]["units"])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'トラゴーディア' not found in {'クロージャ': {'hp': 971.0, 'max_hp': 971.0, 'pos': [2, 3], 'active': True, 'sp': 0, 'need': 40, 'facing': 'up'}, 'ウァン': {'hp': 815.0, 'max_hp': 815.0, 'pos': [1, 1], 'active': False, 'sp': 5.0, 'need': 15, 'facing': 'right'}, 'マントラ': {'hp': 876.5, 'max_hp': 876.5, 'pos': [2, 1], 'active': True, 'sp': 0, 'need': 40, 'facing': 'right'}, '指揮センター': {'hp': 637.5, 'max_hp': 1637.5, 'pos': [2, 0], 'active': False, 'sp': 0, 'need': 0, 'facing': 'up'}, 'イネス': {'hp': 1210.5, 'max_hp': 1210.5, 'pos': [3, 0], 'active': False, 'sp': 20, 'need': 20, 'facing': 'down'}}
+
+======================================================================
+FAIL: test_main_and_extra_fish (__main__.Research.test_main_and_extra_fish)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g275\check.py", line 43, in test_main_and_extra_fish
+    self.assertFalse(b.victory())
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_beats_leave_one_out_median_on_every_trial (g25_accept.suite.<locals>.Strict.test_beats_leave_one_out_median_on_every_trial)
+Model kill-MAE must beat the median of the other 4 recordings (same time axis).
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g25_accept.py", line 16, in check
+    original(self)
+    ~~~~~~~~^^^^^^
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\review_goal2_out\test_goal2_acceptance.py", line 63, in test_beats_leave_one_out_median_on_every_trial
+    self.assertLess(m, b, lab)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: 0.22535211267605634 not less than 0.18309859154929578 : A04
+
+======================================================================
+FAIL: test_valid_plan_stays_valid_under_plausible_hypotheses (g25_accept.suite.<locals>.Strict.test_valid_plan_stays_valid_under_plausible_hypotheses)
+A plan ranked as valid must not become invalid when one uncertain stage
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g25_accept.py", line 16, in check
+    original(self)
+    ~~~~~~~~^^^^^^
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\review_goal2_out\test_goal2_acceptance.py", line 80, in test_valid_plan_stays_valid_under_plausible_hypotheses
+    self.assertTrue(r["valid"], (mdl, r["errors"][:1]))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : ({'paired_slow': 0.2}, [{'t': 50.26, 'reason': 'stone unavailable', 'action': {'t': 50.26, 'op': 'device', 'pos': [7, 2], 'value': 'Stone', 'cost': 2}}])
+
+======================================================================
+FAIL: test_timeout_then_defeat (test_g25_main.Outcomes.test_timeout_then_defeat)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\test_g25_main.py", line 24, in test_timeout_then_defeat
+    self.assertEqual((a["outcome"],b["outcome"]),("TIMEOUT","DEFEAT"))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: ('INVALID', 'INVALID') != ('TIMEOUT', 'DEFEAT')
+
+First differing element 0:
+'INVALID'
+'TIMEOUT'
+
+- ('INVALID', 'INVALID')
++ ('TIMEOUT', 'DEFEAT')
+
+----------------------------------------------------------------------
+Ran 146 tests in 7.902s
+
+FAILED (failures=7, errors=1)

@@ -1,0 +1,1226 @@
+{
+ "G3A01": {
+  "R6": {
+   "outcome": "DEFEAT",
+   "t": 34.1,
+   "kills": 1,
+   "done": 6,
+   "error": [],
+   "leak": [
+    {
+     "t": 34.1,
+     "id": 4,
+     "name": "真面目な「クヒツム」",
+     "hp": 3412.7,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7-nearest": {
+   "outcome": "DEFEAT",
+   "t": 24.9667,
+   "kills": 0,
+   "done": 6,
+   "error": [],
+   "leak": [
+    {
+     "t": 24.9666667,
+     "id": 3,
+     "name": "真面目な「クヒツム」",
+     "hp": 2831.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7": {
+   "outcome": "DEFEAT",
+   "t": 24.9667,
+   "kills": 0,
+   "done": 6,
+   "error": [],
+   "leak": [
+    {
+     "t": 24.9666667,
+     "id": 3,
+     "name": "真面目な「クヒツム」",
+     "hp": 2831.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  }
+ },
+ "G3A02": {
+  "R6": {
+   "outcome": "DEFEAT",
+   "t": 90.1,
+   "kills": 7,
+   "done": 16,
+   "error": [],
+   "leak": [
+    {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3191.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7-nearest": {
+   "outcome": "DEFEAT",
+   "t": 90.4667,
+   "kills": 7,
+   "done": 16,
+   "error": [],
+   "leak": [
+    {
+     "t": 90.4666667,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3294.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7": {
+   "outcome": "DEFEAT",
+   "t": 90.4667,
+   "kills": 7,
+   "done": 16,
+   "error": [],
+   "leak": [
+    {
+     "t": 90.4666667,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3294.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  }
+ },
+ "G3A03": {
+  "R6": {
+   "outcome": "DEFEAT",
+   "t": 135.2333,
+   "kills": 15,
+   "done": 29,
+   "error": [],
+   "leak": [
+    {
+     "t": 135.2333333,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 71494.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7-nearest": {
+   "outcome": "DEFEAT",
+   "t": 135.9,
+   "kills": 15,
+   "done": 29,
+   "error": [],
+   "leak": [
+    {
+     "t": 135.9,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 71588.9,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7": {
+   "outcome": "DEFEAT",
+   "t": 135.9,
+   "kills": 15,
+   "done": 29,
+   "error": [],
+   "leak": [
+    {
+     "t": 135.9,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 71588.9,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  }
+ },
+ "G3A04": {
+  "R6": {
+   "outcome": "DEFEAT",
+   "t": 135.1,
+   "kills": 18,
+   "done": 30,
+   "error": [],
+   "leak": [
+    {
+     "t": 135.1,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 56275.9,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7-nearest": {
+   "outcome": "DEFEAT",
+   "t": 136.6,
+   "kills": 18,
+   "done": 30,
+   "error": [],
+   "leak": [
+    {
+     "t": 136.6,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 63349.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7": {
+   "outcome": "DEFEAT",
+   "t": 136.6,
+   "kills": 18,
+   "done": 30,
+   "error": [],
+   "leak": [
+    {
+     "t": 136.6,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 63349.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  }
+ },
+ "G3A05": {
+  "R6": {
+   "outcome": "DEFEAT",
+   "t": 142.5667,
+   "kills": 19,
+   "done": 33,
+   "error": [],
+   "leak": [
+    {
+     "t": 142.5666667,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 58412.7,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7-nearest": {
+   "outcome": "DEFEAT",
+   "t": 141.2667,
+   "kills": 19,
+   "done": 33,
+   "error": [],
+   "leak": [
+    {
+     "t": 141.2666667,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 58406.9,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7": {
+   "outcome": "DEFEAT",
+   "t": 141.2667,
+   "kills": 19,
+   "done": 33,
+   "error": [],
+   "leak": [
+    {
+     "t": 141.2666667,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 58406.9,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  }
+ },
+ "G3A06": {
+  "R6": {
+   "outcome": "DEFEAT",
+   "t": 147.7333,
+   "kills": 21,
+   "done": 39,
+   "error": [],
+   "leak": [
+    {
+     "t": 147.7333333,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 53572.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7-nearest": {
+   "outcome": "DEFEAT",
+   "t": 148.2667,
+   "kills": 18,
+   "done": 39,
+   "error": [],
+   "leak": [
+    {
+     "t": 148.2666667,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 59518.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7": {
+   "outcome": "DEFEAT",
+   "t": 148.2667,
+   "kills": 22,
+   "done": 39,
+   "error": [],
+   "leak": [
+    {
+     "t": 148.2666667,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 59518.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  }
+ },
+ "G3A07": {
+  "R6": {
+   "outcome": "DEFEAT",
+   "t": 147.7333,
+   "kills": 21,
+   "done": 40,
+   "error": [],
+   "leak": [
+    {
+     "t": 147.7333333,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 53547.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7-nearest": {
+   "outcome": "DEFEAT",
+   "t": 148.2667,
+   "kills": 18,
+   "done": 40,
+   "error": [],
+   "leak": [
+    {
+     "t": 148.2666667,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 59488.9,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7": {
+   "outcome": "DEFEAT",
+   "t": 148.2667,
+   "kills": 22,
+   "done": 40,
+   "error": [],
+   "leak": [
+    {
+     "t": 148.2666667,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 59488.9,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  }
+ },
+ "G3A08": {
+  "R6": {
+   "outcome": "DEFEAT",
+   "t": 149.6667,
+   "kills": 21,
+   "done": 41,
+   "error": [],
+   "leak": [
+    {
+     "t": 149.6666667,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 52653.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7-nearest": {
+   "outcome": "INVALID",
+   "t": 150.8,
+   "kills": 18,
+   "done": 42,
+   "error": [
+    {
+     "t": 150.8,
+     "reason": "glyph unavailable",
+     "action": {
+      "op": "device",
+      "value": "Knife",
+      "pos": [
+       0,
+       1
+      ],
+      "cost": 20,
+      "t": 150.8
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7": {
+   "outcome": "INVALID",
+   "t": 150.8,
+   "kills": 22,
+   "done": 42,
+   "error": [
+    {
+     "t": 150.8,
+     "reason": "glyph unavailable",
+     "action": {
+      "op": "device",
+      "value": "Knife",
+      "pos": [
+       0,
+       1
+      ],
+      "cost": 20,
+      "t": 150.8
+     }
+    }
+   ],
+   "leak": []
+  }
+ },
+ "G3A09": {
+  "R6": {
+   "outcome": "DEFEAT",
+   "t": 149.6667,
+   "kills": 21,
+   "done": 41,
+   "error": [],
+   "leak": [
+    {
+     "t": 149.6666667,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 52653.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7-nearest": {
+   "outcome": "INVALID",
+   "t": 154.44,
+   "kills": 18,
+   "done": 42,
+   "error": [
+    {
+     "t": 154.44,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 154.44,
+      "op": "device",
+      "pos": [
+       3,
+       3
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7": {
+   "outcome": "DEFEAT",
+   "t": 155.7,
+   "kills": 22,
+   "done": 43,
+   "error": [],
+   "leak": [
+    {
+     "t": 155.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 58112.4,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  }
+ },
+ "G3A10": {
+  "R6": {
+   "outcome": "DEFEAT",
+   "t": 157.6,
+   "kills": 21,
+   "done": 44,
+   "error": [],
+   "leak": [
+    {
+     "t": 157.6,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 21657.2,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7-nearest": {
+   "outcome": "INVALID",
+   "t": 154.44,
+   "kills": 18,
+   "done": 43,
+   "error": [
+    {
+     "t": 154.44,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 154.44,
+      "op": "device",
+      "pos": [
+       3,
+       3
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7": {
+   "outcome": "INVALID",
+   "t": 157.7,
+   "kills": 22,
+   "done": 44,
+   "error": [
+    {
+     "t": 157.7,
+     "reason": "redeploy cooldown",
+     "action": {
+      "op": "deploy",
+      "name": "イネス",
+      "pos": [
+       5,
+       0
+      ],
+      "facing": "left",
+      "t": 157.7
+     }
+    }
+   ],
+   "leak": []
+  }
+ },
+ "G3A11": {
+  "R6": {
+   "outcome": "DEFEAT",
+   "t": 157.6,
+   "kills": 21,
+   "done": 42,
+   "error": [],
+   "leak": [
+    {
+     "t": 157.6,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 21657.2,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7-nearest": {
+   "outcome": "DEFEAT",
+   "t": 157.8333,
+   "kills": 18,
+   "done": 42,
+   "error": [],
+   "leak": [
+    {
+     "t": 157.8333333,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 9937.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7": {
+   "outcome": "DEFEAT",
+   "t": 158.2333,
+   "kills": 22,
+   "done": 42,
+   "error": [],
+   "leak": [
+    {
+     "t": 158.2333333,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 57912.0,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  }
+ },
+ "G3A12": {
+  "R6": {
+   "outcome": "INVALID",
+   "t": 157.7,
+   "kills": 21,
+   "done": 44,
+   "error": [
+    {
+     "t": 157.7,
+     "reason": "redeploy cooldown",
+     "action": {
+      "op": "deploy",
+      "name": "イネス",
+      "pos": [
+       5,
+       0
+      ],
+      "facing": "left",
+      "t": 157.7
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7-nearest": {
+   "outcome": "INVALID",
+   "t": 154.44,
+   "kills": 18,
+   "done": 43,
+   "error": [
+    {
+     "t": 154.44,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 154.44,
+      "op": "device",
+      "pos": [
+       7,
+       0
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7": {
+   "outcome": "INVALID",
+   "t": 157.7,
+   "kills": 22,
+   "done": 44,
+   "error": [
+    {
+     "t": 157.7,
+     "reason": "redeploy cooldown",
+     "action": {
+      "op": "deploy",
+      "name": "イネス",
+      "pos": [
+       5,
+       0
+      ],
+      "facing": "left",
+      "t": 157.7
+     }
+    }
+   ],
+   "leak": []
+  }
+ },
+ "G3A13": {
+  "R6": {
+   "outcome": "DEFEAT",
+   "t": 167.0333,
+   "kills": 21,
+   "done": 46,
+   "error": [],
+   "leak": [
+    {
+     "t": 167.0333333,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 50222.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7-nearest": {
+   "outcome": "INVALID",
+   "t": 154.44,
+   "kills": 18,
+   "done": 43,
+   "error": [
+    {
+     "t": 154.44,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 154.44,
+      "op": "device",
+      "pos": [
+       7,
+       0
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7": {
+   "outcome": "DEFEAT",
+   "t": 165.1667,
+   "kills": 22,
+   "done": 46,
+   "error": [],
+   "leak": [
+    {
+     "t": 165.1666667,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 170.4,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  }
+ },
+ "G3A14": {
+  "R6": {
+   "outcome": "DEFEAT",
+   "t": 147.1333,
+   "kills": 22,
+   "done": 40,
+   "error": [],
+   "leak": [
+    {
+     "t": 147.1333333,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 53242.0,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7-nearest": {
+   "outcome": "DEFEAT",
+   "t": 148.1,
+   "kills": 18,
+   "done": 40,
+   "error": [],
+   "leak": [
+    {
+     "t": 148.1,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 59442.4,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7": {
+   "outcome": "DEFEAT",
+   "t": 148.1,
+   "kills": 22,
+   "done": 40,
+   "error": [],
+   "leak": [
+    {
+     "t": 148.1,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 59442.4,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  }
+ },
+ "bridge": {
+  "R6": {
+   "outcome": "DEFEAT",
+   "t": 172.0,
+   "kills": 21,
+   "done": 48,
+   "error": [],
+   "leak": [
+    {
+     "t": 172.0,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 45820.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7-nearest": {
+   "outcome": "INVALID",
+   "t": 154.44,
+   "kills": 18,
+   "done": 43,
+   "error": [
+    {
+     "t": 154.44,
+     "reason": "stone unavailable",
+     "action": {
+      "t": 154.44,
+      "op": "device",
+      "pos": [
+       7,
+       0
+      ],
+      "value": "Stone",
+      "cost": 2
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7": {
+   "outcome": "DEFEAT",
+   "t": 170.1667,
+   "kills": 23,
+   "done": 48,
+   "error": [],
+   "leak": [
+    {
+     "t": 170.1666667,
+     "id": 26,
+     "name": "浪裏玄跳",
+     "hp": 71733.9,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  }
+ },
+ "G3A15": {
+  "R6": {
+   "outcome": "INVALID",
+   "t": 94.41,
+   "kills": 9,
+   "done": 27,
+   "error": [
+    {
+     "t": 94.41,
+     "reason": "insufficient SP",
+     "action": {
+      "t": 94.41,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7-nearest": {
+   "outcome": "INVALID",
+   "t": 94.41,
+   "kills": 9,
+   "done": 27,
+   "error": [
+    {
+     "t": 94.41,
+     "reason": "insufficient SP",
+     "action": {
+      "t": 94.41,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7": {
+   "outcome": "INVALID",
+   "t": 94.41,
+   "kills": 9,
+   "done": 27,
+   "error": [
+    {
+     "t": 94.41,
+     "reason": "insufficient SP",
+     "action": {
+      "t": 94.41,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+     }
+    }
+   ],
+   "leak": []
+  }
+ },
+ "G3A16": {
+  "R6": {
+   "outcome": "INVALID",
+   "t": 94.49,
+   "kills": 9,
+   "done": 27,
+   "error": [
+    {
+     "t": 94.49,
+     "reason": "insufficient SP",
+     "action": {
+      "t": 94.49,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7-nearest": {
+   "outcome": "INVALID",
+   "t": 94.49,
+   "kills": 9,
+   "done": 27,
+   "error": [
+    {
+     "t": 94.49,
+     "reason": "insufficient SP",
+     "action": {
+      "t": 94.49,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7": {
+   "outcome": "INVALID",
+   "t": 94.49,
+   "kills": 9,
+   "done": 27,
+   "error": [
+    {
+     "t": 94.49,
+     "reason": "insufficient SP",
+     "action": {
+      "t": 94.49,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+     }
+    }
+   ],
+   "leak": []
+  }
+ },
+ "G3A18": {
+  "R6": {
+   "outcome": "INVALID",
+   "t": 141.32,
+   "kills": 21,
+   "done": 40,
+   "error": [
+    {
+     "t": 141.32,
+     "reason": "insufficient DP",
+     "action": {
+      "t": 141.32,
+      "op": "device",
+      "pos": [
+       3,
+       1
+      ],
+      "value": "Drone",
+      "cost": 3
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7-nearest": {
+   "outcome": "DEFEAT",
+   "t": 137.6667,
+   "kills": 18,
+   "done": 40,
+   "error": [],
+   "leak": [
+    {
+     "t": 137.6666667,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65094.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  },
+  "R7": {
+   "outcome": "DEFEAT",
+   "t": 137.6667,
+   "kills": 19,
+   "done": 40,
+   "error": [],
+   "leak": [
+    {
+     "t": 137.6666667,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65481.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ]
+  }
+ },
+ "G3A19": {
+  "R6": {
+   "outcome": "INVALID",
+   "t": 94.4,
+   "kills": 9,
+   "done": 27,
+   "error": [
+    {
+     "t": 94.4,
+     "reason": "insufficient SP",
+     "action": {
+      "t": 94.4,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7-nearest": {
+   "outcome": "INVALID",
+   "t": 94.4,
+   "kills": 9,
+   "done": 27,
+   "error": [
+    {
+     "t": 94.4,
+     "reason": "insufficient SP",
+     "action": {
+      "t": 94.4,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7": {
+   "outcome": "INVALID",
+   "t": 94.4,
+   "kills": 9,
+   "done": 27,
+   "error": [
+    {
+     "t": 94.4,
+     "reason": "insufficient SP",
+     "action": {
+      "t": 94.4,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+     }
+    }
+   ],
+   "leak": []
+  }
+ },
+ "G3A20": {
+  "R6": {
+   "outcome": "INVALID",
+   "t": 94.4,
+   "kills": 9,
+   "done": 27,
+   "error": [
+    {
+     "t": 94.4,
+     "reason": "insufficient SP",
+     "action": {
+      "t": 94.4,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7-nearest": {
+   "outcome": "INVALID",
+   "t": 94.4,
+   "kills": 9,
+   "done": 27,
+   "error": [
+    {
+     "t": 94.4,
+     "reason": "insufficient SP",
+     "action": {
+      "t": 94.4,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+     }
+    }
+   ],
+   "leak": []
+  },
+  "R7": {
+   "outcome": "INVALID",
+   "t": 94.4,
+   "kills": 9,
+   "done": 27,
+   "error": [
+    {
+     "t": 94.4,
+     "reason": "insufficient SP",
+     "action": {
+      "t": 94.4,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+     }
+    }
+   ],
+   "leak": []
+  }
+ }
+}

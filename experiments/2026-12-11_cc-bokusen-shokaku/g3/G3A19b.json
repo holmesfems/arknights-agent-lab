@@ -1,0 +1,42 @@
+{
+  "trial": "G3A19b",
+  "battle": "G3A19",
+  "arguments": [
+    "--from",
+    "closure3",
+    "--to",
+    "after_decoy"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to_pipe",
+      147.135,
+      149.13
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "after_decoy",
+  "game_s": 152.6,
+  "last_seen_kills": 21,
+  "kills_at_s": 152.6,
+  "first_error": null,
+  "last_frame": 623,
+  "screen": "end.jpg",
+  "estimated_frames": [
+    [
+      "decoy",
+      415
+    ],
+    [
+      "aim",
+      468
+    ],
+    [
+      "retreat_decoy",
+      542
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

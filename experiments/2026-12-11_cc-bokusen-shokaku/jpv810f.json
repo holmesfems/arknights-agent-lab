@@ -1,0 +1,85 @@
+{
+ "steps": [
+  {
+   "id": "bag_wait2",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 123.3,
+    "range": [
+     120,
+     123.2
+    ]
+   }
+  },
+  {
+   "id": "bag2",
+   "op": "deploy",
+   "card_x": 801,
+   "tx": 1031,
+   "ty": 221,
+   "dir": "right"
+  },
+  {
+   "id": "field_bag2",
+   "op": "shot",
+   "name": "field_bag2"
+  },
+  {
+   "id": "cat_wait3",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 127.91,
+    "range": [
+     123.0,
+     127.8
+    ]
+   }
+  },
+  {
+   "id": "hand3",
+   "op": "shot",
+   "name": "hand3"
+  },
+  {
+   "id": "cat3",
+   "op": "device",
+   "card_x": 195,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "bag_s3",
+   "op": "skill",
+   "x": 939,
+   "y": 201
+  },
+  {
+   "id": "check_bag",
+   "op": "shot",
+   "name": "check_bag"
+  },
+  {
+   "id": "aim_mantra2",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 133.16,
+    "range": [
+     127.5,
+     132
+    ]
+   }
+  },
+  {
+   "id": "pre_mantra2",
+   "op": "shot",
+   "name": "pre_mantra2"
+  }
+ ]
+}

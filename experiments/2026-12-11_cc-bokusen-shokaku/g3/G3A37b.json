@@ -1,0 +1,23 @@
+{
+  "trial": "G3A37b",
+  "battle": "G3A37",
+  "arguments": [
+    "--from",
+    "gap2c",
+    "--to",
+    "coin_drone"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "plan_end",
+  "last_ok": "coin_drone",
+  "game_s": 8.0,
+  "last_seen_kills": 18,
+  "kills_at_s": 8.0,
+  "first_error": null,
+  "last_frame": 541,
+  "screen": "end.jpg",
+  "estimated_frames": [],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

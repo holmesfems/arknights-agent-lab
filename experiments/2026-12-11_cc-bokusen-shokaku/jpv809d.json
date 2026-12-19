@@ -1,0 +1,23 @@
+{
+ "steps": [
+  {
+   "id": "fund_asc",
+   "op": "until",
+   "cost": 15,
+   "timeout": 11
+  },
+  {
+   "id": "asc",
+   "op": "deploy",
+   "card_x": 1265,
+   "tx": 1040,
+   "ty": 280,
+   "dir": "down"
+  },
+  {
+   "id": "late_asc",
+   "op": "shot",
+   "name": "late_asc"
+  }
+ ]
+}

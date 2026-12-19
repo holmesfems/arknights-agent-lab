@@ -1,0 +1,69 @@
+{
+ "steps": [
+  {
+   "id": "ethan",
+   "op": "deploy",
+   "card_x": 796,
+   "tx": 936,
+   "ty": 222,
+   "dir": "right"
+  },
+  {
+   "id": "ethan_in",
+   "op": "shot",
+   "name": "ethan_in"
+  },
+  {
+   "id": "stamp4",
+   "op": "run",
+   "ms": 3940
+  },
+  {
+   "id": "field4",
+   "op": "shot",
+   "name": "field4"
+  },
+  {
+   "id": "flag_end",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 144.47,
+    "range": [
+     142.3,
+     144.39
+    ]
+   }
+  },
+  {
+   "id": "flag_ret",
+   "op": "retreat",
+   "x": 1088,
+   "y": 452
+  },
+  {
+   "id": "next_hand",
+   "op": "shot",
+   "name": "next_hand"
+  },
+  {
+   "id": "fish",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 149.83,
+    "range": [
+     144.2,
+     149.5
+    ]
+   }
+  },
+  {
+   "id": "fish_top",
+   "op": "shot",
+   "name": "fish_top"
+  }
+ ]
+}

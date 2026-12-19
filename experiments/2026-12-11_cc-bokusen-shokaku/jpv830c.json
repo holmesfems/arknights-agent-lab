@@ -1,0 +1,40 @@
+{
+ "steps": [
+  {
+   "id": "late5",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 201.32,
+    "range": [
+     195.5,
+     201
+    ]
+   }
+  },
+  {
+   "id": "middle",
+   "op": "shot",
+   "name": "middle"
+  },
+  {
+   "id": "thief5",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 208.95,
+    "range": [
+     198,
+     208.82
+    ]
+   }
+  },
+  {
+   "id": "birds",
+   "op": "shot",
+   "name": "birds"
+  }
+ ]
+}

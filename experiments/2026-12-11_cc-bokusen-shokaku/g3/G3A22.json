@@ -1,0 +1,107 @@
+{
+  "trial": "G3A22",
+  "battle": "G3A22",
+  "arguments": [
+    "--retry"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.124,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.416,
+      87.14
+    ],
+    [
+      "to107",
+      98.357,
+      99.7
+    ],
+    [
+      "flock",
+      109.668,
+      113.75
+    ],
+    [
+      "to_pipe",
+      142.342,
+      149.13
+    ],
+    [
+      "to_lower",
+      151.928,
+      154.44
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "pay_drone",
+  "game_s": 160.59,
+  "last_seen_kills": 22,
+  "kills_at_s": 160.59,
+  "first_error": {
+    "id": "third_drone",
+    "game_t": 160.59,
+    "error": "deploy/device did not take effect (cost=0, deploy_left=3)",
+    "cost": 0,
+    "deploy_left": 3,
+    "scene": "battle_paused"
+  },
+  "last_frame": 8528,
+  "screen": "fail_third_drone.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2042
+    ],
+    [
+      "mountain",
+      4926
+    ],
+    [
+      "ines4",
+      6286
+    ],
+    [
+      "release_middle",
+      6313
+    ],
+    [
+      "retire_ines",
+      6374
+    ],
+    [
+      "to_print",
+      7200
+    ],
+    [
+      "decoy",
+      7709
+    ],
+    [
+      "aim",
+      7762
+    ],
+    [
+      "retreat_decoy",
+      7837
+    ],
+    [
+      "ines_return",
+      8133
+    ],
+    [
+      "upper160",
+      8329
+    ],
+    [
+      "third_drone",
+      8468
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

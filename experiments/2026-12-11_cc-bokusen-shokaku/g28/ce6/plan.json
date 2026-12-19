@@ -1,0 +1,77 @@
+{
+ "source": "CE-6 auto 2026-12-16 16-54-52.mp4. Costs identify the first visible deployment frames. Timing is provisional. Attack and kill data are excluded.",
+ "deploy": [
+  {
+   "frame": 16,
+   "key": "ling",
+   "pos": [
+    4,
+    4
+   ],
+   "face": "right"
+  },
+  {
+   "frame": 18,
+   "key": "horn",
+   "pos": [
+    2,
+    2
+   ],
+   "face": "right"
+  },
+  {
+   "frame": 23,
+   "key": "soul1",
+   "pos": [
+    4,
+    2
+   ],
+   "face": "right"
+  },
+  {
+   "frame": 466,
+   "key": "soul1",
+   "pos": [
+    4,
+    1
+   ],
+   "face": "right"
+  },
+  {
+   "frame": 1481,
+   "key": "soul1",
+   "pos": [
+    5,
+    3
+   ],
+   "face": "right"
+  },
+  {
+   "frame": 2080,
+   "key": "soul1",
+   "pos": [
+    5,
+    4
+   ],
+   "face": "right"
+  },
+  {
+   "frame": 4641,
+   "key": "soul1",
+   "pos": [
+    6,
+    1
+   ],
+   "face": "left"
+  },
+  {
+   "frame": 5125,
+   "key": "baslin",
+   "pos": [
+    6,
+    1
+   ],
+   "face": "left"
+  }
+ ]
+}

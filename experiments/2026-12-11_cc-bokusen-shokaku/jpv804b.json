@@ -1,0 +1,47 @@
+{
+ "steps": [
+  {
+   "id": "flag_hold",
+   "op": "run",
+   "ms": 1810
+  },
+  {
+   "id": "a28",
+   "op": "retreat",
+   "x": 640,
+   "y": 451
+  },
+  {
+   "id": "prior_stamp",
+   "op": "run",
+   "ms": 710
+  },
+  {
+   "id": "center_reset",
+   "op": "withdraw_token",
+   "x": 750,
+   "y": 352
+  },
+  {
+   "id": "stamp",
+   "op": "run",
+   "ms": 2100
+  },
+  {
+   "id": "first_stamp",
+   "op": "shot",
+   "name": "first_stamp"
+  },
+  {
+   "id": "kal_wait",
+   "op": "until",
+   "cost": 13,
+   "timeout": 13
+  },
+  {
+   "id": "pre_kal",
+   "op": "shot",
+   "name": "pre_kal"
+  }
+ ]
+}

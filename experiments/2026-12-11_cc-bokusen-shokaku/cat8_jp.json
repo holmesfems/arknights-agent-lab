@@ -1,0 +1,102 @@
+{
+  "package": "com.YoStarJP.Arknights",
+  "version": "26-12-02-09-30-43_0b971b",
+  "sources": {
+    "anon/23e970216dcc04b0ac9e95c41f1d4b7a.bin": [
+      "Bundles",
+      "149ed590605ea05074d51d9dcb2da4273a31b493818ca75795d7f14599954ba2"
+    ],
+    "anon/021e17e3c749d978abb251ff1a6fab4a.bin": [
+      "Bundles",
+      "a7b0595a60ffb960ca428b8f8ca96cde87e9f733416194907eec3af5699c080d"
+    ],
+    "pkgrps/btl_pfb_tokens_0.ab": [
+      "split_unityStreamingAssetPack.apk",
+      "8b5d758d2bd61d1a7d2da258ece33a77657d9e55e2c9cc5bb64f731f98cc9959"
+    ],
+    "battle/prefabs/[uc]projectiles.ab": [
+      "Bundles",
+      "652b3409f5ffd00c783b5583da54f2a4a1596470878d6f5d6442859616dc9610"
+    ],
+    "battle/prefabs/[uc]skills.ab": [
+      "split_unityDataAssetPack.apk",
+      "05708880e8f37fd29804f5148f6103f4aa6b5899634cd56ec9dc199c9b59d298"
+    ]
+  },
+  "stats": {
+    "cost": 5,
+    "redeploy": 25,
+    "range": "x-1",
+    "talent": {
+      "max_target": 4.0,
+      "duration": 10.0
+    },
+    "skchr_phatm2_2": {
+      "atk_scale": 1.5,
+      "ep_damage_ratio_token": 0.25,
+      "cnt": 1.0,
+      "buff_time": 6.0,
+      "sluggish": 6.0,
+      "interval_damage": 0.5,
+      "max_target": 4.0,
+      "attack_speed": 35.0,
+      "talent@range_radius": 1.5,
+      "attack@projectile_range": "x-1"
+    },
+    "sktok_phatm2_encdool_2": {
+      "atk_scale": 1.5,
+      "ep_damage_ratio_token": 0.25,
+      "ability_range_radius": 0.4,
+      "buff_time": 6.0,
+      "sluggish": 6.0,
+      "interval_damage": 0.5,
+      "max_target": 4.0,
+      "interval": 10.0
+    },
+    "frames30": {
+      "End": {
+        "On_Attack": 43
+      },
+      "Start": {
+        "On_Start": 5
+      }
+    },
+    "projectile_chr_phatm2_s2[boom]": {
+      "_interval": 0.0,
+      "_stopAfterMaxHit": 0,
+      "_immediatelyReach": 1,
+      "_firstPeriod": -1.0
+    },
+    "projectile_chr_phatm2_s2[boom]/Selector": {
+      "_targetMotion": 3,
+      "_postFilter": 4,
+      "_limitTargetNum": 0,
+      "_maxTargetKey": "max_target",
+      "_ignoreHitRange": 0
+    },
+    "projectile_token_phatm2_encdool_logic": {
+      "_immediatelyReach": 1,
+      "_stopAfterMaxHit": 1,
+      "_interval": 0.1,
+      "_firstPeriod": -1.0
+    },
+    "projectile_token_phatm2_encdool_logic/Selector": {
+      "_targetMotion": 3,
+      "_postFilter": 53,
+      "_limitTargetNum": 1,
+      "_maxTargetKey": "max_target",
+      "_ignoreHitRange": 0,
+      "_checkReachableToOwner": 1,
+      "_avoidObstacleLike": 1,
+      "_filterAbnormalImmune": 1,
+      "_abnormalFlagImmune": 41
+    },
+    "sktok_phatm2_encdool_2/Boom": {
+      "_waitForAttackEvent": 1,
+      "_timeMode": 1,
+      "_animKey": "End",
+      "_cooldown": 0.2,
+      "_preDelay": 0.1
+    }
+  }
+}

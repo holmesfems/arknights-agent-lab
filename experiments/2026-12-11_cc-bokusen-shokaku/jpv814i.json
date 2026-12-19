@@ -1,0 +1,64 @@
+{
+ "steps": [
+  {
+   "id": "texas2",
+   "op": "deploy",
+   "card_x": 640,
+   "tx": 747,
+   "ty": 227,
+   "dir": "right"
+  },
+  {
+   "id": "texas_tile",
+   "op": "shot",
+   "name": "texas_tile"
+  },
+  {
+   "id": "stun_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 153.54,
+    "range": [
+     148,
+     153.5
+    ]
+   }
+  },
+  {
+   "id": "texas_stun",
+   "op": "skill",
+   "x": 628,
+   "y": 199
+  },
+  {
+   "id": "income",
+   "op": "run",
+   "ms": 1480
+  },
+  {
+   "id": "after_stun",
+   "op": "shot",
+   "name": "after_stun"
+  },
+  {
+   "id": "to_ash",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 158.93,
+    "range": [
+     150,
+     158.8
+    ]
+   }
+  },
+  {
+   "id": "check_slots",
+   "op": "shot",
+   "name": "check_slots"
+  }
+ ]
+}

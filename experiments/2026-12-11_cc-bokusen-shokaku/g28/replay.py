@@ -232,4 +232,67 @@ if __name__=='__main__':
     returns='--r4' not in sys.argv
     if not returns:sys.argv.remove('--r4')
     install(legacy=legacy,timed=timed,periodic=periodic,returns=returns)
+    explicit = "--apk-motion" in sys.argv
+    classic = "--classic" in sys.argv
+    if classic:sys.argv.remove("--classic")
+    if explicit or (timed and periodic and returns and not legacy and not classic):
+        if explicit:sys.argv.remove("--apk-motion")
+        mode="direct-contact3"
+        for option, selected in (("--previous-motion","direct-local-bounce-transition"),
+                                 ("--retry-motion","direct-retry"),("--ce6-motion","direct-ce6")):
+            if option in sys.argv:
+                sys.argv.remove(option)
+                mode=selected
+        if "--entry-motion" in sys.argv:
+            sys.argv.remove("--entry-motion")
+            mode="direct-entry"
+        if "--circle-motion" in sys.argv:
+            sys.argv.remove("--circle-motion")
+            mode="direct-circle"
+        if "--capture-motion" in sys.argv:
+            sys.argv.remove("--capture-motion")
+            mode="direct-capture"
+        if "--orb-motion" in sys.argv:
+            sys.argv.remove("--orb-motion")
+            mode="direct-orb"
+        if "--tangent-motion" in sys.argv:
+            sys.argv.remove("--tangent-motion")
+            mode="direct-tangent"
+        if "--contact-motion" in sys.argv:
+            sys.argv.remove("--contact-motion")
+            mode="direct-contact"
+        if "--edge-motion" in sys.argv:
+            sys.argv.remove("--edge-motion")
+            mode="direct-edge"
+        if "--rejoin-motion" in sys.argv:
+            sys.argv.remove("--rejoin-motion")
+            mode="direct-rejoin-edge" if mode=="direct-edge" else "direct-rejoin"
+        if "--ink-motion" in sys.argv:
+            sys.argv.remove("--ink-motion")
+            mode="direct-ink-edge" if mode in ("direct-edge","direct-rejoin-edge") else "direct-ink"
+        if "--mantra-motion" in sys.argv:
+            sys.argv.remove("--mantra-motion")
+            mode="direct-mantra"
+        if "--mantra-start" in sys.argv:
+            sys.argv.remove("--mantra-start")
+            mode="direct-mantra-start"
+        if "--closure-motion" in sys.argv:
+            sys.argv.remove("--closure-motion")
+            mode="direct-closure"
+        if "--pulse-motion" in sys.argv:
+            sys.argv.remove("--pulse-motion")
+            mode="direct-pulse"
+        if "--ines-motion" in sys.argv:
+            sys.argv.remove("--ines-motion")
+            mode="direct-ines"
+        for flag in ("interval", "nearest", "carry", "expiry", "income", "hit", "hit-nearest", "select", "swing", "combined", "fill", "frames", "ceiling", "resource", "recovery", "ally", "dual", "altitude", "pull", "pull-dual", "pull-base", "steal", "pull-steal", "rescale", "pull-rescale", "fullcycle", "intro", "pull-intro", "loop", "loop-pull", "loop-round", "rank", "rank-base", "guard", "born", "arrival", "wang-entry", "mag-attack", "mag-entry", "mag-disk", "bend", "bend-disk", "tile", "bend-tile", "queue", "stamp", "periodic", "imprint", "imprint-tile", "imprint-active", "resume", "stone-rank", "potential", "tile-potential", "nerve2", "nerve3", "nerve-area", "nerve-area3", "write-event", "write-clip", "write-line", "soldier-event", "soldier-start", "soldier-contact", "soldier-area", "soldier-tile", "open-leg", "open-stamp", "wave-eight", "body-leg", "body-stamp", "chain-lock", "chain-once", "tile-lock", "tile-once", "snap-tile", "snap-body", "snap-once", "snap-area", "inset", "inset-cage", "soldier-cage", "trimmed", "trimmed-cage", "local", "local-cage", "fish-wait", "prisoner", "fish-heal", "tile-heal", "water-motion", "water-entry", "water-change", "local-water", "water-expose", "local-expose"):
+            if "--"+flag+"-motion" in sys.argv:
+                sys.argv.remove("--"+flag+"-motion")
+                mode="direct-"+flag
+        from motion.modes import configure
+        class MotionBattle(shoal.engine.Battle):
+            trace_motion = "--trace-motion" in sys.argv
+        if MotionBattle.trace_motion:
+            sys.argv.remove("--trace-motion")
+        shoal.Battle=shoal.engine.Battle=configure(MotionBattle,mode)
     raise SystemExit(shoal.engine.main())

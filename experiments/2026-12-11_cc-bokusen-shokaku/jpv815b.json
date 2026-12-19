@@ -1,0 +1,172 @@
+{
+ "steps": [
+  {
+   "id": "finish_cat_cd",
+   "op": "run",
+   "ms": 132
+  },
+  {
+   "id": "cat2",
+   "op": "device",
+   "card_x": 194,
+   "tx": 1140,
+   "ty": 450,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "ines3",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "see2",
+   "op": "run",
+   "ms": 4700
+  },
+  {
+   "id": "cloak2",
+   "op": "shot",
+   "name": "cloak2"
+  },
+  {
+   "id": "third",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 2,
+    "target": 98.15,
+    "range": [
+     80,
+     90
+    ]
+   }
+  },
+  {
+   "id": "pre_cut3",
+   "op": "shot",
+   "name": "pre_cut3"
+  },
+  {
+   "id": "check_knife3",
+   "op": "until",
+   "cost": 15,
+   "timeout": 0.54
+  },
+  {
+   "id": "knife3",
+   "op": "device",
+   "card_x": 1382,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true,
+   "drag_ms": 860
+  },
+  {
+   "id": "before_stamp3",
+   "op": "shot",
+   "name": "before_stamp3"
+  },
+  {
+   "id": "to_wave3",
+   "op": "run",
+   "ms": 3820
+  },
+  {
+   "id": "third_stamp",
+   "op": "shot",
+   "name": "third_stamp"
+  },
+  {
+   "id": "camp",
+   "op": "device",
+   "card_x": 67,
+   "tx": 1031,
+   "ty": 221,
+   "expect_deploy_drop": false,
+   "drag_ms": 874
+  },
+  {
+   "id": "check_top",
+   "op": "shot",
+   "name": "check_top"
+  },
+  {
+   "id": "arrive3",
+   "op": "run",
+   "ms": 1770
+  },
+  {
+   "id": "kal2_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 104.68,
+    "range": [
+     102.2,
+     104.65
+    ]
+   }
+  },
+  {
+   "id": "kal2",
+   "op": "skill",
+   "x": 743,
+   "y": 268
+  },
+  {
+   "id": "ines4_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 109.16,
+    "range": [
+     105,
+     109.12
+    ]
+   }
+  },
+  {
+   "id": "ines4",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "observe3",
+   "op": "run",
+   "ms": 6440
+  },
+  {
+   "id": "flock",
+   "op": "shot",
+   "name": "flock"
+  },
+  {
+   "id": "ines_end",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 121.12,
+    "range": [
+     114,
+     121.0
+    ]
+   }
+  },
+  {
+   "id": "ines_out",
+   "op": "retreat",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "bag_hand",
+   "op": "shot",
+   "name": "bag_hand"
+  }
+ ]
+}

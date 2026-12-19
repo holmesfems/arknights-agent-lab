@@ -1,0 +1,228 @@
+{
+ "old": [
+  {
+   "run": 3,
+   "release": 112.1335,
+   "contact": 112.5001,
+   "end": 113.55,
+   "nearest": {
+    "t": 113.55,
+    "source": 11,
+    "pos": [
+     5.697500000000002,
+     3.0
+    ],
+    "target": [
+     4,
+     1
+    ],
+    "radius": 2.0,
+    "distance": 2.623262520221719,
+    "stealth": false
+   },
+   "release_state": {
+    "t": 112.1333333,
+    "source": 11,
+    "pos": [
+     6.051666675,
+     3.0
+    ],
+    "target": [
+     4,
+     1
+    ],
+    "radius": 2.0,
+    "distance": 2.8651939105941078,
+    "stealth": false
+   },
+   "launches": []
+  },
+  {
+   "run": 4,
+   "release": 112.165,
+   "contact": 112.5652,
+   "end": 113.55,
+   "nearest": {
+    "t": 113.55,
+    "source": 11,
+    "pos": [
+     5.704166675,
+     3.0
+    ],
+    "target": [
+     4,
+     1
+    ],
+    "radius": 2.0,
+    "distance": 2.627581408097674,
+    "stealth": false
+   },
+   "release_state": {
+    "t": 112.1666667,
+    "source": 11,
+    "pos": [
+     6.050000000000001,
+     3.0
+    ],
+    "target": [
+     4,
+     1
+    ],
+    "radius": 2.0,
+    "distance": 2.8640006983239377,
+    "stealth": false
+   },
+   "launches": []
+  },
+  {
+   "run": 5,
+   "release": 117.0503,
+   "contact": 117.4504,
+   "end": 117.99,
+   "nearest": {
+    "t": 117.99,
+    "source": 11,
+    "pos": [
+     5.790833334999977,
+     3.0
+    ],
+    "target": [
+     4,
+     1
+    ],
+    "radius": 2.0,
+    "distance": 2.6846012802178167,
+    "stealth": false
+   },
+   "release_state": {
+    "t": 117.0666667,
+    "source": 11,
+    "pos": [
+     6.021666659999977,
+     3.0
+    ],
+    "target": [
+     4,
+     1
+    ],
+    "radius": 2.0,
+    "distance": 2.8437890365066574,
+    "stealth": false
+   },
+   "launches": []
+  }
+ ],
+ "new": [
+  {
+   "run": 3,
+   "release": 112.1335,
+   "contact": 112.5001,
+   "end": 113.55,
+   "nearest": {
+    "t": 113.55,
+    "source": 11,
+    "pos": [
+     5.697500000000002,
+     3.0
+    ],
+    "target": [
+     4,
+     1
+    ],
+    "radius": 2.0,
+    "distance": 2.623262520221719,
+    "stealth": false
+   },
+   "release_state": {
+    "t": 112.1333333,
+    "source": 11,
+    "pos": [
+     6.051666675,
+     3.0
+    ],
+    "target": [
+     4,
+     1
+    ],
+    "radius": 2.0,
+    "distance": 2.8651939105941078,
+    "stealth": false
+   },
+   "launches": []
+  },
+  {
+   "run": 4,
+   "release": 112.165,
+   "contact": 112.5652,
+   "end": 113.55,
+   "nearest": {
+    "t": 113.55,
+    "source": 11,
+    "pos": [
+     5.704166675,
+     3.0
+    ],
+    "target": [
+     4,
+     1
+    ],
+    "radius": 2.0,
+    "distance": 2.627581408097674,
+    "stealth": false
+   },
+   "release_state": {
+    "t": 112.1666667,
+    "source": 11,
+    "pos": [
+     6.050000000000001,
+     3.0
+    ],
+    "target": [
+     4,
+     1
+    ],
+    "radius": 2.0,
+    "distance": 2.8640006983239377,
+    "stealth": false
+   },
+   "launches": []
+  },
+  {
+   "run": 5,
+   "release": 117.0503,
+   "contact": 117.4504,
+   "end": 117.99,
+   "nearest": {
+    "t": 117.99,
+    "source": 11,
+    "pos": [
+     5.790833334999977,
+     3.0
+    ],
+    "target": [
+     4,
+     1
+    ],
+    "radius": 2.0,
+    "distance": 2.6846012802178167,
+    "stealth": false
+   },
+   "release_state": {
+    "t": 117.0666667,
+    "source": 11,
+    "pos": [
+     6.021666659999978,
+     3.0
+    ],
+    "target": [
+     4,
+     1
+    ],
+    "radius": 2.0,
+    "distance": 2.8437890365066583,
+    "stealth": false
+   },
+   "launches": []
+  }
+ ]
+}

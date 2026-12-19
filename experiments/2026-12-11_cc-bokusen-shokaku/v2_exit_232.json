@@ -1,0 +1,8758 @@
+{
+  "best": [
+    {
+      "seed": 108524,
+      "t": 253.9666667,
+      "leak": {
+        "t": 253.9666667,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 16395.5,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": {
+        "kills": 28,
+        "stones": [],
+        "units": {
+          "トラゴーディア": [
+            [
+              5,
+              2
+            ],
+            false
+          ],
+          "アスカロン": [
+            [
+              6,
+              1
+            ],
+            false
+          ],
+          "イーサン": [
+            [
+              3,
+              0
+            ],
+            false
+          ],
+          "マントラ": [
+            [
+              4,
+              1
+            ],
+            false
+          ]
+        },
+        "fish": {
+          "60": {
+            "pos": [
+              4.0,
+              -0.7785147299043506
+            ],
+            "hp": 16424.179371000377,
+            "block": null,
+            "bind": 251.5333333,
+            "toxin": 1,
+            "in_range": [
+              "イーサン"
+            ]
+          },
+          "19": {
+            "pos": [
+              4.0,
+              -0.17983287397774342
+            ],
+            "hp": 39276.04037700005,
+            "block": null,
+            "bind": 255.0333333,
+            "toxin": 1,
+            "in_range": [
+              "イーサン",
+              "マントラ"
+            ]
+          },
+          "26": {
+            "pos": [
+              4.797288759704084,
+              0.0
+            ],
+            "hp": 31824.519122800077,
+            "block": null,
+            "bind": 255.0333333,
+            "toxin": 3,
+            "in_range": [
+              "イーサン",
+              "アスカロン",
+              "マントラ"
+            ]
+          }
+        }
+      },
+      "control": [
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 128.2666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 128.3333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.991069707956545,
+            0.15247226276254539
+          ]
+        },
+        {
+          "t": 128.3333333,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.991069707956545,
+            0.15247226276254539
+          ]
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 147.3666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 153.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 157.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 188.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 192.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 195.1,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.0,
+            -0.24032197111710812
+          ]
+        },
+        {
+          "t": 195.1,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 199.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 202.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 207.0666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 207.1333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.0,
+            -0.209858371964556
+          ]
+        },
+        {
+          "t": 207.1333333,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 209.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 213.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 218.6333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 219.1,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.0,
+            -0.37567202055482574
+          ]
+        },
+        {
+          "t": 219.1,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 220.0333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 223.5333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 223.6333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 227.0333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 230.5333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 234.0333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 237.5666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            1,
+            0
+          ],
+          "layers": 1,
+          "until": 243.5666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 241.0333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 244.5333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 248.0333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ],
+        [
+          219.4,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "テキサス": 2,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108525,
+      "t": 192.9666667,
+      "leak": {
+        "t": 192.9666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 50378.1,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.010507440322885,
+            0.0
+          ]
+        },
+        {
+          "t": 129.1,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.010507440322885,
+            0.0
+          ]
+        },
+        {
+          "t": 139.9,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 140.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 141.6666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.010507440322885,
+            0.0
+          ]
+        },
+        {
+          "t": 146.7333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 150.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 152.2666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "クロージャ": 3,
+        "イーサン": 2,
+        "トラゴーディア": 1
+      }
+    },
+    {
+      "seed": 108527,
+      "t": 144.1,
+      "leak": null,
+      "error": {
+        "t": 144.1,
+        "reason": "stone tile",
+        "action": {
+          "t": 144.1,
+          "op": "device",
+          "value": "Stone",
+          "pos": [
+            6,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108529,
+      "t": 182.8666667,
+      "leak": {
+        "t": 182.8666667,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 32126.2,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.165655684629553,
+            0.17933164378916247
+          ]
+        },
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 127.6,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.031686893751101,
+            0.034302853872265074
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.031686893751101,
+            0.034302853872265074
+          ]
+        },
+        {
+          "t": 145.5,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 151.5,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 152.2666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 153.6666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 159.6666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 168.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 175.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 179.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108530,
+      "t": 253.4666667,
+      "leak": {
+        "t": 253.4666667,
+        "id": 26,
+        "name": "浪裏玄跳",
+        "hp": 30612.1,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": {
+        "kills": 28,
+        "stones": [],
+        "units": {
+          "トラゴーディア": [
+            [
+              5,
+              2
+            ],
+            false
+          ],
+          "アスカロン": [
+            [
+              6,
+              1
+            ],
+            false
+          ],
+          "イーサン": [
+            [
+              3,
+              0
+            ],
+            false
+          ],
+          "マントラ": [
+            [
+              4,
+              1
+            ],
+            false
+          ]
+        },
+        "fish": {
+          "60": {
+            "pos": [
+              4.0,
+              -0.19729627078072262
+            ],
+            "hp": 15662.948065000359,
+            "block": null,
+            "bind": 255.0333333,
+            "toxin": 0,
+            "in_range": [
+              "イーサン",
+              "マントラ"
+            ]
+          },
+          "19": {
+            "pos": [
+              4.0,
+              -0.9820201884168535
+            ],
+            "hp": 34266.699777000045,
+            "block": null,
+            "bind": 255.0333333,
+            "toxin": 0,
+            "in_range": [
+              "イーサン"
+            ]
+          },
+          "26": {
+            "pos": [
+              4.0,
+              -0.9690843127195947
+            ],
+            "hp": 30612.0728600001,
+            "block": null,
+            "bind": 251.5333333,
+            "toxin": 0,
+            "in_range": [
+              "イーサン"
+            ]
+          }
+        }
+      },
+      "control": [
+        {
+          "t": 131.3,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            9,
+            2
+          ],
+          "layers": 1,
+          "until": 137.3,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 131.3666667,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            9,
+            3
+          ],
+          "layers": 1,
+          "until": 137.3666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 192.3333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 193.5,
+          "event": "burst",
+          "id": 26,
+          "pos": [
+            4.167322165859281,
+            0.0
+          ]
+        },
+        {
+          "t": 193.5,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 195.8333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 202.8333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 205.4666667,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 206.3,
+          "event": "burst",
+          "id": 26,
+          "pos": [
+            4.167322165859281,
+            0.0
+          ]
+        },
+        {
+          "t": 206.3,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 217.0333333,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 219.1,
+          "event": "burst",
+          "id": 26,
+          "pos": [
+            4.0,
+            -0.2889978415007191
+          ]
+        },
+        {
+          "t": 219.1,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 219.5333333,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 220.0333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 223.5333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 227.0333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 230.5333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 234.0333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 237.5666667,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            1,
+            0
+          ],
+          "layers": 1,
+          "until": 243.5666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 241.0333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 244.5333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 248.0333333,
+          "event": "ethan_bind",
+          "id": 26
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ],
+        [
+          219.4,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "テキサス": 2,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108533,
+      "t": 223.6,
+      "leak": {
+        "t": 223.6,
+        "id": 26,
+        "name": "浪裏玄跳",
+        "hp": 33898.6,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 131.3,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            9,
+            2
+          ],
+          "layers": 1,
+          "until": 137.3,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 131.3666667,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            9,
+            3
+          ],
+          "layers": 1,
+          "until": 137.3666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 138.7666667,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@7,0"
+        },
+        {
+          "t": 144.1333333,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@7,0",
+          "reason": "death"
+        },
+        {
+          "t": 145.5,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 151.5,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 151.2,
+          "event": "burst",
+          "id": 26,
+          "pos": [
+            6.626291606464877,
+            0.0
+          ]
+        },
+        {
+          "t": 153.3666667,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 159.3666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 188.8333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 190.3,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 190.6666667,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 191.3666667,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 192.3333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 193.1666667,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 195.1,
+          "event": "burst",
+          "id": 26,
+          "pos": [
+            4.063697936092216,
+            0.0
+          ]
+        },
+        {
+          "t": 195.1,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 199.3333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 202.2666667,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 202.8333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 203.1,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 205.3666667,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 207.9,
+          "event": "burst",
+          "id": 26,
+          "pos": [
+            4.0,
+            -0.2822220712677889
+          ]
+        },
+        {
+          "t": 207.9,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 209.8333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 214.0666667,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 215.9,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,-1"
+        },
+        {
+          "t": 220.0333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 221.2666667,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,-1",
+          "reason": "death"
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ],
+        [
+          219.4,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 1,
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108544,
+      "t": 151.5,
+      "leak": {
+        "t": 151.5,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 66747.1,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 117.9,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.003000697339327,
+            0.0
+          ]
+        },
+        {
+          "t": 128.2666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 129.1,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 130.7,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.819000704699329,
+            0.0
+          ]
+        },
+        {
+          "t": 139.8666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 148.7666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.0,
+            -0.3962824900014666
+          ]
+        }
+      ],
+      "skills": [],
+      "hits_last_5s": {
+        "イーサン": 2,
+        "アスカロン": 5,
+        "トラゴーディア": 1
+      }
+    },
+    {
+      "seed": 108550,
+      "t": 189.4333333,
+      "leak": {
+        "t": 189.4333333,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 32811.0,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.165655684629553,
+            0.17933164378916247
+          ]
+        },
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 127.6,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.049453268547424,
+            0.05353595899343059
+          ]
+        },
+        {
+          "t": 139.9,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.0338317133992865,
+            0.08522246398772901
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 152.2666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108551,
+      "t": 193.2333333,
+      "leak": {
+        "t": 193.2333333,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 38768.6,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 128.3333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 144.8666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 157.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 165.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 168.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 175.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 179.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 182.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 186.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 189.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ]
+      ],
+      "hits_last_5s": {
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108564,
+      "t": 193.1333333,
+      "leak": {
+        "t": 193.1333333,
+        "id": 72,
+        "name": "浪裏玄跳",
+        "hp": 44673.0,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 117.6666667,
+          "event": "slow",
+          "id": 72,
+          "pos": [
+            8,
+            3
+          ],
+          "layers": 1,
+          "until": 123.6666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 131.3,
+          "event": "slow",
+          "id": 72,
+          "pos": [
+            9,
+            2
+          ],
+          "layers": 1,
+          "until": 137.3,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 135.3,
+          "event": "slow",
+          "id": 72,
+          "pos": [
+            9,
+            2
+          ],
+          "layers": 1,
+          "until": 141.3,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 169.4,
+          "event": "burst",
+          "id": 72,
+          "pos": [
+            6.530393672696637,
+            0.0
+          ]
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 72,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 72,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1,
+        "トラゴーディア": 1,
+        "クロージャ": 1
+      }
+    },
+    {
+      "seed": 108569,
+      "t": 196.4,
+      "leak": {
+        "t": 196.4,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 32377.2,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.165655684629553,
+            0.17933164378916247
+          ]
+        },
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 127.5,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.123808733448807,
+            0.13402995336067
+          ]
+        },
+        {
+          "t": 139.9,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.123808733448807,
+            0.13402995336067
+          ]
+        },
+        {
+          "t": 152.2666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 157.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 192.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 4,
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108572,
+      "t": 210.8,
+      "leak": {
+        "t": 210.8,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 31508.4,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 128.3333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 139.8666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.960517157674123,
+            0.14777187041140308
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 144.8666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 150.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 153.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 160.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 168.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 175.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 179.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 182.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 186.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 189.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 195.1,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,-1"
+        },
+        {
+          "t": 198.3666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.0,
+            -0.9905990991937682
+          ]
+        },
+        {
+          "t": 208.6333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,-1",
+          "reason": "death"
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ]
+      ],
+      "hits_last_5s": {
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108586,
+      "t": 219.6333333,
+      "leak": {
+        "t": 219.6333333,
+        "id": 26,
+        "name": "浪裏玄跳",
+        "hp": 36073.8,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 131.3,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            9,
+            2
+          ],
+          "layers": 1,
+          "until": 137.3,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 131.3666667,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            9,
+            3
+          ],
+          "layers": 1,
+          "until": 137.3666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 168.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 172.1333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 182.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 189.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 193.1333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 193.3666667,
+          "event": "burst",
+          "id": 26,
+          "pos": [
+            4.0,
+            -0.23358235883673154
+          ]
+        },
+        {
+          "t": 193.3666667,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 193.7333333,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 196.3666667,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 203.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 205.8333333,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 206.5666667,
+          "event": "burst",
+          "id": 26,
+          "pos": [
+            4.0,
+            -0.05202294864950761
+          ]
+        },
+        {
+          "t": 206.5666667,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 206.9333333,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 207.1333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 207.9,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 208.3333333,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 210.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 214.1333333,
+          "event": "ethan_bind",
+          "id": 26
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ],
+        [
+          219.5,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 1,
+        "トラゴーディア": 1,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108591,
+      "t": 219.9333333,
+      "leak": {
+        "t": 219.9333333,
+        "id": 26,
+        "name": "浪裏玄跳",
+        "hp": 36776.6,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 131.3,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            9,
+            2
+          ],
+          "layers": 1,
+          "until": 137.3,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 131.3666667,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            9,
+            3
+          ],
+          "layers": 1,
+          "until": 137.3666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 168.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 172.1333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 179.1333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 182.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 189.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 193.1333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 193.5,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 193.5,
+          "event": "burst",
+          "id": 26,
+          "pos": [
+            4.142138598301699,
+            0.0
+          ]
+        },
+        {
+          "t": 193.8666667,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 195.1,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 204.5666667,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 206.5333333,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 206.5666667,
+          "event": "burst",
+          "id": 26,
+          "pos": [
+            4.0,
+            -0.12227717862545665
+          ]
+        },
+        {
+          "t": 206.9,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 207.9,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,-1"
+        },
+        {
+          "t": 210.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 219.3,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,-1",
+          "reason": "death"
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ],
+        [
+          219.5,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108594,
+      "t": 186.0,
+      "leak": {
+        "t": 186.0,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 31457.1,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 128.3333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 147.3666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 153.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 160.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 165.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 175.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 179.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108595,
+      "t": 218.8333333,
+      "leak": {
+        "t": 218.8333333,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 25867.2,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.165655684629553,
+            0.17933164378916247
+          ]
+        },
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 127.5333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 127.6,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.086378338358134,
+            0.10408728945655643
+          ]
+        },
+        {
+          "t": 127.6,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 139.1,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99377455749902,
+            0.15288839346138777
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 150.5666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 160.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 165.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 168.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 175.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 179.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 182.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 186.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 189.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 193.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 193.5,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 195.1,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.0,
+            -0.15085916677499478
+          ]
+        },
+        {
+          "t": 196.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 203.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 205.4666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 206.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 207.9,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.0,
+            -0.15085916677499478
+          ]
+        },
+        {
+          "t": 210.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 217.0333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ]
+      ],
+      "hits_last_5s": {
+        "イーサン": 2,
+        "トラゴーディア": 1
+      }
+    },
+    {
+      "seed": 108597,
+      "t": 163.6333333,
+      "leak": {
+        "t": 163.6333333,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 64785.7,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 117.9,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.028187074023179,
+            0.0
+          ]
+        },
+        {
+          "t": 130.7,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.028187074023179,
+            0.0
+          ]
+        },
+        {
+          "t": 144.8666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 146.7333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 150.7666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.860967878733576,
+            0.0
+          ]
+        }
+      ],
+      "skills": [],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108598,
+      "t": 161.8666667,
+      "leak": {
+        "t": 161.8666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 65007.2,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 117.9,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.019575730207584,
+            0.0
+          ]
+        },
+        {
+          "t": 130.7,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.019575730207584,
+            0.0
+          ]
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 144.8666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 150.7666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.736951730207581,
+            0.0
+          ]
+        }
+      ],
+      "skills": [],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108600,
+      "t": 168.8,
+      "leak": {
+        "t": 168.8,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 37021.8,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 128.3333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 144.8666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 153.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 164.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "イーサン": 3,
+        "アスカロン": 5
+      }
+    }
+  ],
+  "timing": [
+    {
+      "seed": 108524,
+      "t": 225.3666667,
+      "leak": {
+        "t": 225.3666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 46594.5,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 117.9,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.128529254991864,
+            0.0
+          ]
+        },
+        {
+          "t": 128.2666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 128.3333333,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 130.7,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.121169262351862,
+            0.0
+          ]
+        },
+        {
+          "t": 147.3666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 150.7666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.883294067062259,
+            0.0
+          ]
+        },
+        {
+          "t": 157.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 160.7333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 188.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 192.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 195.1,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 196.7,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.060167126022246,
+            0.0
+          ]
+        },
+        {
+          "t": 202.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 207.0666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 207.1333333,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 209.5,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.044167142022255,
+            0.0
+          ]
+        },
+        {
+          "t": 213.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 218.6333333,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 219.1,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 223.6333333,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ]
+      ],
+      "hits_last_5s": {
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108525,
+      "t": 192.9666667,
+      "leak": {
+        "t": 192.9666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 50378.1,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.010507440322885,
+            0.0
+          ]
+        },
+        {
+          "t": 129.1,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.010507440322885,
+            0.0
+          ]
+        },
+        {
+          "t": 139.9,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 140.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 141.6666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.010507440322885,
+            0.0
+          ]
+        },
+        {
+          "t": 146.7333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 150.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 152.2666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "クロージャ": 3,
+        "イーサン": 2,
+        "トラゴーディア": 1
+      }
+    },
+    {
+      "seed": 108527,
+      "t": 144.1,
+      "leak": null,
+      "error": {
+        "t": 144.1,
+        "reason": "stone tile",
+        "action": {
+          "t": 144.1,
+          "op": "device",
+          "value": "Stone",
+          "pos": [
+            6,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108529,
+      "t": 182.8666667,
+      "leak": {
+        "t": 182.8666667,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 32126.2,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.165655684629553,
+            0.17933164378916247
+          ]
+        },
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 127.6,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.031686893751101,
+            0.034302853872265074
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.031686893751101,
+            0.034302853872265074
+          ]
+        },
+        {
+          "t": 145.5,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 151.5,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 152.2666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 153.6666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 159.6666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 168.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 175.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 179.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108530,
+      "t": 222.0333333,
+      "leak": {
+        "t": 222.0333333,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 18567.3,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.165655684629553,
+            0.17933164378916247
+          ]
+        },
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 127.5,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.129173350207589,
+            0.13983745428526886
+          ]
+        },
+        {
+          "t": 139.1,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 139.9666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.0560023827372405,
+            0.14777276058663916
+          ]
+        },
+        {
+          "t": 139.9666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 146.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 152.7333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 188.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 192.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 193.5,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 195.3666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.0,
+            -0.08183054309408316
+          ]
+        },
+        {
+          "t": 199.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 205.4666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 206.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 207.9,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.0,
+            -0.19729627078072262
+          ]
+        },
+        {
+          "t": 216.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 217.0333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 219.1,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 219.5333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 221.9666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.0,
+            -0.9652962707807198
+          ]
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ]
+      ],
+      "hits_last_5s": {
+        "トラゴーディア": 2,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108533,
+      "t": 223.4666667,
+      "leak": {
+        "t": 223.4666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 38911.2,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.1892318196521865,
+            0.0
+          ]
+        },
+        {
+          "t": 129.3666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.1892318196521865,
+            0.0
+          ]
+        },
+        {
+          "t": 139.1,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 139.9666667,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 143.6666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.115631822596191,
+            0.0
+          ]
+        },
+        {
+          "t": 145.5,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 151.5,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 153.3666667,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 159.3666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 157.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 157.2666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 188.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 190.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 190.6666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 191.3666667,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 193.1666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 195.1,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.0,
+            -0.5312417670998174
+          ]
+        },
+        {
+          "t": 195.1,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@4,-1"
+        },
+        {
+          "t": 202.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 206.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 208.0666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@4,-1",
+          "reason": "death"
+        },
+        {
+          "t": 209.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 212.7,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.0,
+            -0.9531116060116832
+          ]
+        },
+        {
+          "t": 212.7,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@4,-1"
+        },
+        {
+          "t": 215.9,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@4,-1",
+          "reason": "refresh"
+        },
+        {
+          "t": 215.9,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@4,-1"
+        },
+        {
+          "t": 221.2666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@4,-1",
+          "reason": "death"
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ]
+      ],
+      "hits_last_5s": {
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108544,
+      "t": 151.5,
+      "leak": {
+        "t": 151.5,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 66747.1,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 117.9,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.003000697339327,
+            0.0
+          ]
+        },
+        {
+          "t": 128.2666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 129.1,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 130.7,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.819000704699329,
+            0.0
+          ]
+        },
+        {
+          "t": 139.8666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 148.7666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.0,
+            -0.3962824900014666
+          ]
+        }
+      ],
+      "skills": [],
+      "hits_last_5s": {
+        "イーサン": 2,
+        "アスカロン": 5,
+        "トラゴーディア": 1
+      }
+    },
+    {
+      "seed": 108550,
+      "t": 189.4333333,
+      "leak": {
+        "t": 189.4333333,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 32811.0,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.165655684629553,
+            0.17933164378916247
+          ]
+        },
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 127.6,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.049453268547424,
+            0.05353595899343059
+          ]
+        },
+        {
+          "t": 139.9,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.0338317133992865,
+            0.08522246398772901
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 152.2666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108551,
+      "t": 193.2333333,
+      "leak": {
+        "t": 193.2333333,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 38768.6,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 128.3333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 144.8666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 157.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 165.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 168.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 175.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 179.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 182.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 186.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 189.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ]
+      ],
+      "hits_last_5s": {
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108564,
+      "t": 193.1333333,
+      "leak": {
+        "t": 193.1333333,
+        "id": 72,
+        "name": "浪裏玄跳",
+        "hp": 44673.0,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 117.6666667,
+          "event": "slow",
+          "id": 72,
+          "pos": [
+            8,
+            3
+          ],
+          "layers": 1,
+          "until": 123.6666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 131.3,
+          "event": "slow",
+          "id": 72,
+          "pos": [
+            9,
+            2
+          ],
+          "layers": 1,
+          "until": 137.3,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 135.3,
+          "event": "slow",
+          "id": 72,
+          "pos": [
+            9,
+            2
+          ],
+          "layers": 1,
+          "until": 141.3,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 169.4,
+          "event": "burst",
+          "id": 72,
+          "pos": [
+            6.530393672696637,
+            0.0
+          ]
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 72,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 72,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1,
+        "トラゴーディア": 1,
+        "クロージャ": 1
+      }
+    },
+    {
+      "seed": 108569,
+      "t": 196.4,
+      "leak": {
+        "t": 196.4,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 32377.2,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.165655684629553,
+            0.17933164378916247
+          ]
+        },
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 127.5,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.123808733448807,
+            0.13402995336067
+          ]
+        },
+        {
+          "t": 139.9,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.123808733448807,
+            0.13402995336067
+          ]
+        },
+        {
+          "t": 152.2666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 157.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 192.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 4,
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108572,
+      "t": 210.8,
+      "leak": {
+        "t": 210.8,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 31508.4,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 128.3333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 139.8666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.960517157674123,
+            0.14777187041140308
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 144.8666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 150.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 153.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 160.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 168.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 175.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 179.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 182.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 186.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 189.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 195.1,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,-1"
+        },
+        {
+          "t": 198.3666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.0,
+            -0.9905990991937682
+          ]
+        },
+        {
+          "t": 208.6333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,-1",
+          "reason": "death"
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ]
+      ],
+      "hits_last_5s": {
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108586,
+      "t": 219.6333333,
+      "leak": {
+        "t": 219.6333333,
+        "id": 26,
+        "name": "浪裏玄跳",
+        "hp": 36073.8,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 131.3,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            9,
+            2
+          ],
+          "layers": 1,
+          "until": 137.3,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 131.3666667,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            9,
+            3
+          ],
+          "layers": 1,
+          "until": 137.3666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 168.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 172.1333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 182.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 189.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 193.1333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 193.3666667,
+          "event": "burst",
+          "id": 26,
+          "pos": [
+            4.0,
+            -0.23358235883673154
+          ]
+        },
+        {
+          "t": 193.3666667,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 193.7333333,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 196.3666667,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 203.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 205.8333333,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 206.5666667,
+          "event": "burst",
+          "id": 26,
+          "pos": [
+            4.0,
+            -0.05202294864950761
+          ]
+        },
+        {
+          "t": 206.5666667,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 206.9333333,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 207.1333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 207.9,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 208.3333333,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 210.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 214.1333333,
+          "event": "ethan_bind",
+          "id": 26
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 1,
+        "トラゴーディア": 1,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108591,
+      "t": 219.9333333,
+      "leak": {
+        "t": 219.9333333,
+        "id": 26,
+        "name": "浪裏玄跳",
+        "hp": 36776.6,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 131.3,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            9,
+            2
+          ],
+          "layers": 1,
+          "until": 137.3,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 131.3666667,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            9,
+            3
+          ],
+          "layers": 1,
+          "until": 137.3666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 168.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 172.1333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 26,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 179.1333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 182.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 189.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 193.1333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 193.5,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 193.5,
+          "event": "burst",
+          "id": 26,
+          "pos": [
+            4.142138598301699,
+            0.0
+          ]
+        },
+        {
+          "t": 193.8666667,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 195.1,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 204.5666667,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 206.5333333,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 206.5666667,
+          "event": "burst",
+          "id": 26,
+          "pos": [
+            4.0,
+            -0.12227717862545665
+          ]
+        },
+        {
+          "t": 206.9,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 207.9,
+          "event": "block",
+          "id": 26,
+          "name": "彷徨の檻@4,-1"
+        },
+        {
+          "t": 210.6333333,
+          "event": "ethan_bind",
+          "id": 26
+        },
+        {
+          "t": 219.3,
+          "event": "unblock",
+          "id": 26,
+          "name": "彷徨の檻@4,-1",
+          "reason": "death"
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108594,
+      "t": 186.0,
+      "leak": {
+        "t": 186.0,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 31457.1,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 128.3333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 147.3666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 153.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 160.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 165.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 175.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 179.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108595,
+      "t": 218.8333333,
+      "leak": {
+        "t": 218.8333333,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 25867.2,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.165655684629553,
+            0.17933164378916247
+          ]
+        },
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 127.5333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 127.6,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.086378338358134,
+            0.10408728945655643
+          ]
+        },
+        {
+          "t": 127.6,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 139.1,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99377455749902,
+            0.15288839346138777
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 150.5666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 160.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 165.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 168.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 175.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 179.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 182.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 186.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 189.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 193.1333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 193.5,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 195.1,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.0,
+            -0.15085916677499478
+          ]
+        },
+        {
+          "t": 196.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 203.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 205.4666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 206.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 207.9,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.0,
+            -0.15085916677499478
+          ]
+        },
+        {
+          "t": 210.6333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 217.0333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ]
+      ],
+      "hits_last_5s": {
+        "イーサン": 2,
+        "トラゴーディア": 1
+      }
+    },
+    {
+      "seed": 108597,
+      "t": 163.6333333,
+      "leak": {
+        "t": 163.6333333,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 64785.7,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 117.9,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.028187074023179,
+            0.0
+          ]
+        },
+        {
+          "t": 130.7,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.028187074023179,
+            0.0
+          ]
+        },
+        {
+          "t": 144.8666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 146.7333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 150.7666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.860967878733576,
+            0.0
+          ]
+        }
+      ],
+      "skills": [],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108598,
+      "t": 161.8666667,
+      "leak": {
+        "t": 161.8666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 65007.2,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 117.9,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.019575730207584,
+            0.0
+          ]
+        },
+        {
+          "t": 130.7,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.019575730207584,
+            0.0
+          ]
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 144.8666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 150.7666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.736951730207581,
+            0.0
+          ]
+        }
+      ],
+      "skills": [],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108600,
+      "t": 168.8,
+      "leak": {
+        "t": 168.8,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 37021.8,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 128.3333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 144.8666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 153.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 164.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          164.5,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "イーサン": 3,
+        "アスカロン": 5
+      }
+    }
+  ],
+  "film": [
+    {
+      "seed": 108524,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108525,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108527,
+      "t": 144.1,
+      "leak": null,
+      "error": {
+        "t": 144.1,
+        "reason": "stone tile",
+        "action": {
+          "t": 144.1,
+          "op": "device",
+          "value": "Stone",
+          "pos": [
+            6,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108529,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108530,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108533,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108544,
+      "t": 161.3333333,
+      "leak": {
+        "t": 161.3333333,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 44383.8,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 128.2666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 129.1,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.816483731283546,
+            0.12561288173592977
+          ]
+        },
+        {
+          "t": 129.1,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 139.8666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 143.1333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.648104055599009,
+            0.03627597892051154
+          ]
+        },
+        {
+          "t": 146.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 150.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 150.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 156.4,
+          "manual": false,
+          "damage_display": true
+        }
+      ],
+      "skills": [],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108550,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108551,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108564,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108569,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108572,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108586,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108591,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108594,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108595,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108597,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108598,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108600,
+      "t": 142.6,
+      "leak": null,
+      "error": {
+        "t": 142.6,
+        "reason": "occupied or duplicate",
+        "action": {
+          "t": 142.6,
+          "op": "deploy",
+          "name": "イーサン",
+          "facing": "right",
+          "pos": [
+            5,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    }
+  ],
+  "release": [
+    {
+      "seed": 108524,
+      "t": 179.2666667,
+      "leak": {
+        "t": 179.2666667,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 40062.1,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 128.2666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 128.3333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.991069707956545,
+            0.15247226276254539
+          ]
+        },
+        {
+          "t": 128.3333333,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.991069707956545,
+            0.15247226276254539
+          ]
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 150.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 154.9333333,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 160.9333333,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108525,
+      "t": 184.7333333,
+      "leak": {
+        "t": 184.7333333,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 56544.2,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.010507440322885,
+            0.0
+          ]
+        },
+        {
+          "t": 129.1,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.010507440322885,
+            0.0
+          ]
+        },
+        {
+          "t": 139.9,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 140.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 141.6666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.010507440322885,
+            0.0
+          ]
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 146.7333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 150.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 156.9333333,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 162.9333333,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108527,
+      "t": 144.1,
+      "leak": null,
+      "error": {
+        "t": 144.1,
+        "reason": "stone tile",
+        "action": {
+          "t": 144.1,
+          "op": "device",
+          "value": "Stone",
+          "pos": [
+            6,
+            0
+          ]
+        }
+      },
+      "snapshot": null
+    },
+    {
+      "seed": 108529,
+      "t": 180.6666667,
+      "leak": {
+        "t": 180.6666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 56579.6,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.12717120056714,
+            0.0
+          ]
+        },
+        {
+          "t": 129.1,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.12717120056714,
+            0.0
+          ]
+        },
+        {
+          "t": 141.6666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.12717120056714,
+            0.0
+          ]
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 145.5,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 151.5,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 150.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 156.4,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 162.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 159.8666667,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 165.8666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108530,
+      "t": 234.8666667,
+      "leak": {
+        "t": 234.8666667,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 23141.8,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.165655684629553,
+            0.17933164378916247
+          ]
+        },
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 127.5,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.129173350207589,
+            0.13983745428526886
+          ]
+        },
+        {
+          "t": 139.1,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 139.9666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.0560023827372405,
+            0.14777276058663916
+          ]
+        },
+        {
+          "t": 139.9666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 146.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 153.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 159.0666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 165.0666667,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 188.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 192.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 195.1,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.031091665032445,
+            0.0047833330819145245
+          ]
+        },
+        {
+          "t": 195.1,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 207.0666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 207.1333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.015277733683991,
+            0.002350420566767844
+          ]
+        },
+        {
+          "t": 207.1333333,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 214.3,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "refresh"
+        },
+        {
+          "t": 214.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 216.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 218.6333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 219.1,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.015277733683991,
+            0.002350420566767844
+          ]
+        },
+        {
+          "t": 219.1,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 220.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 223.6333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 227.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 229.9333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ],
+        [
+          229.3,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108533,
+      "t": 190.5666667,
+      "leak": {
+        "t": 190.5666667,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 36321.6,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.165655684629553,
+            0.17933164378916247
+          ]
+        },
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 127.5,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.033488731532785,
+            0.03625344513602585
+          ]
+        },
+        {
+          "t": 139.1,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 139.9666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.013330029015844,
+            0.1070389399741389
+          ]
+        },
+        {
+          "t": 139.9666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 145.5,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 151.5,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 153.7333333,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 159.7333333,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 157.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 160.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 166.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 160.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 1,
+        "クロージャ": 3,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108544,
+      "t": 161.3333333,
+      "leak": {
+        "t": 161.3333333,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 44383.8,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 128.2666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 129.1,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.816483731283546,
+            0.12561288173592977
+          ]
+        },
+        {
+          "t": 129.1,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 139.8666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 143.1333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.648104055599009,
+            0.03627597892051154
+          ]
+        },
+        {
+          "t": 146.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 150.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 150.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 156.4,
+          "manual": false,
+          "damage_display": true
+        }
+      ],
+      "skills": [],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108550,
+      "t": 172.2,
+      "leak": {
+        "t": 172.2,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 62680.3,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.001394982053866,
+            0.0
+          ]
+        },
+        {
+          "t": 129.1,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.001394982053866,
+            0.0
+          ]
+        },
+        {
+          "t": 139.9,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 140.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 141.6666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.966066982053868,
+            0.0
+          ]
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 150.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 150.4,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 156.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 157.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "イーサン": 2,
+        "アスカロン": 5
+      }
+    },
+    {
+      "seed": 108551,
+      "t": 183.8,
+      "leak": {
+        "t": 183.8,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 57531.9,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 117.9,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.1258520646131425,
+            0.0
+          ]
+        },
+        {
+          "t": 130.7,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.1258520646131425,
+            0.0
+          ]
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 146.7333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 150.7666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.798479266968336,
+            0.0
+          ]
+        },
+        {
+          "t": 155.0666667,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 161.0666667,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 157.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108564,
+      "t": 160.3333333,
+      "leak": {
+        "t": 160.3333333,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 62086.4,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.007148597793784,
+            0.0
+          ]
+        },
+        {
+          "t": 129.1,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.007148597793784,
+            0.0
+          ]
+        },
+        {
+          "t": 139.9,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 140.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 141.6666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.007148597793784,
+            0.0
+          ]
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 150.4,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 156.4,
+          "manual": false,
+          "damage_display": true
+        }
+      ],
+      "skills": [],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108569,
+      "t": 208.4333333,
+      "leak": {
+        "t": 208.4333333,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 51408.3,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.152350579038282,
+            0.0
+          ]
+        },
+        {
+          "t": 129.3666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.152350579038282,
+            0.0
+          ]
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 143.6666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.107601781393481,
+            0.0
+          ]
+        },
+        {
+          "t": 153.7333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 157.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 162.1333333,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 168.1333333,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 192.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 195.3666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.0,
+            -0.5437086186065375
+          ]
+        },
+        {
+          "t": 195.3666667,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@4,-1"
+        },
+        {
+          "t": 208.1333333,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@4,-1",
+          "reason": "death"
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ]
+      ],
+      "hits_last_5s": {
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108572,
+      "t": 160.6,
+      "leak": {
+        "t": 160.6,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 64253.0,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 117.9,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.072963344705259,
+            0.0
+          ]
+        },
+        {
+          "t": 130.7,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.072963344705259,
+            0.0
+          ]
+        },
+        {
+          "t": 139.8666667,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 140.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 150.4,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 156.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 150.7666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.466907882649251,
+            0.0
+          ]
+        }
+      ],
+      "skills": [],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108586,
+      "t": 189.1666667,
+      "leak": {
+        "t": 189.1666667,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 37710.2,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.165655684629552,
+            0.17933164378916233
+          ]
+        },
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 127.5333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 127.6,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.075393399466814,
+            0.09244337134496663
+          ]
+        },
+        {
+          "t": 127.6,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.075393399466814,
+            0.09244337134496663
+          ]
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 154.6666666,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 160.6666666,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 2,
+        "イーサン": 2
+      }
+    },
+    {
+      "seed": 108591,
+      "t": 223.1666667,
+      "leak": {
+        "t": 223.1666667,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 28321.0,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.165655684629553,
+            0.17933164378916247
+          ]
+        },
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 127.5,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.12522581448599,
+            0.13556402369667261
+          ]
+        },
+        {
+          "t": 139.9,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.12522581448599,
+            0.13556402369667261
+          ]
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 155.7333333,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 161.7333333,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 178.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 181.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 185.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 188.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 192.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 195.1,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 196.7,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.0,
+            -0.11508684108513062
+          ]
+        },
+        {
+          "t": 199.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 206.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 207.0666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 207.9,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 209.5,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.0,
+            -0.11508684108513062
+          ]
+        },
+        {
+          "t": 209.5,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "refresh"
+        },
+        {
+          "t": 209.5,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 209.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 219.7666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        },
+        {
+          "t": 219.9333333,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@4,0"
+        },
+        {
+          "t": 221.4666667,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@4,0",
+          "reason": "death"
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ],
+        [
+          190.1,
+          "トラゴーディア"
+        ],
+        [
+          200.5,
+          "アスカロン"
+        ]
+      ],
+      "hits_last_5s": {
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108594,
+      "t": 180.0666667,
+      "leak": {
+        "t": 180.0666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 58811.0,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 117.9,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.132815268739719,
+            0.0
+          ]
+        },
+        {
+          "t": 130.7,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.132815268739719,
+            0.0
+          ]
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 150.7666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.850191268739716,
+            0.0
+          ]
+        },
+        {
+          "t": 155.7333333,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 161.7333333,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 19
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108595,
+      "t": 181.8,
+      "leak": {
+        "t": 181.8,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 39293.9,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 115.5666667,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.165655684629553,
+            0.17933164378916247
+          ]
+        },
+        {
+          "t": 115.5666667,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 127.5333333,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 127.6,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            5.086378338358134,
+            0.10408728945655643
+          ]
+        },
+        {
+          "t": 127.6,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 139.1,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "death"
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99377455749902,
+            0.15288839346138777
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 143.2333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 153.7333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 157.3333333,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 163.3333333,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 164.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 167.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 171.3333333,
+          "event": "ethan_bind",
+          "id": 60
+        },
+        {
+          "t": 172.4,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            7,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 172.4666667,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            6,
+            0
+          ],
+          "layers": 1,
+          "until": 178.4666667,
+          "manual": true,
+          "damage_display": false
+        },
+        {
+          "t": 174.8333333,
+          "event": "ethan_bind",
+          "id": 60
+        }
+      ],
+      "skills": [
+        [
+          163.7,
+          "イーサン"
+        ]
+      ],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108597,
+      "t": 160.5333333,
+      "leak": {
+        "t": 160.5333333,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 64253.0,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 117.9,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.028187074023179,
+            0.0
+          ]
+        },
+        {
+          "t": 130.7,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.028187074023179,
+            0.0
+          ]
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 150.4,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 156.4,
+          "manual": false,
+          "damage_display": true
+        },
+        {
+          "t": 150.7666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.460403609023169,
+            0.0
+          ]
+        }
+      ],
+      "skills": [],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108598,
+      "t": 163.2666667,
+      "leak": {
+        "t": 163.2666667,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 63514.1,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 19,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 117.9,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.019575730207584,
+            0.0
+          ]
+        },
+        {
+          "t": 130.7,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            5.019575730207584,
+            0.0
+          ]
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 19,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 146.7333333,
+          "event": "ethan_bind",
+          "id": 19
+        },
+        {
+          "t": 150.7666667,
+          "event": "burst",
+          "id": 19,
+          "pos": [
+            4.692202932562778,
+            0.0
+          ]
+        },
+        {
+          "t": 151.6,
+          "event": "slow",
+          "id": 19,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 157.6,
+          "manual": false,
+          "damage_display": true
+        }
+      ],
+      "skills": [],
+      "hits_last_5s": {
+        "アスカロン": 5,
+        "イーサン": 1
+      }
+    },
+    {
+      "seed": 108600,
+      "t": 161.9,
+      "leak": {
+        "t": 161.9,
+        "id": 60,
+        "name": "浪裏玄跳",
+        "hp": 38698.9,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "error": null,
+      "snapshot": null,
+      "control": [
+        {
+          "t": 116.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 116.3,
+          "event": "block",
+          "id": 60,
+          "name": "彷徨の檻@5,0"
+        },
+        {
+          "t": 128.3333333,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 140.3,
+          "event": "burst",
+          "id": 60,
+          "pos": [
+            4.99834411637684,
+            0.15359140251951384
+          ]
+        },
+        {
+          "t": 142.6,
+          "event": "unblock",
+          "id": 60,
+          "name": "彷徨の檻@5,0",
+          "reason": "retreat"
+        },
+        {
+          "t": 151.6,
+          "event": "slow",
+          "id": 60,
+          "pos": [
+            4,
+            0
+          ],
+          "layers": 1,
+          "until": 157.6,
+          "manual": false,
+          "damage_display": true
+        }
+      ],
+      "skills": [],
+      "hits_last_5s": {
+        "イーサン": 2,
+        "アスカロン": 5
+      }
+    }
+  ]
+}

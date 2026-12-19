@@ -1,0 +1,48 @@
+{
+ "steps": [
+  {
+   "id": "cat3",
+   "op": "device",
+   "card_x": 67,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "prep3",
+   "op": "run",
+   "ms": 1740
+  },
+  {
+   "id": "bag3",
+   "op": "skill",
+   "x": 940,
+   "y": 200
+  },
+  {
+   "id": "mark3",
+   "op": "shot",
+   "name": "mark3"
+  },
+  {
+   "id": "hit3",
+   "op": "run",
+   "ms": 5620
+  },
+  {
+   "id": "wave3",
+   "op": "shot",
+   "name": "wave3"
+  },
+  {
+   "id": "check_gate",
+   "op": "run",
+   "ms": 6510
+  },
+  {
+   "id": "end_gate",
+   "op": "shot",
+   "name": "end_gate"
+  }
+ ]
+}

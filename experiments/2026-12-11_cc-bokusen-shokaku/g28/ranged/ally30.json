@@ -1,0 +1,44 @@
+{
+  "panel_hz": 30,
+  "recent": {
+    "3": {
+      "errors": [],
+      "through": 113.55,
+      "kills": 14,
+      "nearest": 2.6233,
+      "damage": [],
+      "live": true
+    },
+    "4": {
+      "errors": [],
+      "through": 113.55,
+      "kills": 14,
+      "nearest": 2.6276,
+      "damage": [],
+      "live": true
+    },
+    "5": {
+      "errors": [],
+      "through": 117.99,
+      "kills": 15,
+      "nearest": 2.6846,
+      "damage": [],
+      "live": true
+    },
+    "6": {
+      "errors": [],
+      "through": 119.55,
+      "kills": 15,
+      "nearest": 2.4456,
+      "damage": [],
+      "live": true
+    }
+  },
+  "valid": 20,
+  "metrics": {
+    "n": 1946,
+    "kill_mae": 0.1814,
+    "dp_mae": 0.88849,
+    "slots": 0.95992
+  }
+}

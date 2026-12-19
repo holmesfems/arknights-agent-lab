@@ -1,0 +1,708 @@
+{
+ "options": {
+  "characterLimit": 8,
+  "maxLifePoint": 3,
+  "initialCost": 50,
+  "maxCost": 99,
+  "costIncreaseTime": 3.0,
+  "moveMultiplier": 0.5,
+  "steeringEnabled": true,
+  "isTrainingLevel": false,
+  "isHardTrainingLevel": false,
+  "isPredefinedCardsSelectable": false,
+  "maxPlayTime": -1.0,
+  "functionDisableMask": "NONE",
+  "configBlackBoard": null
+ },
+ "tiles": [
+  [
+   "tile_forbidden",
+   "tile_forbidden",
+   "tile_forbidden",
+   "tile_forbidden",
+   "tile_forbidden",
+   "tile_forbidden",
+   "tile_forbidden",
+   "tile_forbidden"
+  ],
+  [
+   "tile_end",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_start"
+  ],
+  [
+   "tile_end",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_start"
+  ],
+  [
+   "tile_end",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_start"
+  ],
+  [
+   "tile_forbidden",
+   "tile_forbidden",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_road",
+   "tile_start"
+  ],
+  [
+   "tile_forbidden",
+   "tile_forbidden",
+   "tile_forbidden",
+   "tile_forbidden",
+   "tile_forbidden",
+   "tile_forbidden",
+   "tile_forbidden",
+   "tile_forbidden"
+  ]
+ ],
+ "routes": [
+  [
+   [
+    7,
+    2
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  [
+   [
+    7,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  [
+   [
+    7,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  [
+   [
+    7,
+    2
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  [
+   [
+    7,
+    2
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  [
+   [
+    7,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  [
+   [
+    7,
+    3
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  [
+   [
+    7,
+    2
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  [
+   [
+    7,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  [
+   [
+    7,
+    2
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  [
+   [
+    7,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  [
+   [
+    7,
+    4
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  [
+   [
+    7,
+    2
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  [
+   [
+    7,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  [
+   [
+    7,
+    2
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  [
+   [
+    7,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  null,
+  [
+   [
+    7,
+    3
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  [
+   [
+    7,
+    4
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  [
+   [
+    7,
+    2
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  [
+   [
+    7,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  [
+   [
+    7,
+    4
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  [
+   [
+    7,
+    2
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  [
+   [
+    7,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  [
+   [
+    7,
+    2
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  [
+   [
+    7,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  [
+   [
+    7,
+    3
+   ],
+   [
+    0,
+    3
+   ]
+  ],
+  [
+   [
+    7,
+    4
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    0,
+    3
+   ]
+  ]
+ ],
+ "enemies": {
+  "enemy_1045_hammer": {
+   "maxHp": 10000,
+   "atk": 1000,
+   "def": 1000,
+   "magicResistance": 0.0,
+   "moveSpeed": 0.5,
+   "attackSpeed": 100.0,
+   "baseAttackTime": 3.5,
+   "name": "クラッシャー",
+   "skills": [
+    {
+     "prefabKey": "stuncombat",
+     "priority": 0,
+     "cooldown": 1.0,
+     "initCooldown": 1.0,
+     "spCost": 2,
+     "blackboard": [
+      {
+       "key": "stun",
+       "value": 7.0,
+       "valueStr": null
+      }
+     ]
+    }
+   ]
+  },
+  "enemy_1010_demon": {
+   "maxHp": 7500,
+   "atk": 600,
+   "def": 230,
+   "magicResistance": 50.0,
+   "moveSpeed": 0.85,
+   "attackSpeed": 100.0,
+   "baseAttackTime": 2.0,
+   "name": "サルカズ大剣士",
+   "skills": []
+  },
+  "enemy_1010_demon_2": {
+   "maxHp": 15000,
+   "atk": 750,
+   "def": 250,
+   "magicResistance": 50.0,
+   "moveSpeed": 0.85,
+   "attackSpeed": 100.0,
+   "baseAttackTime": 2.0,
+   "name": "サルカズ大剣隊長",
+   "skills": []
+  },
+  "enemy_1015_litamr_2": {
+   "maxHp": 3700,
+   "atk": 300,
+   "def": 500,
+   "magicResistance": 0.0,
+   "moveSpeed": 1.0,
+   "attackSpeed": 100.0,
+   "baseAttackTime": 2.0,
+   "name": "軽装隊長",
+   "skills": []
+  },
+  "enemy_1140_merhd_2": {
+   "maxHp": 3500,
+   "atk": 380,
+   "def": 0,
+   "magicResistance": 30.0,
+   "moveSpeed": 1.9,
+   "attackSpeed": 100.0,
+   "baseAttackTime": 1.5,
+   "name": "上級戦術猟犬",
+   "skills": []
+  }
+ },
+ "spawns": [
+  {
+   "frame": 150,
+   "fragment": 0,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 0
+  },
+  {
+   "frame": 240,
+   "fragment": 0,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 0
+  },
+  {
+   "frame": 420,
+   "fragment": 0,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 1
+  },
+  {
+   "frame": 510,
+   "fragment": 0,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 1
+  },
+  {
+   "frame": 660,
+   "fragment": 0,
+   "enemy": "enemy_1010_demon",
+   "route": 2
+  },
+  {
+   "frame": 660,
+   "fragment": 0,
+   "enemy": "enemy_1010_demon",
+   "route": 3
+  },
+  {
+   "frame": 1200,
+   "fragment": 1,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 4
+  },
+  {
+   "frame": 1290,
+   "fragment": 1,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 5
+  },
+  {
+   "frame": 1380,
+   "fragment": 1,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 4
+  },
+  {
+   "frame": 1440,
+   "fragment": 1,
+   "enemy": "enemy_1015_litamr_2",
+   "route": 6
+  },
+  {
+   "frame": 1470,
+   "fragment": 1,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 5
+  },
+  {
+   "frame": 1560,
+   "fragment": 1,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 4
+  },
+  {
+   "frame": 1650,
+   "fragment": 1,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 5
+  },
+  {
+   "frame": 1740,
+   "fragment": 1,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 4
+  },
+  {
+   "frame": 1830,
+   "fragment": 1,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 5
+  },
+  {
+   "frame": 2010,
+   "fragment": 2,
+   "enemy": "enemy_1010_demon",
+   "route": 7
+  },
+  {
+   "frame": 2010,
+   "fragment": 2,
+   "enemy": "enemy_1010_demon",
+   "route": 8
+  },
+  {
+   "frame": 2550,
+   "fragment": 3,
+   "enemy": "enemy_1010_demon",
+   "route": 9
+  },
+  {
+   "frame": 2550,
+   "fragment": 3,
+   "enemy": "enemy_1010_demon",
+   "route": 10
+  },
+  {
+   "frame": 2640,
+   "fragment": 3,
+   "enemy": "enemy_1015_litamr_2",
+   "route": 11
+  },
+  {
+   "frame": 3240,
+   "fragment": 4,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 12
+  },
+  {
+   "frame": 3240,
+   "fragment": 4,
+   "enemy": "enemy_1015_litamr_2",
+   "route": 18
+  },
+  {
+   "frame": 3270,
+   "fragment": 4,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 13
+  },
+  {
+   "frame": 3300,
+   "fragment": 4,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 12
+  },
+  {
+   "frame": 3330,
+   "fragment": 4,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 13
+  },
+  {
+   "frame": 3420,
+   "fragment": 4,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 14
+  },
+  {
+   "frame": 3450,
+   "fragment": 4,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 15
+  },
+  {
+   "frame": 3480,
+   "fragment": 4,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 14
+  },
+  {
+   "frame": 3510,
+   "fragment": 4,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 15
+  },
+  {
+   "frame": 3540,
+   "fragment": 4,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 14
+  },
+  {
+   "frame": 3570,
+   "fragment": 4,
+   "enemy": "enemy_1140_merhd_2",
+   "route": 15
+  },
+  {
+   "frame": 3600,
+   "fragment": 4,
+   "enemy": "enemy_1045_hammer",
+   "route": 17
+  },
+  {
+   "frame": 4200,
+   "fragment": 5,
+   "enemy": "enemy_1010_demon",
+   "route": 19
+  },
+  {
+   "frame": 4200,
+   "fragment": 5,
+   "enemy": "enemy_1010_demon",
+   "route": 20
+  },
+  {
+   "frame": 4200,
+   "fragment": 5,
+   "enemy": "enemy_1045_hammer",
+   "route": 21
+  },
+  {
+   "frame": 4800,
+   "fragment": 6,
+   "enemy": "enemy_1010_demon",
+   "route": 22
+  },
+  {
+   "frame": 4800,
+   "fragment": 6,
+   "enemy": "enemy_1010_demon",
+   "route": 23
+  },
+  {
+   "frame": 4980,
+   "fragment": 6,
+   "enemy": "enemy_1045_hammer",
+   "route": 26
+  },
+  {
+   "frame": 4980,
+   "fragment": 6,
+   "enemy": "enemy_1045_hammer",
+   "route": 27
+  },
+  {
+   "frame": 5160,
+   "fragment": 6,
+   "enemy": "enemy_1010_demon_2",
+   "route": 24
+  },
+  {
+   "frame": 5160,
+   "fragment": 6,
+   "enemy": "enemy_1010_demon_2",
+   "route": 25
+  }
+ ],
+ "source_sha256": [
+  "7b50fd977ba7ad72eb82a3650418c90213057c1960b6ecee736d629132eb63f2",
+  "b86071419c4b1b1011bf72b9261a16701ff1947ab7837172c2091be9148252d0"
+ ]
+}

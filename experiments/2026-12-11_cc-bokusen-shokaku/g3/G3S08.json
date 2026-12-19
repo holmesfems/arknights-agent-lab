@@ -1,0 +1,48 @@
+{
+  "trial": "G3S08",
+  "battle": "G3S08",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "s040_align",
+      72.818,
+      105.8
+    ],
+    [
+      "s292_approach",
+      136.371,
+      143.85
+    ],
+    [
+      "s326_align",
+      145.697,
+      153.0
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "s478_deploy_kaltsit",
+  "game_s": 210.81,
+  "last_seen_kills": 37,
+  "kills_at_s": 210.81,
+  "first_error": {
+    "id": "s508_wait",
+    "game_t": 210.81,
+    "error": "unlucky: enemies 37 < 40",
+    "cost": 7,
+    "deploy_left": 0,
+    "scene": "battle_paused"
+  },
+  "last_frame": 9818,
+  "screen": "fail_s508_wait.jpg",
+  "estimated_frames": [
+    [
+      "s508_wait",
+      9758
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,536 @@
+{
+ "parts": [
+  {
+   "part": "G3A14",
+   "offset": 0,
+   "input_hash": "a973a49d3c324e81308533283cca7a223337bd3c9c291d8ab760a2817455e11d",
+   "log_hash": "024c137837b1323566919f242d184c237516643bd16e29dfe95991076b97bbef",
+   "planned": 107,
+   "logged": 86,
+   "unexecuted": [
+    "second_drone",
+    "mag2",
+    "closure3",
+    "settle",
+    "to_pipe",
+    "pipe_dp2",
+    "decoy",
+    "aim",
+    "retreat_decoy",
+    "after_decoy",
+    "to_lower",
+    "lower154",
+    "reserve",
+    "ines_budget",
+    "ines_return",
+    "land",
+    "ines5",
+    "strike",
+    "upper160",
+    "pay_drone",
+    "cd164"
+   ]
+  },
+  {
+   "part": "G3A14b",
+   "offset": 143.99,
+   "input_hash": "a973a49d3c324e81308533283cca7a223337bd3c9c291d8ab760a2817455e11d",
+   "log_hash": "2dac79868a65c2e26e82180c31e7f4a692779a461a53b4bc1d166757156ac478",
+   "planned": 107,
+   "logged": 9,
+   "unexecuted": [
+    "to_lower",
+    "lower154",
+    "reserve",
+    "ines_budget",
+    "ines_return",
+    "land",
+    "ines5",
+    "strike",
+    "upper160",
+    "pay_drone",
+    "cd164"
+   ]
+  },
+  {
+   "part": "G3A14c",
+   "offset": 151.61,
+   "input_hash": "a973a49d3c324e81308533283cca7a223337bd3c9c291d8ab760a2817455e11d",
+   "log_hash": "7c23e2acf583f89e81b5513bcb01c8e123796c1344c02a114239dab8e1cf0198",
+   "planned": 107,
+   "logged": 8,
+   "unexecuted": [
+    "upper160",
+    "pay_drone",
+    "cd164"
+   ]
+  },
+  {
+   "part": "G3A14d",
+   "offset": 159.22,
+   "input_hash": "cc564abd299f9e5bc945afc9453a054ce518ec5bab164b169f984a07b165954b",
+   "log_hash": "bb8b29257fb0502e6a5a4f6550b49572675d06b27b1f7d0ac5564423f4250e79",
+   "planned": 106,
+   "logged": 2,
+   "unexecuted": []
+  },
+  {
+   "part": "G3A14e",
+   "offset": 163.38,
+   "input_hash": "79387d899f6f6669a3bd26b5800083bf2875eadb57cf8ce6e8cfca9685586b1b",
+   "log_hash": "e571a16524cd781e438f4f9eb9eb09c0f2de68c2302e55f1187ee8d69fa68964",
+   "planned": 108,
+   "logged": 2,
+   "unexecuted": []
+  },
+  {
+   "part": "G3A14f",
+   "offset": 167.54,
+   "input_hash": "3f8581751543e710ef09849b83cc6a7583aa8f375494ad516faacfb26bd1e949",
+   "log_hash": "5a97cdf8bf37dd0bed1f1981a1e9b1142e818e6e8cc6ae05ef4016dcab28e9a2",
+   "planned": 108,
+   "logged": 1,
+   "unexecuted": [
+    "hold168"
+   ]
+  },
+  {
+   "part": "G3A14g",
+   "offset": 167.54,
+   "input_hash": "f6868315daccf55a8eb37a5ad2928326086e0fa5cfda3f41060766e2e7378ef8",
+   "log_hash": "5cf7195d424ffcb4279d3a2062095922f9ff27927c214acbf3e6be9b1c138351",
+   "planned": 110,
+   "logged": 2,
+   "unexecuted": []
+  }
+ ],
+ "events": [
+  {
+   "t": 0.0,
+   "op": "deploy",
+   "name": "クロージャ",
+   "pos": [
+    2,
+    3
+   ],
+   "cost": 15,
+   "facing": "up"
+  },
+  {
+   "t": 0.0,
+   "op": "device",
+   "pos": [
+    2,
+    0
+   ],
+   "value": "Center",
+   "cost": 0
+  },
+  {
+   "t": 0.26,
+   "op": "skill",
+   "name": "クロージャ",
+   "slot": 2
+  },
+  {
+   "t": 2.63,
+   "op": "deploy",
+   "name": "バグパイプ",
+   "pos": [
+    3,
+    0
+   ],
+   "cost": 11,
+   "facing": "up"
+  },
+  {
+   "t": 3.09,
+   "op": "retreat",
+   "name": "バグパイプ"
+  },
+  {
+   "t": 3.09,
+   "op": "deploy",
+   "name": "イネス",
+   "pos": [
+    3,
+    0
+   ],
+   "cost": 9,
+   "facing": "down"
+  },
+  {
+   "t": 12.41,
+   "op": "skill",
+   "name": "イネス",
+   "slot": 2
+  },
+  {
+   "t": 15.92,
+   "op": "deploy",
+   "name": "ウァン",
+   "pos": [
+    1,
+    1
+   ],
+   "cost": 20,
+   "facing": "right"
+  },
+  {
+   "t": 19.0,
+   "op": "deploy",
+   "name": "トラゴーディア",
+   "pos": [
+    4,
+    1
+   ],
+   "cost": 15,
+   "facing": "right"
+  },
+  {
+   "t": 20.77,
+   "op": "device",
+   "pos": [
+    9,
+    5
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 22.43,
+   "op": "device",
+   "pos": [
+    2,
+    0
+   ],
+   "value": "ResetCenter",
+   "cost": 0
+  },
+  {
+   "t": 24.92,
+   "op": "device",
+   "pos": [
+    9,
+    5
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 28.97,
+   "op": "device",
+   "pos": [
+    9,
+    5
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 33.02,
+   "op": "device",
+   "pos": [
+    9,
+    5
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 34.93,
+   "op": "skill",
+   "name": "トラゴーディア",
+   "slot": 3
+  },
+  {
+   "t": 37.19,
+   "op": "device",
+   "pos": [
+    9,
+    3
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 41.24,
+   "op": "device",
+   "pos": [
+    9,
+    3
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 46.5,
+   "op": "skill",
+   "name": "イネス",
+   "slot": 2
+  },
+  {
+   "t": 51.59,
+   "op": "device",
+   "pos": [
+    7,
+    2
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 57.52,
+   "op": "deploy",
+   "name": "マゼラン",
+   "pos": [
+    2,
+    2
+   ],
+   "cost": 11,
+   "facing": "up"
+  },
+  {
+   "t": 62.52,
+   "op": "device",
+   "pos": [
+    2,
+    0
+   ],
+   "value": "ResetCenter",
+   "cost": 0
+  },
+  {
+   "t": 70.97,
+   "op": "skill",
+   "name": "クロージャ",
+   "slot": 2
+  },
+  {
+   "t": 75.96,
+   "op": "skill",
+   "name": "マゼラン",
+   "slot": 1
+  },
+  {
+   "t": 78.98,
+   "op": "skill",
+   "name": "イネス",
+   "slot": 2
+  },
+  {
+   "t": 85.96,
+   "op": "deploy",
+   "name": "マントラ",
+   "pos": [
+    2,
+    1
+   ],
+   "cost": 40,
+   "facing": "right"
+  },
+  {
+   "t": 88.0,
+   "op": "device",
+   "pos": [
+    0,
+    4
+   ],
+   "value": "Knife",
+   "cost": 20
+  },
+  {
+   "t": 90.5,
+   "op": "device",
+   "pos": [
+    6,
+    0
+   ],
+   "value": "Highland",
+   "cost": 0
+  },
+  {
+   "t": 95.8,
+   "op": "skill",
+   "name": "マントラ",
+   "slot": 3
+  },
+  {
+   "t": 105.3,
+   "op": "skill",
+   "name": "トラゴーディア",
+   "slot": 3
+  },
+  {
+   "t": 107.29,
+   "op": "device",
+   "pos": [
+    7,
+    3
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 113.55,
+   "op": "device",
+   "pos": [
+    9,
+    5
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 117.99,
+   "op": "device",
+   "pos": [
+    9,
+    5
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 119.55,
+   "op": "skill",
+   "name": "イネス",
+   "slot": 2
+  },
+  {
+   "t": 119.66,
+   "op": "retreat",
+   "name": "イネス"
+  },
+  {
+   "t": 122.43,
+   "op": "device",
+   "pos": [
+    9,
+    5
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 126.87,
+   "op": "device",
+   "pos": [
+    9,
+    3
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 131.31,
+   "op": "device",
+   "pos": [
+    9,
+    3
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 135.75,
+   "op": "device",
+   "pos": [
+    9,
+    3
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 144.1,
+   "op": "skill",
+   "name": "マゼラン",
+   "slot": 1
+  },
+  {
+   "t": 144.21,
+   "op": "skill",
+   "name": "クロージャ",
+   "slot": 2
+  },
+  {
+   "t": 149.52,
+   "op": "deploy",
+   "name": "バグパイプ",
+   "pos": [
+    7,
+    1
+   ],
+   "cost": 16,
+   "facing": "up"
+  },
+  {
+   "t": 151.29,
+   "op": "retreat",
+   "name": "バグパイプ"
+  },
+  {
+   "t": 154.44,
+   "op": "device",
+   "pos": [
+    7,
+    0
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "op": "deploy",
+   "name": "イネス",
+   "pos": [
+    5,
+    0
+   ],
+   "facing": "left",
+   "t": 155.87
+  },
+  {
+   "t": 156.07,
+   "op": "skill",
+   "name": "イネス",
+   "slot": 2
+  },
+  {
+   "t": 159.22,
+   "op": "device",
+   "pos": [
+    6,
+    1
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 163.38,
+   "op": "device",
+   "pos": [
+    5,
+    0
+   ],
+   "value": "Stone",
+   "cost": 2
+  },
+  {
+   "t": 167.54,
+   "op": "device",
+   "pos": [
+    8,
+    0
+   ],
+   "value": "Stone",
+   "cost": 2
+  }
+ ],
+ "failed": [
+  "air_dp",
+  "strike",
+  "upper164",
+  "hold172"
+ ]
+}

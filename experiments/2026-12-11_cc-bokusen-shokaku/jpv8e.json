@@ -1,0 +1,48 @@
+{
+ "steps": [
+  {
+   "id": "a25",
+   "op": "device",
+   "card_x": 1525,
+   "tx": 440,
+   "ty": 590,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "a26",
+   "op": "withdraw_token",
+   "x": 750,
+   "y": 352
+  },
+  {
+   "id": "a27",
+   "op": "until",
+   "cost": 12,
+   "timeout": 10
+  },
+  {
+   "id": "a28",
+   "op": "retreat",
+   "x": 640,
+   "y": 451
+  },
+  {
+   "id": "a29",
+   "op": "device",
+   "card_x": 1520,
+   "tx": 840,
+   "ty": 463,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "a30",
+   "op": "shot",
+   "name": "placed"
+  },
+  {
+   "id": "stamp",
+   "op": "run",
+   "ms": 3000
+  }
+ ]
+}

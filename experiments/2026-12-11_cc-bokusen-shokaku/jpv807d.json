@@ -1,0 +1,22 @@
+{
+ "steps": [
+  {
+   "id": "knife2",
+   "op": "device",
+   "card_x": 1385,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "extract2",
+   "op": "run",
+   "ms": 2550
+  },
+  {
+   "id": "preashret",
+   "op": "shot",
+   "name": "preashret"
+  }
+ ]
+}

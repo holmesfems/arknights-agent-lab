@@ -1,0 +1,135 @@
+{
+ "audit": [
+  {
+   "name": "マントラ",
+   "indices": [
+    24,
+    27
+   ],
+   "raw": [
+    85.5,
+    94.49
+   ],
+   "gauge": [
+    85.48468468468468,
+    94.45405405405405
+   ],
+   "ready": true,
+   "frames": [
+    [
+     "G3A16",
+     4677
+    ],
+    [
+     "G3A16",
+     5210
+    ]
+   ],
+   "required": 9,
+   "missing": 0.01,
+   "aligned": [
+    85.4666667,
+    94.4666667
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "part": "G3A16",
+   "offset": 0,
+   "input_hash": "e5d685bc070a28ebfa7bfe76193224278fe71603e10b1682fbb84d14d274d8f4",
+   "log_hash": "59b5ea4c3c6cace9be7e8f6a048a91ae961944437654b74391bb48f42540202a",
+   "planned": 123,
+   "logged": 89,
+   "unexecuted": [
+    "mag2",
+    "closure3",
+    "to_mag2",
+    "to_pipe",
+    "pipe_dp2",
+    "decoy",
+    "aim",
+    "retreat_decoy",
+    "after_decoy",
+    "to_lower",
+    "lower154",
+    "reserve",
+    "ines_budget",
+    "ines_return",
+    "land",
+    "ines5",
+    "strike",
+    "upper160",
+    "pay_drone",
+    "third_drone",
+    "cd164",
+    "below_monkey",
+    "check_wave",
+    "wait_right",
+    "remove_right",
+    "replace168",
+    "next",
+    "remove172",
+    "replace172",
+    "to_mantra2",
+    "mantra2",
+    "to176",
+    "trago3",
+    "print180"
+   ]
+  },
+  {
+   "part": "G3A16b",
+   "offset": 141.32,
+   "input_hash": "be2d7e126a9a3bd222fb3f3c9c6fbebe161844353eb7a33acb2b3d48d8eb1d0b",
+   "log_hash": "ea4c940b3271967cbbf2b4df8cb8c45fbf6e6986e505fed4c6aaaff1c12a27e5",
+   "planned": 124,
+   "logged": 11,
+   "unexecuted": [
+    "to_lower",
+    "lower154",
+    "reserve",
+    "ines_budget",
+    "ines_return",
+    "land",
+    "ines5",
+    "strike",
+    "upper160",
+    "pay_drone",
+    "third_drone",
+    "cd164",
+    "below_monkey",
+    "check_wave",
+    "wait_right",
+    "remove_right",
+    "replace168",
+    "next",
+    "remove172",
+    "replace172",
+    "to_mantra2",
+    "mantra2",
+    "to176",
+    "trago3",
+    "print180"
+   ]
+  },
+  {
+   "part": "G3A16c",
+   "offset": 152.79,
+   "input_hash": "be2d7e126a9a3bd222fb3f3c9c6fbebe161844353eb7a33acb2b3d48d8eb1d0b",
+   "log_hash": "70718d3e10c1c4094d96a7e8769b0a7d6884fa73d6a9a699d93988764d772279",
+   "planned": 124,
+   "logged": 18,
+   "unexecuted": [
+    "remove172",
+    "replace172",
+    "to_mantra2",
+    "mantra2",
+    "to176",
+    "trago3",
+    "print180"
+   ]
+  }
+ ],
+ "last": 172.45
+}

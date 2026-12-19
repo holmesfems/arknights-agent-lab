@@ -1,0 +1,34 @@
+{
+  "trial": "G3A30b",
+  "battle": "G3A30",
+  "arguments": [
+    "--from",
+    "dp_wave2d",
+    "--to",
+    "wait_closure"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "check139",
+      130.072,
+      139.5
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "wait_closure",
+  "game_s": 141.32,
+  "last_seen_kills": 19,
+  "kills_at_s": 141.32,
+  "first_error": null,
+  "last_frame": 623,
+  "screen": "end.jpg",
+  "estimated_frames": [
+    [
+      "stamp140",
+      516
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,343 @@
+{
+ "steps": [
+  {
+   "id": "bag2",
+   "op": "deploy",
+   "card_x": 944,
+   "tx": 1031,
+   "ty": 221,
+   "dir": "right"
+  },
+  {
+   "id": "field_bag2",
+   "op": "shot",
+   "name": "field_bag2"
+  },
+  {
+   "id": "cat3_ready",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 127.42,
+    "range": [
+     123.1,
+     127.29
+    ]
+   }
+  },
+  {
+   "id": "cat3",
+   "op": "device",
+   "card_x": 191,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "mark_cat3",
+   "op": "shot",
+   "name": "mark_cat3"
+  },
+  {
+   "id": "block19",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 128.54,
+    "range": [
+     127.15,
+     127.89
+    ]
+   }
+  },
+  {
+   "id": "bag3",
+   "op": "skill",
+   "x": 939,
+   "y": 200,
+   "wait_ready_ms": 2800
+  },
+  {
+   "id": "s3_holds",
+   "op": "shot",
+   "name": "s3_holds"
+  },
+  {
+   "id": "m2_ready",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 132.47,
+    "range": [
+     127.9,
+     132.9
+    ]
+   }
+  },
+  {
+   "id": "m2",
+   "op": "skill",
+   "x": 955,
+   "y": 362
+  },
+  {
+   "id": "bag_lag",
+   "op": "run",
+   "ms": 164
+  },
+  {
+   "id": "bag2_swing",
+   "op": "run",
+   "ms": 110
+  },
+  {
+   "id": "asc_lag",
+   "op": "run",
+   "ms": 1256
+  },
+  {
+   "id": "as2",
+   "op": "skill",
+   "x": 960,
+   "y": 265
+  },
+  {
+   "id": "aoe",
+   "op": "run",
+   "ms": 665
+  },
+  {
+   "id": "after_jump",
+   "op": "shot",
+   "name": "after_jump"
+  },
+  {
+   "id": "bag_until",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 136.25,
+    "range": [
+     134.4,
+     136.22
+    ]
+   }
+  },
+  {
+   "id": "aim_bag",
+   "op": "shot",
+   "name": "aim_bag"
+  },
+  {
+   "id": "bag_ret",
+   "op": "retreat",
+   "x": 938,
+   "y": 201
+  },
+  {
+   "id": "flag_hand",
+   "op": "shot",
+   "name": "flag_hand"
+  },
+  {
+   "id": "bag_refund_ok",
+   "op": "until",
+   "cost": 13,
+   "timeout": 0.07
+  },
+  {
+   "id": "myrtle2",
+   "op": "deploy",
+   "card_x": 506,
+   "tx": 1140,
+   "ty": 450,
+   "dir": "right"
+  },
+  {
+   "id": "flag2",
+   "op": "skill",
+   "x": 1081,
+   "y": 446
+  },
+  {
+   "id": "printed_flag",
+   "op": "shot",
+   "name": "printed_flag"
+  },
+  {
+   "id": "aim_credit",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 139.35,
+    "range": [
+     134,
+     138.99
+    ]
+   }
+  },
+  {
+   "id": "mantra_ready",
+   "op": "shot",
+   "name": "mantra_ready"
+  },
+  {
+   "id": "mantra_checkpoint",
+   "op": "shot",
+   "name": "mantra_checkpoint"
+  },
+  {
+   "id": "mantra_ret",
+   "op": "retreat",
+   "x": 960,
+   "y": 351
+  },
+  {
+   "id": "ethan_hand",
+   "op": "shot",
+   "name": "ethan_hand"
+  },
+  {
+   "id": "ethan_credit",
+   "op": "until",
+   "cost": 13,
+   "timeout": 5.7
+  },
+  {
+   "id": "ethan",
+   "op": "deploy",
+   "card_x": 1084,
+   "tx": 936,
+   "ty": 222,
+   "dir": "left"
+  },
+  {
+   "id": "ethan_in",
+   "op": "shot",
+   "name": "ethan_in"
+  },
+  {
+   "id": "stamp4",
+   "op": "run",
+   "ms": 1710
+  },
+  {
+   "id": "field4",
+   "op": "shot",
+   "name": "field4"
+  },
+  {
+   "id": "flag_active",
+   "op": "shot",
+   "name": "flag_active"
+  },
+  {
+   "id": "flag_end",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 144.75,
+    "range": [
+     141.2,
+     144.65
+    ]
+   }
+  },
+  {
+   "id": "flag_ret",
+   "op": "retreat",
+   "x": 1088,
+   "y": 452
+  },
+  {
+   "id": "next_hand",
+   "op": "shot",
+   "name": "next_hand"
+  },
+  {
+   "id": "texas2_dp",
+   "op": "until",
+   "cost": 8,
+   "timeout": 2.7
+  },
+  {
+   "id": "texas2",
+   "op": "deploy",
+   "card_x": 782,
+   "tx": 747,
+   "ty": 227,
+   "dir": "right"
+  },
+  {
+   "id": "texas2_tile",
+   "op": "shot",
+   "name": "texas2_tile"
+  },
+  {
+   "id": "stun_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 154.48,
+    "range": [
+     144.2,
+     149.49
+    ]
+   }
+  },
+  {
+   "id": "texas_stun",
+   "op": "skill",
+   "x": 628,
+   "y": 199,
+   "wait_ready_ms": 2100
+  },
+  {
+   "id": "texas_cast",
+   "op": "shot",
+   "name": "texas_cast"
+  },
+  {
+   "id": "to_ash",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 157.18,
+    "range": [
+     154.25,
+     157.14
+    ]
+   }
+  },
+  {
+   "id": "stun_end",
+   "op": "retreat",
+   "x": 646,
+   "y": 192
+  },
+  {
+   "id": "ash_ready",
+   "op": "shot",
+   "name": "ash_ready"
+  },
+  {
+   "id": "ash2_dp",
+   "op": "until",
+   "cost": 11,
+   "timeout": 7
+  },
+  {
+   "id": "silver2_ready",
+   "op": "shot",
+   "name": "silver2_ready"
+  }
+ ]
+}

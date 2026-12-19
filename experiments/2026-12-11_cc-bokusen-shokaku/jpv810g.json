@@ -1,0 +1,44 @@
+{
+ "steps": [
+  {
+   "id": "cat3_again",
+   "op": "device",
+   "card_x": 69,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "bag3",
+   "op": "skill",
+   "x": 938,
+   "y": 200
+  },
+  {
+   "id": "asc3",
+   "op": "skill",
+   "x": 961,
+   "y": 264
+  },
+  {
+   "id": "burst",
+   "op": "run",
+   "ms": 6190
+  },
+  {
+   "id": "bird2_check",
+   "op": "shot",
+   "name": "bird2_check"
+  },
+  {
+   "id": "loss",
+   "op": "run",
+   "ms": 8070
+  },
+  {
+   "id": "status",
+   "op": "shot",
+   "name": "status"
+  }
+ ]
+}

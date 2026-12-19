@@ -1,0 +1,41 @@
+{
+  "name": "astra-seven-live",
+  "steps": [
+    {
+      "id": "budget3",
+      "op": "until",
+      "cost": -3,
+      "timeout": 6
+    },
+    {
+      "expect": {
+        "deploy_left": 4
+      },
+      "id": "withdraw_center_side",
+      "op": "withdraw_token",
+      "x": 539,
+      "y": 189,
+      "shot": "after_center"
+    },
+    {
+      "id": "side96",
+      "op": "device",
+      "card_x": 929,
+      "tx": 665,
+      "ty": 245,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "shot": "after_side",
+      "lab_pos": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "observe_side",
+      "op": "run",
+      "ms": 550,
+      "shot": "side_generated"
+    }
+  ]
+}

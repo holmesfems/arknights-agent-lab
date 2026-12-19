@@ -1,0 +1,33 @@
+{
+  "trial": "G3A22b",
+  "battle": "G3A22",
+  "arguments": [
+    "--from",
+    "third_drone"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "check_wave",
+  "game_s": 7.65,
+  "last_seen_kills": 22,
+  "kills_at_s": 4.33,
+  "first_error": {
+    "id": "wait_right",
+    "game_t": 7.65,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 489,
+  "screen": "fail_wait_right.jpg",
+  "estimated_frames": [
+    [
+      "wait_right",
+      429
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

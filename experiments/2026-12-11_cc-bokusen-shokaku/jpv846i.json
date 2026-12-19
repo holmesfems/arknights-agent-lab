@@ -1,0 +1,70 @@
+{
+ "steps": [
+  {
+   "id": "cut4_dp",
+   "op": "until",
+   "cost": 20,
+   "timeout": 4.21
+  },
+  {
+   "id": "knife4",
+   "op": "device",
+   "card_x": 1235,
+   "tx": 414,
+   "ty": 685,
+   "expect_cost_drop": true,
+   "drag_ms": 878
+  },
+  {
+   "id": "cut4_check",
+   "op": "shot",
+   "name": "cut4_check"
+  },
+  {
+   "id": "cat4",
+   "op": "device",
+   "card_x": 195,
+   "tx": 1032,
+   "ty": 209,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "confirm",
+   "op": "run",
+   "ms": 1020
+  },
+  {
+   "id": "lured4",
+   "op": "shot",
+   "name": "lured4"
+  },
+  {
+   "id": "pre5",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 179.08,
+    "range": [
+     172.0,
+     178.97
+    ]
+   }
+  },
+  {
+   "id": "pre_fifth",
+   "op": "shot",
+   "name": "pre_fifth"
+  },
+  {
+   "id": "print5",
+   "op": "run",
+   "ms": 4120
+  },
+  {
+   "id": "fifth",
+   "op": "shot",
+   "name": "fifth"
+  }
+ ]
+}

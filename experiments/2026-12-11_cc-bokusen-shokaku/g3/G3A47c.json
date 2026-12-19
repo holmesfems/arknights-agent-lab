@@ -1,0 +1,33 @@
+{
+  "trial": "G3A47c",
+  "battle": "G3A47",
+  "arguments": [
+    "--from",
+    "cashC"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "cashC",
+  "game_s": 2.87,
+  "last_seen_kills": 21,
+  "kills_at_s": 0.0,
+  "first_error": {
+    "id": "ines_budget",
+    "game_t": 2.87,
+    "error": "battle exited during wait",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 277,
+  "screen": "fail_ines_budget.jpg",
+  "estimated_frames": [
+    [
+      "ines_budget",
+      217
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

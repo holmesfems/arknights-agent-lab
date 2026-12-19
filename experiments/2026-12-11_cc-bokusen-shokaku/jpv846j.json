@@ -1,0 +1,26 @@
+{
+ "steps": [
+  {
+   "id": "credit_flame",
+   "op": "until",
+   "cost": 3,
+   "timeout": 5.07
+  },
+  {
+   "id": "pre_flame",
+   "op": "shot",
+   "name": "pre_flame"
+  },
+  {
+   "id": "ash_exit2",
+   "op": "retreat",
+   "x": 645,
+   "y": 190
+  },
+  {
+   "id": "closure_hand",
+   "op": "shot",
+   "name": "closure_hand"
+  }
+ ]
+}

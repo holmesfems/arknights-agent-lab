@@ -1,0 +1,314 @@
+[
+  [
+    "first_clear_136",
+    85.48,
+    8,
+    "INVALID",
+    [
+      {
+        "t": 85.48,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 85.48,
+          "op": "deploy",
+          "name": "マントラ",
+          "pos": [
+            2,
+            1
+          ],
+          "cost": 40,
+          "facing": "right"
+        }
+      }
+    ],
+    []
+  ],
+  [
+    "second_clear_459",
+    85.48,
+    8,
+    "INVALID",
+    [
+      {
+        "t": 85.48,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 85.48,
+          "op": "deploy",
+          "name": "マントラ",
+          "pos": [
+            2,
+            1
+          ],
+          "cost": 40,
+          "facing": "right"
+        }
+      }
+    ],
+    []
+  ],
+  [
+    "adaptive_policy_729",
+    85.48,
+    8,
+    "INVALID",
+    [
+      {
+        "t": 85.48,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 85.48,
+          "op": "deploy",
+          "name": "マントラ",
+          "pos": [
+            2,
+            1
+          ],
+          "cost": 40,
+          "facing": "right"
+        }
+      }
+    ],
+    []
+  ],
+  [
+    "adaptive_policy_853",
+    85.48,
+    8,
+    "INVALID",
+    [
+      {
+        "t": 85.48,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 85.48,
+          "op": "deploy",
+          "name": "マントラ",
+          "pos": [
+            2,
+            1
+          ],
+          "cost": 40,
+          "facing": "right"
+        }
+      }
+    ],
+    []
+  ],
+  [
+    "adaptive_policy_874",
+    85.48,
+    8,
+    "INVALID",
+    [
+      {
+        "t": 85.48,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 85.48,
+          "op": "deploy",
+          "name": "マントラ",
+          "pos": [
+            2,
+            1
+          ],
+          "cost": 40,
+          "facing": "right"
+        }
+      }
+    ],
+    []
+  ],
+  [
+    "hp_fast_935",
+    85.48,
+    8,
+    "INVALID",
+    [
+      {
+        "t": 85.48,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 85.48,
+          "op": "deploy",
+          "name": "マントラ",
+          "pos": [
+            2,
+            1
+          ],
+          "cost": 40,
+          "facing": "right"
+        }
+      }
+    ],
+    []
+  ],
+  [
+    "hp_fast_939",
+    85.48,
+    8,
+    "INVALID",
+    [
+      {
+        "t": 85.48,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 85.48,
+          "op": "deploy",
+          "name": "マントラ",
+          "pos": [
+            2,
+            1
+          ],
+          "cost": 40,
+          "facing": "right"
+        }
+      }
+    ],
+    []
+  ],
+  [
+    "hp_fast_980",
+    85.48,
+    8,
+    "INVALID",
+    [
+      {
+        "t": 85.48,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 85.48,
+          "op": "deploy",
+          "name": "マントラ",
+          "pos": [
+            2,
+            1
+          ],
+          "cost": 40,
+          "facing": "right"
+        }
+      }
+    ],
+    []
+  ],
+  [
+    "two_routes_474",
+    85.48,
+    8,
+    "INVALID",
+    [
+      {
+        "t": 85.48,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 85.48,
+          "op": "deploy",
+          "name": "マントラ",
+          "pos": [
+            2,
+            1
+          ],
+          "cost": 40,
+          "facing": "right"
+        }
+      }
+    ],
+    []
+  ],
+  [
+    "two_routes_1146",
+    85.48,
+    8,
+    "INVALID",
+    [
+      {
+        "t": 85.48,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 85.48,
+          "op": "deploy",
+          "name": "マントラ",
+          "pos": [
+            2,
+            1
+          ],
+          "cost": 40,
+          "facing": "right"
+        }
+      }
+    ],
+    []
+  ],
+  [
+    "frames_729",
+    85.4666667,
+    8,
+    "INVALID",
+    [
+      {
+        "t": 85.4666667,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 85.4666667,
+          "op": "deploy",
+          "name": "マントラ",
+          "pos": [
+            2,
+            1
+          ],
+          "cost": 40,
+          "facing": "right"
+        }
+      }
+    ],
+    []
+  ],
+  [
+    "frames_1266",
+    85.4666667,
+    8,
+    "INVALID",
+    [
+      {
+        "t": 85.4666667,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 85.4666667,
+          "op": "deploy",
+          "name": "マントラ",
+          "pos": [
+            2,
+            1
+          ],
+          "cost": 40,
+          "facing": "right"
+        }
+      }
+    ],
+    []
+  ],
+  [
+    "cross_Model_1201",
+    85.4666667,
+    8,
+    "INVALID",
+    [
+      {
+        "t": 85.4666667,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 85.4666667,
+          "op": "deploy",
+          "name": "マントラ",
+          "pos": [
+            2,
+            1
+          ],
+          "cost": 40,
+          "facing": "right"
+        }
+      }
+    ],
+    []
+  ]
+]

@@ -1,0 +1,14 @@
+{
+ "steps": [
+  {
+   "id": "check_exit",
+   "op": "run",
+   "ms": 7750
+  },
+  {
+   "id": "gate4",
+   "op": "shot",
+   "name": "gate4"
+  }
+ ]
+}

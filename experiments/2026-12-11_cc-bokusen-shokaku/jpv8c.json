@@ -1,0 +1,68 @@
+{
+ "steps": [
+  {
+   "id": "a14",
+   "op": "deploy",
+   "card_x": 509,
+   "tx": 936,
+   "ty": 222,
+   "dir": "right"
+  },
+  {
+   "id": "a15",
+   "op": "skill",
+   "x": 839,
+   "y": 195
+  },
+  {
+   "id": "a16",
+   "op": "until",
+   "cost": 5,
+   "timeout": 3
+  },
+  {
+   "id": "a17",
+   "op": "shot",
+   "name": "hand"
+  },
+  {
+   "id": "a18",
+   "op": "deploy",
+   "card_x": 365,
+   "tx": 839,
+   "ty": 452,
+   "dir": "right"
+  },
+  {
+   "id": "a19",
+   "op": "run",
+   "ms": 230
+  },
+  {
+   "id": "a20",
+   "op": "retreat",
+   "x": 749,
+   "y": 450
+  },
+  {
+   "id": "a21",
+   "op": "until",
+   "cost": 23,
+   "timeout": 6
+  },
+  {
+   "id": "a22",
+   "op": "deploy",
+   "card_x": 1383,
+   "tx": 937,
+   "ty": 350,
+   "dir": "up"
+  },
+  {
+   "id": "knife_wait",
+   "op": "until",
+   "cost": 17,
+   "timeout": 5
+  }
+ ]
+}

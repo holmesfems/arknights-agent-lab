@@ -1,0 +1,33 @@
+{
+  "trial": "G3A43c",
+  "battle": "G3A43",
+  "arguments": [
+    "--from",
+    "bird6_dp"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": null,
+  "game_s": 4.65,
+  "last_seen_kills": 19,
+  "kills_at_s": 4.65,
+  "first_error": {
+    "id": "bird6_dp",
+    "game_t": 4.65,
+    "error": "condition timeout",
+    "cost": -4,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 278,
+  "screen": "fail_bird6_dp.jpg",
+  "estimated_frames": [
+    [
+      "bird6_dp",
+      218
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

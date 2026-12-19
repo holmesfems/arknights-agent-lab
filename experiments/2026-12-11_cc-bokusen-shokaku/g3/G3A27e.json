@@ -1,0 +1,45 @@
+{
+  "trial": "G3A27e",
+  "battle": "G3A27",
+  "arguments": [
+    "--from",
+    "stamp140",
+    "--to",
+    "after_decoy"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to_pipe",
+      143.506,
+      149.13
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "to_mag2",
+  "game_s": 149.13,
+  "last_seen_kills": 18,
+  "kills_at_s": 149.13,
+  "first_error": {
+    "id": "to_pipe",
+    "game_t": 149.13,
+    "error": "deploy_left expected 4, got 7",
+    "cost": 4,
+    "deploy_left": 7,
+    "scene": "battle_paused"
+  },
+  "last_frame": 637,
+  "screen": "fail_to_pipe.jpg",
+  "estimated_frames": [
+    [
+      "stamp140",
+      166
+    ],
+    [
+      "to_pipe",
+      577
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

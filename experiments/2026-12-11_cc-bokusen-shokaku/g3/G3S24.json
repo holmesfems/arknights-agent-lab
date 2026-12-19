@@ -1,0 +1,32 @@
+{
+  "trial": "G3S24",
+  "battle": "G3S24",
+  "arguments": [
+    "--retry"
+  ],
+  "initial_clock": "battle",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "s016_run_3500",
+  "game_s": 15.98,
+  "last_seen_kills": 0,
+  "kills_at_s": 15.98,
+  "first_error": {
+    "id": "knife_budget",
+    "game_t": 15.98,
+    "error": "condition timeout",
+    "cost": 11,
+    "deploy_left": 0,
+    "scene": "battle_paused"
+  },
+  "last_frame": 1607,
+  "screen": "fail_knife_budget.jpg",
+  "estimated_frames": [
+    [
+      "knife_budget",
+      1547
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

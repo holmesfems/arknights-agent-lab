@@ -1,0 +1,14 @@
+{
+ "steps": [
+  {
+   "id": "lane",
+   "op": "run",
+   "ms": 4200
+  },
+  {
+   "id": "lane_end",
+   "op": "shot",
+   "name": "lane_end"
+  }
+ ]
+}

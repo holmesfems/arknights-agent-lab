@@ -1,0 +1,49 @@
+{
+ "steps": [
+  {
+   "id": "after_camp",
+   "op": "run",
+   "ms": 4540
+  },
+  {
+   "id": "stamp4",
+   "op": "shot",
+   "name": "stamp4"
+  },
+  {
+   "id": "get_flag",
+   "op": "until",
+   "cost": 5,
+   "timeout": 10
+  },
+  {
+   "id": "hand",
+   "op": "shot",
+   "name": "hand"
+  },
+  {
+   "id": "m2_flag",
+   "op": "deploy",
+   "card_x": 361,
+   "tx": 1140,
+   "ty": 450,
+   "dir": "right"
+  },
+  {
+   "id": "flag2",
+   "op": "skill",
+   "x": 1080,
+   "y": 444
+  },
+  {
+   "id": "test_flag",
+   "op": "run",
+   "ms": 6600
+  },
+  {
+   "id": "outcome",
+   "op": "shot",
+   "name": "outcome"
+  }
+ ]
+}

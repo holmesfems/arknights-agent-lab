@@ -1,0 +1,35 @@
+{
+  "trial": "G3A23d",
+  "battle": "G3A23",
+  "arguments": [
+    "--from",
+    "below_monkey",
+    "--to",
+    "wait_right"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "check_wave",
+  "game_s": 4.1,
+  "last_seen_kills": 21,
+  "kills_at_s": 0.78,
+  "first_error": {
+    "id": "wait_right",
+    "game_t": 4.1,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 319,
+  "screen": "fail_wait_right.jpg",
+  "estimated_frames": [
+    [
+      "wait_right",
+      259
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

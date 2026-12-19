@@ -1,0 +1,21 @@
+{
+  "trial": "G3S19c",
+  "battle": "G3S19",
+  "arguments": [
+    "--from",
+    "watch"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "plan_end",
+  "last_ok": "watch",
+  "game_s": 9.0,
+  "last_seen_kills": 56,
+  "kills_at_s": 9.0,
+  "first_error": null,
+  "last_frame": 409,
+  "screen": "end.jpg",
+  "estimated_frames": [],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

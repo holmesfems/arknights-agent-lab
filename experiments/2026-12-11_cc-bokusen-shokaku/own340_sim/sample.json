@@ -1,0 +1,3571 @@
+[
+ {
+  "seed": 108524,
+  "mode": "sample",
+  "frames": 6,
+  "t": 87.3,
+  "dp_ok": 42,
+  "actions": 42,
+  "kills": [
+   9,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   10,
+   9,
+   6
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": true,
+  "asc": true,
+  "kill29": null,
+  "error": [],
+  "leak": [
+   {
+    "t": 87.3,
+    "id": 13,
+    "name": "抜山",
+    "hp": 30198.5,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ]
+ },
+ {
+  "seed": 108525,
+  "mode": "sample",
+  "frames": 9,
+  "t": 25.4,
+  "dp_ok": 20,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   8
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108526,
+  "mode": "sample",
+  "frames": 8,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108527,
+  "mode": "sample",
+  "frames": 10,
+  "t": 141.39,
+  "dp_ok": 55,
+  "actions": 59,
+  "kills": [
+   8,
+   12,
+   22,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   10,
+   7,
+   10,
+   6,
+   10,
+   8,
+   5,
+   6
+  ],
+  "wall": true,
+  "wang": true,
+  "stone": true,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 141.39,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 141.39,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      1,
+      0
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108528,
+  "mode": "sample",
+  "frames": 8,
+  "t": 25.4,
+  "dp_ok": 15,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   6,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108529,
+  "mode": "sample",
+  "frames": 8,
+  "t": 142.89,
+  "dp_ok": 61,
+  "actions": 62,
+  "kills": [
+   9,
+   13,
+   22,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   8,
+   9,
+   8,
+   9,
+   5,
+   7,
+   8,
+   10
+  ],
+  "wall": true,
+  "wang": true,
+  "stone": true,
+  "asc": true,
+  "kill29": null,
+  "error": [
+   {
+    "t": 142.89,
+    "reason": "occupied or duplicate",
+    "action": {
+     "t": 142.89,
+     "op": "deploy",
+     "name": "イーサン",
+     "facing": "right",
+     "pos": [
+      5,
+      0
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108530,
+  "mode": "sample",
+  "frames": 7,
+  "t": 87.3,
+  "dp_ok": 42,
+  "actions": 42,
+  "kills": [
+   10,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   9,
+   9,
+   7
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": true,
+  "asc": true,
+  "kill29": null,
+  "error": [],
+  "leak": [
+   {
+    "t": 87.3,
+    "id": 13,
+    "name": "抜山",
+    "hp": 30198.5,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ]
+ },
+ {
+  "seed": 108531,
+  "mode": "sample",
+  "frames": 6,
+  "t": 87.3,
+  "dp_ok": 40,
+  "actions": 42,
+  "kills": [
+   10,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   10,
+   8,
+   7,
+   5
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": true,
+  "asc": false,
+  "kill29": null,
+  "error": [],
+  "leak": [
+   {
+    "t": 87.3,
+    "id": 13,
+    "name": "抜山",
+    "hp": 30198.5,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ]
+ },
+ {
+  "seed": 108532,
+  "mode": "sample",
+  "frames": 10,
+  "t": 19.27,
+  "dp_ok": 15,
+  "actions": 17,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   6,
+   4
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 19.27,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 19.27,
+     "op": "device",
+     "value": "Highland",
+     "pos": [
+      3,
+      2
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108533,
+  "mode": "sample",
+  "frames": 11,
+  "t": 25.4,
+  "dp_ok": 20,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   7
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108534,
+  "mode": "sample",
+  "frames": 7,
+  "t": 25.4,
+  "dp_ok": 20,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   9
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108535,
+  "mode": "sample",
+  "frames": 6,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   8
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108536,
+  "mode": "sample",
+  "frames": 7,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108537,
+  "mode": "sample",
+  "frames": 6,
+  "t": 25.4,
+  "dp_ok": 14,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   5,
+   8
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108538,
+  "mode": "sample",
+  "frames": 10,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108539,
+  "mode": "sample",
+  "frames": 10,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   5
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108540,
+  "mode": "sample",
+  "frames": 7,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   8
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108541,
+  "mode": "sample",
+  "frames": 8,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108542,
+  "mode": "sample",
+  "frames": 11,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108543,
+  "mode": "sample",
+  "frames": 8,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108544,
+  "mode": "sample",
+  "frames": 10,
+  "t": 98.67,
+  "dp_ok": 40,
+  "actions": 42,
+  "kills": [
+   8,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   9,
+   6,
+   7,
+   7
+  ],
+  "wall": true,
+  "wang": true,
+  "stone": true,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 98.67,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 98.67,
+     "op": "device",
+     "value": "Knife",
+     "pos": [
+      0,
+      5
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108545,
+  "mode": "sample",
+  "frames": 7,
+  "t": 87.3,
+  "dp_ok": 38,
+  "actions": 42,
+  "kills": [
+   10,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   9,
+   9,
+   7
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": true,
+  "asc": true,
+  "kill29": null,
+  "error": [],
+  "leak": [
+   {
+    "t": 87.3,
+    "id": 13,
+    "name": "抜山",
+    "hp": 30198.5,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ]
+ },
+ {
+  "seed": 108546,
+  "mode": "sample",
+  "frames": 8,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108547,
+  "mode": "sample",
+  "frames": 10,
+  "t": 105.54,
+  "dp_ok": 40,
+  "actions": 45,
+  "kills": [
+   9,
+   13,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   10,
+   10,
+   7,
+   7,
+   9
+  ],
+  "wall": true,
+  "wang": true,
+  "stone": true,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 105.54,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 105.54,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      8,
+      3
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108548,
+  "mode": "sample",
+  "frames": 6,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   10,
+   6
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108549,
+  "mode": "sample",
+  "frames": 10,
+  "t": 25.4,
+  "dp_ok": 20,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   7
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108550,
+  "mode": "sample",
+  "frames": 11,
+  "t": 142.89,
+  "dp_ok": 59,
+  "actions": 62,
+  "kills": [
+   9,
+   12,
+   22,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   9,
+   10,
+   9,
+   6,
+   7,
+   8,
+   8,
+   8
+  ],
+  "wall": true,
+  "wang": true,
+  "stone": true,
+  "asc": true,
+  "kill29": null,
+  "error": [
+   {
+    "t": 142.89,
+    "reason": "occupied or duplicate",
+    "action": {
+     "t": 142.89,
+     "op": "deploy",
+     "name": "イーサン",
+     "facing": "right",
+     "pos": [
+      5,
+      0
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108551,
+  "mode": "sample",
+  "frames": 7,
+  "t": 25.4,
+  "dp_ok": 20,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   8
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108552,
+  "mode": "sample",
+  "frames": 10,
+  "t": 25.4,
+  "dp_ok": 15,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   6,
+   8
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108553,
+  "mode": "sample",
+  "frames": 9,
+  "t": 25.4,
+  "dp_ok": 14,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   5,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108554,
+  "mode": "sample",
+  "frames": 7,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108555,
+  "mode": "sample",
+  "frames": 11,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108556,
+  "mode": "sample",
+  "frames": 6,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108557,
+  "mode": "sample",
+  "frames": 9,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108558,
+  "mode": "sample",
+  "frames": 11,
+  "t": 25.4,
+  "dp_ok": 15,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   6,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108559,
+  "mode": "sample",
+  "frames": 11,
+  "t": 25.4,
+  "dp_ok": 14,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   5,
+   10
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108560,
+  "mode": "sample",
+  "frames": 6,
+  "t": 19.27,
+  "dp_ok": 14,
+  "actions": 17,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   5,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 19.27,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 19.27,
+     "op": "device",
+     "value": "Highland",
+     "pos": [
+      3,
+      2
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108561,
+  "mode": "sample",
+  "frames": 8,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108562,
+  "mode": "sample",
+  "frames": 8,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108563,
+  "mode": "sample",
+  "frames": 10,
+  "t": 25.4,
+  "dp_ok": 20,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   8
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108564,
+  "mode": "sample",
+  "frames": 6,
+  "t": 80.1333333,
+  "dp_ok": 35,
+  "actions": 42,
+  "kills": [
+   9,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [
+   [
+    "バグパイプ",
+    53.5666666
+   ]
+  ],
+  "picks": [
+   8,
+   10,
+   5
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": true,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 80.1333333,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 72.12,
+     "op": "deploy",
+     "name": "アスカロン",
+     "facing": "down",
+     "pos": [
+      6,
+      1
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108565,
+  "mode": "sample",
+  "frames": 9,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108566,
+  "mode": "sample",
+  "frames": 6,
+  "t": 25.4,
+  "dp_ok": 14,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   5,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108567,
+  "mode": "sample",
+  "frames": 8,
+  "t": 19.27,
+  "dp_ok": 14,
+  "actions": 17,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   4,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 19.27,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 19.27,
+     "op": "device",
+     "value": "Highland",
+     "pos": [
+      3,
+      2
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108568,
+  "mode": "sample",
+  "frames": 6,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108569,
+  "mode": "sample",
+  "frames": 10,
+  "t": 25.4,
+  "dp_ok": 20,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   7
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108570,
+  "mode": "sample",
+  "frames": 6,
+  "t": 25.4,
+  "dp_ok": 15,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   6,
+   8
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108571,
+  "mode": "sample",
+  "frames": 8,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   8
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108572,
+  "mode": "sample",
+  "frames": 7,
+  "t": 87.3,
+  "dp_ok": 41,
+  "actions": 42,
+  "kills": [
+   9,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   9,
+   10,
+   6
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": true,
+  "asc": true,
+  "kill29": null,
+  "error": [],
+  "leak": [
+   {
+    "t": 87.3,
+    "id": 13,
+    "name": "抜山",
+    "hp": 30198.5,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ]
+ },
+ {
+  "seed": 108573,
+  "mode": "sample",
+  "frames": 8,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108574,
+  "mode": "sample",
+  "frames": 11,
+  "t": 25.4,
+  "dp_ok": 15,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   6,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108575,
+  "mode": "sample",
+  "frames": 6,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   5
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108576,
+  "mode": "sample",
+  "frames": 7,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   8
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108577,
+  "mode": "sample",
+  "frames": 8,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108578,
+  "mode": "sample",
+  "frames": 6,
+  "t": 25.4,
+  "dp_ok": 14,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   5,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108579,
+  "mode": "sample",
+  "frames": 11,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   4
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108580,
+  "mode": "sample",
+  "frames": 10,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108581,
+  "mode": "sample",
+  "frames": 11,
+  "t": 25.4,
+  "dp_ok": 20,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   8
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108582,
+  "mode": "sample",
+  "frames": 10,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108583,
+  "mode": "sample",
+  "frames": 7,
+  "t": 25.4,
+  "dp_ok": 15,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   6,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108584,
+  "mode": "sample",
+  "frames": 6,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108585,
+  "mode": "sample",
+  "frames": 6,
+  "t": 25.4,
+  "dp_ok": 15,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   6,
+   8
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108586,
+  "mode": "sample",
+  "frames": 11,
+  "t": 98.67,
+  "dp_ok": 36,
+  "actions": 42,
+  "kills": [
+   8,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   10,
+   8,
+   6,
+   7,
+   7
+  ],
+  "wall": true,
+  "wang": true,
+  "stone": true,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 98.67,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 98.67,
+     "op": "device",
+     "value": "Knife",
+     "pos": [
+      0,
+      5
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108587,
+  "mode": "sample",
+  "frames": 6,
+  "t": 25.4,
+  "dp_ok": 20,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   7
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108588,
+  "mode": "sample",
+  "frames": 9,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108589,
+  "mode": "sample",
+  "frames": 10,
+  "t": 25.4,
+  "dp_ok": 14,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   5,
+   9
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108590,
+  "mode": "sample",
+  "frames": 9,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108591,
+  "mode": "sample",
+  "frames": 9,
+  "t": 25.4,
+  "dp_ok": 20,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   7
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108592,
+  "mode": "sample",
+  "frames": 11,
+  "t": 98.67,
+  "dp_ok": 42,
+  "actions": 42,
+  "kills": [
+   8,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   8,
+   8,
+   7
+  ],
+  "wall": true,
+  "wang": true,
+  "stone": true,
+  "asc": true,
+  "kill29": null,
+  "error": [
+   {
+    "t": 98.67,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 98.67,
+     "op": "device",
+     "value": "Knife",
+     "pos": [
+      0,
+      5
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108593,
+  "mode": "sample",
+  "frames": 7,
+  "t": 87.3,
+  "dp_ok": 42,
+  "actions": 42,
+  "kills": [
+   9,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   9,
+   8,
+   5
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": true,
+  "asc": true,
+  "kill29": null,
+  "error": [],
+  "leak": [
+   {
+    "t": 87.3,
+    "id": 13,
+    "name": "抜山",
+    "hp": 30198.5,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ]
+ },
+ {
+  "seed": 108594,
+  "mode": "sample",
+  "frames": 7,
+  "t": 87.3,
+  "dp_ok": 42,
+  "actions": 42,
+  "kills": [
+   10,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   10,
+   8,
+   6
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": true,
+  "asc": true,
+  "kill29": null,
+  "error": [],
+  "leak": [
+   {
+    "t": 87.3,
+    "id": 13,
+    "name": "抜山",
+    "hp": 30198.5,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ]
+ },
+ {
+  "seed": 108595,
+  "mode": "sample",
+  "frames": 9,
+  "t": 25.4,
+  "dp_ok": 20,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   9
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108596,
+  "mode": "sample",
+  "frames": 6,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108597,
+  "mode": "sample",
+  "frames": 7,
+  "t": 25.4,
+  "dp_ok": 20,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   8
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108598,
+  "mode": "sample",
+  "frames": 10,
+  "t": 25.4,
+  "dp_ok": 20,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   8
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108599,
+  "mode": "sample",
+  "frames": 11,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   10,
+   6
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108600,
+  "mode": "sample",
+  "frames": 9,
+  "t": 142.89,
+  "dp_ok": 59,
+  "actions": 62,
+  "kills": [
+   9,
+   13,
+   22,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   10,
+   8,
+   8,
+   7,
+   7,
+   7,
+   9,
+   10,
+   8
+  ],
+  "wall": true,
+  "wang": true,
+  "stone": true,
+  "asc": true,
+  "kill29": null,
+  "error": [
+   {
+    "t": 142.89,
+    "reason": "occupied or duplicate",
+    "action": {
+     "t": 142.89,
+     "op": "deploy",
+     "name": "イーサン",
+     "facing": "right",
+     "pos": [
+      5,
+      0
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108601,
+  "mode": "sample",
+  "frames": 10,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   8,
+   5
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108602,
+  "mode": "sample",
+  "frames": 7,
+  "t": 87.3,
+  "dp_ok": 35,
+  "actions": 42,
+  "kills": [
+   10,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   10,
+   8,
+   6,
+   7
+  ],
+  "wall": false,
+  "wang": true,
+  "stone": true,
+  "asc": false,
+  "kill29": null,
+  "error": [],
+  "leak": [
+   {
+    "t": 87.3,
+    "id": 13,
+    "name": "抜山",
+    "hp": 30198.5,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ]
+ },
+ {
+  "seed": 108603,
+  "mode": "sample",
+  "frames": 8,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108604,
+  "mode": "sample",
+  "frames": 11,
+  "t": 25.4,
+  "dp_ok": 19,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   9,
+   6
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108605,
+  "mode": "sample",
+  "frames": 7,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   5
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108606,
+  "mode": "sample",
+  "frames": 8,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ },
+ {
+  "seed": 108607,
+  "mode": "sample",
+  "frames": 7,
+  "t": 25.4,
+  "dp_ok": 16,
+  "actions": 20,
+  "kills": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "deaths": [],
+  "picks": [
+   7,
+   7
+  ],
+  "wall": false,
+  "wang": false,
+  "stone": false,
+  "asc": false,
+  "kill29": null,
+  "error": [
+   {
+    "t": 25.4,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 25.4,
+     "op": "device",
+     "value": "Stone",
+     "pos": [
+      9,
+      4
+     ]
+    }
+   }
+  ],
+  "leak": []
+ }
+]

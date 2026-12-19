@@ -1,0 +1,107 @@
+{
+  "trial": "G3A15",
+  "battle": "G3A15",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.193,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.416,
+      87.14
+    ],
+    [
+      "to107",
+      98.288,
+      99.7
+    ],
+    [
+      "flock",
+      109.668,
+      113.75
+    ],
+    [
+      "to_pipe",
+      144.328,
+      149.13
+    ],
+    [
+      "to_lower",
+      151.996,
+      154.44
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "replace168",
+  "game_s": 172.46,
+  "last_seen_kills": 22,
+  "kills_at_s": 168.36,
+  "first_error": {
+    "id": "next",
+    "game_t": 172.46,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 8972,
+  "screen": "fail_next.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2010
+    ],
+    [
+      "mountain",
+      4896
+    ],
+    [
+      "ines4",
+      6264
+    ],
+    [
+      "release_middle",
+      6291
+    ],
+    [
+      "retire_ines",
+      6443
+    ],
+    [
+      "to_print",
+      7167
+    ],
+    [
+      "decoy",
+      7675
+    ],
+    [
+      "aim",
+      7728
+    ],
+    [
+      "retreat_decoy",
+      7802
+    ],
+    [
+      "ines_return",
+      8217
+    ],
+    [
+      "upper160",
+      8374
+    ],
+    [
+      "next",
+      8912
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,22 @@
+{
+ "steps": [
+  {
+   "id": "pre_cat",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 1,
+    "target": 33.88,
+    "range": [
+     27,
+     32.9
+    ]
+   }
+  },
+  {
+   "id": "right_lane",
+   "op": "shot",
+   "name": "right_lane"
+  }
+ ]
+}

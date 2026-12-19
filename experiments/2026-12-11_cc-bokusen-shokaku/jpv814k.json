@@ -1,0 +1,56 @@
+{
+ "steps": [
+  {
+   "id": "cut4",
+   "op": "until",
+   "cost": 15,
+   "timeout": 3.8
+  },
+  {
+   "id": "knife4",
+   "op": "device",
+   "card_x": 1235,
+   "tx": 516,
+   "ty": 283,
+   "expect_cost_drop": true,
+   "drag_ms": 872
+  },
+  {
+   "id": "kal3_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 168.74,
+    "range": [
+     165,
+     168.7
+    ]
+   }
+  },
+  {
+   "id": "kal3",
+   "op": "skill",
+   "x": 743,
+   "y": 268
+  },
+  {
+   "id": "cat4_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 172.24,
+    "range": [
+     168,
+     172.2
+    ]
+   }
+  },
+  {
+   "id": "hand4",
+   "op": "shot",
+   "name": "hand4"
+  }
+ ]
+}

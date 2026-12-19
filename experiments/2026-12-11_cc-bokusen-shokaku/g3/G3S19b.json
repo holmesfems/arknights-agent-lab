@@ -1,0 +1,21 @@
+{
+  "trial": "G3S19b",
+  "battle": "G3S19",
+  "arguments": [
+    "--from",
+    "s678_tragodia_s3"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "plan_end",
+  "last_ok": "finish",
+  "game_s": 30.77,
+  "last_seen_kills": 55,
+  "kills_at_s": 30.77,
+  "first_error": null,
+  "last_frame": 1235,
+  "screen": "end.jpg",
+  "estimated_frames": [],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

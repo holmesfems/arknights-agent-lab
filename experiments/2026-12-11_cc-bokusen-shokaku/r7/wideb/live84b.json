@@ -1,0 +1,43 @@
+{
+  "name": "astra-seven-live",
+  "steps": [
+    {
+      "id": "land",
+      "ms": 240,
+      "op": "run"
+    },
+    {
+      "id": "ines5",
+      "op": "skill",
+      "wait_ready_ms": 1100,
+      "x": 850,
+      "y": 192,
+      "shot": "trace_ines5"
+    },
+    {
+      "id": "clear_shadow",
+      "ms": 360,
+      "op": "run"
+    },
+    {
+      "id": "gate_first",
+      "op": "device",
+      "card_x": 1085,
+      "tx": 762,
+      "ty": 209,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "shot": "gate_first"
+    },
+    {
+      "id": "strike",
+      "ms": 3000,
+      "op": "run",
+      "expect": {
+        "card_count": 4,
+        "deploy_left": 3
+      },
+      "shot": "see_cage"
+    }
+  ]
+}

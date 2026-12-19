@@ -1,0 +1,60 @@
+{
+ "steps": [
+  {
+   "id": "ash2",
+   "op": "deploy",
+   "card_x": 501,
+   "tx": 747,
+   "ty": 227,
+   "dir": "right"
+  },
+  {
+   "id": "ash2_place",
+   "op": "shot",
+   "name": "ash2_place"
+  },
+  {
+   "id": "ash_s3",
+   "op": "skill",
+   "x": 646,
+   "y": 192
+  },
+  {
+   "id": "to_bind",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 161.6,
+    "range": [
+     149,
+     161.55
+    ]
+   }
+  },
+  {
+   "id": "ethan_s2",
+   "op": "skill",
+   "x": 847,
+   "y": 191
+  },
+  {
+   "id": "to_knife",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 165.35,
+    "range": [
+     159,
+     165.3
+    ]
+   }
+  },
+  {
+   "id": "check_tiles",
+   "op": "shot",
+   "name": "check_tiles"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "trial": "G3A06c",
+  "battle": "G3A06",
+  "arguments": [
+    "--from",
+    "decoy"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "stone7",
+  "game_s": 0.58,
+  "last_seen_kills": 21,
+  "kills_at_s": 0.0,
+  "first_error": {
+    "id": "aim",
+    "game_t": 0.58,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 277,
+  "screen": "fail_aim.jpg",
+  "estimated_frames": [
+    [
+      "decoy",
+      145
+    ],
+    [
+      "aim",
+      217
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

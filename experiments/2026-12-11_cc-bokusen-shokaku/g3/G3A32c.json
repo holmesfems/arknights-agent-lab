@@ -1,0 +1,41 @@
+{
+  "trial": "G3A32c",
+  "battle": "G3A32",
+  "arguments": [
+    "--from",
+    "wait_closure",
+    "--to",
+    "to_pipe"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to_pipe",
+      143.232,
+      149.13
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "to_mag2",
+  "game_s": 149.13,
+  "last_seen_kills": 19,
+  "kills_at_s": 149.13,
+  "first_error": {
+    "id": "to_pipe",
+    "game_t": 149.13,
+    "error": "deploy_left expected 4, got 5",
+    "cost": 5,
+    "deploy_left": 5,
+    "scene": "battle_paused"
+  },
+  "last_frame": 537,
+  "screen": "fail_to_pipe.jpg",
+  "estimated_frames": [
+    [
+      "to_pipe",
+      477
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

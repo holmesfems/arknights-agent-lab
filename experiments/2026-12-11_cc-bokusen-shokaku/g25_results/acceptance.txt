@@ -1,0 +1,44 @@
+test_beats_leave_one_out_median_on_every_trial (__main__.suite.<locals>.Strict.test_beats_leave_one_out_median_on_every_trial)
+Model kill-MAE must beat the median of the other 4 recordings (same time axis). ... FAIL
+test_late_slots_exact_rate (__main__.suite.<locals>.Strict.test_late_slots_exact_rate)
+After 140 s (where survival matters) slots must match >= 80 %. ... ok
+test_center_hypothesis_independent_of_tick_rate (__main__.suite.<locals>.Strict.test_center_hypothesis_independent_of_tick_rate)
+D02 without ResetCenter loses Ines by 99.7 s at every supported Hz. ... ok
+test_score_is_censored_at_until (review_goal2_out.test_goal2_acceptance.Robustness.test_score_is_censored_at_until)
+Documented behaviour: a plan surviving to `until` reports defense == until. ... ok
+test_valid_plan_stays_valid_under_plausible_hypotheses (__main__.suite.<locals>.Strict.test_valid_plan_stays_valid_under_plausible_hypotheses)
+A plan ranked as valid must not become invalid when one uncertain stage ... FAIL
+test_deterministic (review_goal2_out.test_goal2_acceptance.Sanity.test_deterministic) ... ok
+test_empty_plan_loses_without_kills (review_goal2_out.test_goal2_acceptance.Sanity.test_empty_plan_loses_without_kills) ... ok
+test_observation_fields_rejected (review_goal2_out.test_goal2_acceptance.Sanity.test_observation_fields_rejected) ... ok
+
+======================================================================
+FAIL: test_beats_leave_one_out_median_on_every_trial (__main__.suite.<locals>.Strict.test_beats_leave_one_out_median_on_every_trial)
+Model kill-MAE must beat the median of the other 4 recordings (same time axis).
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g25_accept.py", line 16, in check
+    original(self)
+    ~~~~~~~~^^^^^^
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\review_goal2_out\test_goal2_acceptance.py", line 63, in test_beats_leave_one_out_median_on_every_trial
+    self.assertLess(m, b, lab)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: 0.3125 not less than 0.20625 : D02
+
+======================================================================
+FAIL: test_valid_plan_stays_valid_under_plausible_hypotheses (__main__.suite.<locals>.Strict.test_valid_plan_stays_valid_under_plausible_hypotheses)
+A plan ranked as valid must not become invalid when one uncertain stage
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\g25_accept.py", line 16, in check
+    original(self)
+    ~~~~~~~~^^^^^^
+  File "G:\Videos\an39_risei2\riseiCalculator\git\arknights-agent-lab\experiments\2026-12-11_cc-bokusen-shokaku\review_goal2_out\test_goal2_acceptance.py", line 80, in test_valid_plan_stays_valid_under_plausible_hypotheses
+    self.assertTrue(r["valid"], (mdl, r["errors"][:1]))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : ({'cage_limit': 1}, [])
+
+----------------------------------------------------------------------
+Ran 8 tests in 4.055s
+
+FAILED (failures=2)

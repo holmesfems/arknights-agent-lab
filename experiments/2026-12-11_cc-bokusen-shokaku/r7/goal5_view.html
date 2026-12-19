@@ -1,0 +1,80 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Run50 ｜ 戦闘照合</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:1550px;background:#f2f5f6;color:#183344;font:14px/1.55 system-ui;padding:20px}
+h1{font-size:23px;margin:0 0 8px}h2{font-size:16px}small{color:#476477}
+select,input,button{font:inherit;padding:6px;border:1px solid #bfd0d8;border-radius:6px;background:white;color:inherit}
+header,section{background:white;border-radius:12px;padding:14px;margin-bottom:12px}main{display:grid;grid-template-columns:55% 44%;gap:1%}
+svg{width:100%;height:154px;cursor:crosshair}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+td,th{text-align:left;padding:6px;border-bottom:1px solid #e1eaed;white-space:nowrap}th{background:#edf4f7;position:sticky;top:0}
+tr[data-i]{cursor:pointer}tr[data-i]:hover,.active{background:#d7eeed}.bad{background:#ffeadb;color:#a1390b;font-weight:600}.dim{color:#8294a0}
+.scroll{max-height:62vh;overflow:auto;margin-top:10px}section{min-width:0}#events{font:12px/1.65 monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:34vh;overflow:auto}
+#state{max-height:30vh;overflow:auto}#stats{margin:8px 0;font-weight:600}#q{width:165px}
+@media(max-width:980px){main{display:block}body{padding:6px}}
+</style>
+<header><h1>Run50　戦闘照合 <small>日本版 870 ／ R7</small></h1>
+<select id="run"></select> <a href="hud.png">録画の撃破前後</a>　<a href="timeline.json">全データ</a>
+<div id="stats"></div><select id="gap"></select><svg id="graph" viewBox="0 0 1000 154" preserveAspectRatio="none"></svg>
+<small>累計撃破　黒は実機の表示更新コマ、青緑は予測、赤線は初侵入。グラフを選ぶと近い行へ移動。時刻はゲーム秒。</small></header>
+<main><section>
+<select id="tab"><option>操作と待機 120件</option><option>撃破順 57件</option></select>
+<select id="filter"><option>すべて</option><option>差あり</option><option>未到達</option></select>
+<small>　実機 → 予測</small>
+<div class="scroll" id="list"></div></section>
+<section><b id="title"></b><div id="state"></div>
+<h2>予測イベント　前後 <input id="span" type="number" min="0" max="330" value="1" style="width:65px"> 秒</h2>
+<input id="q" placeholder="敵名・hit・#19 など"> <label><input type="checkbox" id="all"> 全時間</label>
+<pre id="events"></pre><small>敵ID、HP、SP、撃破者はモデル内の値。実機の個体識別は未確定。診断続行は勝敗評価から除外。</small></section></main>
+<script>
+const runs=__DATA__;
+const $=s=>document.getElementById(s), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const num=x=>x==null?'—':x.toFixed(3), fields=['kills','dp','slots'];
+let r,items,pick=0,time=0;
+runs.forEach(({score:s},i)=>$('run').add(new Option(['標準','floor 比較','floor 診断続行','交代 −2F 現行','交代 −2F 旧勝利例','floor 全％乗算'][i]+' ／ seed '+s.seed,i)));
+function change(){
+ r=runs[$('run').selectedIndex];let s=r.score;
+ $('stats').textContent=(s.diagnostic?'診断のみ':s.victory?'勝利':s.outcome)+'　'+num(s.stop)+'秒　操作 '+s.done+'/71　撃破 '+s.kills+'/57　照合 '+s.observed+'/120　撃破区間から±0.5秒以内 '+s.near+'/57'+(s.leaks.length?'　初侵入 '+num(s.leaks[0].t)+'秒 #'+s.leaks[0].id:'');
+ $('gap').innerHTML='<option>差の始まり → 再一致へ</option>';
+ fields.forEach((k,i)=>s.gaps[k].forEach(g=>$('gap').add(new Option(['撃破','DP','残枠'][i]+'　'+g.t+' → '+(g.recovery??'一致未確認')+'　最大差 '+g.peak,g.first))));
+ let X=t=>28+t*2.9,Y=n=>130-2.1*n,g='';
+ for(let t=0;t<=330;t+=30)g+='<path stroke="#e3eaee" d="M'+X(t)+' 6V132"/><text font-size="11" x="'+(X(t)-6)+'" y="148">'+t+'</text>';
+ for(let obs of [true,false]){
+ let path='M28 130';for(let e of r.edges){let t=obs?e.hi:e.pred?.t;if(t!=null)path+='H'+X(t)+'V'+Y(e.n)}
+ g+='<path fill="none" stroke="'+(obs?'#172e42':'#00a695')+'" stroke-width="2" d="'+path+'H'+X(obs?310.422:s.stop)+'"/>'}
+ if(s.leaks.length)g+='<path stroke="#df5531" d="M'+X(s.leaks[0].t)+' 4V132"/>';
+ $('graph').innerHTML=g+'<path id="cursor" stroke="#d88900" stroke-width="2"/>';render()
+}
+function render(){
+ let edge=$('tab').selectedIndex, f=$('filter').selectedIndex;
+ items=edge?r.edges:r.rows;
+ let h='<table><thead><tr>'+(edge?['順','録画区間','予測','差 秒','予測個体']:['秒','操作ID','撃破','DP','残枠']).map(k=>'<th>'+k+'</th>').join('')+'</tr></thead><tbody>';
+ items.forEach((x,i)=>{
+ let missing=edge?!x.pred:!Object.keys(x.pred).length,bad=edge?!!x.delta:Object.values(x.delta).some(Boolean);
+ if(f==1&&!bad||f==2&&!missing)return;
+ h+='<tr data-i="'+i+'" class="'+(missing?'dim':'')+'">';
+ if(edge)h+='<td>'+x.n+'</td><td>'+num(x.lo)+' – '+num(x.hi)+'</td><td>'+num(x.pred?.t)+'</td><td class="'+(bad?'bad':'')+'">'+num(x.delta)+'</td><td>'+(x.pred?'#'+x.pred.id+' '+esc(x.pred.name):'未到達')+'</td>';
+ else h+='<td>'+x.t+'</td><td>'+esc(x.key)+'</td>'+fields.map(k=>'<td class="'+(x.delta[k]?'bad':'')+'">'+x.observed[k]+' → '+(x.pred[k]??'—')+'</td>').join('');
+ h+='</tr>'});
+ $('list').innerHTML=h+'</tbody></table>';let first=$('list').querySelector('tr[data-i]');if(first)select(f?+first.dataset.i:pick,false);else{$('title').textContent='該当なし';$('state').innerHTML='';$('events').textContent='';}
+}
+function select(i,scroll){
+ pick=Math.min(i,items.length-1);let x=items[pick],edge=!!x.n;
+ time=edge?x.hi:x.as_of??x.t;
+ $('cursor').setAttribute('d','M'+(28+time*2.9)+' 5V132');
+ document.querySelectorAll('tr[data-i]').forEach(tr=>{tr.classList.toggle('active',+tr.dataset.i===pick);if(scroll&&+tr.dataset.i===pick)tr.scrollIntoView({block:'center'})});
+ $('title').textContent=edge?'撃破 '+x.n+' ／ 4fps f'+x.frame+'　予測の撃破元 '+(x.pred?.source??'—'):x.key+'　予測 '+num(x.as_of)+'秒 '+(x.error||'');
+ let s=edge?null:r.states[pick];
+ $('state').innerHTML=s?'<p>耐久 '+s.life+'　石 '+s.stone_stock+'　DP '+s.dp.toFixed(2)+'</p><table><tr><th>味方／敵</th><th>座標</th><th>HP</th><th>SP／神経損傷</th><th>状態</th></tr>'+[...Object.entries(s.units),...Object.entries(s.enemies)].map(([k,u])=>'<tr><td>'+esc(u.name?'#'+k+' '+u.name:k)+'</td><td>'+u.pos.map(a=>a.toFixed(2)).join(',')+'</td><td>'+Math.round(u.hp)+'</td><td>'+(u.nerve??(u.sp+'/'+u.need))+'</td><td>'+esc(u.block||(u.hidden?'潜行':u.active?'発動中':''))+'</td></tr>').join('')+'</table>':'';
+ events()
+}
+function events(){
+ let q=$('q').value,span=+$('span').value;
+ $('events').textContent=r.events.filter(e=>$('all').checked||Math.abs(e.t-time)<=span).filter(e=>q.startsWith('#')?[e.id,e.target,e.source,...(e.ids||[])].includes(+q.slice(1)):JSON.stringify(e).includes(q)).map(({t,event,...v})=>num(t)+' '+event+' '+JSON.stringify(v)).join('\n')||'該当イベントなし'
+}
+$('gap').onchange=()=>{if(!$('gap').selectedIndex)return;$('tab').selectedIndex=0;$('filter').selectedIndex=0;render();select(+$('gap').value,true)};
+$('run').onchange=change;$('filter').onchange=render;$('tab').onchange=()=>{pick=0;render()};
+$('list').onclick=e=>{let tr=e.target.closest('tr[data-i]');if(tr)select(+tr.dataset.i,false)};
+$('graph').onclick=e=>{let a=$('graph').getBoundingClientRect(),t=((e.clientX-a.left)*1000/a.width-28)/2.9;
+ $('filter').selectedIndex=0;render();let d=items.map(x=>Math.abs((x.hi??x.t)-t));select(d.indexOf(Math.min(...d)),true)};
+for(let k of ['span','q','all'])$(k).oninput=events;change()
+</script></html>

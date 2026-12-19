@@ -1,0 +1,75 @@
+{
+  "trial": "G3A34",
+  "battle": "G3A34",
+  "arguments": [
+    "--retry",
+    "--to",
+    "wave2f"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.193,
+      59.0
+    ],
+    [
+      "to_knife",
+      86.306,
+      88.53
+    ],
+    [
+      "to107",
+      97.809,
+      99.7
+    ],
+    [
+      "flock",
+      107.341,
+      113.75
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "to5",
+  "game_s": 131.83,
+  "last_seen_kills": 18,
+  "kills_at_s": 131.83,
+  "first_error": {
+    "id": "dp_wave2e",
+    "game_t": 131.83,
+    "error": "condition timeout",
+    "cost": -4,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 6569,
+  "screen": "fail_dp_wave2e.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2064
+    ],
+    [
+      "mountain",
+      4619
+    ],
+    [
+      "retire_ines",
+      5228
+    ],
+    [
+      "cashA",
+      5747
+    ],
+    [
+      "release_middle",
+      6013
+    ],
+    [
+      "dp_wave2e",
+      6509
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

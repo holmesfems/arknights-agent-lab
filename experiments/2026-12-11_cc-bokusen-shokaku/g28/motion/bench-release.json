@@ -1,0 +1,2678 @@
+{
+ "development": {
+  "charts": {
+   "water8": {
+    "seconds": 0.8961764000000585,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 155.05,
+     "first_error": [
+      {
+       "t": 122.33,
+       "reason": "no free clone",
+       "action": {
+        "t": 122.33,
+        "op": "device",
+        "pos": [
+         5,
+         2
+        ],
+        "value": "Copy",
+        "cost": 0,
+        "facing": "left"
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 156.6666667,
+      "id": 76,
+      "name": "浪裏玄跳",
+      "hp": 33726.8,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 122.33,
+       "reason": "no free clone",
+       "action": {
+        "t": 122.33,
+        "op": "device",
+        "pos": [
+         5,
+         2
+        ],
+        "value": "Copy",
+        "cost": 0,
+        "facing": "left"
+       }
+      }
+     ],
+     "movie": {
+      "timeline": [
+       {
+        "k": 1,
+        "obs": 20.093,
+        "pred": 20.0,
+        "cause": "印字",
+        "hypothesis": "印字"
+       },
+       {
+        "k": 2,
+        "obs": 35.272,
+        "pred": 36.1,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 3,
+        "obs": 38.522,
+        "pred": 38.4666667,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 4,
+        "obs": 42.762,
+        "pred": 42.5333333,
+        "cause": "ウァン",
+        "hypothesis": "ウァン"
+       },
+       {
+        "k": 5,
+        "obs": 42.762,
+        "pred": 42.5333333,
+        "cause": "ウァン",
+        "hypothesis": "ウァン"
+       },
+       {
+        "k": 6,
+        "obs": 42.762,
+        "pred": 42.5333333,
+        "cause": "ウァン",
+        "hypothesis": "ウァン"
+       },
+       {
+        "k": 7,
+        "obs": 50.087,
+        "pred": 49.8666667,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 8,
+        "obs": 67.617,
+        "pred": 67.1666667,
+        "cause": "イネス",
+        "hypothesis": null
+       },
+       {
+        "k": 9,
+        "obs": 79.238,
+        "pred": 74.7242425,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 10,
+        "obs": 80.339,
+        "pred": 78.8666667,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 11,
+        "obs": 80.339,
+        "pred": 84.9333333,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 12,
+        "obs": 90.032,
+        "pred": 89.0,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 13,
+        "obs": 96.255,
+        "pred": 94.4666667,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 14,
+        "obs": 108.388,
+        "pred": 108.1333333,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 15,
+        "obs": 109.82,
+        "pred": 119.7333333,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 16,
+        "obs": 127.664,
+        "pred": 133.3333333,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 17,
+        "obs": 127.664,
+        "pred": 134.605,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 18,
+        "obs": 130.968,
+        "pred": 136.1333333,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 19,
+        "obs": 140.0,
+        "pred": 140.0,
+        "cause": "印字",
+        "hypothesis": null
+       },
+       {
+        "k": 20,
+        "obs": 140.0,
+        "pred": 140.0,
+        "cause": "印字",
+        "hypothesis": null
+       },
+       {
+        "k": 21,
+        "obs": 140.0,
+        "pred": 140.0,
+        "cause": "印字",
+        "hypothesis": null
+       },
+       {
+        "k": 22,
+        "obs": 155.713,
+        "pred": 155.06,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 23,
+        "obs": 155.713,
+        "pred": 155.5666667,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 24,
+        "obs": 156.594,
+        "pred": null,
+        "cause": null,
+        "hypothesis": null
+       }
+      ],
+      "stamp_errors": [
+       0.09299999999999997,
+       0.11299999999999955,
+       0.04600000000000648,
+       0.16200000000000614
+      ],
+      "presence": [
+       [
+        155,
+        "トラゴーディア",
+        1,
+        0
+       ]
+      ],
+      "position_errors": [],
+      "expected_leak": 156.72,
+      "predicted_leak": {
+       "t": 156.6666667,
+       "id": 76,
+       "name": "浪裏玄跳",
+       "hp": 33726.8,
+       "pos": [
+        4,
+        -1
+       ]
+      },
+      "wall": [
+       {
+        "t": 100.3,
+        "op": "wall",
+        "pos": [
+         6,
+         0
+        ]
+       },
+       {
+        "t": 142.06667,
+        "op": "wall_hit",
+        "id": 28,
+        "pos": [
+         6,
+         0
+        ],
+        "amount": 2120,
+        "remaining": 0
+       },
+       {
+        "t": 142.06667,
+        "op": "wall_removed",
+        "pos": [
+         6,
+         0
+        ]
+       }
+      ],
+      "surfaces": [
+       {
+        "t": 145.8,
+        "op": "surface",
+        "id": 30,
+        "pos": [
+         3,
+         3
+        ],
+        "printed": false
+       },
+       {
+        "t": 152.46667,
+        "op": "surface",
+        "id": 19,
+        "pos": [
+         3,
+         3
+        ],
+        "printed": false
+       },
+       {
+        "t": 162.16667,
+        "op": "surface",
+        "id": 34,
+        "pos": [
+         5,
+         0
+        ],
+        "printed": false
+       }
+      ]
+     }
+    },
+    "metrics": {
+     "n": 73,
+     "kill_mae": 0.27397,
+     "dp_mae": 0.61644,
+     "slots": 0.94521
+    }
+   },
+   "seven23": {
+    "seconds": 0.7714766999997664,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 157.09,
+     "first_error": [
+      {
+       "t": 88.68,
+       "reason": "glyph unavailable",
+       "action": {
+        "t": 88.68,
+        "op": "device",
+        "pos": [
+         6,
+         0
+        ],
+        "value": "Highland",
+        "cost": 0
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 116.1666667,
+      "id": 19,
+      "name": "浪裏玄跳",
+      "hp": 71574.4,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 88.68,
+       "reason": "glyph unavailable",
+       "action": {
+        "t": 88.68,
+        "op": "device",
+        "pos": [
+         6,
+         0
+        ],
+        "value": "Highland",
+        "cost": 0
+       }
+      },
+      {
+       "t": 119.55,
+       "reason": "absent or wrong slot",
+       "action": {
+        "t": 119.55,
+        "op": "skill",
+        "name": "イネス",
+        "slot": 2
+       }
+      },
+      {
+       "t": 119.66,
+       "reason": "missing 彷徨の檻@5,3",
+       "action": {
+        "t": 119.66,
+        "op": "device",
+        "pos": [
+         5,
+         3
+        ],
+        "value": "ReleaseCage",
+        "cost": 0
+       }
+      },
+      {
+       "t": 122.16,
+       "reason": "absent",
+       "action": {
+        "t": 122.16,
+        "op": "retreat",
+        "name": "イネス"
+       }
+      },
+      {
+       "t": 130.26,
+       "reason": "insufficient DP (diagnostic overdraft)",
+       "action": {
+        "t": 130.26,
+        "op": "device",
+        "pos": [
+         9,
+         3
+        ],
+        "value": "Stone",
+        "cost": 2
+       }
+      },
+      {
+       "t": 134.31,
+       "reason": "insufficient DP (diagnostic overdraft)",
+       "action": {
+        "t": 134.31,
+        "op": "device",
+        "pos": [
+         9,
+         3
+        ],
+        "value": "Stone",
+        "cost": 2
+       }
+      },
+      {
+       "t": 138.36,
+       "reason": "insufficient DP (diagnostic overdraft)",
+       "action": {
+        "t": 138.36,
+        "op": "device",
+        "pos": [
+         3,
+         0
+        ],
+        "value": "Stone",
+        "cost": 2
+       }
+      },
+      {
+       "t": 149.13,
+       "reason": "insufficient DP (diagnostic overdraft)",
+       "action": {
+        "t": 149.13,
+        "op": "deploy",
+        "name": "バグパイプ",
+        "pos": [
+         7,
+         1
+        ],
+        "cost": 16,
+        "facing": "up"
+       }
+      },
+      {
+       "t": 150.95,
+       "reason": "insufficient DP (diagnostic overdraft)",
+       "action": {
+        "t": 150.95,
+        "op": "device",
+        "pos": [
+         0,
+         0
+        ],
+        "value": "Knife",
+        "cost": 20
+       }
+      },
+      {
+       "t": 150.95,
+       "reason": "glyph unavailable",
+       "action": {
+        "t": 150.95,
+        "op": "device",
+        "pos": [
+         0,
+         0
+        ],
+        "value": "Knife",
+        "cost": 20
+       }
+      }
+     ],
+     "movie": {
+      "timeline": [
+       {
+        "k": 1,
+        "obs": 20.093,
+        "pred": 20.0,
+        "cause": "印字",
+        "hypothesis": "印字"
+       },
+       {
+        "k": 2,
+        "obs": 35.493,
+        "pred": 35.5,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 3,
+        "obs": 40.119,
+        "pred": 40.0666667,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 4,
+        "obs": 43.038,
+        "pred": 42.7666667,
+        "cause": "ウァン",
+        "hypothesis": "ウァン"
+       },
+       {
+        "k": 5,
+        "obs": 43.038,
+        "pred": 42.7666667,
+        "cause": "ウァン",
+        "hypothesis": "ウァン"
+       },
+       {
+        "k": 6,
+        "obs": 43.038,
+        "pred": 42.7666667,
+        "cause": "ウァン",
+        "hypothesis": "ウァン"
+       },
+       {
+        "k": 7,
+        "obs": 50.472,
+        "pred": 51.8,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 8,
+        "obs": 68.003,
+        "pred": 65.9,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 9,
+        "obs": 88.27,
+        "pred": 91.5,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 10,
+        "obs": 96.2,
+        "pred": 94.7333333,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 11,
+        "obs": 100.113,
+        "pred": 96.2333333,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 12,
+        "obs": 101.63,
+        "pred": 104.3,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 13,
+        "obs": 107.948,
+        "pred": 105.9,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 14,
+        "obs": 108.278,
+        "pred": 108.2333333,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 15,
+        "obs": 111.528,
+        "pred": 113.1666667,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 16,
+        "obs": 117.916,
+        "pred": 113.2666667,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 17,
+        "obs": 122.101,
+        "pred": 140.0,
+        "cause": "印字",
+        "hypothesis": null
+       },
+       {
+        "k": 18,
+        "obs": 122.762,
+        "pred": 140.0,
+        "cause": "印字",
+        "hypothesis": null
+       },
+       {
+        "k": 19,
+        "obs": 134.988,
+        "pred": 140.0,
+        "cause": "印字",
+        "hypothesis": null
+       },
+       {
+        "k": 20,
+        "obs": 140.113,
+        "pred": null,
+        "cause": null,
+        "hypothesis": null
+       },
+       {
+        "k": 21,
+        "obs": 140.113,
+        "pred": null,
+        "cause": null,
+        "hypothesis": null
+       },
+       {
+        "k": 22,
+        "obs": 140.113,
+        "pred": null,
+        "cause": null,
+        "hypothesis": null
+       },
+       {
+        "k": 23,
+        "obs": 156.319,
+        "pred": null,
+        "cause": null,
+        "hypothesis": null
+       }
+      ],
+      "stamp_errors": [
+       0.09299999999999997,
+       0.11299999999999955,
+       0.11299999999999955,
+       0.11299999999999955
+      ],
+      "presence": [
+       [
+        155,
+        "トラゴーディア",
+        1,
+        0
+       ]
+      ],
+      "position_errors": [],
+      "expected_leak": null,
+      "predicted_leak": {
+       "t": 116.1666667,
+       "id": 19,
+       "name": "浪裏玄跳",
+       "hp": 71574.4,
+       "pos": [
+        4,
+        -1
+       ]
+      },
+      "wall": [],
+      "surfaces": [
+       {
+        "t": 157.8,
+        "op": "surface",
+        "id": 30,
+        "pos": [
+         3,
+         0
+        ],
+        "printed": false
+       },
+       {
+        "t": 162.16667,
+        "op": "surface",
+        "id": 34,
+        "pos": [
+         5,
+         0
+        ],
+        "printed": false
+       },
+       {
+        "t": 173.8,
+        "op": "surface",
+        "id": 80,
+        "pos": [
+         3,
+         0
+        ],
+        "printed": false
+       }
+      ]
+     }
+    },
+    "metrics": {
+     "n": 73,
+     "kill_mae": 0.79452,
+     "dp_mae": 1.9589,
+     "slots": 0.65753
+    }
+   },
+   "D02": {
+    "seconds": 1.0896660000003067,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "DEFEAT",
+     "end": 168.07,
+     "first_error": [],
+     "first_invasion": {
+      "t": 157.3333333,
+      "id": 19,
+      "name": "浪裏玄跳",
+      "hp": 45885.9,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {
+      "timeline": [
+       {
+        "k": 1,
+        "obs": 20.026,
+        "pred": 20.0,
+        "cause": "印字",
+        "hypothesis": "印字"
+       },
+       {
+        "k": 2,
+        "obs": 35.438,
+        "pred": 36.1,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 3,
+        "obs": 38.577,
+        "pred": 38.5666667,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 4,
+        "obs": 42.928,
+        "pred": 42.6333333,
+        "cause": "ウァン",
+        "hypothesis": "ウァン"
+       },
+       {
+        "k": 5,
+        "obs": 42.928,
+        "pred": 42.6333333,
+        "cause": "ウァン",
+        "hypothesis": "ウァン"
+       },
+       {
+        "k": 6,
+        "obs": 42.928,
+        "pred": 42.6333333,
+        "cause": "ウァン",
+        "hypothesis": "ウァン"
+       },
+       {
+        "k": 7,
+        "obs": 50.307,
+        "pred": 50.0666667,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 8,
+        "obs": 68.829,
+        "pred": 67.2666667,
+        "cause": "イネス",
+        "hypothesis": null
+       },
+       {
+        "k": 9,
+        "obs": 88.214,
+        "pred": 88.1666667,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 10,
+        "obs": 96.2,
+        "pred": 96.5666667,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 11,
+        "obs": 100.026,
+        "pred": 99.0333333,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 12,
+        "obs": 101.603,
+        "pred": 100.9666667,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 13,
+        "obs": 105.139,
+        "pred": 104.5666667,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 14,
+        "obs": 105.855,
+        "pred": 105.5,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 15,
+        "obs": 108.994,
+        "pred": 113.4166667,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 16,
+        "obs": 120.394,
+        "pred": 122.0,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 17,
+        "obs": 120.394,
+        "pred": 124.525,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 18,
+        "obs": 127.443,
+        "pred": 129.8,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 19,
+        "obs": 140.026,
+        "pred": 140.0,
+        "cause": "印字",
+        "hypothesis": null
+       },
+       {
+        "k": 20,
+        "obs": 140.026,
+        "pred": 140.0,
+        "cause": "印字",
+        "hypothesis": null
+       },
+       {
+        "k": 21,
+        "obs": 140.026,
+        "pred": 140.0,
+        "cause": "印字",
+        "hypothesis": null
+       },
+       {
+        "k": 22,
+        "obs": 150.646,
+        "pred": 169.5,
+        "cause": "ウァン",
+        "hypothesis": null
+       }
+      ],
+      "stamp_errors": [
+       0.0259999999999998,
+       0.026000000000003354,
+       0.02599999999999625,
+       0.02600000000001046
+      ],
+      "presence": [
+       [
+        150,
+        "バグパイプ",
+        1,
+        1
+       ],
+       [
+        155,
+        "トラゴーディア",
+        1,
+        1
+       ]
+      ],
+      "position_errors": [],
+      "expected_leak": 169.37,
+      "predicted_leak": {
+       "t": 157.3333333,
+       "id": 19,
+       "name": "浪裏玄跳",
+       "hp": 45885.9,
+       "pos": [
+        4,
+        -1
+       ]
+      },
+      "wall": [
+       {
+        "t": 100.3,
+        "op": "wall",
+        "pos": [
+         6,
+         0
+        ]
+       },
+       {
+        "t": 144.8,
+        "op": "wall_hit",
+        "id": 28,
+        "pos": [
+         6,
+         0
+        ],
+        "amount": 2120,
+        "remaining": 0
+       },
+       {
+        "t": 144.8,
+        "op": "wall_removed",
+        "pos": [
+         6,
+         0
+        ]
+       }
+      ],
+      "surfaces": [
+       {
+        "t": 146.7,
+        "op": "surface",
+        "id": 18,
+        "pos": [
+         3,
+         0
+        ],
+        "printed": false
+       },
+       {
+        "t": 152.33333,
+        "op": "surface",
+        "id": 26,
+        "pos": [
+         3,
+         0
+        ],
+        "printed": false
+       },
+       {
+        "t": 157.8,
+        "op": "surface",
+        "id": 30,
+        "pos": [
+         3,
+         0
+        ],
+        "printed": false
+       },
+       {
+        "t": 162.16667,
+        "op": "surface",
+        "id": 34,
+        "pos": [
+         5,
+         0
+        ],
+        "printed": false
+       },
+       {
+        "t": 173.8,
+        "op": "surface",
+        "id": 80,
+        "pos": [
+         3,
+         0
+        ],
+        "printed": false
+       }
+      ]
+     }
+    },
+    "metrics": {
+     "n": 80,
+     "kill_mae": 0.2125,
+     "dp_mae": 1.025,
+     "slots": 1
+    }
+   },
+   "E05": {
+    "seconds": 0.9223607999997512,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 117.8,
+     "first_error": [],
+     "first_invasion": {
+      "t": 126.6333333,
+      "id": 68,
+      "name": "浪裏玄跳",
+      "hp": 15846.4,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {
+      "timeline": [
+       {
+        "k": 1,
+        "obs": 20.026,
+        "pred": 20.0,
+        "cause": "印字",
+        "hypothesis": "印字"
+       },
+       {
+        "k": 2,
+        "obs": 35.548,
+        "pred": 36.1,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 3,
+        "obs": 38.687,
+        "pred": 38.5666667,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 4,
+        "obs": 43.038,
+        "pred": 42.6333333,
+        "cause": "ウァン",
+        "hypothesis": "ウァン"
+       },
+       {
+        "k": 5,
+        "obs": 43.038,
+        "pred": 42.6333333,
+        "cause": "ウァン",
+        "hypothesis": "ウァン"
+       },
+       {
+        "k": 6,
+        "obs": 43.038,
+        "pred": 42.6333333,
+        "cause": "ウァン",
+        "hypothesis": "ウァン"
+       },
+       {
+        "k": 7,
+        "obs": 50.417,
+        "pred": 50.0666667,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 8,
+        "obs": 67.783,
+        "pred": 67.2666667,
+        "cause": "イネス",
+        "hypothesis": null
+       },
+       {
+        "k": 9,
+        "obs": 88.27,
+        "pred": 88.1666667,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 10,
+        "obs": 100.026,
+        "pred": 100.0,
+        "cause": "印字",
+        "hypothesis": null
+       },
+       {
+        "k": 11,
+        "obs": 100.026,
+        "pred": 105.2,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 12,
+        "obs": 105.304,
+        "pred": 106.7,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 13,
+        "obs": 105.359,
+        "pred": 106.8,
+        "cause": "マントラ",
+        "hypothesis": null
+       },
+       {
+        "k": 14,
+        "obs": 105.359,
+        "pred": 107.2,
+        "cause": "トラゴーディア",
+        "hypothesis": null
+       },
+       {
+        "k": 15,
+        "obs": 112.849,
+        "pred": 115.9,
+        "cause": "マントラ",
+        "hypothesis": null
+       }
+      ],
+      "stamp_errors": [
+       0.0259999999999998,
+       0.026000000000003354,
+       0.02599999999999625
+      ],
+      "presence": [
+       [
+        99.7,
+        "イネス",
+        0,
+        0
+       ],
+       [
+        115,
+        "トラゴーディア",
+        1,
+        1
+       ],
+       [
+        117,
+        "トラゴーディア",
+        0,
+        1
+       ]
+      ],
+      "position_errors": [
+       0.48800000000000043
+      ],
+      "expected_leak": null,
+      "predicted_leak": {
+       "t": 126.6333333,
+       "id": 68,
+       "name": "浪裏玄跳",
+       "hp": 15846.4,
+       "pos": [
+        4,
+        -1
+       ]
+      },
+      "wall": [
+       {
+        "t": 100.3,
+        "op": "wall",
+        "pos": [
+         6,
+         0
+        ]
+       },
+       {
+        "t": 139.06667,
+        "op": "wall_hit",
+        "id": 28,
+        "pos": [
+         6,
+         0
+        ],
+        "amount": 2120,
+        "remaining": 0
+       },
+       {
+        "t": 139.06667,
+        "op": "wall_removed",
+        "pos": [
+         6,
+         0
+        ]
+       }
+      ],
+      "surfaces": [
+       {
+        "t": 148.4,
+        "op": "surface",
+        "id": 18,
+        "pos": [
+         3,
+         0
+        ],
+        "printed": false
+       },
+       {
+        "t": 157.46667,
+        "op": "surface",
+        "id": 26,
+        "pos": [
+         3,
+         0
+        ],
+        "printed": false
+       },
+       {
+        "t": 162.16667,
+        "op": "surface",
+        "id": 34,
+        "pos": [
+         5,
+         0
+        ],
+        "printed": false
+       },
+       {
+        "t": 173.8,
+        "op": "surface",
+        "id": 84,
+        "pos": [
+         3,
+         0
+        ],
+        "printed": false
+       }
+      ]
+     }
+    },
+    "metrics": {
+     "n": 49,
+     "kill_mae": 0.06122,
+     "dp_mae": 0.71429,
+     "slots": 0.93878
+    }
+   },
+   "A04": {
+    "seconds": 0.8101661000000604,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 154.44,
+     "first_error": [
+      {
+       "t": 94.34,
+       "reason": "insufficient SP",
+       "action": {
+        "t": 94.34,
+        "op": "skill",
+        "name": "マントラ",
+        "slot": 3
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 141.0333333,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 42306.3,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 94.34,
+       "reason": "insufficient SP (diagnostic cast)",
+       "action": {
+        "t": 94.34,
+        "op": "skill",
+        "name": "マントラ",
+        "slot": 3
+       }
+      }
+     ],
+     "movie": {
+      "timeline": [],
+      "stamp_errors": [],
+      "presence": [],
+      "position_errors": [],
+      "expected_leak": null,
+      "predicted_leak": {
+       "t": 141.0333333,
+       "id": 18,
+       "name": "浪裏玄跳",
+       "hp": 42306.3,
+       "pos": [
+        4,
+        -1
+       ]
+      },
+      "wall": [
+       {
+        "t": 100.3,
+        "op": "wall",
+        "pos": [
+         6,
+         0
+        ]
+       },
+       {
+        "t": 144.8,
+        "op": "wall_hit",
+        "id": 28,
+        "pos": [
+         6,
+         0
+        ],
+        "amount": 2120,
+        "remaining": 0
+       },
+       {
+        "t": 144.8,
+        "op": "wall_removed",
+        "pos": [
+         6,
+         0
+        ]
+       }
+      ],
+      "surfaces": [
+       {
+        "t": 152.33333,
+        "op": "surface",
+        "id": 26,
+        "pos": [
+         3,
+         0
+        ],
+        "printed": false
+       },
+       {
+        "t": 157.8,
+        "op": "surface",
+        "id": 30,
+        "pos": [
+         3,
+         0
+        ],
+        "printed": false
+       },
+       {
+        "t": 162.16667,
+        "op": "surface",
+        "id": 34,
+        "pos": [
+         5,
+         0
+        ],
+        "printed": false
+       },
+       {
+        "t": 173.8,
+        "op": "surface",
+        "id": 80,
+        "pos": [
+         3,
+         0
+        ],
+        "printed": false
+       }
+      ]
+     }
+    },
+    "metrics": {
+     "n": 71,
+     "kill_mae": 0.05634,
+     "dp_mae": 0.77465,
+     "slots": 1
+    }
+   }
+  },
+  "metrics": {
+   "n": 346,
+   "kill_mae": 0.2948,
+   "dp_mae": 1.04046,
+   "slots": 0.90751
+  }
+ },
+ "validation": {
+  "charts": {
+   "A01": {
+    "seconds": 0.7598377999997865,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 99.7,
+     "first_error": [
+      {
+       "t": 94.46,
+       "reason": "insufficient SP",
+       "action": {
+        "t": 94.46,
+        "op": "skill",
+        "name": "マントラ",
+        "slot": 3
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 135.3333333,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 72199.2,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 94.46,
+       "reason": "insufficient SP (diagnostic cast)",
+       "action": {
+        "t": 94.46,
+        "op": "skill",
+        "name": "マントラ",
+        "slot": 3
+       }
+      }
+     ],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 45,
+     "kill_mae": 0.02222,
+     "dp_mae": 0.86667,
+     "slots": 1
+    }
+   },
+   "A02": {
+    "seconds": 0.7360908000000563,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 88.64,
+     "first_error": [],
+     "first_invasion": {
+      "t": 105.1,
+      "id": 14,
+      "name": "真面目な「クヒツム」",
+      "hp": 191.7,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 41,
+     "kill_mae": 0.07317,
+     "dp_mae": 0.90244,
+     "slots": 1
+    }
+   },
+   "A03": {
+    "seconds": 0.7826912000000448,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 105.91,
+     "first_error": [
+      {
+       "t": 94.46,
+       "reason": "insufficient SP",
+       "action": {
+        "t": 94.46,
+        "op": "skill",
+        "name": "マントラ",
+        "slot": 3
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 136.0,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 59006.8,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 94.46,
+       "reason": "insufficient SP (diagnostic cast)",
+       "action": {
+        "t": 94.46,
+        "op": "skill",
+        "name": "マントラ",
+        "slot": 3
+       }
+      }
+     ],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 47,
+     "kill_mae": 0.02128,
+     "dp_mae": 0.93617,
+     "slots": 1
+    }
+   },
+   "A05": {
+    "seconds": 0.8244000999998207,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 152.3,
+     "first_error": [
+      {
+       "t": 94.38,
+       "reason": "insufficient SP",
+       "action": {
+        "t": 94.38,
+        "op": "skill",
+        "name": "マントラ",
+        "slot": 3
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 145.2666667,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 38150.3,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 94.38,
+       "reason": "insufficient SP (diagnostic cast)",
+       "action": {
+        "t": 94.38,
+        "op": "skill",
+        "name": "マントラ",
+        "slot": 3
+       }
+      }
+     ],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 71,
+     "kill_mae": 0.16901,
+     "dp_mae": 0.77465,
+     "slots": 1
+    }
+   },
+   "D01": {
+    "seconds": 0.8244205000000875,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 105.91,
+     "first_error": [],
+     "first_invasion": {
+      "t": 136.0,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 59006.8,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 47,
+     "kill_mae": 0.08511,
+     "dp_mae": 0.91489,
+     "slots": 1
+    }
+   },
+   "D03": {
+    "seconds": 0.9737977999998293,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "DEFEAT",
+     "end": 141.32,
+     "first_error": [],
+     "first_invasion": {
+      "t": 141.0333333,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 42306.3,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 62,
+     "kill_mae": 0.09677,
+     "dp_mae": 0.91935,
+     "slots": 1
+    }
+   },
+   "E01": {
+    "seconds": 0.4228405000003477,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 12.43,
+     "first_error": [],
+     "first_invasion": {
+      "t": 43.1,
+      "id": 5,
+      "name": "真面目な「クヒツム」",
+      "hp": 3481.5,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 9,
+     "kill_mae": 0,
+     "dp_mae": 0.22222,
+     "slots": 1
+    }
+   },
+   "E02": {
+    "seconds": 0.8192600999996102,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 100.31,
+     "first_error": [],
+     "first_invasion": {
+      "t": 123.6666667,
+      "id": 68,
+      "name": "浪裏玄跳",
+      "hp": 18229.0,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 45,
+     "kill_mae": 0.08889,
+     "dp_mae": 0.75556,
+     "slots": 0.95556
+    }
+   },
+   "E03": {
+    "seconds": 0.7956130999996276,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 94.25,
+     "first_error": [],
+     "first_invasion": {
+      "t": 111.6666667,
+      "id": 68,
+      "name": "浪裏玄跳",
+      "hp": 55133.6,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 41,
+     "kill_mae": 0,
+     "dp_mae": 0.73171,
+     "slots": 0.95122
+    }
+   },
+   "E04": {
+    "seconds": 0.8373490000003585,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 105.9,
+     "first_error": [],
+     "first_invasion": {
+      "t": 131.4666667,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 59238.2,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 45,
+     "kill_mae": 0.11111,
+     "dp_mae": 0.8,
+     "slots": 0.95556
+    }
+   },
+   "E06": {
+    "seconds": 0.8723970000000918,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 109.64,
+     "first_error": [],
+     "first_invasion": {
+      "t": 128.7333333,
+      "id": 68,
+      "name": "浪裏玄跳",
+      "hp": 17537.9,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 46,
+     "kill_mae": 0.13043,
+     "dp_mae": 0.78261,
+     "slots": 0.95652
+    }
+   }
+  },
+  "metrics": {
+   "n": 499,
+   "kill_mae": 0.08417,
+   "dp_mae": 0.82766,
+   "slots": 0.98397
+  }
+ },
+ "holdout": {
+  "charts": {
+   "B01": {
+    "seconds": 0.738652699999875,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 87.14,
+     "first_error": [],
+     "first_invasion": {
+      "t": 107.3333333,
+      "id": 15,
+      "name": "真面目な「クヒツム」",
+      "hp": 2184.8,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 40,
+     "kill_mae": 0,
+     "dp_mae": 2.075,
+     "slots": 1
+    }
+   },
+   "C01": {
+    "seconds": 0.7911831999999777,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 138.36,
+     "first_error": [
+      {
+       "t": 94.34,
+       "reason": "insufficient SP",
+       "action": {
+        "t": 94.34,
+        "op": "skill",
+        "name": "マントラ",
+        "slot": 3
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 142.1333333,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 48017.4,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 94.34,
+       "reason": "insufficient SP (diagnostic cast)",
+       "action": {
+        "t": 94.34,
+        "op": "skill",
+        "name": "マントラ",
+        "slot": 3
+       }
+      }
+     ],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 60,
+     "kill_mae": 0.1,
+     "dp_mae": 0.83333,
+     "slots": 1
+    }
+   },
+   "F01": {
+    "seconds": 0.7983558999999332,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 130.26,
+     "first_error": [
+      {
+       "t": 94.41,
+       "reason": "insufficient SP",
+       "action": {
+        "t": 94.41,
+        "op": "skill",
+        "name": "マントラ",
+        "slot": 3
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 140.6666667,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 39804.6,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 94.41,
+       "reason": "insufficient SP (diagnostic cast)",
+       "action": {
+        "t": 94.41,
+        "op": "skill",
+        "name": "マントラ",
+        "slot": 3
+       }
+      }
+     ],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 57,
+     "kill_mae": 0.08772,
+     "dp_mae": 0.92982,
+     "slots": 1
+    }
+   },
+   "G01": {
+    "seconds": 1.0024779999998827,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "DEFEAT",
+     "end": 157.42,
+     "first_error": [],
+     "first_invasion": {
+      "t": 145.2666667,
+      "id": 18,
+      "name": "浪裏玄跳",
+      "hp": 38150.3,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 74,
+     "kill_mae": 0.28378,
+     "dp_mae": 0.94595,
+     "slots": 0.98649
+    }
+   }
+  },
+  "metrics": {
+   "n": 231,
+   "kill_mae": 0.13853,
+   "dp_mae": 1.10823,
+   "slots": 0.99567
+  }
+ },
+ "secondary": {
+  "charts": {
+   "silver_16dfb5f7a2343674_1797075632530794000": {
+    "seconds": 0.8401925000002848,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 117.8,
+     "first_error": [],
+     "first_invasion": {
+      "t": 130.9666667,
+      "id": 19,
+      "name": "浪裏玄跳",
+      "hp": 72185.9,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 44,
+     "kill_mae": 0.13636,
+     "dp_mae": 0.43182,
+     "slots": 0.90909
+    }
+   },
+   "silver_1bce1c389308c047_1797074983442846400": {
+    "seconds": 0.7080786999999873,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 83.09,
+     "first_error": [],
+     "first_invasion": {
+      "t": 116.1666667,
+      "id": 19,
+      "name": "浪裏玄跳",
+      "hp": 72492.4,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 32,
+     "kill_mae": 0.21875,
+     "dp_mae": 0.5,
+     "slots": 0.875
+    }
+   },
+   "silver_246d58e2b97a4e67_1797075849410136700": {
+    "seconds": 0.8444763999996212,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 117.88,
+     "first_error": [],
+     "first_invasion": {
+      "t": 130.9666667,
+      "id": 19,
+      "name": "浪裏玄跳",
+      "hp": 72265.0,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 44,
+     "kill_mae": 0.04545,
+     "dp_mae": 0.34091,
+     "slots": 0.90909
+    }
+   },
+   "silver_356bca2091140c35_1797076123216345600": {
+    "seconds": 0.8825034000001324,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 138.47,
+     "first_error": [
+      {
+       "t": 120.55,
+       "reason": "no free clone",
+       "action": {
+        "t": 120.55,
+        "op": "device",
+        "pos": [
+         5,
+         2
+        ],
+        "value": "Copy",
+        "cost": 0,
+        "facing": "left"
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 136.9666667,
+      "id": 19,
+      "name": "浪裏玄跳",
+      "hp": 72121.7,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 120.55,
+       "reason": "no free clone",
+       "action": {
+        "t": 120.55,
+        "op": "device",
+        "pos": [
+         5,
+         2
+        ],
+        "value": "Copy",
+        "cost": 0,
+        "facing": "left"
+       }
+      }
+     ],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 53,
+     "kill_mae": 0.33962,
+     "dp_mae": 0.43396,
+     "slots": 0.92453
+    }
+   },
+   "silver_70f3e8554512a21e_1797074634749691700": {
+    "seconds": 0.456047000000126,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 10.69,
+     "first_error": [],
+     "first_invasion": {
+      "t": 60.2666667,
+      "id": 10,
+      "name": "真面目な「クヒツム」",
+      "hp": 2254.2,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 12,
+     "kill_mae": 0,
+     "dp_mae": 0.08333,
+     "slots": 0.75
+    }
+   },
+   "silver_9e2cf2d135fc702e_1797076362515865300": {
+    "seconds": 0.7536138999998911,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 102.0,
+     "first_error": [],
+     "first_invasion": {
+      "t": 115.2333333,
+      "id": 16,
+      "name": "抜山",
+      "hp": 9733.7,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 37,
+     "kill_mae": 0.16216,
+     "dp_mae": 0.24324,
+     "slots": 0.89189
+    }
+   },
+   "back_a523289628840fa4_1797068537895262700": {
+    "seconds": 1.051842900000338,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "DEFEAT",
+     "end": 154.31,
+     "first_error": [],
+     "first_invasion": {
+      "t": 148.9666667,
+      "id": 19,
+      "name": "浪裏玄跳",
+      "hp": 53550.7,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 71,
+     "kill_mae": 0.22535,
+     "dp_mae": 0.4507,
+     "slots": 0.98592
+    }
+   },
+   "silver_c2d4588f38cbed0d_1797074150560216400": {
+    "seconds": 0.46282019999989643,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 2.4,
+     "first_error": [],
+     "first_invasion": {
+      "t": 43.9,
+      "id": 4,
+      "name": "真面目な「クヒツム」",
+      "hp": 3062.9,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 8,
+     "kill_mae": 0,
+     "dp_mae": 0.125,
+     "slots": 0.5
+    }
+   },
+   "silver_d166bfb7a24ed289_1797074410815992200": {
+    "seconds": 0.5374084000000039,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 22.12,
+     "first_error": [],
+     "first_invasion": {
+      "t": 67.4666667,
+      "id": 6,
+      "name": "抜山",
+      "hp": 19166.6,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 15,
+     "kill_mae": 0,
+     "dp_mae": 0.13333,
+     "slots": 0.8
+    }
+   },
+   "silver_df03c929ec09d455_1797075370141081400": {
+    "seconds": 0.9037349999998696,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 117.88,
+     "first_error": [],
+     "first_invasion": {
+      "t": 130.9666667,
+      "id": 19,
+      "name": "浪裏玄跳",
+      "hp": 72185.9,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 44,
+     "kill_mae": 0.13636,
+     "dp_mae": 0.45455,
+     "slots": 0.90909
+    }
+   }
+  },
+  "metrics": {
+   "n": 360,
+   "kill_mae": 0.16944,
+   "dp_mae": 0.38333,
+   "slots": 0.90278
+  }
+ },
+ "ice": {
+  "charts": {
+   "ice_5a3001fef0601f3d_1797071334214453300": {
+    "seconds": 0.9459532999999283,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 135.08,
+     "first_error": [
+      {
+       "t": 119.55,
+       "reason": "missing 彷徨の檻@6,3",
+       "action": {
+        "t": 119.55,
+        "op": "device",
+        "pos": [
+         6,
+         3
+        ],
+        "value": "ReleaseCage",
+        "cost": 0
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 153.7666667,
+      "id": 26,
+      "name": "浪裏玄跳",
+      "hp": 68260.2,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 119.55,
+       "reason": "missing 彷徨の檻@6,3",
+       "action": {
+        "t": 119.55,
+        "op": "device",
+        "pos": [
+         6,
+         3
+        ],
+        "value": "ReleaseCage",
+        "cost": 0
+       }
+      }
+     ],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 59,
+     "kill_mae": 0.27119,
+     "dp_mae": 0.62712,
+     "slots": 1
+    }
+   },
+   "ice_6aabd9f967819758_1797067261166928800": {
+    "seconds": 0.924812700000075,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 143.18,
+     "first_error": [
+      {
+       "t": 119.66,
+       "reason": "missing 彷徨の檻@6,3",
+       "action": {
+        "t": 119.66,
+        "op": "device",
+        "pos": [
+         6,
+         3
+        ],
+        "value": "ReleaseCage",
+        "cost": 0
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 153.7666667,
+      "id": 26,
+      "name": "浪裏玄跳",
+      "hp": 68221.6,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 119.66,
+       "reason": "missing 彷徨の檻@6,3",
+       "action": {
+        "t": 119.66,
+        "op": "device",
+        "pos": [
+         6,
+         3
+        ],
+        "value": "ReleaseCage",
+        "cost": 0
+       }
+      }
+     ],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 63,
+     "kill_mae": 0.31746,
+     "dp_mae": 0.53968,
+     "slots": 1
+    }
+   },
+   "ice_800116b13eac1d1b_1797070667441343300": {
+    "seconds": 0.9250313000002279,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 156.58,
+     "first_error": [
+      {
+       "t": 120.53,
+       "reason": "no free clone",
+       "action": {
+        "t": 120.53,
+        "op": "device",
+        "pos": [
+         5,
+         2
+        ],
+        "value": "Copy",
+        "cost": 0,
+        "facing": "left"
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 154.1,
+      "id": 30,
+      "name": "浪裏玄跳",
+      "hp": 58626.5,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 120.53,
+       "reason": "no free clone",
+       "action": {
+        "t": 120.53,
+        "op": "device",
+        "pos": [
+         5,
+         2
+        ],
+        "value": "Copy",
+        "cost": 0,
+        "facing": "left"
+       }
+      },
+      {
+       "t": 142.98,
+       "reason": "stone tile",
+       "action": {
+        "t": 142.98,
+        "op": "device",
+        "pos": [
+         3,
+         2
+        ],
+        "value": "Stone",
+        "cost": 2
+       }
+      }
+     ],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 73,
+     "kill_mae": 0.24658,
+     "dp_mae": 1.06849,
+     "slots": 0.9863
+    }
+   },
+   "ice_9cde063ea2726906_1797069722810259900": {
+    "seconds": 1.1130468000001201,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 155.59,
+     "first_error": [],
+     "first_invasion": {
+      "t": 156.5666667,
+      "id": 76,
+      "name": "浪裏玄跳",
+      "hp": 42669.9,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 67,
+     "kill_mae": 0.20896,
+     "dp_mae": 0.65672,
+     "slots": 0.98507
+    }
+   },
+   "ice_bb9fbe54a9f96ae0_1797070359599964100": {
+    "seconds": 0.9678451999998288,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 153.2,
+     "first_error": [
+      {
+       "t": 120.54,
+       "reason": "no free clone",
+       "action": {
+        "t": 120.54,
+        "op": "device",
+        "pos": [
+         5,
+         2
+        ],
+        "value": "Copy",
+        "cost": 0,
+        "facing": "left"
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 158.1,
+      "id": 30,
+      "name": "浪裏玄跳",
+      "hp": 43752.6,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 120.54,
+       "reason": "no free clone",
+       "action": {
+        "t": 120.54,
+        "op": "device",
+        "pos": [
+         5,
+         2
+        ],
+        "value": "Copy",
+        "cost": 0,
+        "facing": "left"
+       }
+      }
+     ],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 72,
+     "kill_mae": 0.18056,
+     "dp_mae": 0.63889,
+     "slots": 1
+    }
+   },
+   "ice_c8bc5730ac5690e2_1797068863987163600": {
+    "seconds": 1.0184006000004047,
+    "trial": {
+     "valid": true,
+     "strict_outcome": "TIMEOUT",
+     "end": 138.42,
+     "first_error": [],
+     "first_invasion": {
+      "t": 154.1,
+      "id": 30,
+      "name": "浪裏玄跳",
+      "hp": 71393.4,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 62,
+     "kill_mae": 0.24194,
+     "dp_mae": 0.6129,
+     "slots": 1
+    }
+   },
+   "ice_e6bf1de6841b8584_1797067620098712400": {
+    "seconds": 0.9228244999999333,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 138.36,
+     "first_error": [
+      {
+       "t": 119.66,
+       "reason": "missing 彷徨の檻@6,3",
+       "action": {
+        "t": 119.66,
+        "op": "device",
+        "pos": [
+         6,
+         3
+        ],
+        "value": "ReleaseCage",
+        "cost": 0
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 153.7666667,
+      "id": 26,
+      "name": "浪裏玄跳",
+      "hp": 68424.4,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 119.66,
+       "reason": "missing 彷徨の檻@6,3",
+       "action": {
+        "t": 119.66,
+        "op": "device",
+        "pos": [
+         6,
+         3
+        ],
+        "value": "ReleaseCage",
+        "cost": 0
+       }
+      }
+     ],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 59,
+     "kill_mae": 0.25424,
+     "dp_mae": 0.61017,
+     "slots": 1
+    }
+   },
+   "ice_f8c0b3f2e79ea9c6_1797069262217322500": {
+    "seconds": 0.8932598999999755,
+    "trial": {
+     "valid": false,
+     "strict_outcome": "INVALID",
+     "end": 117.92,
+     "first_error": [
+      {
+       "t": 116.12,
+       "reason": "no free clone",
+       "action": {
+        "t": 116.12,
+        "op": "device",
+        "pos": [
+         5,
+         2
+        ],
+        "value": "Copy",
+        "cost": 0,
+        "facing": "left"
+       }
+      }
+     ],
+     "first_invasion": {
+      "t": 156.5666667,
+      "id": 76,
+      "name": "浪裏玄跳",
+      "hp": 50942.6,
+      "pos": [
+       4,
+       -1
+      ]
+     },
+     "diagnosis_errors": [
+      {
+       "t": 116.12,
+       "reason": "no free clone",
+       "action": {
+        "t": 116.12,
+        "op": "device",
+        "pos": [
+         5,
+         2
+        ],
+        "value": "Copy",
+        "cost": 0,
+        "facing": "left"
+       }
+      }
+     ],
+     "movie": {}
+    },
+    "metrics": {
+     "n": 55,
+     "kill_mae": 0.18182,
+     "dp_mae": 0.63636,
+     "slots": 1
+    }
+   }
+  },
+  "metrics": {
+   "n": 510,
+   "kill_mae": 0.23725,
+   "dp_mae": 0.68235,
+   "slots": 0.99608
+  }
+ }
+}
