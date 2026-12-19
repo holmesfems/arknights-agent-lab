@@ -1,0 +1,109 @@
+{
+  "trial": "G3A24",
+  "battle": "G3A24",
+  "arguments": [
+    "--start",
+    "--to",
+    "cd164"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.124,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.416,
+      87.14
+    ],
+    [
+      "to107",
+      98.357,
+      99.7
+    ],
+    [
+      "flock",
+      109.6,
+      113.75
+    ],
+    [
+      "to_pipe",
+      142.411,
+      149.13
+    ],
+    [
+      "to_lower",
+      152.065,
+      154.44
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "pay_drone",
+  "game_s": 164.14,
+  "last_seen_kills": 22,
+  "kills_at_s": 164.14,
+  "first_error": {
+    "id": "cd164",
+    "game_t": 164.14,
+    "error": "card_count expected 4, got 5; check squad and support",
+    "cost": 9,
+    "deploy_left": 3,
+    "scene": "battle_paused"
+  },
+  "last_frame": 8501,
+  "screen": "fail_cd164.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2006
+    ],
+    [
+      "mountain",
+      4889
+    ],
+    [
+      "ines4",
+      6257
+    ],
+    [
+      "release_middle",
+      6284
+    ],
+    [
+      "retire_ines",
+      6345
+    ],
+    [
+      "to_print",
+      7171
+    ],
+    [
+      "decoy",
+      7680
+    ],
+    [
+      "aim",
+      7733
+    ],
+    [
+      "retreat_decoy",
+      7807
+    ],
+    [
+      "ines_return",
+      8128
+    ],
+    [
+      "upper160",
+      8295
+    ],
+    [
+      "cd164",
+      8441
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

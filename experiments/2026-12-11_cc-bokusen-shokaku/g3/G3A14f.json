@@ -1,0 +1,33 @@
+{
+  "trial": "G3A14f",
+  "battle": "G3A14",
+  "arguments": [
+    "--from",
+    "upper164"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": null,
+  "game_s": 0.0,
+  "last_seen_kills": 21,
+  "kills_at_s": 0.0,
+  "first_error": {
+    "id": "upper164",
+    "game_t": 0.0,
+    "error": "deploy/device did not take effect (cost=-1, deploy_left=4)",
+    "cost": -1,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 172,
+  "screen": "fail_upper164.jpg",
+  "estimated_frames": [
+    [
+      "upper164",
+      112
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

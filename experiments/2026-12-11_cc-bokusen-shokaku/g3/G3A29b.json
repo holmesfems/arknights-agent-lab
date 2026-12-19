@@ -1,0 +1,34 @@
+{
+  "trial": "G3A29b",
+  "battle": "G3A29",
+  "arguments": [
+    "--from",
+    "clear6",
+    "--to",
+    "to107"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to107",
+      96.166,
+      99.7
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "to107",
+  "game_s": 99.7,
+  "last_seen_kills": 10,
+  "kills_at_s": 99.7,
+  "first_error": null,
+  "last_frame": 672,
+  "screen": "end.jpg",
+  "estimated_frames": [
+    [
+      "mountain",
+      182
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

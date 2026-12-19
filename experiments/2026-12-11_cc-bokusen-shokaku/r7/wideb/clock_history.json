@@ -1,0 +1,1670 @@
+[
+  [
+    {
+      "run": "R50",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 360,
+      "stop": 306.9333333,
+      "observed": 57,
+      "kills": 57,
+      "life": 1,
+      "outcome": "VICTORY",
+      "errors": [],
+      "leak": [],
+      "actions": 71
+    },
+    {
+      "run": "R50",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 360,
+      "stop": 306.9333333,
+      "observed": 57,
+      "kills": 57,
+      "life": 1,
+      "outcome": "VICTORY",
+      "errors": [],
+      "leak": [],
+      "actions": 71
+    }
+  ],
+  [
+    {
+      "run": "R50",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 360,
+      "stop": 210.85,
+      "observed": 57,
+      "kills": 44,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 210.85,
+          "reason": "absent or wrong slot",
+          "action": {
+            "op": "skill",
+            "t": 210.85,
+            "name": "ケルシー・エスペランタ",
+            "slot": 3
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 52
+    },
+    {
+      "run": "R50",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 360,
+      "stop": 210.85,
+      "observed": 57,
+      "kills": 44,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 210.85,
+          "reason": "absent or wrong slot",
+          "action": {
+            "op": "skill",
+            "t": 210.85,
+            "name": "ケルシー・エスペランタ",
+            "slot": 3
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 52
+    }
+  ],
+  [
+    {
+      "run": "S17",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 360,
+      "stop": 346.8666667,
+      "observed": null,
+      "kills": 56,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 346.8666667,
+          "id": 55,
+          "name": "旺財",
+          "hp": 2549.5,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 69
+    },
+    {
+      "run": "S17",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 360,
+      "stop": 346.8666667,
+      "observed": null,
+      "kills": 56,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 346.8666667,
+          "id": 55,
+          "name": "旺財",
+          "hp": 2549.5,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 69
+    }
+  ],
+  [
+    {
+      "run": "S17",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 360,
+      "stop": 329.6,
+      "observed": null,
+      "kills": 57,
+      "life": 1,
+      "outcome": "VICTORY",
+      "errors": [],
+      "leak": [],
+      "actions": 69
+    },
+    {
+      "run": "S17",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 360,
+      "stop": 329.6,
+      "observed": null,
+      "kills": 57,
+      "life": 1,
+      "outcome": "VICTORY",
+      "errors": [],
+      "leak": [],
+      "actions": 69
+    }
+  ],
+  [
+    {
+      "run": "S18",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 210.78,
+      "stop": 210.78,
+      "observed": 43,
+      "kills": 42,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 52
+    },
+    {
+      "run": "S18",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 210.78,
+      "stop": 210.78,
+      "observed": 43,
+      "kills": 42,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 52
+    }
+  ],
+  [
+    {
+      "run": "S18",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 210.78,
+      "stop": 210.78,
+      "observed": 43,
+      "kills": 42,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 52
+    },
+    {
+      "run": "S18",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 210.78,
+      "stop": 210.78,
+      "observed": 43,
+      "kills": 42,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 52
+    }
+  ],
+  [
+    {
+      "run": "S21",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 183.63,
+      "stop": 183.63,
+      "observed": null,
+      "kills": 30,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 42
+    },
+    {
+      "run": "S21",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 183.63,
+      "stop": 183.63,
+      "observed": null,
+      "kills": 30,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 42
+    }
+  ],
+  [
+    {
+      "run": "S21",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 183.63,
+      "stop": 183.63,
+      "observed": null,
+      "kills": 30,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 42
+    },
+    {
+      "run": "S21",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 183.63,
+      "stop": 183.63,
+      "observed": null,
+      "kills": 30,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 42
+    }
+  ],
+  [
+    {
+      "run": "S25",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 184.36,
+      "stop": 184.36,
+      "observed": null,
+      "kills": 30,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 42
+    },
+    {
+      "run": "S25",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 184.36,
+      "stop": 184.36,
+      "observed": null,
+      "kills": 30,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 42
+    }
+  ],
+  [
+    {
+      "run": "S25",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 184.36,
+      "stop": 184.36,
+      "observed": null,
+      "kills": 30,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 42
+    },
+    {
+      "run": "S25",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 184.36,
+      "stop": 184.36,
+      "observed": null,
+      "kills": 30,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 42
+    }
+  ],
+  [
+    {
+      "run": "S26",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          67,
+          0.024
+        ]
+      ],
+      "end": 312.54,
+      "stop": 312.54,
+      "observed": 56,
+      "kills": 55,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 68
+    },
+    {
+      "run": "S26",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          67,
+          0.024
+        ]
+      ],
+      "end": 312.54,
+      "stop": 312.54,
+      "observed": 56,
+      "kills": 55,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 68
+    }
+  ],
+  [
+    {
+      "run": "S26",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          67,
+          0.024
+        ]
+      ],
+      "end": 312.54,
+      "stop": 312.54,
+      "observed": 56,
+      "kills": 55,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 68
+    },
+    {
+      "run": "S26",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          67,
+          0.024
+        ]
+      ],
+      "end": 312.54,
+      "stop": 312.54,
+      "observed": 56,
+      "kills": 55,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 68
+    }
+  ],
+  [
+    {
+      "run": "S27",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 360,
+      "stop": 348.3666667,
+      "observed": null,
+      "kills": 56,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 348.3666667,
+          "id": 55,
+          "name": "旺財",
+          "hp": 1034.8,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 69
+    },
+    {
+      "run": "S27",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 360,
+      "stop": 348.3666667,
+      "observed": null,
+      "kills": 56,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 348.3666667,
+          "id": 55,
+          "name": "旺財",
+          "hp": 1034.8,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 69
+    }
+  ],
+  [
+    {
+      "run": "S27",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 360,
+      "stop": 333.8,
+      "observed": null,
+      "kills": 57,
+      "life": 1,
+      "outcome": "VICTORY",
+      "errors": [],
+      "leak": [],
+      "actions": 69
+    },
+    {
+      "run": "S27",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 360,
+      "stop": 333.8,
+      "observed": null,
+      "kills": 57,
+      "life": 1,
+      "outcome": "VICTORY",
+      "errors": [],
+      "leak": [],
+      "actions": 69
+    }
+  ],
+  [
+    {
+      "run": "A14",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 171.71,
+      "stop": 140.6,
+      "observed": null,
+      "kills": 21,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 140.6,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 58894.3,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 38
+    },
+    {
+      "run": "A14",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 171.71,
+      "stop": 140.6,
+      "observed": null,
+      "kills": 21,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 140.6,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 58894.3,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 38
+    }
+  ],
+  [
+    {
+      "run": "A14",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 171.71,
+      "stop": 140.6666667,
+      "observed": null,
+      "kills": 21,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 140.6666667,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 58894.3,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 38
+    },
+    {
+      "run": "A14",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 171.71,
+      "stop": 140.6666667,
+      "observed": null,
+      "kills": 21,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 140.6666667,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 58894.3,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 38
+    }
+  ],
+  [
+    {
+      "run": "A15",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.07
+        ]
+      ],
+      "end": 172.46,
+      "stop": 140.6,
+      "observed": null,
+      "kills": 21,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 140.6,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 62175.6,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 40
+    },
+    {
+      "run": "A15",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.07
+        ]
+      ],
+      "end": 172.46,
+      "stop": 140.6,
+      "observed": null,
+      "kills": 21,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 140.6,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 62175.6,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 40
+    }
+  ],
+  [
+    {
+      "run": "A15",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.07
+        ]
+      ],
+      "end": 172.46,
+      "stop": 140.6,
+      "observed": null,
+      "kills": 21,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 140.6,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 62175.6,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 40
+    },
+    {
+      "run": "A15",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.07
+        ]
+      ],
+      "end": 172.46,
+      "stop": 140.6,
+      "observed": null,
+      "kills": 21,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 140.6,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 62175.6,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 40
+    }
+  ],
+  [
+    {
+      "run": "A16",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.01
+        ]
+      ],
+      "end": 172.45,
+      "stop": 142.06,
+      "observed": null,
+      "kills": 23,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 142.06,
+          "reason": "insufficient DP",
+          "action": {
+            "t": 142.06,
+            "op": "device",
+            "pos": [
+              3,
+              1
+            ],
+            "value": "Drone",
+            "cost": 3
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 40
+    },
+    {
+      "run": "A16",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.01
+        ]
+      ],
+      "end": 172.45,
+      "stop": 142.06,
+      "observed": null,
+      "kills": 23,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 142.06,
+          "reason": "insufficient DP",
+          "action": {
+            "t": 142.06,
+            "op": "device",
+            "pos": [
+              3,
+              1
+            ],
+            "value": "Drone",
+            "cost": 3
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 40
+    }
+  ],
+  [
+    {
+      "run": "A16",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.01
+        ]
+      ],
+      "end": 172.45,
+      "stop": 142.06,
+      "observed": null,
+      "kills": 22,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 142.06,
+          "reason": "insufficient DP",
+          "action": {
+            "t": 142.06,
+            "op": "device",
+            "pos": [
+              3,
+              1
+            ],
+            "value": "Drone",
+            "cost": 3
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 40
+    },
+    {
+      "run": "A16",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.01
+        ]
+      ],
+      "end": 172.45,
+      "stop": 142.06,
+      "observed": null,
+      "kills": 22,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 142.06,
+          "reason": "insufficient DP",
+          "action": {
+            "t": 142.06,
+            "op": "device",
+            "pos": [
+              3,
+              1
+            ],
+            "value": "Drone",
+            "cost": 3
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 40
+    }
+  ],
+  [
+    {
+      "run": "A18",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 174.78,
+      "stop": 141.32,
+      "observed": null,
+      "kills": 22,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 141.32,
+          "reason": "insufficient DP",
+          "action": {
+            "t": 141.32,
+            "op": "device",
+            "pos": [
+              3,
+              1
+            ],
+            "value": "Drone",
+            "cost": 3
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 40
+    },
+    {
+      "run": "A18",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 174.78,
+      "stop": 141.32,
+      "observed": null,
+      "kills": 22,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 141.32,
+          "reason": "insufficient DP",
+          "action": {
+            "t": 141.32,
+            "op": "device",
+            "pos": [
+              3,
+              1
+            ],
+            "value": "Drone",
+            "cost": 3
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 40
+    }
+  ],
+  [
+    {
+      "run": "A18",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 174.78,
+      "stop": 141.32,
+      "observed": null,
+      "kills": 22,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 141.32,
+          "reason": "insufficient DP",
+          "action": {
+            "t": 141.32,
+            "op": "device",
+            "pos": [
+              3,
+              1
+            ],
+            "value": "Drone",
+            "cost": 3
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 40
+    },
+    {
+      "run": "A18",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 174.78,
+      "stop": 141.32,
+      "observed": null,
+      "kills": 22,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 141.32,
+          "reason": "insufficient DP",
+          "action": {
+            "t": 141.32,
+            "op": "device",
+            "pos": [
+              3,
+              1
+            ],
+            "value": "Drone",
+            "cost": 3
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 40
+    }
+  ],
+  [
+    {
+      "run": "A19",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.02
+        ]
+      ],
+      "end": 160.01,
+      "stop": 151.4,
+      "observed": null,
+      "kills": 22,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 151.4,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 57287.0,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 43
+    },
+    {
+      "run": "A19",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.02
+        ]
+      ],
+      "end": 160.01,
+      "stop": 151.4,
+      "observed": null,
+      "kills": 22,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 151.4,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 57287.0,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 43
+    }
+  ],
+  [
+    {
+      "run": "A19",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.02
+        ]
+      ],
+      "end": 160.01,
+      "stop": 147.2333333,
+      "observed": null,
+      "kills": 22,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 147.2333333,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 53381.9,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 42
+    },
+    {
+      "run": "A19",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.02
+        ]
+      ],
+      "end": 160.01,
+      "stop": 147.2333333,
+      "observed": null,
+      "kills": 22,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 147.2333333,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 53381.9,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 42
+    }
+  ],
+  [
+    {
+      "run": "A20",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.06
+        ]
+      ],
+      "end": 168.25,
+      "stop": 141.43,
+      "observed": null,
+      "kills": 22,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 141.43,
+          "reason": "insufficient DP",
+          "action": {
+            "t": 141.43,
+            "op": "device",
+            "pos": [
+              3,
+              1
+            ],
+            "value": "Drone",
+            "cost": 3
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 41
+    },
+    {
+      "run": "A20",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.06
+        ]
+      ],
+      "end": 168.25,
+      "stop": 141.43,
+      "observed": null,
+      "kills": 22,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 141.43,
+          "reason": "insufficient DP",
+          "action": {
+            "t": 141.43,
+            "op": "device",
+            "pos": [
+              3,
+              1
+            ],
+            "value": "Drone",
+            "cost": 3
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 41
+    }
+  ],
+  [
+    {
+      "run": "A20",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.06
+        ]
+      ],
+      "end": 168.25,
+      "stop": 141.43,
+      "observed": null,
+      "kills": 22,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 141.43,
+          "reason": "insufficient DP",
+          "action": {
+            "t": 141.43,
+            "op": "device",
+            "pos": [
+              3,
+              1
+            ],
+            "value": "Drone",
+            "cost": 3
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 41
+    },
+    {
+      "run": "A20",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.06
+        ]
+      ],
+      "end": 168.25,
+      "stop": 141.43,
+      "observed": null,
+      "kills": 22,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 141.43,
+          "reason": "insufficient DP",
+          "action": {
+            "t": 141.43,
+            "op": "device",
+            "pos": [
+              3,
+              1
+            ],
+            "value": "Drone",
+            "cost": 3
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 41
+    }
+  ],
+  [
+    {
+      "run": "A53",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.14
+        ]
+      ],
+      "end": 154.63,
+      "stop": 154.31,
+      "observed": 21,
+      "kills": 22,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 154.31,
+          "reason": "absent",
+          "action": {
+            "t": 154.31,
+            "op": "retreat",
+            "name": "バグパイプ"
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 44
+    },
+    {
+      "run": "A53",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.14
+        ]
+      ],
+      "end": 154.63,
+      "stop": 154.31,
+      "observed": 21,
+      "kills": 22,
+      "life": 1,
+      "outcome": "INVALID",
+      "errors": [
+        {
+          "t": 154.31,
+          "reason": "absent",
+          "action": {
+            "t": 154.31,
+            "op": "retreat",
+            "name": "バグパイプ"
+          }
+        }
+      ],
+      "leak": [],
+      "actions": 44
+    }
+  ],
+  [
+    {
+      "run": "A53",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.14
+        ]
+      ],
+      "end": 154.63,
+      "stop": 147.2333333,
+      "observed": 21,
+      "kills": 22,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 147.2333333,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 53320.4,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 43
+    },
+    {
+      "run": "A53",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.14
+        ]
+      ],
+      "end": 154.63,
+      "stop": 147.2333333,
+      "observed": 21,
+      "kills": 22,
+      "life": 0,
+      "outcome": "DEFEAT",
+      "errors": [],
+      "leak": [
+        {
+          "t": 147.2333333,
+          "id": 19,
+          "name": "浪裏玄跳",
+          "hp": 53320.4,
+          "pos": [
+            4,
+            -1
+          ]
+        }
+      ],
+      "actions": 43
+    }
+  ],
+  [
+    {
+      "run": "A54",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.03
+        ]
+      ],
+      "end": 138.36,
+      "stop": 138.36,
+      "observed": null,
+      "kills": 19,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 40
+    },
+    {
+      "run": "A54",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.03
+        ]
+      ],
+      "end": 138.36,
+      "stop": 138.36,
+      "observed": null,
+      "kills": 19,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 40
+    }
+  ],
+  [
+    {
+      "run": "A54",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.03
+        ]
+      ],
+      "end": 138.36,
+      "stop": 138.36,
+      "observed": null,
+      "kills": 19,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 40
+    },
+    {
+      "run": "A54",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.03
+        ]
+      ],
+      "end": 138.36,
+      "stop": 138.36,
+      "observed": null,
+      "kills": 19,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 40
+    }
+  ],
+  [
+    {
+      "run": "A55",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.06
+        ]
+      ],
+      "end": 107.29,
+      "stop": 107.29,
+      "observed": 14,
+      "kills": 14,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 29
+    },
+    {
+      "run": "A55",
+      "seed": 0,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.06
+        ]
+      ],
+      "end": 107.29,
+      "stop": 107.29,
+      "observed": 14,
+      "kills": 14,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 29
+    }
+  ],
+  [
+    {
+      "run": "A55",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.06
+        ]
+      ],
+      "end": 107.29,
+      "stop": 107.29,
+      "observed": 14,
+      "kills": 14,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 29
+    },
+    {
+      "run": "A55",
+      "seed": 16,
+      "wait": true,
+      "edits": [
+        [
+          27,
+          0.06
+        ]
+      ],
+      "end": 107.29,
+      "stop": 107.29,
+      "observed": 14,
+      "kills": 14,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 29
+    }
+  ],
+  [
+    {
+      "run": "A56",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 75.96,
+      "stop": 75.96,
+      "observed": 8,
+      "kills": 8,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 23
+    },
+    {
+      "run": "A56",
+      "seed": 0,
+      "wait": true,
+      "edits": [],
+      "end": 75.96,
+      "stop": 75.96,
+      "observed": 8,
+      "kills": 8,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 23
+    }
+  ],
+  [
+    {
+      "run": "A56",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 75.96,
+      "stop": 75.96,
+      "observed": 8,
+      "kills": 8,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 23
+    },
+    {
+      "run": "A56",
+      "seed": 16,
+      "wait": true,
+      "edits": [],
+      "end": 75.96,
+      "stop": 75.96,
+      "observed": 8,
+      "kills": 8,
+      "life": 1,
+      "outcome": "TIMEOUT",
+      "errors": [],
+      "leak": [],
+      "actions": 23
+    }
+  ]
+]

@@ -1,0 +1,28 @@
+{
+  "trial": "G3A32b",
+  "battle": "G3A32",
+  "arguments": [
+    "--from",
+    "dp_wave2f",
+    "--to",
+    "to_print"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "plan_end",
+  "last_ok": "to_print",
+  "game_s": 4.2,
+  "last_seen_kills": 18,
+  "kills_at_s": 4.2,
+  "first_error": null,
+  "last_frame": 330,
+  "screen": "end.jpg",
+  "estimated_frames": [
+    [
+      "to_print",
+      270
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

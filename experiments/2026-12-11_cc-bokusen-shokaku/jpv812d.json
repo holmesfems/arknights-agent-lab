@@ -1,0 +1,57 @@
+{
+ "steps": [
+  {
+   "id": "cat3",
+   "op": "device",
+   "card_x": 191,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "hover",
+   "op": "run",
+   "ms": 2950
+  },
+  {
+   "id": "bag3",
+   "op": "skill",
+   "x": 939,
+   "y": 200
+  },
+  {
+   "id": "bag_active",
+   "op": "shot",
+   "name": "bag_active"
+  },
+  {
+   "id": "second_m",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 133.28,
+    "range": [
+     127.9,
+     133
+    ]
+   }
+  },
+  {
+   "id": "before_m2",
+   "op": "shot",
+   "name": "before_m2"
+  },
+  {
+   "id": "mantra_s3_2",
+   "op": "skill",
+   "x": 955,
+   "y": 360
+  },
+  {
+   "id": "m2",
+   "op": "shot",
+   "name": "m2"
+  }
+ ]
+}

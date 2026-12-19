@@ -1,0 +1,48 @@
+{
+  "trial": "G3S26",
+  "battle": "G3S26",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "s040_align",
+      72.681,
+      105.8
+    ],
+    [
+      "s292_approach",
+      136.44,
+      143.85
+    ],
+    [
+      "s326_align",
+      145.697,
+      153.0
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "finish",
+  "game_s": 312.54,
+  "last_seen_kills": 56,
+  "kills_at_s": 312.54,
+  "first_error": {
+    "id": "last_ascalon",
+    "game_t": 312.54,
+    "error": "skill failed to activate at (845,200)",
+    "cost": 29,
+    "deploy_left": 1,
+    "scene": "battle_paused"
+  },
+  "last_frame": 14239,
+  "screen": "fail_last_ascalon.jpg",
+  "estimated_frames": [
+    [
+      "last_ascalon",
+      14179
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "run": 3,
+    "label": "Writer",
+    "start": 5735,
+    "end": 5746,
+    "video_s": 191.167,
+    "cue": "gold",
+    "video_frames": 11,
+    "wall_ms": 366.6
+  },
+  {
+    "run": 4,
+    "label": "Writer",
+    "start": 5773,
+    "end": 5785,
+    "video_s": 192.433,
+    "cue": "gold",
+    "video_frames": 12,
+    "wall_ms": 400.2
+  },
+  {
+    "run": 5,
+    "label": "Writer",
+    "start": 5957,
+    "end": 5969,
+    "video_s": 198.567,
+    "cue": "gold",
+    "video_frames": 12,
+    "wall_ms": 400.1
+  },
+  {
+    "run": 5,
+    "label": "Ines S2",
+    "start": 1226,
+    "end": 1232,
+    "video_s": 40.867,
+    "cue": "violet",
+    "video_frames": 6,
+    "wall_ms": 199.9
+  },
+  {
+    "run": 5,
+    "label": "Closure",
+    "start": 1246,
+    "end": 1251,
+    "video_s": 41.533,
+    "cue": "red",
+    "video_frames": 5,
+    "wall_ms": 164.5
+  },
+  {
+    "run": 5,
+    "label": "Closure",
+    "start": 3498,
+    "end": 3503,
+    "video_s": 116.6,
+    "cue": "red",
+    "video_frames": 5,
+    "wall_ms": 166.6
+  },
+  {
+    "run": 5,
+    "label": "Wang",
+    "start": 1398,
+    "end": 1409,
+    "video_s": 46.6,
+    "cue": "black",
+    "video_frames": 11,
+    "wall_ms": 366.7
+  },
+  {
+    "run": 5,
+    "label": "Wang",
+    "start": 3507,
+    "end": 3515,
+    "video_s": 116.9,
+    "cue": "black",
+    "video_frames": 8,
+    "wall_ms": 266.7
+  },
+  {
+    "run": 5,
+    "label": "Magallan",
+    "start": 3523,
+    "end": 3528,
+    "video_s": 117.433,
+    "cue": "white",
+    "video_frames": 5,
+    "wall_ms": 166.5
+  },
+  {
+    "run": 5,
+    "label": "Magallan",
+    "start": 3572,
+    "end": 3577,
+    "video_s": 119.067,
+    "cue": "white",
+    "video_frames": 5,
+    "wall_ms": 166.8
+  },
+  {
+    "run": 5,
+    "label": "Mantra S3 near",
+    "start": 5719,
+    "end": 5724,
+    "video_s": 190.633,
+    "cue": "cyan",
+    "video_frames": 5,
+    "wall_ms": 166.7
+  },
+  {
+    "run": 5,
+    "label": "Mantra S3 far",
+    "start": 5719,
+    "end": 5729,
+    "video_s": 190.633,
+    "cue": "cyan",
+    "video_frames": 10,
+    "wall_ms": 333.1
+  },
+  {
+    "run": 5,
+    "label": "Tragodia normal",
+    "start": 1971,
+    "end": 1973,
+    "video_s": 65.7,
+    "cue": "effect only",
+    "video_frames": 2,
+    "wall_ms": 66.3
+  },
+  {
+    "run": 5,
+    "label": "Tragodia S3",
+    "start": 2510,
+    "end": 2515,
+    "video_s": 83.667,
+    "cue": "effect only",
+    "video_frames": 5,
+    "wall_ms": 166.7
+  }
+]

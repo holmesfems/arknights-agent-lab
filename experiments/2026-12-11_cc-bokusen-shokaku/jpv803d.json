@@ -1,0 +1,36 @@
+{
+ "steps": [
+  {
+   "id": "flag_hold",
+   "op": "run",
+   "ms": 2970
+  },
+  {
+   "id": "a28",
+   "op": "retreat",
+   "x": 640,
+   "y": 451
+  },
+  {
+   "id": "stamp",
+   "op": "run",
+   "ms": 2550
+  },
+  {
+   "id": "first_stamp",
+   "op": "shot",
+   "name": "first_stamp"
+  },
+  {
+   "id": "kal_ready",
+   "op": "until",
+   "cost": 13,
+   "timeout": 14
+  },
+  {
+   "id": "pre_kal",
+   "op": "shot",
+   "name": "pre_kal"
+  }
+ ]
+}

@@ -1,0 +1,1238 @@
+{
+ "G3A14": {
+  "observed_F": [
+   18.6,
+   28.71,
+   null
+  ],
+  "prior_including_model_summons": [
+   34,
+   43,
+   58
+  ],
+  "serial": {
+   "strict_error": [],
+   "strict_leak": [
+    {
+     "t": 137.5,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65587.0,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "diagnostic_leak": [
+    [
+     137.5,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 5,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.62,
+     "paired": 36,
+     "slow": 0,
+     "dx": -0.017,
+     "median_abs_dx": 0.024
+    },
+    {
+     "n": 22,
+     "free_lag_s": 0.957,
+     "paired": 22,
+     "slow": 0,
+     "dx": 0.037,
+     "median_abs_dx": 0.05
+    },
+    {
+     "n": 0,
+     "free_lag_s": null,
+     "paired": 0,
+     "slow": 0,
+     "dx": null,
+     "median_abs_dx": null
+    }
+   ],
+   "glyphs": {
+    "match": 63,
+    "miss": 17
+   },
+   "wall_last_seen": 150.627,
+   "wall_removed": 148.96667,
+   "early_dives": [
+    117.1,
+    134.9,
+    142.36667
+   ],
+   "delay_F": [
+    19,
+    26,
+    34
+   ]
+  },
+  "batch": {
+   "strict_error": [],
+   "strict_leak": [
+    {
+     "t": 137.4666667,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65587.0,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "diagnostic_leak": [
+    [
+     137.4666667,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 5,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.62,
+     "paired": 36,
+     "slow": 0,
+     "dx": 0.003,
+     "median_abs_dx": 0.018
+    },
+    {
+     "n": 22,
+     "free_lag_s": 0.957,
+     "paired": 22,
+     "slow": 0,
+     "dx": 0.056,
+     "median_abs_dx": 0.056
+    },
+    {
+     "n": 0,
+     "free_lag_s": null,
+     "paired": 0,
+     "slow": 0,
+     "dx": null,
+     "median_abs_dx": null
+    }
+   ],
+   "glyphs": {
+    "match": 63,
+    "miss": 17
+   },
+   "wall_last_seen": 150.627,
+   "wall_removed": 148.96667,
+   "early_dives": [
+    117.06667,
+    134.9,
+    142.3
+   ],
+   "delay_F": [
+    18,
+    25,
+    34
+   ]
+  },
+  "base": {
+   "strict_error": [],
+   "strict_leak": [
+    {
+     "t": 137.3666667,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65695.5,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "diagnostic_leak": [
+    [
+     137.3666667,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 5,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.62,
+     "paired": 36,
+     "slow": 0,
+     "dx": 0.063,
+     "median_abs_dx": 0.063
+    },
+    {
+     "n": 22,
+     "free_lag_s": 0.957,
+     "paired": 22,
+     "slow": 0,
+     "dx": 0.156,
+     "median_abs_dx": 0.156
+    },
+    {
+     "n": 0,
+     "free_lag_s": null,
+     "paired": 0,
+     "slow": 0,
+     "dx": null,
+     "median_abs_dx": null
+    }
+   ],
+   "glyphs": {
+    "match": 62,
+    "miss": 18
+   },
+   "wall_last_seen": 150.627,
+   "wall_removed": 148.73333,
+   "early_dives": [
+    116.96667,
+    134.63333,
+    142.16667
+   ],
+   "delay_F": [
+    15,
+    20,
+    25
+   ]
+  },
+  "no_fish": {
+   "strict_error": [],
+   "strict_leak": [
+    {
+     "t": 137.5,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65587.0,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "diagnostic_leak": [
+    [
+     137.5,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 5,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.62,
+     "paired": 36,
+     "slow": 0,
+     "dx": -0.017,
+     "median_abs_dx": 0.024
+    },
+    {
+     "n": 22,
+     "free_lag_s": 0.957,
+     "paired": 22,
+     "slow": 0,
+     "dx": 0.056,
+     "median_abs_dx": 0.056
+    },
+    {
+     "n": 0,
+     "free_lag_s": null,
+     "paired": 0,
+     "slow": 0,
+     "dx": null,
+     "median_abs_dx": null
+    }
+   ],
+   "glyphs": {
+    "match": 63,
+    "miss": 17
+   },
+   "wall_last_seen": 150.627,
+   "wall_removed": 148.9,
+   "early_dives": [
+    117.1,
+    134.9,
+    142.3
+   ],
+   "delay_F": [
+    19,
+    25,
+    32
+   ]
+  },
+  "no_fish_batch": {
+   "strict_error": [],
+   "strict_leak": [
+    {
+     "t": 137.4666667,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65587.0,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "diagnostic_leak": [
+    [
+     137.4666667,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 5,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.62,
+     "paired": 36,
+     "slow": 0,
+     "dx": 0.003,
+     "median_abs_dx": 0.018
+    },
+    {
+     "n": 22,
+     "free_lag_s": 0.957,
+     "paired": 22,
+     "slow": 0,
+     "dx": 0.077,
+     "median_abs_dx": 0.077
+    },
+    {
+     "n": 0,
+     "free_lag_s": null,
+     "paired": 0,
+     "slow": 0,
+     "dx": null,
+     "median_abs_dx": null
+    }
+   ],
+   "glyphs": {
+    "match": 63,
+    "miss": 17
+   },
+   "wall_last_seen": 150.627,
+   "wall_removed": 148.9,
+   "early_dives": [
+    117.06667,
+    134.9,
+    142.26667
+   ],
+   "delay_F": [
+    18,
+    24,
+    32
+   ]
+  }
+ },
+ "G3A15": {
+  "observed_F": [
+   18.63,
+   28.86,
+   39.81
+  ],
+  "prior_including_model_summons": [
+   34,
+   43,
+   58
+  ],
+  "serial": {
+   "strict_error": [
+    [
+     94.41,
+     "insufficient SP"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     137.5,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 9,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.621,
+     "paired": 36,
+     "slow": 0,
+     "dx": -0.014,
+     "median_abs_dx": 0.026
+    },
+    {
+     "n": 32,
+     "free_lag_s": 0.962,
+     "paired": 32,
+     "slow": 0,
+     "dx": 0.047,
+     "median_abs_dx": 0.047
+    },
+    {
+     "n": 33,
+     "free_lag_s": 1.327,
+     "paired": 33,
+     "slow": 0,
+     "dx": 0.106,
+     "median_abs_dx": 0.106
+    }
+   ],
+   "glyphs": {
+    "match": 57,
+    "miss": 15
+   },
+   "wall_last_seen": 148.71,
+   "wall_removed": 147.16667,
+   "early_dives": [
+    117.1,
+    134.96667,
+    142.8
+   ],
+   "delay_F": [
+    19,
+    26,
+    34
+   ]
+  },
+  "batch": {
+   "strict_error": [
+    [
+     94.41,
+     "insufficient SP"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     137.4666667,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 9,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.621,
+     "paired": 36,
+     "slow": 0,
+     "dx": 0.006,
+     "median_abs_dx": 0.024
+    },
+    {
+     "n": 32,
+     "free_lag_s": 0.962,
+     "paired": 32,
+     "slow": 0,
+     "dx": 0.067,
+     "median_abs_dx": 0.067
+    },
+    {
+     "n": 33,
+     "free_lag_s": 1.327,
+     "paired": 33,
+     "slow": 0,
+     "dx": 0.106,
+     "median_abs_dx": 0.106
+    }
+   ],
+   "glyphs": {
+    "match": 57,
+    "miss": 15
+   },
+   "wall_last_seen": 148.71,
+   "wall_removed": 147.16667,
+   "early_dives": [
+    117.06667,
+    134.96667,
+    142.8
+   ],
+   "delay_F": [
+    18,
+    25,
+    34
+   ]
+  },
+  "base": {
+   "strict_error": [
+    [
+     94.41,
+     "insufficient SP"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     137.3666667,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 4,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.621,
+     "paired": 36,
+     "slow": 0,
+     "dx": 0.066,
+     "median_abs_dx": 0.066
+    },
+    {
+     "n": 32,
+     "free_lag_s": 0.962,
+     "paired": 32,
+     "slow": 0,
+     "dx": 0.167,
+     "median_abs_dx": 0.167
+    },
+    {
+     "n": 33,
+     "free_lag_s": 1.327,
+     "paired": 33,
+     "slow": 0,
+     "dx": 0.286,
+     "median_abs_dx": 0.286
+    }
+   ],
+   "glyphs": {
+    "match": 58,
+    "miss": 14
+   },
+   "wall_last_seen": 148.71,
+   "wall_removed": 146.96667,
+   "early_dives": [
+    116.96667,
+    133.9,
+    142.53333
+   ],
+   "delay_F": [
+    15,
+    20,
+    25
+   ]
+  },
+  "no_fish": {
+   "strict_error": [
+    [
+     94.41,
+     "insufficient SP"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     137.5,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 9,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.621,
+     "paired": 36,
+     "slow": 0,
+     "dx": -0.014,
+     "median_abs_dx": 0.026
+    },
+    {
+     "n": 32,
+     "free_lag_s": 0.962,
+     "paired": 32,
+     "slow": 0,
+     "dx": 0.067,
+     "median_abs_dx": 0.067
+    },
+    {
+     "n": 33,
+     "free_lag_s": 1.327,
+     "paired": 33,
+     "slow": 0,
+     "dx": 0.146,
+     "median_abs_dx": 0.146
+    }
+   ],
+   "glyphs": {
+    "match": 57,
+    "miss": 15
+   },
+   "wall_last_seen": 148.71,
+   "wall_removed": 147.13333,
+   "early_dives": [
+    117.1,
+    134.96667,
+    142.73333
+   ],
+   "delay_F": [
+    19,
+    25,
+    32
+   ]
+  },
+  "no_fish_batch": {
+   "strict_error": [
+    [
+     94.41,
+     "insufficient SP"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     137.4666667,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 9,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.621,
+     "paired": 36,
+     "slow": 0,
+     "dx": 0.006,
+     "median_abs_dx": 0.024
+    },
+    {
+     "n": 32,
+     "free_lag_s": 0.962,
+     "paired": 32,
+     "slow": 0,
+     "dx": 0.087,
+     "median_abs_dx": 0.087
+    },
+    {
+     "n": 33,
+     "free_lag_s": 1.327,
+     "paired": 33,
+     "slow": 0,
+     "dx": 0.146,
+     "median_abs_dx": 0.146
+    }
+   ],
+   "glyphs": {
+    "match": 57,
+    "miss": 15
+   },
+   "wall_last_seen": 148.71,
+   "wall_removed": 147.13333,
+   "early_dives": [
+    117.06667,
+    134.96667,
+    142.73333
+   ],
+   "delay_F": [
+    18,
+    24,
+    32
+   ]
+  }
+ },
+ "G3A16": {
+  "observed_F": [
+   18.57,
+   28.5,
+   39.75
+  ],
+  "prior_including_model_summons": [
+   34,
+   43,
+   58
+  ],
+  "serial": {
+   "strict_error": [
+    [
+     94.49,
+     "insufficient SP"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     137.5,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 9,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.619,
+     "paired": 36,
+     "slow": 0,
+     "dx": -0.014,
+     "median_abs_dx": 0.026
+    },
+    {
+     "n": 35,
+     "free_lag_s": 0.95,
+     "paired": 35,
+     "slow": 0,
+     "dx": 0.037,
+     "median_abs_dx": 0.044
+    },
+    {
+     "n": 29,
+     "free_lag_s": 1.325,
+     "paired": 29,
+     "slow": 0,
+     "dx": 0.104,
+     "median_abs_dx": 0.104
+    }
+   ],
+   "glyphs": {
+    "match": 63,
+    "miss": 20
+   },
+   "wall_last_seen": 148.71,
+   "wall_removed": 147.16667,
+   "early_dives": [
+    117.1,
+    134.9,
+    142.8
+   ],
+   "delay_F": [
+    19,
+    26,
+    34
+   ]
+  },
+  "batch": {
+   "strict_error": [
+    [
+     94.49,
+     "insufficient SP"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     156.2,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 9,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.619,
+     "paired": 36,
+     "slow": 0,
+     "dx": 0.006,
+     "median_abs_dx": 0.025
+    },
+    {
+     "n": 35,
+     "free_lag_s": 0.95,
+     "paired": 35,
+     "slow": 0,
+     "dx": 0.057,
+     "median_abs_dx": 0.057
+    },
+    {
+     "n": 29,
+     "free_lag_s": 1.325,
+     "paired": 29,
+     "slow": 0,
+     "dx": 0.104,
+     "median_abs_dx": 0.104
+    }
+   ],
+   "glyphs": {
+    "match": 63,
+    "miss": 20
+   },
+   "wall_last_seen": 148.71,
+   "wall_removed": 147.16667,
+   "early_dives": [
+    117.06667,
+    134.86667,
+    142.8
+   ],
+   "delay_F": [
+    18,
+    25,
+    34
+   ]
+  },
+  "base": {
+   "strict_error": [
+    [
+     94.49,
+     "insufficient SP"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     170.3,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 3,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.619,
+     "paired": 36,
+     "slow": 0,
+     "dx": 0.066,
+     "median_abs_dx": 0.066
+    },
+    {
+     "n": 35,
+     "free_lag_s": 0.95,
+     "paired": 35,
+     "slow": 0,
+     "dx": 0.157,
+     "median_abs_dx": 0.157
+    },
+    {
+     "n": 29,
+     "free_lag_s": 1.325,
+     "paired": 29,
+     "slow": 0,
+     "dx": 0.284,
+     "median_abs_dx": 0.284
+    }
+   ],
+   "glyphs": {
+    "match": 68,
+    "miss": 15
+   },
+   "wall_last_seen": 148.71,
+   "wall_removed": 146.96667,
+   "early_dives": [
+    116.96667,
+    142.53333
+   ],
+   "delay_F": [
+    15,
+    20,
+    25
+   ]
+  },
+  "no_fish": {
+   "strict_error": [
+    [
+     94.49,
+     "insufficient SP"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     137.5,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 9,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.619,
+     "paired": 36,
+     "slow": 0,
+     "dx": -0.014,
+     "median_abs_dx": 0.026
+    },
+    {
+     "n": 35,
+     "free_lag_s": 0.95,
+     "paired": 35,
+     "slow": 0,
+     "dx": 0.057,
+     "median_abs_dx": 0.057
+    },
+    {
+     "n": 29,
+     "free_lag_s": 1.325,
+     "paired": 29,
+     "slow": 0,
+     "dx": 0.144,
+     "median_abs_dx": 0.144
+    }
+   ],
+   "glyphs": {
+    "match": 63,
+    "miss": 20
+   },
+   "wall_last_seen": 148.71,
+   "wall_removed": 147.13333,
+   "early_dives": [
+    117.1,
+    134.9,
+    142.73333
+   ],
+   "delay_F": [
+    19,
+    25,
+    32
+   ]
+  },
+  "no_fish_batch": {
+   "strict_error": [
+    [
+     94.49,
+     "insufficient SP"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     156.2,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 9,
+   "passes": [
+    {
+     "n": 36,
+     "free_lag_s": 0.619,
+     "paired": 36,
+     "slow": 0,
+     "dx": 0.006,
+     "median_abs_dx": 0.025
+    },
+    {
+     "n": 35,
+     "free_lag_s": 0.95,
+     "paired": 35,
+     "slow": 0,
+     "dx": 0.077,
+     "median_abs_dx": 0.077
+    },
+    {
+     "n": 29,
+     "free_lag_s": 1.325,
+     "paired": 29,
+     "slow": 0,
+     "dx": 0.144,
+     "median_abs_dx": 0.144
+    }
+   ],
+   "glyphs": {
+    "match": 63,
+    "miss": 20
+   },
+   "wall_last_seen": 148.71,
+   "wall_removed": 147.13333,
+   "early_dives": [
+    117.06667,
+    134.86667,
+    142.73333
+   ],
+   "delay_F": [
+    18,
+    24,
+    32
+   ]
+  }
+ },
+ "G3A18": {
+  "observed_F": [
+   18.69,
+   28.5,
+   39.75
+  ],
+  "prior_including_model_summons": [
+   34,
+   43,
+   58
+  ],
+  "serial": {
+   "strict_error": [
+    [
+     119.66,
+     "missing 彷徨の檻@6,3"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     137.5,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 11,
+   "passes": [
+    {
+     "n": 35,
+     "free_lag_s": 0.623,
+     "paired": 35,
+     "slow": 0,
+     "dx": -0.021,
+     "median_abs_dx": 0.028
+    },
+    {
+     "n": 34,
+     "free_lag_s": 0.95,
+     "paired": 34,
+     "slow": 0,
+     "dx": 0.041,
+     "median_abs_dx": 0.045
+    },
+    {
+     "n": 16,
+     "free_lag_s": 1.325,
+     "paired": 16,
+     "slow": 0,
+     "dx": 0.11,
+     "median_abs_dx": 0.11
+    }
+   ],
+   "glyphs": {
+    "match": 57,
+    "miss": 16
+   },
+   "wall_last_seen": 149.052,
+   "wall_removed": 147.16667,
+   "early_dives": [
+    117.1,
+    134.86667,
+    142.8
+   ],
+   "delay_F": [
+    19,
+    26,
+    34
+   ]
+  },
+  "batch": {
+   "strict_error": [
+    [
+     119.66,
+     "missing 彷徨の檻@6,3"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     137.4666667,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 11,
+   "passes": [
+    {
+     "n": 35,
+     "free_lag_s": 0.623,
+     "paired": 35,
+     "slow": 0,
+     "dx": -0.001,
+     "median_abs_dx": 0.018
+    },
+    {
+     "n": 34,
+     "free_lag_s": 0.95,
+     "paired": 34,
+     "slow": 0,
+     "dx": 0.06,
+     "median_abs_dx": 0.06
+    },
+    {
+     "n": 16,
+     "free_lag_s": 1.325,
+     "paired": 16,
+     "slow": 0,
+     "dx": 0.11,
+     "median_abs_dx": 0.11
+    }
+   ],
+   "glyphs": {
+    "match": 57,
+    "miss": 16
+   },
+   "wall_last_seen": 149.052,
+   "wall_removed": 147.16667,
+   "early_dives": [
+    117.06667,
+    134.86667,
+    142.8
+   ],
+   "delay_F": [
+    18,
+    25,
+    34
+   ]
+  },
+  "base": {
+   "strict_error": [
+    [
+     141.32,
+     "insufficient DP"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     168.9333333,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 3,
+   "passes": [
+    {
+     "n": 35,
+     "free_lag_s": 0.623,
+     "paired": 35,
+     "slow": 0,
+     "dx": 0.059,
+     "median_abs_dx": 0.059
+    },
+    {
+     "n": 34,
+     "free_lag_s": 0.95,
+     "paired": 34,
+     "slow": 0,
+     "dx": 0.16,
+     "median_abs_dx": 0.16
+    },
+    {
+     "n": 16,
+     "free_lag_s": 1.325,
+     "paired": 16,
+     "slow": 0,
+     "dx": 0.29,
+     "median_abs_dx": 0.29
+    }
+   ],
+   "glyphs": {
+    "match": 58,
+    "miss": 15
+   },
+   "wall_last_seen": 149.052,
+   "wall_removed": 146.96667,
+   "early_dives": [
+    116.96667,
+    142.53333
+   ],
+   "delay_F": [
+    15,
+    20,
+    25
+   ]
+  },
+  "no_fish": {
+   "strict_error": [
+    [
+     119.66,
+     "missing 彷徨の檻@6,3"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     137.5,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 11,
+   "passes": [
+    {
+     "n": 35,
+     "free_lag_s": 0.623,
+     "paired": 35,
+     "slow": 0,
+     "dx": -0.021,
+     "median_abs_dx": 0.028
+    },
+    {
+     "n": 34,
+     "free_lag_s": 0.95,
+     "paired": 34,
+     "slow": 0,
+     "dx": 0.06,
+     "median_abs_dx": 0.06
+    },
+    {
+     "n": 16,
+     "free_lag_s": 1.325,
+     "paired": 16,
+     "slow": 0,
+     "dx": 0.15,
+     "median_abs_dx": 0.15
+    }
+   ],
+   "glyphs": {
+    "match": 57,
+    "miss": 16
+   },
+   "wall_last_seen": 149.052,
+   "wall_removed": 147.13333,
+   "early_dives": [
+    117.1,
+    134.86667,
+    142.73333
+   ],
+   "delay_F": [
+    19,
+    25,
+    32
+   ]
+  },
+  "no_fish_batch": {
+   "strict_error": [
+    [
+     119.66,
+     "missing 彷徨の檻@6,3"
+    ]
+   ],
+   "strict_leak": [],
+   "diagnostic_leak": [
+    [
+     137.4666667,
+     "浪裏玄跳"
+    ]
+   ],
+   "diagnostic_errors": 11,
+   "passes": [
+    {
+     "n": 35,
+     "free_lag_s": 0.623,
+     "paired": 35,
+     "slow": 0,
+     "dx": -0.001,
+     "median_abs_dx": 0.018
+    },
+    {
+     "n": 34,
+     "free_lag_s": 0.95,
+     "paired": 34,
+     "slow": 0,
+     "dx": 0.081,
+     "median_abs_dx": 0.081
+    },
+    {
+     "n": 16,
+     "free_lag_s": 1.325,
+     "paired": 16,
+     "slow": 0,
+     "dx": 0.15,
+     "median_abs_dx": 0.15
+    }
+   ],
+   "glyphs": {
+    "match": 57,
+    "miss": 16
+   },
+   "wall_last_seen": 149.052,
+   "wall_removed": 147.13333,
+   "early_dives": [
+    117.06667,
+    134.86667,
+    142.73333
+   ],
+   "delay_F": [
+    18,
+    24,
+    32
+   ]
+  }
+ }
+}

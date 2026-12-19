@@ -1,0 +1,25 @@
+{
+ "steps": [
+  {
+   "id": "watch3",
+   "op": "run",
+   "ms": 7750
+  },
+  {
+   "id": "ines4",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "late",
+   "op": "run",
+   "ms": 3920
+  },
+  {
+   "id": "post3",
+   "op": "shot",
+   "name": "post3"
+  }
+ ]
+}

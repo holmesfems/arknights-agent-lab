@@ -1,0 +1,87 @@
+{
+ "water8": {
+  "product": {
+   "kills_mae": 2.055,
+   "last": 13,
+   "errors": 18
+  },
+  "one_cage": {
+   "kills_mae": 0.712,
+   "last": 21,
+   "errors": 3
+  },
+  "default": {
+   "kills_mae": 0.589,
+   "last": 23,
+   "errors": 2
+  }
+ },
+ "seven23": {
+  "product": {
+   "kills_mae": 2.863,
+   "last": 12,
+   "errors": 29
+  },
+  "one_cage": {
+   "kills_mae": 1.849,
+   "last": 16,
+   "errors": 20
+  },
+  "default": {
+   "kills_mae": 0.493,
+   "last": 21,
+   "errors": 4
+  }
+ },
+ "D02": {
+  "product": {
+   "kills_mae": 3.35,
+   "last": 12,
+   "errors": 35
+  },
+  "one_cage": {
+   "kills_mae": 2.038,
+   "last": 17,
+   "errors": 23
+  },
+  "default": {
+   "kills_mae": 0.388,
+   "last": 22,
+   "errors": 5
+  }
+ },
+ "E05": {
+  "product": {
+   "kills_mae": 0.612,
+   "last": 10,
+   "errors": 11
+  },
+  "one_cage": {
+   "kills_mae": 0.367,
+   "last": 13,
+   "errors": 3
+  },
+  "default": {
+   "kills_mae": 0.265,
+   "last": 15,
+   "errors": 0
+  }
+ },
+ "A04": {
+  "product": {
+   "kills_mae": 2.423,
+   "last": 12,
+   "errors": 29
+  },
+  "one_cage": {
+   "kills_mae": 1.465,
+   "last": 16,
+   "errors": 19
+  },
+  "default": {
+   "kills_mae": 0.31,
+   "last": 21,
+   "errors": 3
+  }
+ }
+}

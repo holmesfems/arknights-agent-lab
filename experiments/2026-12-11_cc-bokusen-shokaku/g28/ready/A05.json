@@ -1,0 +1,409 @@
+{
+  "contract": "seven",
+  "loadout": {
+    "クロージャ": 2,
+    "イネス": 2,
+    "トラゴーディア": 3,
+    "マゼラン": 1,
+    "マントラ": 3,
+    "ウァン": 2,
+    "バグパイプ": 3
+  },
+  "events": [
+    {
+      "t": 0.0,
+      "op": "deploy",
+      "name": "クロージャ",
+      "pos": [
+        2,
+        3
+      ],
+      "cost": 15,
+      "facing": "up"
+    },
+    {
+      "t": 0.0,
+      "op": "device",
+      "pos": [
+        2,
+        0
+      ],
+      "value": "Center",
+      "cost": 0
+    },
+    {
+      "t": 0.26,
+      "op": "skill",
+      "name": "クロージャ",
+      "slot": 2
+    },
+    {
+      "t": 2.67,
+      "op": "deploy",
+      "name": "バグパイプ",
+      "pos": [
+        3,
+        0
+      ],
+      "cost": 11,
+      "facing": "up"
+    },
+    {
+      "t": 3.13,
+      "op": "retreat",
+      "name": "バグパイプ"
+    },
+    {
+      "t": 3.13,
+      "op": "deploy",
+      "name": "イネス",
+      "pos": [
+        3,
+        0
+      ],
+      "cost": 9,
+      "facing": "down"
+    },
+    {
+      "t": 12.45,
+      "op": "skill",
+      "name": "イネス",
+      "slot": 2
+    },
+    {
+      "t": 15.78,
+      "op": "deploy",
+      "name": "ウァン",
+      "pos": [
+        1,
+        1
+      ],
+      "cost": 20,
+      "facing": "right"
+    },
+    {
+      "t": 18.96,
+      "op": "deploy",
+      "name": "トラゴーディア",
+      "pos": [
+        4,
+        1
+      ],
+      "cost": 15,
+      "facing": "right"
+    },
+    {
+      "t": 20.73,
+      "op": "device",
+      "pos": [
+        9,
+        5
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 22.39,
+      "op": "device",
+      "pos": [
+        2,
+        0
+      ],
+      "value": "ResetCenter",
+      "cost": 0
+    },
+    {
+      "t": 24.88,
+      "op": "device",
+      "pos": [
+        9,
+        5
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 28.93,
+      "op": "device",
+      "pos": [
+        9,
+        5
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 32.98,
+      "op": "device",
+      "pos": [
+        9,
+        5
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 34.89,
+      "op": "skill",
+      "name": "トラゴーディア",
+      "slot": 3
+    },
+    {
+      "t": 37.15,
+      "op": "device",
+      "pos": [
+        9,
+        3
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 41.2,
+      "op": "device",
+      "pos": [
+        9,
+        3
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 46.46,
+      "op": "skill",
+      "name": "イネス",
+      "slot": 2
+    },
+    {
+      "t": 50.78,
+      "op": "device",
+      "pos": [
+        7,
+        2
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 56.93,
+      "op": "deploy",
+      "name": "マゼラン",
+      "pos": [
+        2,
+        2
+      ],
+      "cost": 11,
+      "facing": "up"
+    },
+    {
+      "t": 62.52,
+      "op": "device",
+      "pos": [
+        2,
+        0
+      ],
+      "value": "ResetCenter",
+      "cost": 0
+    },
+    {
+      "t": 70.97,
+      "op": "skill",
+      "name": "クロージャ",
+      "slot": 2
+    },
+    {
+      "t": 75.96,
+      "op": "skill",
+      "name": "マゼラン",
+      "slot": 1
+    },
+    {
+      "t": 79.02,
+      "op": "skill",
+      "name": "イネス",
+      "slot": 2
+    },
+    {
+      "t": 85.52,
+      "op": "deploy",
+      "name": "マントラ",
+      "pos": [
+        2,
+        1
+      ],
+      "cost": 40,
+      "facing": "right"
+    },
+    {
+      "t": 87.14,
+      "op": "device",
+      "pos": [
+        0,
+        4
+      ],
+      "value": "Knife",
+      "cost": 20
+    },
+    {
+      "t": 88.64,
+      "op": "device",
+      "pos": [
+        6,
+        0
+      ],
+      "value": "Highland",
+      "cost": 0
+    },
+    {
+      "t": 94.566667,
+      "op": "skill",
+      "name": "マントラ",
+      "slot": 3
+    },
+    {
+      "t": 105.3,
+      "op": "skill",
+      "name": "トラゴーディア",
+      "slot": 3
+    },
+    {
+      "t": 107.29,
+      "op": "device",
+      "pos": [
+        7,
+        3
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 109.58,
+      "op": "device",
+      "pos": [
+        6,
+        0
+      ],
+      "value": "Drone",
+      "cost": 3
+    },
+    {
+      "t": 113.75,
+      "op": "device",
+      "pos": [
+        9,
+        5
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 117.8,
+      "op": "device",
+      "pos": [
+        9,
+        5
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 119.55,
+      "op": "skill",
+      "name": "イネス",
+      "slot": 2
+    },
+    {
+      "t": 119.66,
+      "op": "device",
+      "pos": [
+        5,
+        3
+      ],
+      "value": "ReleaseCage",
+      "cost": 0
+    },
+    {
+      "t": 122.05,
+      "op": "device",
+      "pos": [
+        9,
+        5
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 122.16,
+      "op": "retreat",
+      "name": "イネス"
+    },
+    {
+      "t": 126.21,
+      "op": "device",
+      "pos": [
+        9,
+        3
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 130.26,
+      "op": "device",
+      "pos": [
+        9,
+        3
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 134.31,
+      "op": "device",
+      "pos": [
+        9,
+        3
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 138.36,
+      "op": "device",
+      "pos": [
+        6,
+        2
+      ],
+      "value": "Stone",
+      "cost": 2
+    },
+    {
+      "t": 141.43,
+      "op": "skill",
+      "name": "クロージャ",
+      "slot": 2
+    },
+    {
+      "t": 144.37,
+      "op": "skill",
+      "name": "マゼラン",
+      "slot": 1
+    },
+    {
+      "t": 149.32,
+      "op": "deploy",
+      "name": "バグパイプ",
+      "pos": [
+        7,
+        1
+      ],
+      "cost": 16,
+      "facing": "up"
+    },
+    {
+      "t": 151.09,
+      "op": "retreat",
+      "name": "バグパイプ"
+    }
+  ]
+}

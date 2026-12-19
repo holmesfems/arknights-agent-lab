@@ -1,0 +1,217 @@
+{
+ "steps": {
+  "D02": [
+   "charge",
+   "closure_s2",
+   "income",
+   "pipe",
+   "ines",
+   "charge_ines",
+   "ines_s2",
+   "wang",
+   "recover",
+   "income2",
+   "trago",
+   "stone",
+   "after_print",
+   "reset_center",
+   "stone2",
+   "stone3",
+   "stone4",
+   "before_trago",
+   "trago_s3",
+   "stone5",
+   "stone6",
+   "blast",
+   "ines_again",
+   "post_birds",
+   "pre_stone",
+   "horse_start",
+   "mag",
+   "to59",
+   "stamp60",
+   "reset_center2",
+   "pre_closure",
+   "closure_again",
+   "align_mag",
+   "mag_s1",
+   "ines3",
+   "mag_wait",
+   "mantra",
+   "knife",
+   "mountain",
+   "charge_mantra",
+   "mantra_s3",
+   "check95",
+   "to107",
+   "to_trago",
+   "trago_again",
+   "horse_again",
+   "drone",
+   "wave2a",
+   "wave2b",
+   "hold_ines",
+   "ines4",
+   "release_middle",
+   "wave2c",
+   "retire_ines",
+   "wave2d",
+   "wave2e",
+   "wave2f",
+   "first_coin",
+   "to_print",
+   "second_drone",
+   "mag2",
+   "closure3",
+   "to_mag2",
+   "to_pipe",
+   "decoy",
+   "aim",
+   "coin_flight",
+   "retreat_decoy",
+   "lower154",
+   "ines_return",
+   "land",
+   "ines5",
+   "upper160",
+   "pay_drone",
+   "below_monkey",
+   "check_wave",
+   "wait_right",
+   "replace168"
+  ],
+  "E05": [
+   "center",
+   "charge",
+   "closure_s2",
+   "income",
+   "pipe",
+   "ines",
+   "charge_ines",
+   "ines_s2",
+   "wang",
+   "recover",
+   "income2",
+   "trago",
+   "stone",
+   "after_print",
+   "stone2",
+   "stone3",
+   "stone4",
+   "before_trago",
+   "trago_s3",
+   "stone5",
+   "stone6",
+   "blast",
+   "ines_again",
+   "post_birds",
+   "pre_stone",
+   "horse_start",
+   "mag",
+   "to59",
+   "stamp60",
+   "pre_closure",
+   "closure_again",
+   "align_mag",
+   "ines3",
+   "mag_wait",
+   "mag_s1",
+   "mantra",
+   "knife",
+   "mountain",
+   "charge_mantra",
+   "mantra_s3",
+   "check95",
+   "to107",
+   "to_trago",
+   "trago_again"
+  ]
+ },
+ "diagnostic": true,
+ "metrics": {
+  "log": {
+   "micro": {
+    "n": 122,
+    "kill_mae": 0.22951,
+    "dp_mae": 1.13115,
+    "slots": 1
+   },
+   "macro": {
+    "kill_mae": 0.19435,
+    "dp_mae": 1.12733,
+    "slots": 1
+   },
+   "trials": 2,
+   "by": {
+    "D02": {
+     "n": 78,
+     "kill_mae": 0.32051,
+     "dp_mae": 1.14103,
+     "slots": 1
+    },
+    "E05": {
+     "n": 44,
+     "kill_mae": 0.06818,
+     "dp_mae": 1.11364,
+     "slots": 1
+    }
+   }
+  },
+  "sync": {
+   "micro": {
+    "n": 122,
+    "kill_mae": 0.7377,
+    "dp_mae": 1.97541,
+    "slots": 0.85246
+   },
+   "macro": {
+    "kill_mae": 0.60169,
+    "dp_mae": 1.80245,
+    "slots": 0.86976
+   },
+   "trials": 2,
+   "by": {
+    "D02": {
+     "n": 78,
+     "kill_mae": 1.08974,
+     "dp_mae": 2.42308,
+     "slots": 0.80769
+    },
+    "E05": {
+     "n": 44,
+     "kill_mae": 0.11364,
+     "dp_mae": 1.18182,
+     "slots": 0.93182
+    }
+   }
+  },
+  "onset": {
+   "micro": {
+    "n": 122,
+    "kill_mae": 0.78689,
+    "dp_mae": 2.95902,
+    "slots": 0.85246
+   },
+   "macro": {
+    "kill_mae": 0.64016,
+    "dp_mae": 2.54195,
+    "slots": 0.86976
+   },
+   "trials": 2,
+   "by": {
+    "D02": {
+     "n": 78,
+     "kill_mae": 1.16667,
+     "dp_mae": 4.03846,
+     "slots": 0.80769
+    },
+    "E05": {
+     "n": 44,
+     "kill_mae": 0.11364,
+     "dp_mae": 1.04545,
+     "slots": 0.93182
+    }
+   }
+  }
+ }
+}

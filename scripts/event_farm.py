@@ -35,7 +35,7 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from daily_base import ScreenRunner, find_all  # noqa: E402
-from daily_farm import TEMPLATE_DIR, NeedsAttention, ScreenDetector, WinOcr, load_cfg, ocr_crop, vote  # noqa: E402
+from daily_farm import REF_H, REF_W, TEMPLATE_DIR, NeedsAttention, ScreenDetector, WinOcr, load_cfg, ocr_crop, vote  # noqa: E402
 
 EVENTS_DIR = TEMPLATE_DIR / "events"
 END_MARGIN = timedelta(hours=1)
@@ -130,10 +130,41 @@ class EventStage(ScreenRunner):
     def enter(self) -> None:
         self.wait_seen(["home"], 10)
         self.sleep(1.0)
+        source: Callable[[np.ndarray], bool] = lambda b: self.seen(b, "home")
         for step in self.ev["route"]:
-            self.tap(f"route_{step['expect']}", tuple(step["tap"]))
+            self.route_tap(step, source)
             check = self.hub_seen if step["expect"] == "hub" else self.map_seen
+            source = check
+            if "drag" in step:
+                self.scroll_until(check, step)
             self.wait_for(check, step["expect"], step["timeout"])
+            self.sleep(1.5)
+
+    def route_tap(self, step: dict[str, Any], source: Callable[[np.ndarray], bool], tries: int = 3,
+                  leave_s: float = 8.0) -> None:
+        """Tap a route step; if the source screen is still showing after leave_s, the tap was
+        swallowed (2026-12-18: the home banner right after the annihilation step) -> tap again."""
+        for i in range(tries):
+            self.tap(f"route_{step['expect']}", tuple(step["tap"]))
+            t0 = self.clock()
+            while self.clock() - t0 < leave_s:
+                self.sleep(self.poll_s)
+                if not source(self.frame()):
+                    return
+            self.log.append(f"retry route_{step['expect']} ({i + 1})")
+        bgr = self.frame()
+        self.snapshot(bgr, f"stuck_before_{step['expect']}")
+        raise NeedsAttention(f"route tap to the event {step['expect']} did nothing ({tries} tries)")
+
+    def scroll_until(self, check: Callable[[np.ndarray], bool], step: dict[str, Any]) -> None:
+        """Scrolling maps: after the screen settles, drag (e.g. to the map's right end) until check holds."""
+        self.sleep(step.get("settle", 3.0))
+        x0, y0, x1, y1 = step["drag"]
+        for _ in range(step.get("drag_max", 3)):
+            if check(self.frame()):
+                return
+            self.log.append(f"drag route_{step['expect']} ({x0},{y0})->({x1},{y1})")
+            self.be.drag_rel(x0 / REF_W, y0 / REF_H, x1 / REF_W, y1 / REF_H, duration_ms=500, force=True)
             self.sleep(1.5)
 
     def select(self, st: str) -> None:
@@ -159,10 +190,12 @@ class EventStage(ScreenRunner):
         self.sleep(0.5)
         bgr = self.frame()
         stock = vote([parse_stock(t) for t in self.ocr.read([ocr_crop(bgr, *v) for v in STOCK_VARIANTS])], 2)
+        # The 常规掉落 header stays visible under the item card: wait for the card's 库存 to go,
+        # or the next back lands while the card is still closing and is swallowed (2026-12-18).
         self.tap("back")
-        self.wait_seen(["drop_list"], 6)
-        self.tap("back")
-        self.wait_seen(["stage"], 6)
+        self.wait_for(lambda b: self.seen(b, "drop_list") and not self.seen(b, "item_stock"), "drop_list", 6)
+        self.sleep(0.5)
+        self.tap_expect("back", ["stage"], "drop_list", timeout_s=6)
         self.sleep(0.8)
         return stock
 

@@ -1,0 +1,23 @@
+[
+{"id": "flock", "op": "run", "game_t": 113.75, "cost": 4, "enemies": [15, 57], "deploy_left": 3},
+{"id": "wave2a", "op": "device", "game_t": 113.75, "cost": 0, "enemies": [15, 57], "deploy_left": 3},
+{"id": "gap2b", "op": "run", "game_t": 117.8, "cost": 1, "enemies": [16, 57], "deploy_left": 3},
+{"id": "wave2b", "op": "device", "game_t": 117.8, "cost": -1, "enemies": [16, 57], "deploy_left": 3},
+{"id": "hold_ines", "op": "run", "game_t": 119.44, "cost": -1, "enemies": [16, 57], "deploy_left": 3},
+{"id": "ines4", "op": "skill", "game_t": 119.55, "cost": -1, "enemies": [16, 57], "deploy_left": 3},
+{"id": "release_middle", "op": "withdraw_token", "game_t": 119.66, "cost": -1, "enemies": [16, 57], "deploy_left": 3},
+{"id": "gap2c", "op": "run", "game_t": 122.05, "cost": 0, "enemies": [17, 57], "deploy_left": 3},
+{"id": "wave2c", "op": "device", "game_t": 122.05, "cost": -2, "enemies": [17, 57], "deploy_left": 3},
+{"id": "gap2d", "op": "run", "game_t": 126.1, "cost": -2, "enemies": [18, 57], "deploy_left": 3},
+{"id": "wave2d", "op": "device", "game_t": 126.1, "cost": -4, "enemies": [18, 57], "deploy_left": 3},
+{"id": "to5", "op": "run", "game_t": 130.15, "cost": -3, "enemies": [18, 57], "deploy_left": 3},
+{"id": "wave2e", "op": "device", "game_t": 130.15, "cost": -5, "enemies": [18, 57], "deploy_left": 3},
+{"id": "to6", "op": "run", "game_t": 134.2, "cost": -5, "enemies": [18, 57], "deploy_left": 3},
+{"id": "retire_ines", "op": "retreat", "game_t": 134.31, "cost": -1, "enemies": [18, 57], "deploy_left": 4},
+{"id": "wave2f", "op": "device", "game_t": 134.31, "cost": -3, "enemies": [18, 57], "deploy_left": 4},
+{"id": "to_center", "op": "run", "game_t": 138.37, "cost": -2, "enemies": [19, 57], "deploy_left": 4},
+{"id": "central", "op": "device", "game_t": 138.37, "cost": -4, "enemies": [19, 57], "deploy_left": 4},
+{"id": "to_mag2", "op": "run", "game_t": 142.42, "cost": -4, "enemies": [22, 57], "deploy_left": 4},
+{"id": "mag2", "op": "skill", "game_t": 142.53, "cost": -4, "enemies": [22, 57], "deploy_left": 4},
+{"id": "test145", "op": "run", "game_t": 145.03, "cost": -3, "enemies": [22, 57], "deploy_left": 4}
+]

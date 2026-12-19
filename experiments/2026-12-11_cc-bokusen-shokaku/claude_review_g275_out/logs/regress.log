@@ -1,0 +1,21 @@
+test_ash (__main__.Rules.test_ash) ... ok
+test_cage (__main__.Rules.test_cage) ... ok
+test_coins (__main__.Rules.test_coins) ... ok
+test_competition (__main__.Rules.test_competition) ... ok
+test_contract_wall (__main__.Rules.test_contract_wall) ... ok
+test_detector (__main__.Rules.test_detector) ... ok
+test_failed_theft (__main__.Rules.test_failed_theft) ... ok
+test_fish_finish (__main__.Rules.test_fish_finish) ... ok
+test_hidden (__main__.Rules.test_hidden) ... ok
+test_obsolete_cplus_fortune_control (__main__.Rules.test_obsolete_cplus_fortune_control) ... ok
+test_print_lock (__main__.Rules.test_print_lock) ... ok
+test_q_single_check (__main__.Rules.test_q_single_check) ... ok
+test_shadow (__main__.Rules.test_shadow) ... ok
+test_speed (__main__.Rules.test_speed) ... ok
+test_stones (__main__.Rules.test_stones) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.005s
+
+OK
+exit 0

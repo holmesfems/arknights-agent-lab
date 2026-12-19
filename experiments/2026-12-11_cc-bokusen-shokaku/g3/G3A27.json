@@ -1,0 +1,62 @@
+{
+  "trial": "G3A27",
+  "battle": "G3A27",
+  "arguments": [
+    "--retry",
+    "--to",
+    "wave2a"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.056,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.485,
+      87.14
+    ],
+    [
+      "to107",
+      98.425,
+      99.7
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "collect2",
+  "game_s": 106.89,
+  "last_seen_kills": 14,
+  "kills_at_s": 106.89,
+  "first_error": {
+    "id": "cashA",
+    "game_t": 106.89,
+    "error": "deploy/device did not take effect (cost=-2, deploy_left=4)",
+    "cost": -2,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 5856,
+  "screen": "fail_cashA.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2040
+    ],
+    [
+      "mountain",
+      4918
+    ],
+    [
+      "retire_ines",
+      5637
+    ],
+    [
+      "cashA",
+      5796
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

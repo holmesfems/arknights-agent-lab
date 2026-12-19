@@ -1,0 +1,73 @@
+{
+  "trial": "G3A54",
+  "battle": "G3A54",
+  "arguments": [
+    "--retry"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      56.166,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.142,
+      87.14
+    ],
+    [
+      "to107",
+      98.083,
+      99.7
+    ],
+    [
+      "flock",
+      109.6,
+      113.75
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "wave2f",
+  "game_s": 138.36,
+  "last_seen_kills": 19,
+  "kills_at_s": 134.31,
+  "first_error": {
+    "id": "first_coin",
+    "game_t": 138.36,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 7186,
+  "screen": "fail_first_coin.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2065
+    ],
+    [
+      "mountain",
+      4934
+    ],
+    [
+      "ines4",
+      6273
+    ],
+    [
+      "release_middle",
+      6301
+    ],
+    [
+      "retire_ines",
+      6362
+    ],
+    [
+      "first_coin",
+      7126
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

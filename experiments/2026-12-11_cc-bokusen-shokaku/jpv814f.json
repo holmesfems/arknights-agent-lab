@@ -1,0 +1,65 @@
+{
+ "steps": [
+  {
+   "id": "bag_until",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 134.77,
+    "range": [
+     131,
+     134.75
+    ]
+   }
+  },
+  {
+   "id": "bag_ret",
+   "op": "retreat",
+   "x": 938,
+   "y": 201
+  },
+  {
+   "id": "flag_hand",
+   "op": "shot",
+   "name": "flag_hand"
+  },
+  {
+   "id": "myrtle2",
+   "op": "deploy",
+   "card_x": 358,
+   "tx": 1140,
+   "ty": 450,
+   "dir": "right"
+  },
+  {
+   "id": "flag2",
+   "op": "skill",
+   "x": 1081,
+   "y": 446
+  },
+  {
+   "id": "printed_flag",
+   "op": "shot",
+   "name": "printed_flag"
+  },
+  {
+   "id": "aim_credit",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 139.35,
+    "range": [
+     134,
+     138.99
+    ]
+   }
+  },
+  {
+   "id": "mantra_ready",
+   "op": "shot",
+   "name": "mantra_ready"
+  }
+ ]
+}

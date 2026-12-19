@@ -1,0 +1,53 @@
+{
+ "steps": [
+  {
+   "id": "credit_cat4",
+   "op": "until",
+   "cost": 0,
+   "timeout": 6.9
+  },
+  {
+   "id": "cost4",
+   "op": "shot",
+   "name": "cost4"
+  },
+  {
+   "id": "cat4",
+   "op": "device",
+   "card_x": 196,
+   "tx": 1128,
+   "ty": 206,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "see4",
+   "op": "run",
+   "ms": 2340
+  },
+  {
+   "id": "lured4",
+   "op": "shot",
+   "name": "lured4"
+  },
+  {
+   "id": "before_fifth",
+   "op": "run",
+   "ms": 1420
+  },
+  {
+   "id": "pre_fifth",
+   "op": "shot",
+   "name": "pre_fifth"
+  },
+  {
+   "id": "after_fifth",
+   "op": "run",
+   "ms": 3470
+  },
+  {
+   "id": "fifth",
+   "op": "shot",
+   "name": "fifth"
+  }
+ ]
+}

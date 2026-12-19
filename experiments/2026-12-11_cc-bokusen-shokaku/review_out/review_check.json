@@ -1,0 +1,578 @@
+{
+ "n_spawns": 57,
+ "water8_t0.0": {
+  "dp": 12,
+  "slots": 5,
+  "units": {},
+  "n_enemies": 3,
+  "errors": []
+ },
+ "water8_t30.5": {
+  "dp": 1,
+  "slots": 1,
+  "units": {
+   "クロージャ": [
+    [
+     2,
+     3
+    ],
+    "up",
+    0
+   ],
+   "イネス": [
+    [
+     3,
+     0
+    ],
+    "down",
+    0
+   ],
+   "ウァン": [
+    [
+     1,
+     1
+    ],
+    "right",
+    0
+   ],
+   "トラゴーディア": [
+    [
+     4,
+     1
+    ],
+    "right",
+    0
+   ]
+  },
+  "n_enemies": 8,
+  "errors": []
+ },
+ "water8_t99.99": {
+  "dp": 19,
+  "slots": 0,
+  "units": {
+   "クロージャ": [
+    [
+     2,
+     3
+    ],
+    "up",
+    2
+   ],
+   "イネス": [
+    [
+     3,
+     0
+    ],
+    "down",
+    0
+   ],
+   "ウァン": [
+    [
+     1,
+     1
+    ],
+    "right",
+    0
+   ],
+   "トラゴーディア": [
+    [
+     4,
+     1
+    ],
+    "right",
+    0
+   ],
+   "マントラ": [
+    [
+     2,
+     1
+    ],
+    "right",
+    3
+   ]
+  },
+  "n_enemies": 6,
+  "errors": []
+ },
+ "water8_t155.05": {
+  "dp": 5,
+  "slots": 0,
+  "units": {
+   "クロージャ": [
+    [
+     2,
+     3
+    ],
+    "up",
+    2
+   ],
+   "ウァン": [
+    [
+     1,
+     1
+    ],
+    "right",
+    0
+   ],
+   "トラゴーディア": [
+    [
+     4,
+     1
+    ],
+    "right",
+    0
+   ],
+   "マントラ": [
+    [
+     2,
+     1
+    ],
+    "right",
+    3
+   ],
+   "イネス": [
+    [
+     3,
+     0
+    ],
+    "down",
+    2
+   ]
+  },
+  "n_enemies": 11,
+  "errors": []
+ },
+ "water8_t200.0": {
+  "dp": 16,
+  "slots": 0,
+  "units": {
+   "クロージャ": [
+    [
+     2,
+     3
+    ],
+    "up",
+    0
+   ],
+   "ウァン": [
+    [
+     1,
+     1
+    ],
+    "right",
+    0
+   ],
+   "トラゴーディア": [
+    [
+     4,
+     1
+    ],
+    "right",
+    0
+   ],
+   "マントラ": [
+    [
+     2,
+     1
+    ],
+    "right",
+    0
+   ],
+   "イネス": [
+    [
+     3,
+     0
+    ],
+    "down",
+    0
+   ]
+  },
+  "n_enemies": 7,
+  "errors": []
+ },
+ "water8_t400.0": {
+  "dp": 66,
+  "slots": 0,
+  "units": {
+   "クロージャ": [
+    [
+     2,
+     3
+    ],
+    "up",
+    0
+   ],
+   "ウァン": [
+    [
+     1,
+     1
+    ],
+    "right",
+    0
+   ],
+   "トラゴーディア": [
+    [
+     4,
+     1
+    ],
+    "right",
+    0
+   ],
+   "マントラ": [
+    [
+     2,
+     1
+    ],
+    "right",
+    0
+   ],
+   "イネス": [
+    [
+     3,
+     0
+    ],
+    "down",
+    0
+   ]
+  },
+  "n_enemies": 0,
+  "errors": []
+ },
+ "water8_t2000.0": {
+  "dp": 99,
+  "slots": 0,
+  "units": {
+   "クロージャ": [
+    [
+     2,
+     3
+    ],
+    "up",
+    0
+   ],
+   "ウァン": [
+    [
+     1,
+     1
+    ],
+    "right",
+    0
+   ],
+   "トラゴーディア": [
+    [
+     4,
+     1
+    ],
+    "right",
+    0
+   ],
+   "マントラ": [
+    [
+     2,
+     1
+    ],
+    "right",
+    0
+   ],
+   "イネス": [
+    [
+     3,
+     0
+    ],
+    "down",
+    0
+   ]
+  },
+  "n_enemies": 0,
+  "errors": []
+ },
+ "negative_time": "ValueError('time reversed')",
+ "water8_cov_base": {
+  "union": 205.168,
+  "overlap": 117.849,
+  "elemental_pair": 27.727
+ },
+ "mantra_facing_up": {
+  "union": 201.755,
+  "overlap": 111.396,
+  "elemental_pair": 21.213,
+  "errors": []
+ },
+ "mantra_facing_down": {
+  "union": 200.107,
+  "overlap": 119.618,
+  "elemental_pair": 5.329,
+  "errors": []
+ },
+ "mantra_facing_left": {
+  "union": 203.236,
+  "overlap": 111.396,
+  "elemental_pair": 0,
+  "errors": []
+ },
+ "mantra_facing_right": {
+  "union": 205.168,
+  "overlap": 117.849,
+  "elemental_pair": 27.727,
+  "errors": []
+ },
+ "mantra_pos_(4, 0)": {
+  "errors": [
+   {
+    "t": 61.96,
+    "name": "マントラ",
+    "op": "deploy",
+    "reason": "illegal tile or duplicate"
+   },
+   {
+    "t": 71.21,
+    "name": "マントラ",
+    "op": "skill",
+    "reason": "absent"
+   },
+   {
+    "t": 152.32,
+    "name": "マントラ",
+    "op": "skill",
+    "reason": "absent"
+   }
+  ],
+  "mantra": null
+ },
+ "mantra_pos_(2, 3)": {
+  "errors": [
+   {
+    "t": 61.96,
+    "name": "マントラ",
+    "op": "deploy",
+    "reason": "illegal tile or duplicate"
+   },
+   {
+    "t": 71.21,
+    "name": "マントラ",
+    "op": "skill",
+    "reason": "absent"
+   },
+   {
+    "t": 152.32,
+    "name": "マントラ",
+    "op": "skill",
+    "reason": "absent"
+   }
+  ],
+  "mantra": null
+ },
+ "mantra_pos_(99, 99)": {
+  "errors": [
+   {
+    "t": 61.96,
+    "name": "マントラ",
+    "op": "deploy",
+    "reason": "illegal tile or duplicate"
+   },
+   {
+    "t": 71.21,
+    "name": "マントラ",
+    "op": "skill",
+    "reason": "absent"
+   },
+   {
+    "t": 152.32,
+    "name": "マントラ",
+    "op": "skill",
+    "reason": "absent"
+   }
+  ],
+  "mantra": null
+ },
+ "mantra_skill1": {
+  "union": 196.313,
+  "overlap": 111.396,
+  "elemental_pair": 0,
+  "errors": []
+ },
+ "mantra_skill1_sp": {
+  "at": 155.05,
+  "slot": 1,
+  "sp": 0,
+  "max": 2,
+  "locked_until": 152.32,
+  "kind": "attack",
+  "duration": -1.0,
+  "ready_if_unchanged": null
+ },
+ "scratch_ok": {
+  "dp": 30,
+  "errors": [
+   {
+    "t": 20,
+    "name": "ミュルジス",
+    "op": "deploy",
+    "reason": "insufficient DP"
+   }
+  ],
+  "hist": [
+   [
+    1,
+    "deploy",
+    "イネス",
+    12,
+    0
+   ]
+  ]
+ },
+ "scratch_poor": {
+  "dp": 42,
+  "errors": [
+   {
+    "t": 1,
+    "name": "マントラ",
+    "op": "deploy",
+    "reason": "insufficient DP"
+   }
+  ],
+  "hist": []
+ },
+ "scratch_dup_tile": {
+  "dp": 30,
+  "errors": [
+   {
+    "t": 2,
+    "name": "テキサス",
+    "op": "deploy",
+    "reason": "illegal tile or duplicate"
+   }
+  ],
+  "hist": [
+   [
+    1,
+    "deploy",
+    "イネス",
+    12,
+    0
+   ]
+  ]
+ },
+ "dp_idle_100s": 37,
+ "dp_idle_400s_cap": 99,
+ "svg_names_present": {
+  "クロージャ": true,
+  "ウァン": true,
+  "トラゴーディア": true,
+  "マントラ": true,
+  "イネス": true
+ },
+ "svg_text_snippets": [
+  "墨染めの書閣   /   155.05 s    DP 5    残枠 0",
+  "生存を仮定した推定位置  /  数字は出現 ID",
+  "4,-1",
+  "end",
+  "0,0",
+  "Empty",
+  "1,0",
+  "×2",
+  "Empty",
+  "2,0",
+  "×3",
+  "Empty",
+  "3,0",
+  "×5",
+  "4,0",
+  "×3",
+  "×",
+  "5,0",
+  "×2",
+  "6,0",
+  "Highland",
+  "7,0",
+  "8,0",
+  "9,0",
+  "10,0",
+  "start",
+  "0,1",
+  "telout",
+  "1,1",
+  "×2",
+  "2,1",
+  "×4",
+  "3,1",
+  "×5",
+  "Fortune",
+  "4,1",
+  "×4",
+  "5,1",
+  "×2",
+  "×"
+ ],
+ "exit_speed_halved": {
+  "0": [
+   63.19,
+   90.88
+  ],
+  "10": [
+   54.33,
+   72.67
+  ],
+  "30": [
+   152.33,
+   170.67
+  ],
+  "34": [
+   163.67,
+   175.33
+  ]
+ },
+ "rank_A": [
+  {
+   "pos": [
+    5,
+    2
+   ],
+   "facing": "up",
+   "seconds": 55.262
+  },
+  {
+   "pos": [
+    6,
+    2
+   ],
+   "facing": "up",
+   "seconds": 47.119
+  },
+  {
+   "pos": [
+    2,
+    1
+   ],
+   "facing": "right",
+   "seconds": 45.095
+  }
+ ],
+ "rank_B": [
+  {
+   "pos": [
+    1,
+    2
+   ],
+   "facing": "right",
+   "seconds": 76.071
+  },
+  {
+   "pos": [
+    8,
+    2
+   ],
+   "facing": "down",
+   "seconds": 72.405
+  },
+  {
+   "pos": [
+    5,
+    2
+   ],
+   "facing": "left",
+   "seconds": 70.529
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+  "G3P04": {
+    "frames": [
+      3534,
+      3622,
+      3639,
+      3653
+    ],
+    "dp_phase_at_hit": 10,
+    "post_release_F": 9,
+    "first_shift_F": 18,
+    "x0": 1162.0,
+    "slope_px_per_F": -1.1376,
+    "fit_F": 17.04,
+    "two_px_F": 1.76,
+    "actual_fps": 60.0,
+    "dropped": 0
+  },
+  "G3P05": {
+    "frames": [
+      3523,
+      3606,
+      3628,
+      3642
+    ],
+    "dp_phase_at_hit": 10,
+    "post_release_F": 7,
+    "first_shift_F": 18,
+    "x0": 1162.0,
+    "slope_px_per_F": -1.1338,
+    "fit_F": 16.99,
+    "two_px_F": 1.76,
+    "actual_fps": 60.0,
+    "dropped": 0
+  },
+  "G3P06": {
+    "frames": [
+      3530,
+      3582,
+      3611,
+      3627
+    ],
+    "dp_phase_at_hit": 10,
+    "post_release_F": 2,
+    "first_shift_F": 17,
+    "x0": 1164.0,
+    "slope_px_per_F": -1.1352,
+    "fit_F": 15.24,
+    "two_px_F": 1.76,
+    "actual_fps": 60.0,
+    "dropped": 0
+  },
+  "G3P09": {
+    "frames": [
+      8129,
+      8127,
+      8165,
+      8179
+    ],
+    "dp_phase_at_hit": 16,
+    "post_release_F": -1,
+    "first_shift_F": 18,
+    "x0": 1164.0,
+    "slope_px_per_F": -1.9492,
+    "fit_F": 16.71,
+    "two_px_F": 1.03,
+    "actual_fps": 60.0,
+    "dropped": 0
+  },
+  "G3P10": {
+    "frames": [
+      8054,
+      8127,
+      8158,
+      8172
+    ],
+    "dp_phase_at_hit": 19,
+    "post_release_F": 2,
+    "first_shift_F": 18,
+    "x0": 1160.0,
+    "slope_px_per_F": -1.9231,
+    "fit_F": 16.57,
+    "two_px_F": 1.04,
+    "actual_fps": 60.0,
+    "dropped": 0
+  },
+  "G3P11": {
+    "frames": [
+      8079,
+      8158,
+      8183,
+      8197
+    ],
+    "dp_phase_at_hit": 19,
+    "post_release_F": 5,
+    "first_shift_F": 18,
+    "x0": 1160.0,
+    "slope_px_per_F": -1.9315,
+    "fit_F": 16.62,
+    "two_px_F": 1.04,
+    "actual_fps": 60.0,
+    "dropped": 0
+  },
+  "G3P12": {
+    "frames": [
+      8072,
+      8154,
+      8177,
+      8191
+    ],
+    "dp_phase_at_hit": 19,
+    "post_release_F": 6,
+    "first_shift_F": 18,
+    "x0": 1160.0,
+    "slope_px_per_F": -1.9231,
+    "fit_F": 16.57,
+    "two_px_F": 1.04,
+    "actual_fps": 60.0,
+    "dropped": 0
+  }
+}

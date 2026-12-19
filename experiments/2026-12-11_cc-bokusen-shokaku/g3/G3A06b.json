@@ -1,0 +1,21 @@
+{
+  "trial": "G3A06b",
+  "battle": "G3A06",
+  "arguments": [
+    "--from",
+    "stop_top"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "plan_end",
+  "last_ok": "hold159",
+  "game_s": 5.56,
+  "last_seen_kills": 21,
+  "kills_at_s": 5.56,
+  "first_error": null,
+  "last_frame": 374,
+  "screen": "end.jpg",
+  "estimated_frames": [],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

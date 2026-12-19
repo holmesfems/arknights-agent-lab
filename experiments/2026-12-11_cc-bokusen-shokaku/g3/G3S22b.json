@@ -1,0 +1,21 @@
+{
+  "trial": "G3S22b",
+  "battle": "G3S22",
+  "arguments": [
+    "--from",
+    "s678_tragodia_s3"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "plan_end",
+  "last_ok": "finish",
+  "game_s": 30.64,
+  "last_seen_kills": 56,
+  "kills_at_s": 30.64,
+  "first_error": null,
+  "last_frame": 1215,
+  "screen": "end.jpg",
+  "estimated_frames": [],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,923 @@
+{
+ "steps": [
+  {
+   "id": "a0",
+   "op": "shot",
+   "name": "start"
+  },
+  {
+   "id": "a1",
+   "op": "deploy",
+   "card_x": 740,
+   "tx": 650,
+   "ty": 360,
+   "dir": "right"
+  },
+  {
+   "id": "a2",
+   "op": "device",
+   "card_x": 62,
+   "tx": 840,
+   "ty": 393
+  },
+  {
+   "id": "a3",
+   "op": "shot",
+   "name": "center"
+  },
+  {
+   "id": "a4",
+   "op": "skill",
+   "x": 540,
+   "y": 350
+  },
+  {
+   "id": "a5",
+   "op": "until",
+   "cost": 7,
+   "timeout": 2
+  },
+  {
+   "id": "a6",
+   "op": "shot",
+   "name": "income"
+  },
+  {
+   "id": "a7",
+   "op": "deploy",
+   "card_x": 172,
+   "tx": 737,
+   "ty": 467,
+   "dir": "up"
+  },
+  {
+   "id": "a8",
+   "op": "until",
+   "cost": 3,
+   "timeout": 2
+  },
+  {
+   "id": "texas",
+   "op": "deploy",
+   "card_x": 66,
+   "tx": 839,
+   "ty": 452,
+   "dir": "right"
+  },
+  {
+   "id": "a11",
+   "op": "skill",
+   "x": 640,
+   "y": 450
+  },
+  {
+   "id": "texas_s2",
+   "op": "skill",
+   "x": 749,
+   "y": 450
+  },
+  {
+   "id": "t_income",
+   "op": "until",
+   "cost": 12,
+   "timeout": 2
+  },
+  {
+   "id": "pre_silver",
+   "op": "shot",
+   "name": "pre_silver"
+  },
+  {
+   "id": "a14",
+   "op": "deploy",
+   "card_x": 509,
+   "tx": 660,
+   "ty": 226,
+   "dir": "right"
+  },
+  {
+   "id": "t_ret",
+   "op": "retreat",
+   "x": 749,
+   "y": 450
+  },
+  {
+   "id": "i_wait",
+   "op": "until",
+   "cost": 3,
+   "timeout": 3
+  },
+  {
+   "id": "ines",
+   "op": "deploy",
+   "card_x": 68,
+   "tx": 1140,
+   "ty": 533,
+   "dir": "right"
+  },
+  {
+   "id": "a10",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "ash_s3",
+   "op": "skill",
+   "x": 560,
+   "y": 195
+  },
+  {
+   "id": "bag_wait",
+   "op": "until",
+   "cost": 5,
+   "timeout": 3
+  },
+  {
+   "id": "after_ash",
+   "op": "shot",
+   "name": "after_ash"
+  },
+  {
+   "id": "a18",
+   "op": "deploy",
+   "card_x": 218,
+   "tx": 839,
+   "ty": 452,
+   "dir": "right"
+  },
+  {
+   "id": "a19",
+   "op": "run",
+   "ms": 230
+  },
+  {
+   "id": "a20",
+   "op": "retreat",
+   "x": 749,
+   "y": 450
+  },
+  {
+   "id": "a21",
+   "op": "until",
+   "cost": 23,
+   "timeout": 6
+  },
+  {
+   "id": "a22",
+   "op": "deploy",
+   "card_x": 1525,
+   "tx": 937,
+   "ty": 350,
+   "dir": "up"
+  },
+  {
+   "id": "knife_wait",
+   "op": "until",
+   "cost": 16,
+   "timeout": 6
+  },
+  {
+   "id": "a25",
+   "op": "device",
+   "card_x": 1525,
+   "tx": 440,
+   "ty": 590,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "high_wait",
+   "op": "until",
+   "cost": 15,
+   "timeout": 8.6
+  },
+  {
+   "id": "a29",
+   "op": "device",
+   "card_x": 1520,
+   "tx": 840,
+   "ty": 463,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "first_stamp_ready",
+   "op": "shot",
+   "name": "first_stamp_ready"
+  },
+  {
+   "id": "flag_hold",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 0,
+    "target": 18.48,
+    "range": [
+     13,
+     18.4
+    ]
+   }
+  },
+  {
+   "id": "a28",
+   "op": "retreat",
+   "x": 640,
+   "y": 451
+  },
+  {
+   "id": "at_stamp",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 0,
+    "target": 19.49,
+    "range": [
+     18,
+     19.85
+    ]
+   }
+  },
+  {
+   "id": "center_reset",
+   "op": "withdraw_token",
+   "x": 750,
+   "y": 352
+  },
+  {
+   "id": "stamp",
+   "op": "run",
+   "ms": 1950
+  },
+  {
+   "id": "first_stamp",
+   "op": "shot",
+   "name": "first_stamp"
+  },
+  {
+   "id": "kal_wait",
+   "op": "until",
+   "cost": 13,
+   "timeout": 13
+  },
+  {
+   "id": "pre_kal",
+   "op": "shot",
+   "name": "pre_kal"
+  },
+  {
+   "id": "kal",
+   "op": "deploy",
+   "card_x": 799,
+   "tx": 840,
+   "ty": 280,
+   "dir": "right"
+  },
+  {
+   "id": "refund",
+   "op": "run",
+   "ms": 250
+  },
+  {
+   "id": "kal_refund",
+   "op": "shot",
+   "name": "kal_refund"
+  },
+  {
+   "id": "closure_out",
+   "op": "retreat",
+   "x": 540,
+   "y": 350
+  },
+  {
+   "id": "pre_mantra",
+   "op": "shot",
+   "name": "pre_mantra"
+  },
+  {
+   "id": "mantra",
+   "op": "deploy",
+   "card_x": 69,
+   "tx": 1040,
+   "ty": 352,
+   "dir": "right"
+  },
+  {
+   "id": "aim",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 1,
+    "target": 32.16,
+    "range": [
+     25,
+     31.8
+    ]
+   }
+  },
+  {
+   "id": "kal_s2",
+   "op": "skill",
+   "x": 748,
+   "y": 268
+  },
+  {
+   "id": "pre_cat",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 1,
+    "target": 33.27,
+    "range": [
+     31.3,
+     33.22
+    ]
+   }
+  },
+  {
+   "id": "cat",
+   "op": "device",
+   "card_x": 69,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "cat_impact",
+   "op": "run",
+   "ms": 2560
+  },
+  {
+   "id": "cat_field",
+   "op": "shot",
+   "name": "cat_field"
+  },
+  {
+   "id": "aim_m",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 1,
+    "target": 38.22,
+    "range": [
+     34.5,
+     38.2
+    ]
+   }
+  },
+  {
+   "id": "mantra_s3",
+   "op": "skill",
+   "x": 950,
+   "y": 351
+  },
+  {
+   "id": "ines_pause",
+   "op": "run",
+   "ms": 470
+  },
+  {
+   "id": "ines_s2",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "first_wave",
+   "op": "run",
+   "ms": 4870
+  },
+  {
+   "id": "after_burst",
+   "op": "shot",
+   "name": "after_burst"
+  },
+  {
+   "id": "ash_leave",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 1,
+    "target": 52.91,
+    "range": [
+     42,
+     52.8
+    ]
+   }
+  },
+  {
+   "id": "pre2",
+   "op": "shot",
+   "name": "pre2"
+  },
+  {
+   "id": "ash_out",
+   "op": "retreat",
+   "x": 560,
+   "y": 195
+  },
+  {
+   "id": "pre_asc",
+   "op": "shot",
+   "name": "pre_asc"
+  },
+  {
+   "id": "asc",
+   "op": "deploy",
+   "card_x": 1245,
+   "tx": 1040,
+   "ty": 280,
+   "dir": "down"
+  },
+  {
+   "id": "asc_sp",
+   "op": "run",
+   "ms": 4840
+  },
+  {
+   "id": "asc_s2",
+   "op": "skill",
+   "x": 958,
+   "y": 261
+  },
+  {
+   "id": "s2_wave",
+   "op": "shot",
+   "name": "s2_wave"
+  },
+  {
+   "id": "stamp2",
+   "op": "run",
+   "ms": 6020
+  },
+  {
+   "id": "post2",
+   "op": "shot",
+   "name": "post2"
+  },
+  {
+   "id": "wait_cat2",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 2,
+    "target": 77.38,
+    "range": [
+     62.4,
+     74
+    ]
+   }
+  },
+  {
+   "id": "before_cat2",
+   "op": "shot",
+   "name": "before_cat2"
+  },
+  {
+   "id": "cat2",
+   "op": "device",
+   "card_x": 194,
+   "tx": 1140,
+   "ty": 450,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "ines3",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "see2",
+   "op": "run",
+   "ms": 4700
+  },
+  {
+   "id": "cloak2",
+   "op": "shot",
+   "name": "cloak2"
+  },
+  {
+   "id": "third",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 2,
+    "target": 98.15,
+    "range": [
+     80,
+     90
+    ]
+   }
+  },
+  {
+   "id": "pre_cut3",
+   "op": "shot",
+   "name": "pre_cut3"
+  },
+  {
+   "id": "check_knife3",
+   "op": "until",
+   "cost": 15,
+   "timeout": 0.54
+  },
+  {
+   "id": "knife3",
+   "op": "device",
+   "card_x": 1382,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true,
+   "drag_ms": 860
+  },
+  {
+   "id": "before_stamp3",
+   "op": "shot",
+   "name": "before_stamp3"
+  },
+  {
+   "id": "to_wave3",
+   "op": "run",
+   "ms": 3820
+  },
+  {
+   "id": "third_stamp",
+   "op": "shot",
+   "name": "third_stamp"
+  },
+  {
+   "id": "camp",
+   "op": "device",
+   "card_x": 67,
+   "tx": 1031,
+   "ty": 221,
+   "expect_deploy_drop": false,
+   "drag_ms": 874
+  },
+  {
+   "id": "check_top",
+   "op": "shot",
+   "name": "check_top"
+  },
+  {
+   "id": "arrive3",
+   "op": "run",
+   "ms": 1770
+  },
+  {
+   "id": "kal2_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 105.37,
+    "range": [
+     102.3,
+     105.33
+    ]
+   }
+  },
+  {
+   "id": "kal2",
+   "op": "skill",
+   "x": 743,
+   "y": 268
+  },
+  {
+   "id": "ines4_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 109.16,
+    "range": [
+     104.0,
+     109.1
+    ]
+   }
+  },
+  {
+   "id": "ines4",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "observe3",
+   "op": "run",
+   "ms": 6440
+  },
+  {
+   "id": "flock",
+   "op": "shot",
+   "name": "flock"
+  },
+  {
+   "id": "ines_end",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 121.12,
+    "range": [
+     114,
+     121.0
+    ]
+   }
+  },
+  {
+   "id": "ines_out",
+   "op": "retreat",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "bag_hand",
+   "op": "shot",
+   "name": "bag_hand"
+  },
+  {
+   "id": "bag_wait2",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 123.3,
+    "range": [
+     118,
+     123.17
+    ]
+   }
+  },
+  {
+   "id": "bag2",
+   "op": "deploy",
+   "card_x": 801,
+   "tx": 1031,
+   "ty": 221,
+   "dir": "right"
+  },
+  {
+   "id": "field_bag2",
+   "op": "shot",
+   "name": "field_bag2"
+  },
+  {
+   "id": "cat3_ready",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 124.1,
+    "range": [
+     123,
+     124.0
+    ]
+   }
+  },
+  {
+   "id": "cat3",
+   "op": "device",
+   "card_x": 191,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "m2_ready",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 128.74,
+    "range": [
+     123.6,
+     128.6
+    ]
+   }
+  },
+  {
+   "id": "m2",
+   "op": "skill",
+   "x": 955,
+   "y": 362
+  },
+  {
+   "id": "bag_lag",
+   "op": "run",
+   "ms": 164
+  },
+  {
+   "id": "bag2_swing",
+   "op": "run",
+   "ms": 110
+  },
+  {
+   "id": "asc_lag",
+   "op": "run",
+   "ms": 229
+  },
+  {
+   "id": "as2",
+   "op": "skill",
+   "x": 960,
+   "y": 265
+  },
+  {
+   "id": "aoe",
+   "op": "run",
+   "ms": 3380
+  },
+  {
+   "id": "after_jump",
+   "op": "shot",
+   "name": "after_jump"
+  },
+  {
+   "id": "bag_until",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 137.37,
+    "range": [
+     131,
+     137.3
+    ]
+   }
+  },
+  {
+   "id": "aim_bag",
+   "op": "shot",
+   "name": "aim_bag"
+  },
+  {
+   "id": "coin_release2",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 138.12,
+    "range": [
+     137.1,
+     138.0
+    ]
+   }
+  },
+  {
+   "id": "coin2_watch",
+   "op": "shot",
+   "name": "coin2_watch"
+  },
+  {
+   "id": "bag_ret",
+   "op": "retreat",
+   "x": 938,
+   "y": 201
+  },
+  {
+   "id": "flag_hand",
+   "op": "shot",
+   "name": "flag_hand"
+  },
+  {
+   "id": "bag_refund_ok",
+   "op": "until",
+   "cost": 13,
+   "timeout": 0.07
+  },
+  {
+   "id": "myrtle2",
+   "op": "deploy",
+   "card_x": 358,
+   "tx": 1140,
+   "ty": 450,
+   "dir": "right"
+  },
+  {
+   "id": "flag2",
+   "op": "skill",
+   "x": 1081,
+   "y": 446
+  },
+  {
+   "id": "printed_flag",
+   "op": "shot",
+   "name": "printed_flag"
+  },
+  {
+   "id": "aim_credit",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 139.35,
+    "range": [
+     134,
+     138.99
+    ]
+   }
+  },
+  {
+   "id": "mantra_ready",
+   "op": "shot",
+   "name": "mantra_ready"
+  },
+  {
+   "id": "mantra_ret",
+   "op": "retreat",
+   "x": 958,
+   "y": 356
+  },
+  {
+   "id": "ethan_hand",
+   "op": "shot",
+   "name": "ethan_hand"
+  },
+  {
+   "id": "ethan_credit",
+   "op": "until",
+   "cost": 12,
+   "timeout": 5.7
+  },
+  {
+   "id": "ethan",
+   "op": "deploy",
+   "card_x": 796,
+   "tx": 936,
+   "ty": 222,
+   "dir": "right"
+  },
+  {
+   "id": "ethan_in",
+   "op": "shot",
+   "name": "ethan_in"
+  },
+  {
+   "id": "stamp4",
+   "op": "run",
+   "ms": 1220
+  },
+  {
+   "id": "field4",
+   "op": "shot",
+   "name": "field4"
+  },
+  {
+   "id": "flag_active",
+   "op": "shot",
+   "name": "flag_active"
+  },
+  {
+   "id": "flag_end",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 146.53,
+    "range": [
+     142.12,
+     146.45
+    ]
+   }
+  },
+  {
+   "id": "flag_ret",
+   "op": "retreat",
+   "x": 1088,
+   "y": 452
+  },
+  {
+   "id": "next_hand",
+   "op": "shot",
+   "name": "next_hand"
+  },
+  {
+   "id": "fish",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 150.83,
+    "range": [
+     144.1,
+     150.7
+    ]
+   }
+  },
+  {
+   "id": "silver2_wait",
+   "op": "shot",
+   "name": "silver2_wait"
+  },
+  {
+   "id": "ash2_dp",
+   "op": "until",
+   "cost": 11,
+   "timeout": 7
+  },
+  {
+   "id": "silver2_ready",
+   "op": "shot",
+   "name": "silver2_ready"
+  }
+ ]
+}

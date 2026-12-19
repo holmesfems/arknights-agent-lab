@@ -1,0 +1,32 @@
+{
+  "trial": "G3A17",
+  "battle": "G3A17",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "center",
+  "game_s": 0.14,
+  "last_seen_kills": 0,
+  "kills_at_s": 0.14,
+  "first_error": {
+    "id": "charge",
+    "game_t": 0.14,
+    "error": "pause delayed, replay timing no longer reliable",
+    "cost": -5,
+    "deploy_left": 8,
+    "scene": "battle_paused"
+  },
+  "last_frame": 580,
+  "screen": "fail_charge.jpg",
+  "estimated_frames": [
+    [
+      "charge",
+      520
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

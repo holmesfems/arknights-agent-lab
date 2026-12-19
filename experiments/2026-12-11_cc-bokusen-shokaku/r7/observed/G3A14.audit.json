@@ -1,0 +1,139 @@
+{
+ "audit": [
+  {
+   "name": "マントラ",
+   "indices": [
+    24,
+    27
+   ],
+   "raw": [
+    85.96,
+    95.8
+   ],
+   "gauge": [
+    85.96396396396396,
+    95.75495495495495
+   ],
+   "ready": true,
+   "frames": [
+    [
+     "G3A14",
+     4733
+    ],
+    [
+     "G3A14",
+     5186
+    ]
+   ],
+   "required": 9,
+   "missing": 0,
+   "aligned": null
+  }
+ ],
+ "sources": [
+  {
+   "part": "G3A14",
+   "offset": 0,
+   "input_hash": "a973a49d3c324e81308533283cca7a223337bd3c9c291d8ab760a2817455e11d",
+   "log_hash": "024c137837b1323566919f242d184c237516643bd16e29dfe95991076b97bbef",
+   "planned": 107,
+   "logged": 86,
+   "unexecuted": [
+    "second_drone",
+    "mag2",
+    "closure3",
+    "settle",
+    "to_pipe",
+    "pipe_dp2",
+    "decoy",
+    "aim",
+    "retreat_decoy",
+    "after_decoy",
+    "to_lower",
+    "lower154",
+    "reserve",
+    "ines_budget",
+    "ines_return",
+    "land",
+    "ines5",
+    "strike",
+    "upper160",
+    "pay_drone",
+    "cd164"
+   ]
+  },
+  {
+   "part": "G3A14b",
+   "offset": 143.99,
+   "input_hash": "a973a49d3c324e81308533283cca7a223337bd3c9c291d8ab760a2817455e11d",
+   "log_hash": "2dac79868a65c2e26e82180c31e7f4a692779a461a53b4bc1d166757156ac478",
+   "planned": 107,
+   "logged": 9,
+   "unexecuted": [
+    "to_lower",
+    "lower154",
+    "reserve",
+    "ines_budget",
+    "ines_return",
+    "land",
+    "ines5",
+    "strike",
+    "upper160",
+    "pay_drone",
+    "cd164"
+   ]
+  },
+  {
+   "part": "G3A14c",
+   "offset": 151.61,
+   "input_hash": "a973a49d3c324e81308533283cca7a223337bd3c9c291d8ab760a2817455e11d",
+   "log_hash": "7c23e2acf583f89e81b5513bcb01c8e123796c1344c02a114239dab8e1cf0198",
+   "planned": 107,
+   "logged": 8,
+   "unexecuted": [
+    "upper160",
+    "pay_drone",
+    "cd164"
+   ]
+  },
+  {
+   "part": "G3A14d",
+   "offset": 159.22,
+   "input_hash": "cc564abd299f9e5bc945afc9453a054ce518ec5bab164b169f984a07b165954b",
+   "log_hash": "bb8b29257fb0502e6a5a4f6550b49572675d06b27b1f7d0ac5564423f4250e79",
+   "planned": 106,
+   "logged": 2,
+   "unexecuted": []
+  },
+  {
+   "part": "G3A14e",
+   "offset": 163.38,
+   "input_hash": "79387d899f6f6669a3bd26b5800083bf2875eadb57cf8ce6e8cfca9685586b1b",
+   "log_hash": "e571a16524cd781e438f4f9eb9eb09c0f2de68c2302e55f1187ee8d69fa68964",
+   "planned": 108,
+   "logged": 2,
+   "unexecuted": []
+  },
+  {
+   "part": "G3A14f",
+   "offset": 167.54,
+   "input_hash": "3f8581751543e710ef09849b83cc6a7583aa8f375494ad516faacfb26bd1e949",
+   "log_hash": "5a97cdf8bf37dd0bed1f1981a1e9b1142e818e6e8cc6ae05ef4016dcab28e9a2",
+   "planned": 108,
+   "logged": 1,
+   "unexecuted": [
+    "hold168"
+   ]
+  },
+  {
+   "part": "G3A14g",
+   "offset": 167.54,
+   "input_hash": "f6868315daccf55a8eb37a5ad2928326086e0fa5cfda3f41060766e2e7378ef8",
+   "log_hash": "5cf7195d424ffcb4279d3a2062095922f9ff27927c214acbf3e6be9b1c138351",
+   "planned": 110,
+   "logged": 2,
+   "unexecuted": []
+  }
+ ],
+ "last": 171.71
+}

@@ -1,0 +1,89 @@
+{
+ "steps": [
+  {
+   "id": "ines2",
+   "op": "deploy",
+   "card_x": 466,
+   "tx": 747,
+   "ty": 227,
+   "dir": "right"
+  },
+  {
+   "id": "ines2_pl",
+   "op": "shot",
+   "name": "ines2_pl"
+  },
+  {
+   "id": "ines5",
+   "op": "skill",
+   "x": 645,
+   "y": 191
+  },
+  {
+   "id": "check_back",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 190.32,
+    "range": [
+     188.05,
+     190.42
+    ]
+   }
+  },
+  {
+   "id": "after_ines5",
+   "op": "shot",
+   "name": "after_ines5"
+  },
+  {
+   "id": "asc3",
+   "op": "skill",
+   "x": 956,
+   "y": 264,
+   "wait_ready_ms": 1950
+  },
+  {
+   "id": "alive_core",
+   "op": "shot",
+   "name": "alive_core"
+  },
+  {
+   "id": "ref_asc",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 200.69,
+    "range": [
+     189.35,
+     200.6
+    ]
+   }
+  },
+  {
+   "id": "after_asc",
+   "op": "shot",
+   "name": "after_asc"
+  },
+  {
+   "id": "decide_knife",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 208.91,
+    "range": [
+     200.1,
+     208.82
+    ]
+   }
+  },
+  {
+   "id": "read_cards",
+   "op": "shot",
+   "name": "read_cards"
+  }
+ ]
+}

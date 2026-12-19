@@ -1,0 +1,48 @@
+{
+  "trial": "G3S22",
+  "battle": "G3S22",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "s040_align",
+      72.818,
+      105.8
+    ],
+    [
+      "s292_approach",
+      136.371,
+      143.85
+    ],
+    [
+      "s326_align",
+      145.629,
+      153.0
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "s672_suzuran_s3",
+  "game_s": 281.54,
+  "last_seen_kills": 48,
+  "kills_at_s": 281.54,
+  "first_error": {
+    "id": "s678_wait",
+    "game_t": 281.54,
+    "error": "deploy_left expected 0, got 1",
+    "cost": 24,
+    "deploy_left": 1,
+    "scene": "battle_paused"
+  },
+  "last_frame": 13087,
+  "screen": "fail_s678_wait.jpg",
+  "estimated_frames": [
+    [
+      "s678_wait",
+      13027
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

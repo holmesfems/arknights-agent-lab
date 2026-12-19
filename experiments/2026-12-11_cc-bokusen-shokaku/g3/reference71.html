@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>墨染めの書閣 870｜操作ガイド</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ed;color:#172d35;font:15px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:clamp(12px,3vw,36px)}h1,h2,p{margin:0 0 .5rem}h1{font-size:26px}small{font-size:13px}header{display:flex;justify-content:space-between;align-items:start;gap:12px}strong{color:#ac4728}
+#steps{overflow:auto;max-height:660px}button,select{font:inherit;cursor:pointer;border:0;background:white;color:inherit;border-radius:5px;padding:9px 14px}button:focus-visible,select:focus-visible{outline:3px solid #d87d44}button:disabled{opacity:.4;cursor:auto}#layout{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin:18px 0}
+section{background:#17323b;color:#fff;padding:18px;border-radius:8px}#bar{display:flex;justify-content:space-between;color:#95d6c8}#action{margin:8px 0;font-size:clamp(19px,3vw,27px)}#tip{min-height:3.2em;color:#f7dfa1}
+#map{display:grid;grid-template-columns:repeat(11,1fr);gap:3px;margin:12px auto 6px}.cell{background:#31505a;aspect-ratio:1.16;display:grid;place-items:center;position:relative;border-radius:3px;font-weight:600}.letter{background:#826131}.label{background:transparent;color:#abc5cd;font-size:12px}.mark{background:#ffc25a;color:#132e38;outline:2px solid white;font-size:clamp(14px,2.5vw,24px)}.gate{color:#7ad5ff}.enemy{color:#ff9678}
+nav{display:flex;align-items:center;justify-content:space-between;margin-top:15px}nav button{color:#17323b}#next{background:#ffbe59;min-width:47%;font-weight:bold}#steps button{display:grid;grid-template-columns:34px 55px 1fr 49px;width:100%;gap:5px;text-align:left;margin-bottom:3px;font-size:14px;padding:11px 7px}#steps b{color:#65777b;font-variant-numeric:tabular-nums}#steps button.current{background:#d4e9e4;box-shadow:inset 4px 0 #157563}#steps button:hover{background:#fae7cd}details{padding:10px 0;border-top:1px solid #d4d4cf}summary{cursor:pointer;font-weight:bold}
+@media(max-width:740px){#layout{display:block}#steps{max-height:265px;margin-top:12px}h1{font-size:21px}section{padding:12px}.cell{aspect-ratio:1}}@media print{section,select,button#print{display:none}#layout,#steps{display:block;overflow:visible;max-height:none}#steps button{grid-template-columns:36px 60px 2fr 55px 3fr;break-inside:avoid;font-size:11px;padding:3px;border-bottom:1px solid #ccc}.paper{display:block!important}}
+</style>
+<main>
+<header><div><small>日本版 危機契約　／　同時配置 5人</small><h1>墨染めの書閣　870</h1></div><button id="print" onclick="window.print()">印刷</button></header>
+<p><strong>旧71操作・実機クリア例</strong>　支援込み13人。耐久1。目安は等速の戦闘秒で、一時停止中は進みません。</p>
+<details open><summary>編成とスキル</summary><p>サイラッハ S1、イネス S3、凛御シルバーアッシュ S3、マントラ S3、トラゴーディア S3、斬業ホシグマ S3、スズラン S3、新約エクシア S3、アスカロン S2、ケルシー・エスペランタ S3、バグパイプ S3、エイヤフィヤトラ S2。支援はクロージャ S2 特化3・X3。全員昇進2 Lv90で検証。潜在やモジュールで配置費と初期SPが変わります。</p></details>
+<details><summary>読み方と準備</summary>図はマスの位置を示す略図です。回収後も元の字を表示します。左上の「財」が (0,0)。右へ1列、下へ1行ずつ数えます。図の青は防衛ライン、赤は出現口の目印です。黄色のマスが今回の操作先。矢印は配置方向です。配置やスキルを続けて使う場面では一時停止を活用してください。撃破数は操作直後の記録で、到達を待つ必要はありません。DPは右下の所持コストです。この編成では札の数字より最大5少なくても置ける場面があります。たとえば書刀は20表記で15から使用でき、直後は−5になります。負の表示でも慌てず次の回収を待ちます。「成功時の画面を確認」がある操作は、開くと実際の編成や戦闘画面を確認できます。矢印キーでも前後に移動できます。</details>
+<label>区間を選ぶ　<select id="jump" aria-label="区間を選ぶ"></select></label>
+<div id="layout">
+<section>
+<div id="bar"><span id="count"></span><span id="when"></span></div>
+<h2 id="action"></h2><p id="tip"></p>
+<small id="phase"></small><div style="background:#49616a"><div id="fill" style="height:6px;background:#ff8967"></div></div><div id="map"></div><small id="where"></small>
+<nav><button id="back">戻る</button><span id="kills"></span><button id="next">次へ →</button></nav>
+<details id="shot" hidden><summary>成功時の画面を確認</summary><img id="picture" alt="該当操作の参考画面" style="max-width:100%"></details>
+</section>
+<div id="steps"></div>
+</div>
+<small>実機記録 Run50。未実施区間は旧Run 50の目安です。時刻は操作ログの推定値なので、DPやスキル表示を優先してください。</small>
+</main>
+<script>
+const photos={};
+const rows=[[0.0, "サイラッハ 配置", [6, 1], "→", "画面を止めたまま配置。初期DP10、残り5枠を確認", 0, "deploy"], [0.0, "イネス 配置", [9, 5], "←", "影を置く。イネスは自動で手札に戻る", 0, "deploy"], [4.4, "サイラッハ S1", [6, 1], "", "初回。使えるようになったら発動", 0, "skill"], [7.7, "クロージャ 配置", [5, 2], "→", "DP8以上。支援のクロージャを使う", 0, "deploy"], [7.7, "指揮センター", [7, 2], "", "", 0, "device"], [7.8, "クロージャ S2", [5, 2], "", "", 0, "skill"], [8.4, "イネス 配置", [7, 3], "→", "クロージャS2発動後、DP9を確認して配置", 0, "deploy"], [8.6, "凛御シルバーアッシュ 配置", [2, 0], "→", "DP8以上。次のS3で配置費を交換する", 0, "deploy"], [8.8, "凛御シルバーアッシュ S3", [2, 0], "", "", 0, "skill"], [9.2, "マントラ 配置", [6, 2], "→", "交換後、マントラの札が11になったら配置", 0, "deploy"], [12.8, "書刀", [0, 4], "", "DP15以上で左下の山を回収。札が出るまで約1.3秒待つ", 0, "device"], [14.1, "山を置く", [3, 1], "", "上の青マスから左に1、下に2の字枠", 0, "device"], [18.2, "イネス 撤退", [7, 3], "", "DP9以上まで待つ", 0, "retreat"], [19.0, "トラゴーディア 配置", [8, 2], "→", "DP14以上で配置", 0, "deploy"], [19.1, "マントラ S3", [6, 2], "", "", 0, "skill"], [27.2, "トラゴーディア S3", [8, 2], "", "DP15以上を確認", 2, "skill"], [27.2, "書刀", [0, 0], "", "左上の財を取る。まだ置かない", 2, "device"], [39.0, "サイラッハ S1", [6, 1], "", "", 6, "skill"], [39.1, "クロージャ 撤退", [5, 2], "", "", 6, "retreat"], [41.4, "斬業ホシグマ 配置", [7, 0], "↓", "DP21以上まで待つ", 8, "deploy"], [46.4, "凛御シルバーアッシュ 撤退", [2, 0], "", "DP10以上で交代", 11, "retreat"], [46.4, "スズラン 配置", [5, 2], "→", "", 11, "deploy"], [60.7, "スズラン S3", [5, 2], "", "", 12, "skill"], [73.3, "サイラッハ S1", [6, 1], "", "", 12, "skill"], [105.9, "斬業ホシグマ S3", [7, 0], "", "3回目の印字後、ゲージが左端に戻って約4秒", 13, "skill"], [111.9, "マントラ S3", [6, 2], "", "ホシグマ発動から約6秒後", 15, "skill"], [112.4, "トラゴーディア S3", [8, 2], "", "", 15, "skill"], [113.4, "サイラッハ S1", [6, 1], "", "", 17, "skill"], [133.2, "斬業ホシグマ 停止", [7, 0], "", "発動中のスキルをタップして止める", 23, "skill"], [136.6, "サイラッハ 撤退", [6, 1], "", "ホシグマ停止から約3秒。空いたマスを配達先に使う", 23, "retreat"], [136.6, "新約エクシア 配置", [4, 1], "→", "", 23, "deploy"], [136.6, "配達先を指定", [6, 1], "→", "ホシグマを動かすための配達先", 23, "device"], [145.0, "新約エクシア S3", [4, 1], "", "残り配置枠が1になった瞬間に発動", 28, "skill"], [145.6, "新約エクシア 撤退", [4, 1], "", "残り枠が0に戻ったらすぐ撤退。イネスを準備", 28, "retreat"], [145.6, "イネス 配置", [6, 0], "→", "影の向きに注意。今回は右向き", 28, "deploy"], [145.7, "スズラン S3", [5, 2], "", "", 28, "skill"], [153.1, "イネス 撤退", [6, 0], "", "DP35まで待つ", 28, "retreat"], [153.1, "アスカロン 配置", [5, 0], "→", "", 28, "deploy"], [153.1, "財を置く", [6, 0], "", "直前にイネスを撤退させた字枠", 28, "device"], [156.8, "斬業ホシグマ S3", [6, 1], "", "財を置いて約3.6秒。移動後のホシグマを選ぶ", 28, "skill"], [171.6, "トラゴーディア S3", [8, 2], "", "コスト36の札の再配置表示が96.3秒以下", 28, "skill"], [176.0, "スズラン 撤退", [5, 2], "", "", 29, "retreat"], [185.5, "斬業ホシグマ 停止", [6, 1], "", "一番左の札が67.2秒以下で停止", 30, "skill"], [196.9, "アスカロン S2", [5, 0], "", "一番左の札が55.8秒以下", 32, "skill"], [197.6, "マントラ S3", [6, 2], "", "アスカロン発動後、印字ゲージが約4割で発動", 32, "skill"], [197.6, "凛御シルバーアッシュ 配置", [6, 1], "→", "残り配置枠が2になったら置く", 32, "deploy"], [198.7, "凛御シルバーアッシュ S3", [6, 1], "", "一番左の札が54.1秒以下", 33, "skill"], [199.1, "クロージャ 配置", [8, 3], "→", "DP22以上で配置", 33, "deploy"], [199.1, "指揮センター", [9, 3], "", "", 33, "device"], [199.2, "クロージャ S2", [8, 3], "", "", 33, "skill"], [199.7, "クロージャ 撤退", [8, 3], "", "DP10を確認したら撤退", 33, "retreat"], [199.7, "ケルシー・エスペランタ 配置", [8, 3], "←", "", 33, "deploy"], [210.8, "ケルシー・エスペランタ S3", [8, 3], "", "一番左の札が42秒以下。撃破40以上が目安", 42, "skill"], [211.2, "戦術錨点", [5, 2], "←", "ケルシー発動後、約0.3秒で使用", 42, "device"], [212.9, "マントラ 配置", [4, 1], "→", "残り2枠を確認してから再配置", 42, "deploy"], [212.9, "トラゴーディア 配置", [3, 1], "→", "山を置いた位置。マントラとトラゴーディアはどちらも0コスト", 42, "deploy"], [218.1, "ケルシー・エスペランタ 撤退", [5, 2], "", "錨点への移動後。撃破43が目安。5秒経ったら42でも進む", 42, "retreat"], [219.6, "トラゴーディア S3", [3, 1], "", "コスト36の札の残り49.2秒が目安", 42, "skill"], [247.3, "凛御シルバーアッシュ 撤退", [6, 1], "", "旺財の銭が飛び出した瞬間に撤退。早いと標的が変わる", 45, "retreat"], [247.3, "バグパイプ 配置", [6, 1], "→", "銀灰と同じマスにすぐ置く", 45, "deploy"], [247.4, "バグパイプ S3", [6, 1], "", "", 45, "skill"], [249.2, "バグパイプ 撤退", [6, 1], "", "2枚目の銭が飛び出したら着弾前に撤退", 46, "retreat"], [252.4, "アスカロン S2", [5, 0], "", "スキルが使えるようになったら発動", 46, "skill"], [269.1, "スズラン 配置", [5, 2], "↑", "スズランの再配置が終わったらすぐに置く", 46, "deploy"], [269.2, "マントラ S3", [4, 1], "", "", 46, "skill"], [272.3, "サイラッハ 配置", [4, 2], "←", "DP15以上で配置", 47, "deploy"], [272.4, "サイラッハ S1", [4, 2], "", "", 47, "skill"], [281.2, "スズラン S3", [5, 2], "", "再配置後、使えるようになったら発動", 52, "skill"], [284.6, "トラゴーディア S3", [3, 1], "", "使えるようになったら発動", 53, "skill"], [299.4, "サイラッハ 撤退", [4, 2], "", "", 55, "retreat"], [304.4, "イネス 配置", [3, 0], "→", "サイラッハ撤退から約5秒後。配置後も57撃破まで見届ける", 55, "deploy"]], el=id=>document.getElementById(id);
+let index=0;
+const list=el('steps');
+const parts=[[0,'開幕とコスト回収'],[10,'山と財の回収'],[17,'ホシグマとスズラン'],[24,'最初の連続発動'],[28,'配達と財の設置'],[40,'ホシグマ停止と交代'],[47,'ケルシーと移動'],[58,'上の防衛ラインを守る']];
+for(const [n,title] of parts){
+ const opt=document.createElement('option');opt.value=n;opt.textContent=(n+1)+'　'+title;el('jump').append(opt)
+}
+el('jump').onchange=()=>show(Number(el('jump').value));
+rows.forEach(([t,a,p,d,h],i)=>{
+ const b=document.createElement('button');
+ b.innerHTML='<b>'+String(i+1).padStart(2,'0')+'</b><span>'+t.toFixed(1)+'秒</span><span>'+a+' '+d+'</span><span>(' +p+')</span><span class="paper" style="display:none">'+h+'</span>';
+ b.onclick=()=>show(i);list.append(b)
+});
+function show(i){
+ index=Math.max(0,Math.min(rows.length-1,i));
+ const [t,a,p,d,h,k,op]=rows[index];
+ el('shot').hidden=!photos[index];
+ if(photos[index])el('picture').src=photos[index];
+ el('jump').value=parts.filter(([n])=>n<=index).at(-1)[0];
+ el('count').textContent='操作 '+(index+1)+' / '+rows.length;
+ el('when').textContent='約 '+t.toFixed(1)+' 秒';
+ el('action').textContent=a+' '+d;
+ el('tip').textContent=h || (op==='skill'?'マスを選んでスキルを操作。':op==='retreat'?'対象を選んで撤退。':'黄色のマスを確認。');
+ el('where').textContent='操作マス ('+p+')　左上の財から 右 '+p[0]+' ／ 下 '+p[1];
+ el('kills').textContent=k===null?'':k+' / 57';
+ el('back').disabled=!index;el('next').disabled=index===rows.length-1;
+ const phase=(t+18)%40, fraction=phase<38?phase/38:(40-phase)/2;
+ el('phase').textContent='印字ゲージの目安　'+(phase<38?'→ 充填 ':'← 印字中 ')+Math.round(fraction*100)+'%';
+ el('fill').style.width=(fraction*100)+'%';
+ const board=el('map');board.replaceChildren();
+ for(let y=-2;y<=5;y++)for(let x=-1;x<=9;x++){
+ let c=document.createElement('div'),style='',z='';
+ if(y===-2||x===-1){style='label';z=x<0?(y>=0?y:''):x}
+ else if(y===-1){style='label';if(x===4){style+=' gate';z='▼'}}
+ else if(x===p[0]&&y===p[1]){style='mark';z=d||'●'}
+ else if(x===0&&[0,4,5].includes(y)){style='letter';z=y===4?'山':'財'}
+ else if(x===3&&y===5){style='gate';z='青'}
+ else if(x===8&&y===4||x===5&&y===5||x===9&&[0,2].includes(y)){style='enemy';z='赤'}
+ c.className='cell '+style;c.textContent=z;board.append(c)
+ }
+ Array.from(list.children).forEach((b,n)=>b.classList.toggle('current',n===index));
+ const now=list.children[index];list.scrollTop+=now.getBoundingClientRect().top-list.getBoundingClientRect().top-list.clientHeight*.32;
+}
+el('next').onclick=()=>show(index+1);el('back').onclick=()=>show(index-1);
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1)});
+show(0)
+</script></html>

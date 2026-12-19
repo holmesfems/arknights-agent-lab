@@ -1,0 +1,5 @@
+nominal {'n': 64, 'valid': 64, 'wins': 0, 'defense_med': 155.8, 'kills_med': 21.0, 'errors': {}}
+pm0.1 {'n': 64, 'valid': 56, 'wins': 0, 'defense_med': 152.14999999999998, 'kills_med': 21.0, 'errors': {'stone unavailable': 7, 'enemy on stone tile': 1}}
+pm0.2 {'n': 64, 'valid': 4, 'wins': 0, 'defense_med': 148.6, 'kills_med': 20.0, 'errors': {'stone unavailable': 44, 'insufficient DP': 14, 'enemy on stone tile': 2}}
+late+0.2 {'n': 16, 'valid': 0, 'wins': 0, 'defense_med': None, 'kills_med': None, 'errors': {'glyph unavailable': 16}}
+hz20 {'n': 16, 'valid': 16, 'wins': 0, 'defense_med': 141.45, 'kills_med': 19.0, 'errors': {}}

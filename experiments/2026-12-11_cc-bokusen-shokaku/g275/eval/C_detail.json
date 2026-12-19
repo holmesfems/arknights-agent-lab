@@ -1,0 +1,1485 @@
+{
+ "D02": {
+  "frames": {
+   "119.5": {
+    "fish": {
+     "18": {
+      "hp": 48552.42,
+      "max_hp": 72500,
+      "pos": [
+       4.947,
+       3.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": "彷徨の檻@5,3",
+      "nerve": 0,
+      "paralysis": 0
+     },
+     "19": {
+      "hp": 65838.15,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       3
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 729.0,
+      "paralysis": 0
+     }
+    },
+    "cages": {
+     "彷徨の檻@5,3": [
+      "18"
+     ]
+    },
+    "ash": null
+   },
+   "121": {
+    "fish": {
+     "18": {
+      "hp": 36224.14,
+      "max_hp": 72500,
+      "pos": [
+       4.947,
+       3.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": "彷徨の檻@5,3",
+      "nerve": 250.6,
+      "paralysis": 1
+     },
+     "19": {
+      "hp": 65838.15,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       2
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 729.0,
+      "paralysis": 0
+     }
+    },
+    "cages": {
+     "彷徨の檻@5,3": [
+      "18"
+     ]
+    },
+    "ash": null
+   },
+   "133": {
+    "fish": {
+     "18": {
+      "hp": 8025.42,
+      "max_hp": 72500,
+      "pos": [
+       4.947,
+       3.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": "彷徨の檻@5,3",
+      "nerve": 683.3,
+      "paralysis": 0
+     },
+     "19": {
+      "hp": 65838.15,
+      "max_hp": 72500,
+      "pos": [
+       3.05,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 729.0,
+      "paralysis": 0
+     },
+     "26": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       7.0,
+       0.372
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     }
+    },
+    "cages": {
+     "彷徨の檻@5,3": [
+      "18",
+      "22"
+     ]
+    },
+    "ash": null
+   },
+   "135.9": {
+    "fish": {
+     "18": {
+      "hp": 7638.43,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       3
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 759.2,
+      "paralysis": 0
+     },
+     "19": {
+      "hp": 58190.5,
+      "max_hp": 72500,
+      "pos": [
+       3.179,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": "彷徨の檻@3,0",
+      "nerve": 0,
+      "paralysis": 2
+     },
+     "26": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       7.0,
+       1.632
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     },
+     "30": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       5.96,
+       5.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 1
+     }
+    },
+    "cages": {
+     "彷徨の檻@3,0": [
+      "19"
+     ]
+    },
+    "ash": null
+   },
+   "136": {
+    "fish": {
+     "18": {
+      "hp": 7638.43,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       3
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 759.2,
+      "paralysis": 0
+     },
+     "19": {
+      "hp": 58190.5,
+      "max_hp": 72500,
+      "pos": [
+       3.179,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": "彷徨の檻@3,0",
+      "nerve": 0,
+      "paralysis": 2
+     },
+     "26": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       7.0,
+       1.692
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     },
+     "30": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       6.0,
+       4.98
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 1
+     }
+    },
+    "cages": {
+     "彷徨の檻@3,0": [
+      "19"
+     ]
+    },
+    "ash": null
+   },
+   "145.8": {
+    "fish": {
+     "18": {
+      "hp": 7638.43,
+      "max_hp": 72500,
+      "pos": [
+       3,
+       2
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 759.2,
+      "paralysis": 0
+     },
+     "19": {
+      "hp": 54720.27,
+      "max_hp": 72500,
+      "pos": [
+       3.179,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": "彷徨の檻@3,0",
+      "nerve": 111.4,
+      "paralysis": 0
+     },
+     "26": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       2
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     },
+     "30": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       3
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 1
+     }
+    },
+    "cages": {
+     "彷徨の檻@3,0": [
+      "19"
+     ]
+    },
+    "ash": null
+   },
+   "154": {
+    "fish": {
+     "18": {
+      "hp": 1606.28,
+      "max_hp": 72500,
+      "pos": [
+       3.21,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 3
+     },
+     "19": {
+      "hp": 53324.01,
+      "max_hp": 72500,
+      "pos": [
+       3.515,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 774.4,
+      "paralysis": 0
+     },
+     "26": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       3,
+       2
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     },
+     "30": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       3,
+       1
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 1
+     },
+     "72": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       6.0,
+       3.78
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 1
+     },
+     "34": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       8.98,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     }
+    },
+    "cages": {},
+    "ash": null
+   },
+   "160.6": {
+    "fish": {
+     "18": {
+      "hp": 561.55,
+      "max_hp": 72500,
+      "pos": [
+       3.423,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 3
+     },
+     "19": {
+      "hp": 45622.03,
+      "max_hp": 72500,
+      "pos": [
+       3.734,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 3
+     },
+     "26": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       3.3,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 77.6,
+      "paralysis": 0
+     },
+     "30": {
+      "hp": 70706.19,
+      "max_hp": 72500,
+      "pos": [
+       4.0,
+       -0.235
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 378.0,
+      "paralysis": 1
+     },
+     "72": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       3
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 1
+     },
+     "34": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       6,
+       0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     }
+    },
+    "cages": {},
+    "ash": null
+   },
+   "164.03": {
+    "fish": {
+     "19": {
+      "hp": 44428.8,
+      "max_hp": 72500,
+      "pos": [
+       4.0,
+       -0.269
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 3
+     },
+     "26": {
+      "hp": 71295.15,
+      "max_hp": 72500,
+      "pos": [
+       3.771,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 232.9,
+      "paralysis": 0
+     },
+     "30": {
+      "hp": 69177.36,
+      "max_hp": 72500,
+      "pos": [
+       4.0,
+       -0.382
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 567.0,
+      "paralysis": 1
+     },
+     "72": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       2
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 1
+     },
+     "34": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       4.37,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 77.6,
+      "paralysis": 0
+     }
+    },
+    "cages": {},
+    "ash": null
+   },
+   "180": {
+    "fish": {
+     "72": {
+      "hp": 72002.79,
+      "max_hp": 72500,
+      "pos": [
+       3.7,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 344.2,
+      "paralysis": 1
+     },
+     "37": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       3
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 1
+     },
+     "38": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       8.38,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     }
+    },
+    "cages": {},
+    "ash": null
+   }
+  },
+  "first": {
+   "t": 167.9,
+   "id": 30,
+   "name": "浪裏玄跳",
+   "hp": 67365.0,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "deaths": [
+   {
+    "t": 38.4,
+    "name": "彷徨の檻@3,1"
+   },
+   {
+    "t": 83.45,
+    "name": "彷徨の檻@6,0"
+   },
+   {
+    "t": 90.0575758,
+    "name": "彷徨の檻@3,2"
+   },
+   {
+    "t": 133.2,
+    "name": "彷徨の檻@5,3"
+   },
+   {
+    "t": 140.0,
+    "name": "指揮センター"
+   },
+   {
+    "t": 147.4,
+    "name": "彷徨の檻@3,0"
+   }
+  ],
+  "surfaces": [
+   {
+    "t": 132.8,
+    "op": "surface",
+    "id": 19,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 146.2,
+    "op": "surface",
+    "id": 30,
+    "pos": [
+     3,
+     3
+    ],
+    "printed": false
+   },
+   {
+    "t": 150.3,
+    "op": "surface",
+    "id": 18,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 154.3,
+    "op": "surface",
+    "id": 30,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 158.7,
+    "op": "surface",
+    "id": 26,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 162.5,
+    "op": "surface",
+    "id": 34,
+    "pos": [
+     5,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 174.2,
+    "op": "surface",
+    "id": 72,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   }
+  ]
+ },
+ "water8": {
+  "frames": {
+   "122.05": {
+    "fish": {
+     "18": {
+      "hp": 60783.81,
+      "max_hp": 72500,
+      "pos": [
+       4.053,
+       3.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": "彷徨の檻@4,3",
+      "nerve": 250.6,
+      "paralysis": 0
+     },
+     "19": {
+      "hp": 72345.56,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       2
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 326.5,
+      "paralysis": 0
+     },
+     "70": {
+      "hp": 72480.41,
+      "max_hp": 72500,
+      "pos": [
+       3,
+       2
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 554.3,
+      "paralysis": 1
+     }
+    },
+    "cages": {
+     "彷徨の檻@4,3": [
+      "18"
+     ],
+     "彷徨の檻@5,3": [
+      "7",
+      "9",
+      "11",
+      "22"
+     ]
+    },
+    "ash": null
+   },
+   "145.1": {
+    "fish": {
+     "18": {
+      "hp": 51916.22,
+      "max_hp": 72500,
+      "pos": [
+       3,
+       2
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 614.8,
+      "paralysis": 0
+     },
+     "19": {
+      "hp": 61335.87,
+      "max_hp": 72500,
+      "pos": [
+       3.0,
+       0.076
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": "彷徨の檻@3,0",
+      "nerve": 657.9,
+      "paralysis": 0
+     },
+     "70": {
+      "hp": 54352.5,
+      "max_hp": 72500,
+      "pos": [
+       3.0,
+       0.097
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": "彷徨の檻@3,0",
+      "nerve": 0,
+      "paralysis": 1
+     },
+     "26": {
+      "hp": 71405.55,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       2
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     },
+     "30": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       3
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 1
+     }
+    },
+    "cages": {
+     "彷徨の檻@3,0": [
+      "19",
+      "70"
+     ]
+    },
+    "ash": null
+   },
+   "149.5": {
+    "fish": {
+     "18": {
+      "hp": 51893.76,
+      "max_hp": 72500,
+      "pos": [
+       3.0,
+       0.034
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 844.3,
+      "paralysis": 0
+     },
+     "19": {
+      "hp": 54721.72,
+      "max_hp": 72500,
+      "pos": [
+       4.0,
+       -0.872
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 3
+     },
+     "70": {
+      "hp": 53520.12,
+      "max_hp": 72500,
+      "pos": [
+       4.0,
+       -0.851
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 77.6,
+      "paralysis": 0
+     },
+     "26": {
+      "hp": 71405.55,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       3
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     },
+     "30": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       3,
+       2
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 1
+     }
+    },
+    "cages": {},
+    "ash": null
+   },
+   "155": {
+    "fish": {
+     "26": {
+      "hp": 71405.55,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       2
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     },
+     "30": {
+      "hp": 59611.92,
+      "max_hp": 72500,
+      "pos": [
+       3.356,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 77.6,
+      "paralysis": 2
+     },
+     "34": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       8.38,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     }
+    },
+    "cages": {},
+    "ash": null
+   },
+   "180": {
+    "fish": {
+     "37": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       3
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 1
+     },
+     "38": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       8.38,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     }
+    },
+    "cages": {},
+    "ash": null
+   }
+  },
+  "first": {
+   "t": 149.8,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 54721.7,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "deaths": [
+   {
+    "t": 38.4,
+    "name": "彷徨の檻@3,1"
+   },
+   {
+    "t": 83.35,
+    "name": "彷徨の檻@6,0"
+   },
+   {
+    "t": 100.0,
+    "name": "指揮センター"
+   },
+   {
+    "t": 119.98,
+    "name": "水影"
+   },
+   {
+    "t": 135.125,
+    "name": "彷徨の檻@4,3"
+   },
+   {
+    "t": 142.3,
+    "name": "彷徨の檻@5,3"
+   },
+   {
+    "t": 145.675,
+    "name": "彷徨の檻@3,0"
+   },
+   {
+    "t": 153.15,
+    "name": "トラゴーディア"
+   },
+   {
+    "t": 161.25,
+    "name": "指揮センター"
+   }
+  ],
+  "surfaces": [
+   {
+    "t": 124.75,
+    "op": "surface",
+    "id": 70,
+    "pos": [
+     3,
+     1
+    ],
+    "printed": false
+   },
+   {
+    "t": 128.8,
+    "op": "surface",
+    "id": 19,
+    "pos": [
+     3,
+     1
+    ],
+    "printed": false
+   },
+   {
+    "t": 146.2,
+    "op": "surface",
+    "id": 30,
+    "pos": [
+     3,
+     3
+    ],
+    "printed": false
+   },
+   {
+    "t": 147.2,
+    "op": "surface",
+    "id": 18,
+    "pos": [
+     3,
+     1
+    ],
+    "printed": false
+   },
+   {
+    "t": 151.7,
+    "op": "surface",
+    "id": 30,
+    "pos": [
+     3,
+     1
+    ],
+    "printed": false
+   },
+   {
+    "t": 160.8,
+    "op": "surface",
+    "id": 26,
+    "pos": [
+     3,
+     1
+    ],
+    "printed": false
+   },
+   {
+    "t": 162.5,
+    "op": "surface",
+    "id": 34,
+    "pos": [
+     5,
+     0
+    ],
+    "printed": false
+   }
+  ]
+ },
+ "silver_16dfb5f7a2343674_1797075632530794000": {
+  "frames": {
+   "29.1": {
+    "fish": {},
+    "cages": {},
+    "ash": {
+     "hp": 1117.0,
+     "max_hp": 1159.0,
+     "pos": [
+      3,
+      0
+     ],
+     "active": true,
+     "sp": 0,
+     "need": 55,
+     "facing": "down"
+    }
+   },
+   "31.1": {
+    "fish": {},
+    "cages": {},
+    "ash": {
+     "hp": 876.0,
+     "max_hp": 1159.0,
+     "pos": [
+      3,
+      0
+     ],
+     "active": true,
+     "sp": 0,
+     "need": 55,
+     "facing": "down"
+    }
+   },
+   "33.2": {
+    "fish": {},
+    "cages": {},
+    "ash": {
+     "hp": 666.02,
+     "max_hp": 1159.0,
+     "pos": [
+      3,
+      0
+     ],
+     "active": true,
+     "sp": 0,
+     "need": 55,
+     "facing": "down"
+    }
+   },
+   "36.8": {
+    "fish": {},
+    "cages": {},
+    "ash": {
+     "hp": 791.19,
+     "max_hp": 1159.0,
+     "pos": [
+      3,
+      0
+     ],
+     "active": true,
+     "sp": 0,
+     "need": 55,
+     "facing": "down"
+    }
+   },
+   "67.4": {
+    "fish": {},
+    "cages": {
+     "彷徨の檻@6,0": [
+      "8"
+     ]
+    },
+    "ash": {
+     "hp": 1159.0,
+     "max_hp": 1159.0,
+     "pos": [
+      3,
+      0
+     ],
+     "active": false,
+     "sp": 17.55,
+     "need": 55,
+     "facing": "down"
+    }
+   },
+   "180": {
+    "fish": {
+     "37": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       4,
+       3
+      ],
+      "name": "浪裏玄跳",
+      "hidden": true,
+      "swimming": true,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     },
+     "38": {
+      "hp": 72500,
+      "max_hp": 72500,
+      "pos": [
+       8.38,
+       0.0
+      ],
+      "name": "浪裏玄跳",
+      "hidden": false,
+      "swimming": false,
+      "coins": 0,
+      "block": null,
+      "nerve": 0,
+      "paralysis": 0
+     }
+    },
+    "cages": {},
+    "ash": null
+   }
+  },
+  "first": {
+   "t": 144.7,
+   "id": 19,
+   "name": "浪裏玄跳",
+   "hp": 72378.6,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "deaths": [
+   {
+    "t": 100.0,
+    "name": "指揮センター"
+   },
+   {
+    "t": 133.5,
+    "name": "ウァン"
+   },
+   {
+    "t": 138.425,
+    "name": "彷徨の檻@4,3"
+   },
+   {
+    "t": 141.9,
+    "name": "指揮センター"
+   },
+   {
+    "t": 143.0,
+    "name": "ミュルジス"
+   },
+   {
+    "t": 145.9,
+    "name": "マントラ"
+   },
+   {
+    "t": 146.475,
+    "name": "彷徨の檻@4,-1"
+   },
+   {
+    "t": 147.0,
+    "name": "クロージャ"
+   },
+   {
+    "t": 147.375,
+    "name": "彷徨の檻@4,0"
+   },
+   {
+    "t": 151.8,
+    "name": "彷徨の檻@3,2"
+   },
+   {
+    "t": 153.15,
+    "name": "トラゴーディア"
+   }
+  ],
+  "surfaces": [
+   {
+    "t": 118.7,
+    "op": "surface",
+    "id": 18,
+    "pos": [
+     3,
+     3
+    ],
+    "printed": false
+   },
+   {
+    "t": 122.7,
+    "op": "surface",
+    "id": 70,
+    "pos": [
+     3,
+     3
+    ],
+    "printed": false
+   },
+   {
+    "t": 128.2,
+    "op": "surface",
+    "id": 18,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 132.2,
+    "op": "surface",
+    "id": 70,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 140.8,
+    "op": "surface",
+    "id": 19,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 152.8,
+    "op": "surface",
+    "id": 30,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 157.8,
+    "op": "surface",
+    "id": 26,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 162.5,
+    "op": "surface",
+    "id": 34,
+    "pos": [
+     5,
+     0
+    ],
+    "printed": false
+   }
+  ]
+ }
+}

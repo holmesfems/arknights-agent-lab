@@ -1,0 +1,106 @@
+{
+  "name": "G3P 抜山単独",
+  "steps": [
+    {
+      "id": "initial",
+      "op": "until",
+      "cost": 10,
+      "timeout": 0.5,
+      "expect": {
+        "deploy_left": 9
+      }
+    },
+    {
+      "id": "guard",
+      "op": "deploy",
+      "card_x": 634,
+      "tx": 747,
+      "ty": 310,
+      "dir": "down",
+      "expect": {
+        "deploy_left": 8
+      }
+    },
+    {
+      "id": "get20",
+      "op": "until",
+      "cost": 20,
+      "timeout": 22
+    },
+    {
+      "id": "mantra",
+      "op": "deploy",
+      "card_x": 1380,
+      "tx": 1210,
+      "ty": 289,
+      "dir": "up",
+      "expect": {
+        "deploy_left": 7
+      },
+      "shot": "mantra"
+    },
+    {
+      "id": "get11",
+      "op": "until",
+      "cost": 11,
+      "timeout": 13
+    },
+    {
+      "id": "bag",
+      "op": "deploy",
+      "card_x": 1080,
+      "tx": 1210,
+      "ty": 212,
+      "dir": "right",
+      "expect": {
+        "deploy_left": 6
+      },
+      "shot": "bag"
+    },
+    {
+      "id": "approach",
+      "op": "run",
+      "ms": 1510
+    },
+    {
+      "id": "m3",
+      "op": "skill",
+      "x": 1180,
+      "y": 306,
+      "wait_ready_ms": 1200
+    },
+    {
+      "id": "aim",
+      "op": "run",
+      "ms": 1180
+    },
+    {
+      "id": "b3",
+      "op": "skill",
+      "x": 1134,
+      "y": 193,
+      "wait_ready_ms": 1400
+    },
+    {
+      "id": "contact",
+      "op": "run",
+      "ms": 1300,
+      "shot": "contact"
+    },
+    {
+      "id": "release",
+      "op": "retreat",
+      "x": 1134,
+      "y": 193,
+      "expect": {
+        "deploy_left": 7
+      }
+    },
+    {
+      "id": "walk",
+      "op": "run",
+      "ms": 4620,
+      "shot": "walk"
+    }
+  ]
+}

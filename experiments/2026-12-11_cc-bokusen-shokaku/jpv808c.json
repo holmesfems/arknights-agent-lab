@@ -1,0 +1,68 @@
+{
+ "steps": [
+  {
+   "id": "ash_end",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 1,
+    "target": 51.45,
+    "range": [
+     47,
+     51.25
+    ]
+   }
+  },
+  {
+   "id": "ash_out",
+   "op": "retreat",
+   "x": 560,
+   "y": 195
+  },
+  {
+   "id": "pre_asc",
+   "op": "shot",
+   "name": "pre_asc"
+  },
+  {
+   "id": "asc_wait",
+   "op": "until",
+   "cost": 15,
+   "timeout": 12
+  },
+  {
+   "id": "asc_ready",
+   "op": "shot",
+   "name": "asc_ready"
+  },
+  {
+   "id": "ascalon",
+   "op": "deploy",
+   "card_x": 1265,
+   "tx": 1040,
+   "ty": 280,
+   "dir": "down"
+  },
+  {
+   "id": "asc_sp",
+   "op": "run",
+   "ms": 4810
+  },
+  {
+   "id": "ascalon_s2",
+   "op": "skill",
+   "x": 958,
+   "y": 261
+  },
+  {
+   "id": "stamp2",
+   "op": "run",
+   "ms": 4820
+  },
+  {
+   "id": "after_stamp2",
+   "op": "shot",
+   "name": "after_stamp2"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+  "trial": "G3A42",
+  "battle": "G3A42",
+  "arguments": [
+    "--start",
+    "--to",
+    "first_coin"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      58.288,
+      60.5
+    ],
+    [
+      "to_knife",
+      87.128,
+      89.4
+    ],
+    [
+      "to107",
+      98.014,
+      99.7
+    ],
+    [
+      "flock",
+      109.6,
+      113.75
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "first_coin",
+  "game_s": 138.36,
+  "last_seen_kills": 18,
+  "kills_at_s": 138.36,
+  "first_error": null,
+  "last_frame": 7080,
+  "screen": "end.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2028
+    ],
+    [
+      "mountain",
+      4995
+    ],
+    [
+      "ines4",
+      6178
+    ],
+    [
+      "release_middle",
+      6207
+    ],
+    [
+      "retire_ines",
+      6359
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

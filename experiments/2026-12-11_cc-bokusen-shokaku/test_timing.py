@@ -18,6 +18,12 @@ def state(slots, paused=True):
 
 
 class TimingTests(unittest.TestCase):
+    def test_optional_hand_guard(self):
+        runner = Runner.__new__(Runner)
+        step = {"expect": {"card_count": 12}}
+        self.assertIn("support", runner.check_assertions(step, dict(state(3), cards=[{}]*11))[1])
+        self.assertIsNone(runner.check_assertions(step, dict(state(3), cards=[{}]*12))[1])
+
     def test_signed_cost_while_waiting(self):
         runner = Runner.__new__(Runner)
         runner.cfg = {}

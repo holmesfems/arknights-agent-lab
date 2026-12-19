@@ -1,0 +1,41 @@
+{
+ "steps": [
+  {
+   "id": "ines2",
+   "op": "deploy",
+   "card_x": 334,
+   "tx": 747,
+   "ty": 227,
+   "dir": "right"
+  },
+  {
+   "id": "ines2_pl",
+   "op": "shot",
+   "name": "ines2_pl"
+  },
+  {
+   "id": "ines5",
+   "op": "skill",
+   "x": 645,
+   "y": 191
+  },
+  {
+   "id": "check_back",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 195.84,
+    "range": [
+     188,
+     195.75
+    ]
+   }
+  },
+  {
+   "id": "after_ines5",
+   "op": "shot",
+   "name": "after_ines5"
+  }
+ ]
+}

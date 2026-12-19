@@ -1,0 +1,36 @@
+{
+  "trial": "G3S17",
+  "battle": "G3S17",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "s040_align",
+      72.75,
+      105.8
+    ],
+    [
+      "s292_approach",
+      136.371,
+      143.85
+    ],
+    [
+      "s326_align",
+      145.697,
+      153.0
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "finish",
+  "game_s": 312.37,
+  "last_seen_kills": 56,
+  "kills_at_s": 312.37,
+  "first_error": null,
+  "last_frame": 14198,
+  "screen": "end.jpg",
+  "estimated_frames": [],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

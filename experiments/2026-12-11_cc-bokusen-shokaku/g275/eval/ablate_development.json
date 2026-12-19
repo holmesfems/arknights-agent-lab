@@ -1,0 +1,3434 @@
+{
+ "B": {
+  "mods": {
+   "interval_slow": false,
+   "shadow_seconds": 0,
+   "base_transfer": false,
+   "paired_slow": 1
+  },
+  "summary": {
+   "n": 346,
+   "kill_mae": 4.46532,
+   "dp_mae": 9.46532,
+   "slots": 0.32081
+  },
+  "metrics": {
+   "observed": 84,
+   "event_mae": {
+    "n": 28,
+    "mean": 4.05075
+   },
+   "first8": {
+    "n": 28,
+    "mean": 4.05075
+   },
+   "inferred_cause": {
+    "n": 16,
+    "mean": 0.75
+   },
+   "stamp_mae": {
+    "n": 15,
+    "mean": 0.06853
+   },
+   "presence": {
+    "n": 7,
+    "mean": 0.42857
+   },
+   "position_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae": {
+    "n": 2,
+    "mean": 72.945
+   },
+   "leak_mae_revised": {
+    "n": 2,
+    "mean": 72.585
+   },
+   "fish": {
+    "n": 2,
+    "mean": 0
+   }
+  },
+  "valid": 0,
+  "audit": {
+   "water8": {
+    "first_error": [
+     {
+      "t": 50.26,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.26,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.2,
+     [
+      6,
+      -2,
+      1
+     ],
+     [
+      5,
+      -2,
+      2
+     ]
+    ]
+   },
+   "seven23": {
+    "first_error": [
+     {
+      "t": 50.85,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.85,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3336.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.43,
+     [
+      6,
+      -4,
+      5
+     ],
+     [
+      5,
+      -2,
+      6
+     ]
+    ]
+   },
+   "D02": {
+    "first_error": [
+     {
+      "t": 50.73,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.73,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3336.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.3,
+     [
+      6,
+      -4,
+      5
+     ],
+     [
+      5,
+      -2,
+      6
+     ]
+    ]
+   },
+   "E05": {
+    "first_error": [
+     {
+      "t": 50.64,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.64,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.2,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.3,
+     [
+      6,
+      -4,
+      5
+     ],
+     [
+      5,
+      -2,
+      6
+     ]
+    ]
+   },
+   "A04": {
+    "first_error": [
+     {
+      "t": 50.78,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.78,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3336.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.35,
+     [
+      6,
+      -4,
+      5
+     ],
+     [
+      5,
+      -2,
+      6
+     ]
+    ]
+   }
+  }
+ },
+ "B + stone_layers=2": {
+  "mods": {
+   "interval_slow": false,
+   "shadow_seconds": 0,
+   "base_transfer": false,
+   "paired_slow": 1,
+   "stone_layers": 2
+  },
+  "summary": {
+   "n": 346,
+   "kill_mae": 0.19364,
+   "dp_mae": 1.19364,
+   "slots": 0.99711
+  },
+  "metrics": {
+   "observed": 84,
+   "event_mae": {
+    "n": 83,
+    "mean": 1.68297
+   },
+   "first8": {
+    "n": 32,
+    "mean": 0.45766
+   },
+   "inferred_cause": {
+    "n": 16,
+    "mean": 1
+   },
+   "stamp_mae": {
+    "n": 15,
+    "mean": 0.06853
+   },
+   "presence": {
+    "n": 7,
+    "mean": 0.85714
+   },
+   "position_mae": {
+    "n": 1,
+    "mean": 0.517
+   },
+   "leak_mae": {
+    "n": 2,
+    "mean": 22.095
+   },
+   "leak_mae_revised": {
+    "n": 2,
+    "mean": 21.735
+   },
+   "fish": {
+    "n": 2,
+    "mean": 1
+   }
+  },
+  "valid": 1,
+  "audit": {
+   "water8": {
+    "first_error": [],
+    "valid": false,
+    "leak": {
+     "t": 141.2,
+     "id": 70,
+     "name": "浪裏玄跳",
+     "hp": 58914.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     78.37,
+     [
+      8,
+      26,
+      0
+     ],
+     [
+      9,
+      26,
+      0
+     ]
+    ]
+   },
+   "seven23": {
+    "first_error": [
+     {
+      "t": 107.29,
+      "reason": "enemy on stone tile",
+      "action": {
+       "t": 107.29,
+       "op": "device",
+       "pos": [
+        7,
+        3
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 46257.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "D02": {
+    "first_error": [],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 55314.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "E05": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 133.1,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 42689.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "A04": {
+    "first_error": [
+     {
+      "t": 94.34,
+      "reason": "insufficient SP",
+      "action": {
+       "t": 94.34,
+       "op": "skill",
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 142.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 55096.9,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     98.26,
+     [
+      11,
+      10,
+      3
+     ],
+     [
+      10,
+      10,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "B + paired_slow": {
+  "mods": {
+   "interval_slow": false,
+   "shadow_seconds": 0,
+   "base_transfer": false,
+   "paired_slow": 0.075
+  },
+  "summary": {
+   "n": 346,
+   "kill_mae": 0.18497,
+   "dp_mae": 0.99133,
+   "slots": 0.98555
+  },
+  "metrics": {
+   "observed": 84,
+   "event_mae": {
+    "n": 84,
+    "mean": 1.77298
+   },
+   "first8": {
+    "n": 32,
+    "mean": 0.45766
+   },
+   "inferred_cause": {
+    "n": 16,
+    "mean": 1
+   },
+   "stamp_mae": {
+    "n": 15,
+    "mean": 0.06853
+   },
+   "presence": {
+    "n": 7,
+    "mean": 0.71429
+   },
+   "position_mae": {
+    "n": 1,
+    "mean": 0.51
+   },
+   "leak_mae": {
+    "n": 2,
+    "mean": 4.245
+   },
+   "leak_mae_revised": {
+    "n": 2,
+    "mean": 3.885
+   },
+   "fish": {
+    "n": 2,
+    "mean": 1
+   }
+  },
+  "valid": 1,
+  "audit": {
+   "water8": {
+    "first_error": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 149.8,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 54721.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     78.37,
+     [
+      8,
+      26,
+      0
+     ],
+     [
+      9,
+      26,
+      0
+     ]
+    ]
+   },
+   "seven23": {
+    "first_error": [
+     {
+      "t": 138.36,
+      "reason": "insufficient DP",
+      "action": {
+       "t": 138.36,
+       "op": "device",
+       "pos": [
+        3,
+        0
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65971.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "D02": {
+    "first_error": [
+     {
+      "t": 119.66,
+      "reason": "missing 彷徨の檻@6,3",
+      "action": {
+       "t": 119.66,
+       "op": "device",
+       "pos": [
+        6,
+        3
+       ],
+       "value": "ReleaseCage",
+       "cost": 0
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 167.8,
+     "id": 30,
+     "name": "浪裏玄跳",
+     "hp": 67317.0,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "E05": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 128.8,
+     "id": 64,
+     "name": "浪裏玄跳",
+     "hp": 12045.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "A04": {
+    "first_error": [
+     {
+      "t": 94.34,
+      "reason": "insufficient SP",
+      "action": {
+       "t": 94.34,
+       "op": "skill",
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 62544.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     98.26,
+     [
+      11,
+      10,
+      3
+     ],
+     [
+      10,
+      10,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "B + interval_slow": {
+  "mods": {
+   "interval_slow": true,
+   "shadow_seconds": 0,
+   "base_transfer": false,
+   "paired_slow": 1
+  },
+  "summary": {
+   "n": 346,
+   "kill_mae": 4.46532,
+   "dp_mae": 9.46532,
+   "slots": 0.32081
+  },
+  "metrics": {
+   "observed": 84,
+   "event_mae": {
+    "n": 28,
+    "mean": 4.07932
+   },
+   "first8": {
+    "n": 28,
+    "mean": 4.07932
+   },
+   "inferred_cause": {
+    "n": 16,
+    "mean": 0.75
+   },
+   "stamp_mae": {
+    "n": 15,
+    "mean": 0.06853
+   },
+   "presence": {
+    "n": 7,
+    "mean": 0.42857
+   },
+   "position_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae": {
+    "n": 2,
+    "mean": 72.945
+   },
+   "leak_mae_revised": {
+    "n": 2,
+    "mean": 72.585
+   },
+   "fish": {
+    "n": 2,
+    "mean": 0
+   }
+  },
+  "valid": 0,
+  "audit": {
+   "water8": {
+    "first_error": [
+     {
+      "t": 50.26,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.26,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.2,
+     [
+      6,
+      -2,
+      1
+     ],
+     [
+      5,
+      -2,
+      2
+     ]
+    ]
+   },
+   "seven23": {
+    "first_error": [
+     {
+      "t": 50.85,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.85,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3336.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.43,
+     [
+      6,
+      -4,
+      5
+     ],
+     [
+      5,
+      -2,
+      6
+     ]
+    ]
+   },
+   "D02": {
+    "first_error": [
+     {
+      "t": 50.73,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.73,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3336.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.3,
+     [
+      6,
+      -4,
+      5
+     ],
+     [
+      5,
+      -2,
+      6
+     ]
+    ]
+   },
+   "E05": {
+    "first_error": [
+     {
+      "t": 50.64,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.64,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.2,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.3,
+     [
+      6,
+      -4,
+      5
+     ],
+     [
+      5,
+      -2,
+      6
+     ]
+    ]
+   },
+   "A04": {
+    "first_error": [
+     {
+      "t": 50.78,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.78,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3336.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.35,
+     [
+      6,
+      -4,
+      5
+     ],
+     [
+      5,
+      -2,
+      6
+     ]
+    ]
+   }
+  }
+ },
+ "C": {
+  "mods": {},
+  "summary": {
+   "n": 346,
+   "kill_mae": 0.18497,
+   "dp_mae": 0.99133,
+   "slots": 0.98555
+  },
+  "metrics": {
+   "observed": 84,
+   "event_mae": {
+    "n": 84,
+    "mean": 1.65631
+   },
+   "first8": {
+    "n": 32,
+    "mean": 0.45766
+   },
+   "inferred_cause": {
+    "n": 16,
+    "mean": 1
+   },
+   "stamp_mae": {
+    "n": 15,
+    "mean": 0.06853
+   },
+   "presence": {
+    "n": 7,
+    "mean": 0.71429
+   },
+   "position_mae": {
+    "n": 1,
+    "mean": 0.505
+   },
+   "leak_mae": {
+    "n": 2,
+    "mean": 4.195
+   },
+   "leak_mae_revised": {
+    "n": 2,
+    "mean": 3.835
+   },
+   "fish": {
+    "n": 2,
+    "mean": 1
+   }
+  },
+  "valid": 1,
+  "audit": {
+   "water8": {
+    "first_error": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 149.8,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 54721.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     78.37,
+     [
+      8,
+      26,
+      0
+     ],
+     [
+      9,
+      26,
+      0
+     ]
+    ]
+   },
+   "seven23": {
+    "first_error": [
+     {
+      "t": 138.36,
+      "reason": "insufficient DP",
+      "action": {
+       "t": 138.36,
+       "op": "device",
+       "pos": [
+        3,
+        0
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65971.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "D02": {
+    "first_error": [
+     {
+      "t": 119.66,
+      "reason": "missing 彷徨の檻@6,3",
+      "action": {
+       "t": 119.66,
+       "op": "device",
+       "pos": [
+        6,
+        3
+       ],
+       "value": "ReleaseCage",
+       "cost": 0
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 167.9,
+     "id": 30,
+     "name": "浪裏玄跳",
+     "hp": 67365.0,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "E05": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 128.9,
+     "id": 64,
+     "name": "浪裏玄跳",
+     "hp": 12039.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "A04": {
+    "first_error": [
+     {
+      "t": 94.34,
+      "reason": "insufficient SP",
+      "action": {
+       "t": 94.34,
+       "op": "skill",
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 62544.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     98.26,
+     [
+      11,
+      10,
+      3
+     ],
+     [
+      10,
+      10,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "C - paired_slow": {
+  "mods": {
+   "paired_slow": 1
+  },
+  "summary": {
+   "n": 346,
+   "kill_mae": 4.46532,
+   "dp_mae": 9.46532,
+   "slots": 0.32081
+  },
+  "metrics": {
+   "observed": 84,
+   "event_mae": {
+    "n": 28,
+    "mean": 4.07932
+   },
+   "first8": {
+    "n": 28,
+    "mean": 4.07932
+   },
+   "inferred_cause": {
+    "n": 16,
+    "mean": 0.75
+   },
+   "stamp_mae": {
+    "n": 15,
+    "mean": 0.06853
+   },
+   "presence": {
+    "n": 7,
+    "mean": 0.42857
+   },
+   "position_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae": {
+    "n": 2,
+    "mean": 72.945
+   },
+   "leak_mae_revised": {
+    "n": 2,
+    "mean": 72.585
+   },
+   "fish": {
+    "n": 2,
+    "mean": 0
+   }
+  },
+  "valid": 0,
+  "audit": {
+   "water8": {
+    "first_error": [
+     {
+      "t": 50.26,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.26,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.2,
+     [
+      6,
+      -2,
+      1
+     ],
+     [
+      5,
+      -2,
+      2
+     ]
+    ]
+   },
+   "seven23": {
+    "first_error": [
+     {
+      "t": 50.85,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.85,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3336.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.43,
+     [
+      6,
+      -4,
+      5
+     ],
+     [
+      5,
+      -2,
+      6
+     ]
+    ]
+   },
+   "D02": {
+    "first_error": [
+     {
+      "t": 50.73,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.73,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3336.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.3,
+     [
+      6,
+      -4,
+      5
+     ],
+     [
+      5,
+      -2,
+      6
+     ]
+    ]
+   },
+   "E05": {
+    "first_error": [
+     {
+      "t": 50.64,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.64,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.2,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.3,
+     [
+      6,
+      -4,
+      5
+     ],
+     [
+      5,
+      -2,
+      6
+     ]
+    ]
+   },
+   "A04": {
+    "first_error": [
+     {
+      "t": 50.78,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.78,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3336.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     46.35,
+     [
+      6,
+      -4,
+      5
+     ],
+     [
+      5,
+      -2,
+      6
+     ]
+    ]
+   }
+  }
+ },
+ "C - interval_slow": {
+  "mods": {
+   "interval_slow": false
+  },
+  "summary": {
+   "n": 346,
+   "kill_mae": 0.18497,
+   "dp_mae": 0.99133,
+   "slots": 0.98555
+  },
+  "metrics": {
+   "observed": 84,
+   "event_mae": {
+    "n": 84,
+    "mean": 1.77298
+   },
+   "first8": {
+    "n": 32,
+    "mean": 0.45766
+   },
+   "inferred_cause": {
+    "n": 16,
+    "mean": 1
+   },
+   "stamp_mae": {
+    "n": 15,
+    "mean": 0.06853
+   },
+   "presence": {
+    "n": 7,
+    "mean": 0.71429
+   },
+   "position_mae": {
+    "n": 1,
+    "mean": 0.51
+   },
+   "leak_mae": {
+    "n": 2,
+    "mean": 4.245
+   },
+   "leak_mae_revised": {
+    "n": 2,
+    "mean": 3.885
+   },
+   "fish": {
+    "n": 2,
+    "mean": 1
+   }
+  },
+  "valid": 1,
+  "audit": {
+   "water8": {
+    "first_error": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 149.8,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 54721.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     78.37,
+     [
+      8,
+      26,
+      0
+     ],
+     [
+      9,
+      26,
+      0
+     ]
+    ]
+   },
+   "seven23": {
+    "first_error": [
+     {
+      "t": 138.36,
+      "reason": "insufficient DP",
+      "action": {
+       "t": 138.36,
+       "op": "device",
+       "pos": [
+        3,
+        0
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65971.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "D02": {
+    "first_error": [
+     {
+      "t": 119.66,
+      "reason": "missing 彷徨の檻@6,3",
+      "action": {
+       "t": 119.66,
+       "op": "device",
+       "pos": [
+        6,
+        3
+       ],
+       "value": "ReleaseCage",
+       "cost": 0
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 167.8,
+     "id": 30,
+     "name": "浪裏玄跳",
+     "hp": 67317.0,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "E05": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 128.9,
+     "id": 64,
+     "name": "浪裏玄跳",
+     "hp": 12039.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "A04": {
+    "first_error": [
+     {
+      "t": 94.34,
+      "reason": "insufficient SP",
+      "action": {
+       "t": 94.34,
+       "op": "skill",
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 62544.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     98.26,
+     [
+      11,
+      10,
+      3
+     ],
+     [
+      10,
+      10,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "C - base_transfer": {
+  "mods": {
+   "base_transfer": false
+  },
+  "summary": {
+   "n": 346,
+   "kill_mae": 0.18497,
+   "dp_mae": 0.99133,
+   "slots": 0.98555
+  },
+  "metrics": {
+   "observed": 84,
+   "event_mae": {
+    "n": 84,
+    "mean": 1.65631
+   },
+   "first8": {
+    "n": 32,
+    "mean": 0.45766
+   },
+   "inferred_cause": {
+    "n": 16,
+    "mean": 1
+   },
+   "stamp_mae": {
+    "n": 15,
+    "mean": 0.06853
+   },
+   "presence": {
+    "n": 7,
+    "mean": 0.71429
+   },
+   "position_mae": {
+    "n": 1,
+    "mean": 0.505
+   },
+   "leak_mae": {
+    "n": 2,
+    "mean": 4.195
+   },
+   "leak_mae_revised": {
+    "n": 2,
+    "mean": 3.835
+   },
+   "fish": {
+    "n": 2,
+    "mean": 1
+   }
+  },
+  "valid": 1,
+  "audit": {
+   "water8": {
+    "first_error": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 149.8,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 54721.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     78.37,
+     [
+      8,
+      26,
+      0
+     ],
+     [
+      9,
+      26,
+      0
+     ]
+    ]
+   },
+   "seven23": {
+    "first_error": [
+     {
+      "t": 138.36,
+      "reason": "insufficient DP",
+      "action": {
+       "t": 138.36,
+       "op": "device",
+       "pos": [
+        3,
+        0
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65971.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "D02": {
+    "first_error": [
+     {
+      "t": 119.66,
+      "reason": "missing 彷徨の檻@6,3",
+      "action": {
+       "t": 119.66,
+       "op": "device",
+       "pos": [
+        6,
+        3
+       ],
+       "value": "ReleaseCage",
+       "cost": 0
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 167.9,
+     "id": 30,
+     "name": "浪裏玄跳",
+     "hp": 67365.0,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "E05": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 128.9,
+     "id": 64,
+     "name": "浪裏玄跳",
+     "hp": 12045.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "A04": {
+    "first_error": [
+     {
+      "t": 94.34,
+      "reason": "insufficient SP",
+      "action": {
+       "t": 94.34,
+       "op": "skill",
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 62544.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     98.26,
+     [
+      11,
+      10,
+      3
+     ],
+     [
+      10,
+      10,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "C - radial": {
+  "mods": {
+   "radial": false
+  },
+  "summary": {
+   "n": 346,
+   "kill_mae": 0.19364,
+   "dp_mae": 0.99133,
+   "slots": 0.98555
+  },
+  "metrics": {
+   "observed": 84,
+   "event_mae": {
+    "n": 84,
+    "mean": 1.68601
+   },
+   "first8": {
+    "n": 32,
+    "mean": 0.45766
+   },
+   "inferred_cause": {
+    "n": 16,
+    "mean": 1
+   },
+   "stamp_mae": {
+    "n": 15,
+    "mean": 0.06853
+   },
+   "presence": {
+    "n": 7,
+    "mean": 0.71429
+   },
+   "position_mae": {
+    "n": 1,
+    "mean": 0.505
+   },
+   "leak_mae": {
+    "n": 2,
+    "mean": 4.195
+   },
+   "leak_mae_revised": {
+    "n": 2,
+    "mean": 3.835
+   },
+   "fish": {
+    "n": 2,
+    "mean": 1
+   }
+  },
+  "valid": 1,
+  "audit": {
+   "water8": {
+    "first_error": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 149.8,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 54721.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     78.37,
+     [
+      8,
+      26,
+      0
+     ],
+     [
+      9,
+      26,
+      0
+     ]
+    ]
+   },
+   "seven23": {
+    "first_error": [
+     {
+      "t": 138.36,
+      "reason": "insufficient DP",
+      "action": {
+       "t": 138.36,
+       "op": "device",
+       "pos": [
+        3,
+        0
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65971.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "D02": {
+    "first_error": [
+     {
+      "t": 119.66,
+      "reason": "missing 彷徨の檻@6,3",
+      "action": {
+       "t": 119.66,
+       "op": "device",
+       "pos": [
+        6,
+        3
+       ],
+       "value": "ReleaseCage",
+       "cost": 0
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 167.9,
+     "id": 30,
+     "name": "浪裏玄跳",
+     "hp": 67365.0,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "E05": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 129.0,
+     "id": 64,
+     "name": "浪裏玄跳",
+     "hp": 15022.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     104.99,
+     [
+      11,
+      15,
+      4
+     ],
+     [
+      10,
+      15,
+      4
+     ]
+    ]
+   },
+   "A04": {
+    "first_error": [
+     {
+      "t": 94.34,
+      "reason": "insufficient SP",
+      "action": {
+       "t": 94.34,
+       "op": "skill",
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 62544.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     98.26,
+     [
+      11,
+      10,
+      3
+     ],
+     [
+      10,
+      10,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "C - unlimited": {
+  "mods": {
+   "unlimited": false
+  },
+  "summary": {
+   "n": 346,
+   "kill_mae": 0.21965,
+   "dp_mae": 0.99133,
+   "slots": 0.98555
+  },
+  "metrics": {
+   "observed": 84,
+   "event_mae": {
+    "n": 84,
+    "mean": 1.73312
+   },
+   "first8": {
+    "n": 32,
+    "mean": 0.45766
+   },
+   "inferred_cause": {
+    "n": 16,
+    "mean": 1
+   },
+   "stamp_mae": {
+    "n": 15,
+    "mean": 0.06853
+   },
+   "presence": {
+    "n": 7,
+    "mean": 0.71429
+   },
+   "position_mae": {
+    "n": 1,
+    "mean": 0.505
+   },
+   "leak_mae": {
+    "n": 2,
+    "mean": 4.195
+   },
+   "leak_mae_revised": {
+    "n": 2,
+    "mean": 3.835
+   },
+   "fish": {
+    "n": 2,
+    "mean": 1
+   }
+  },
+  "valid": 1,
+  "audit": {
+   "water8": {
+    "first_error": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 149.8,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 55522.0,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     78.37,
+     [
+      8,
+      26,
+      0
+     ],
+     [
+      9,
+      26,
+      0
+     ]
+    ]
+   },
+   "seven23": {
+    "first_error": [
+     {
+      "t": 138.36,
+      "reason": "insufficient DP",
+      "action": {
+       "t": 138.36,
+       "op": "device",
+       "pos": [
+        3,
+        0
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65971.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "D02": {
+    "first_error": [
+     {
+      "t": 119.66,
+      "reason": "missing 彷徨の檻@6,3",
+      "action": {
+       "t": 119.66,
+       "op": "device",
+       "pos": [
+        6,
+        3
+       ],
+       "value": "ReleaseCage",
+       "cost": 0
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 167.9,
+     "id": 30,
+     "name": "浪裏玄跳",
+     "hp": 67354.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "E05": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 129.2,
+     "id": 64,
+     "name": "浪裏玄跳",
+     "hp": 12285.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "A04": {
+    "first_error": [
+     {
+      "t": 94.34,
+      "reason": "insufficient SP",
+      "action": {
+       "t": 94.34,
+       "op": "skill",
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 62544.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     98.26,
+     [
+      11,
+      10,
+      3
+     ],
+     [
+      10,
+      10,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "C - radial - unlimited": {
+  "mods": {
+   "radial": false,
+   "unlimited": false
+  },
+  "summary": {
+   "n": 346,
+   "kill_mae": 0.22254,
+   "dp_mae": 0.99133,
+   "slots": 0.98555
+  },
+  "metrics": {
+   "observed": 84,
+   "event_mae": {
+    "n": 84,
+    "mean": 1.76281
+   },
+   "first8": {
+    "n": 32,
+    "mean": 0.45766
+   },
+   "inferred_cause": {
+    "n": 16,
+    "mean": 1
+   },
+   "stamp_mae": {
+    "n": 15,
+    "mean": 0.06853
+   },
+   "presence": {
+    "n": 7,
+    "mean": 0.71429
+   },
+   "position_mae": {
+    "n": 1,
+    "mean": 0.505
+   },
+   "leak_mae": {
+    "n": 2,
+    "mean": 4.195
+   },
+   "leak_mae_revised": {
+    "n": 2,
+    "mean": 3.835
+   },
+   "fish": {
+    "n": 2,
+    "mean": 1
+   }
+  },
+  "valid": 1,
+  "audit": {
+   "water8": {
+    "first_error": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 149.8,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 55522.0,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     78.37,
+     [
+      8,
+      26,
+      0
+     ],
+     [
+      9,
+      26,
+      0
+     ]
+    ]
+   },
+   "seven23": {
+    "first_error": [
+     {
+      "t": 138.36,
+      "reason": "insufficient DP",
+      "action": {
+       "t": 138.36,
+       "op": "device",
+       "pos": [
+        3,
+        0
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65971.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "D02": {
+    "first_error": [
+     {
+      "t": 119.66,
+      "reason": "missing 彷徨の檻@6,3",
+      "action": {
+       "t": 119.66,
+       "op": "device",
+       "pos": [
+        6,
+        3
+       ],
+       "value": "ReleaseCage",
+       "cost": 0
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 167.9,
+     "id": 30,
+     "name": "浪裏玄跳",
+     "hp": 67354.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "E05": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 129.0,
+     "id": 64,
+     "name": "浪裏玄跳",
+     "hp": 15275.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     104.99,
+     [
+      11,
+      15,
+      4
+     ],
+     [
+      10,
+      15,
+      4
+     ]
+    ]
+   },
+   "A04": {
+    "first_error": [
+     {
+      "t": 94.34,
+      "reason": "insufficient SP",
+      "action": {
+       "t": 94.34,
+       "op": "skill",
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 62544.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     98.26,
+     [
+      11,
+      10,
+      3
+     ],
+     [
+      10,
+      10,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "C - surface": {
+  "mods": {
+   "stage": {
+    "swim_rule": "reachable"
+   }
+  },
+  "summary": {
+   "n": 346,
+   "kill_mae": 0.1763,
+   "dp_mae": 0.99133,
+   "slots": 0.98555
+  },
+  "metrics": {
+   "observed": 84,
+   "event_mae": {
+    "n": 84,
+    "mean": 1.30739
+   },
+   "first8": {
+    "n": 32,
+    "mean": 0.45766
+   },
+   "inferred_cause": {
+    "n": 16,
+    "mean": 1
+   },
+   "stamp_mae": {
+    "n": 15,
+    "mean": 0.06853
+   },
+   "presence": {
+    "n": 7,
+    "mean": 0.71429
+   },
+   "position_mae": {
+    "n": 1,
+    "mean": 0.505
+   },
+   "leak_mae": {
+    "n": 2,
+    "mean": 2.045
+   },
+   "leak_mae_revised": {
+    "n": 2,
+    "mean": 1.685
+   },
+   "fish": {
+    "n": 2,
+    "mean": 1
+   }
+  },
+  "valid": 1,
+  "audit": {
+   "water8": {
+    "first_error": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 154.1,
+     "id": 30,
+     "name": "浪裏玄跳",
+     "hp": 51600.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     78.37,
+     [
+      8,
+      26,
+      0
+     ],
+     [
+      9,
+      26,
+      0
+     ]
+    ]
+   },
+   "seven23": {
+    "first_error": [
+     {
+      "t": 138.36,
+      "reason": "insufficient DP",
+      "action": {
+       "t": 138.36,
+       "op": "device",
+       "pos": [
+        3,
+        0
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65971.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "D02": {
+    "first_error": [
+     {
+      "t": 119.66,
+      "reason": "missing 彷徨の檻@6,3",
+      "action": {
+       "t": 119.66,
+       "op": "device",
+       "pos": [
+        6,
+        3
+       ],
+       "value": "ReleaseCage",
+       "cost": 0
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 167.9,
+     "id": 30,
+     "name": "浪裏玄跳",
+     "hp": 67365.0,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "E05": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 128.9,
+     "id": 64,
+     "name": "浪裏玄跳",
+     "hp": 12039.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "A04": {
+    "first_error": [
+     {
+      "t": 94.34,
+      "reason": "insufficient SP",
+      "action": {
+       "t": 94.34,
+       "op": "skill",
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 62544.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     98.26,
+     [
+      11,
+      10,
+      3
+     ],
+     [
+      10,
+      10,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "C - wall": {
+  "mods": {
+   "stage": {
+    "wall_hp": 0,
+    "wall_block": 1
+   }
+  },
+  "summary": {
+   "n": 346,
+   "kill_mae": 0.18497,
+   "dp_mae": 0.99133,
+   "slots": 0.98555
+  },
+  "metrics": {
+   "observed": 84,
+   "event_mae": {
+    "n": 84,
+    "mean": 1.65631
+   },
+   "first8": {
+    "n": 32,
+    "mean": 0.45766
+   },
+   "inferred_cause": {
+    "n": 16,
+    "mean": 1
+   },
+   "stamp_mae": {
+    "n": 15,
+    "mean": 0.06853
+   },
+   "presence": {
+    "n": 7,
+    "mean": 0.71429
+   },
+   "position_mae": {
+    "n": 1,
+    "mean": 0.505
+   },
+   "leak_mae": {
+    "n": 2,
+    "mean": 4.195
+   },
+   "leak_mae_revised": {
+    "n": 2,
+    "mean": 3.835
+   },
+   "fish": {
+    "n": 2,
+    "mean": 1
+   }
+  },
+  "valid": 1,
+  "audit": {
+   "water8": {
+    "first_error": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 149.8,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 54721.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     78.37,
+     [
+      8,
+      26,
+      0
+     ],
+     [
+      9,
+      26,
+      0
+     ]
+    ]
+   },
+   "seven23": {
+    "first_error": [
+     {
+      "t": 138.36,
+      "reason": "insufficient DP",
+      "action": {
+       "t": 138.36,
+       "op": "device",
+       "pos": [
+        3,
+        0
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65971.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "D02": {
+    "first_error": [
+     {
+      "t": 119.66,
+      "reason": "missing 彷徨の檻@6,3",
+      "action": {
+       "t": 119.66,
+       "op": "device",
+       "pos": [
+        6,
+        3
+       ],
+       "value": "ReleaseCage",
+       "cost": 0
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 167.9,
+     "id": 30,
+     "name": "浪裏玄跳",
+     "hp": 67365.0,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "E05": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 128.9,
+     "id": 64,
+     "name": "浪裏玄跳",
+     "hp": 12039.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "A04": {
+    "first_error": [
+     {
+      "t": 94.34,
+      "reason": "insufficient SP",
+      "action": {
+       "t": 94.34,
+       "op": "skill",
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 62544.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     98.26,
+     [
+      11,
+      10,
+      3
+     ],
+     [
+      10,
+      10,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "C + cage_print": {
+  "mods": {
+   "cage_print": true
+  },
+  "summary": {
+   "n": 346,
+   "kill_mae": 0.18497,
+   "dp_mae": 0.99133,
+   "slots": 0.98555
+  },
+  "metrics": {
+   "observed": 84,
+   "event_mae": {
+    "n": 84,
+    "mean": 1.65631
+   },
+   "first8": {
+    "n": 32,
+    "mean": 0.45766
+   },
+   "inferred_cause": {
+    "n": 16,
+    "mean": 1
+   },
+   "stamp_mae": {
+    "n": 15,
+    "mean": 0.06853
+   },
+   "presence": {
+    "n": 7,
+    "mean": 0.71429
+   },
+   "position_mae": {
+    "n": 1,
+    "mean": 0.505
+   },
+   "leak_mae": {
+    "n": 2,
+    "mean": 4.195
+   },
+   "leak_mae_revised": {
+    "n": 2,
+    "mean": 3.835
+   },
+   "fish": {
+    "n": 2,
+    "mean": 1
+   }
+  },
+  "valid": 1,
+  "audit": {
+   "water8": {
+    "first_error": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 149.8,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 54721.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     78.37,
+     [
+      8,
+      26,
+      0
+     ],
+     [
+      9,
+      26,
+      0
+     ]
+    ]
+   },
+   "seven23": {
+    "first_error": [
+     {
+      "t": 138.36,
+      "reason": "insufficient DP",
+      "action": {
+       "t": 138.36,
+       "op": "device",
+       "pos": [
+        3,
+        0
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 65971.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "D02": {
+    "first_error": [
+     {
+      "t": 119.66,
+      "reason": "missing 彷徨の檻@6,3",
+      "action": {
+       "t": 119.66,
+       "op": "device",
+       "pos": [
+        6,
+        3
+       ],
+       "value": "ReleaseCage",
+       "cost": 0
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 167.9,
+     "id": 30,
+     "name": "浪裏玄跳",
+     "hp": 67365.0,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     99.7,
+     [
+      10,
+      12,
+      3
+     ],
+     [
+      11,
+      11,
+      3
+     ]
+    ]
+   },
+   "E05": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 128.9,
+     "id": 64,
+     "name": "浪裏玄跳",
+     "hp": 12039.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "A04": {
+    "first_error": [
+     {
+      "t": 94.34,
+      "reason": "insufficient SP",
+      "action": {
+       "t": 94.34,
+       "op": "skill",
+       "name": "マントラ",
+       "slot": 3
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 140.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 62544.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     98.26,
+     [
+      11,
+      10,
+      3
+     ],
+     [
+      10,
+      10,
+      3
+     ]
+    ]
+   }
+  }
+ }
+}

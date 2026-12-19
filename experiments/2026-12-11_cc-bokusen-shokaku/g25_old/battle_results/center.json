@@ -1,0 +1,2356 @@
+[
+ {
+  "label": "D02",
+  "reset": false,
+  "hz": 10,
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "defeat",
+   "complete": false,
+   "error_count": 0,
+   "first_error": null,
+   "through": 104.1
+  },
+  "strict_99": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 99.7,
+   "score": {
+    "kills": 11,
+    "defense": 99.7,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "トラゴーディア",
+     "マゼラン",
+     "指揮センター",
+     "マントラ"
+    ]
+   }
+  },
+  "diagnostic": true,
+  "added_fish": [
+   {
+    "t": 70.3,
+    "event": "spawn",
+    "id": 66,
+    "name": "浪裏玄跳",
+    "pos": [
+     5,
+     5
+    ],
+    "route": 20
+   }
+  ],
+  "ines_at_99_7": false,
+  "trag_at_117_8": true,
+  "losses": [
+   {
+    "t": 60.0,
+    "event": "death",
+    "name": "指揮センター",
+    "pos": [
+     2,
+     0
+    ]
+   },
+   {
+    "t": 80.6,
+    "event": "death",
+    "name": "彷徨の檻@3,3",
+    "pos": [
+     3,
+     3
+    ]
+   },
+   {
+    "t": 99.6,
+    "event": "death",
+    "name": "イネス",
+    "pos": [
+     3,
+     0
+    ]
+   }
+  ],
+  "hits": [
+   {
+    "t": 99.6,
+    "event": "hit",
+    "source": 66,
+    "target": "イネス",
+    "amount": 1210.5,
+    "kind": "physical"
+   }
+  ],
+  "cage_bursts": [
+   {
+    "t": 113.8,
+    "event": "burst",
+    "id": 9,
+    "pos": [
+     7.0,
+     2.218749999999999
+    ]
+   },
+   {
+    "t": 114.6,
+    "event": "burst",
+    "id": 7,
+    "pos": [
+     7.0,
+     2.14
+    ]
+   },
+   {
+    "t": 114.6,
+    "event": "burst",
+    "id": 11,
+    "pos": [
+     6.759999999999977,
+     3.0
+    ]
+   }
+  ],
+  "timeline": [
+   {
+    "t": 60.0,
+    "op": "stamp"
+   },
+   {
+    "t": 60.3,
+    "op": "print",
+    "blocked": [
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "t": 60.3,
+    "op": "unreachable",
+    "pos": [
+     0,
+     5
+    ],
+    "name": "餉事"
+   },
+   {
+    "t": 63.6,
+    "op": "write",
+    "pos": [
+     9,
+     4
+    ],
+    "glyph": "Camp",
+    "id": 11
+   },
+   {
+    "t": 77.9,
+    "op": "dive",
+    "id": 66,
+    "pos": [
+     4,
+     3
+    ]
+   },
+   {
+    "t": 81.9,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     4,
+     2
+    ]
+   },
+   {
+    "t": 85.9,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     3,
+     2
+    ]
+   },
+   {
+    "t": 88.2,
+    "op": "wall_removed",
+    "pos": [
+     0,
+     4
+    ]
+   },
+   {
+    "t": 88.2,
+    "op": "extract",
+    "pos": [
+     0,
+     4
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 88.64,
+    "op": "write",
+    "pos": [
+     6,
+     0
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 89.9,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     3,
+     1
+    ]
+   },
+   {
+    "t": 93.9,
+    "op": "surface",
+    "id": 66,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 100.0,
+    "op": "stamp"
+   }
+  ]
+ },
+ {
+  "label": "D02",
+  "reset": true,
+  "hz": 10,
+  "strict": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 117.8,
+   "score": {
+    "kills": 15,
+    "defense": 117.8,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "イネス",
+     "ウァン",
+     "トラゴーディア",
+     "マゼラン",
+     "指揮センター",
+     "マントラ",
+     "彷徨の檻@7,1",
+     "彷徨の檻@7,2",
+     "彷徨の檻@7,3"
+    ]
+   }
+  },
+  "strict_99": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 99.7,
+   "score": {
+    "kills": 11,
+    "defense": 99.7,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "イネス",
+     "ウァン",
+     "トラゴーディア",
+     "マゼラン",
+     "指揮センター",
+     "マントラ"
+    ]
+   }
+  },
+  "diagnostic": false,
+  "added_fish": [],
+  "ines_at_99_7": true,
+  "trag_at_117_8": true,
+  "losses": [
+   {
+    "t": 80.6,
+    "event": "death",
+    "name": "彷徨の檻@3,3",
+    "pos": [
+     3,
+     3
+    ]
+   }
+  ],
+  "hits": [],
+  "cage_bursts": [
+   {
+    "t": 113.8,
+    "event": "burst",
+    "id": 9,
+    "pos": [
+     7.0,
+     2.218749999999999
+    ]
+   },
+   {
+    "t": 114.6,
+    "event": "burst",
+    "id": 7,
+    "pos": [
+     7.0,
+     2.14
+    ]
+   },
+   {
+    "t": 114.6,
+    "event": "burst",
+    "id": 11,
+    "pos": [
+     6.759999999999977,
+     3.0
+    ]
+   }
+  ],
+  "timeline": [
+   {
+    "t": 60.0,
+    "op": "stamp"
+   },
+   {
+    "t": 60.3,
+    "op": "print",
+    "blocked": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "t": 60.3,
+    "op": "unreachable",
+    "pos": [
+     0,
+     5
+    ],
+    "name": "餉事"
+   },
+   {
+    "t": 63.6,
+    "op": "write",
+    "pos": [
+     9,
+     4
+    ],
+    "glyph": "Camp",
+    "id": 11
+   },
+   {
+    "t": 88.2,
+    "op": "wall_removed",
+    "pos": [
+     0,
+     4
+    ]
+   },
+   {
+    "t": 88.2,
+    "op": "extract",
+    "pos": [
+     0,
+     4
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 88.64,
+    "op": "write",
+    "pos": [
+     6,
+     0
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 100.0,
+    "op": "stamp"
+   }
+  ]
+ },
+ {
+  "label": "E05",
+  "reset": false,
+  "hz": 10,
+  "strict": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 117.8,
+   "score": {
+    "kills": 15,
+    "defense": 117.8,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "トラゴーディア",
+     "スズラン",
+     "指揮センター",
+     "マントラ",
+     "彷徨の檻@3,0"
+    ]
+   }
+  },
+  "strict_99": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 99.7,
+   "score": {
+    "kills": 10,
+    "defense": 99.7,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "トラゴーディア",
+     "スズラン",
+     "指揮センター",
+     "マントラ"
+    ]
+   }
+  },
+  "diagnostic": false,
+  "added_fish": [
+   {
+    "t": 70.3,
+    "event": "spawn",
+    "id": 66,
+    "name": "浪裏玄跳",
+    "pos": [
+     5,
+     5
+    ],
+    "route": 20
+   }
+  ],
+  "ines_at_99_7": false,
+  "trag_at_117_8": true,
+  "losses": [
+   {
+    "t": 60.0,
+    "event": "death",
+    "name": "指揮センター",
+    "pos": [
+     2,
+     0
+    ]
+   },
+   {
+    "t": 80.6,
+    "event": "death",
+    "name": "彷徨の檻@3,3",
+    "pos": [
+     3,
+     3
+    ]
+   },
+   {
+    "t": 99.5,
+    "event": "death",
+    "name": "イネス",
+    "pos": [
+     3,
+     0
+    ]
+   }
+  ],
+  "hits": [
+   {
+    "t": 99.5,
+    "event": "hit",
+    "source": 66,
+    "target": "イネス",
+    "amount": 1210.5,
+    "kind": "physical"
+   }
+  ],
+  "cage_bursts": [],
+  "timeline": [
+   {
+    "t": 60.0,
+    "op": "stamp"
+   },
+   {
+    "t": 60.3,
+    "op": "print",
+    "blocked": [
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "t": 60.3,
+    "op": "unreachable",
+    "pos": [
+     0,
+     5
+    ],
+    "name": "餉事"
+   },
+   {
+    "t": 63.6,
+    "op": "write",
+    "pos": [
+     9,
+     4
+    ],
+    "glyph": "Camp",
+    "id": 11
+   },
+   {
+    "t": 77.8,
+    "op": "dive",
+    "id": 66,
+    "pos": [
+     4,
+     3
+    ]
+   },
+   {
+    "t": 81.8,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     4,
+     2
+    ]
+   },
+   {
+    "t": 85.8,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     3,
+     2
+    ]
+   },
+   {
+    "t": 88.2,
+    "op": "wall_removed",
+    "pos": [
+     0,
+     4
+    ]
+   },
+   {
+    "t": 88.2,
+    "op": "extract",
+    "pos": [
+     0,
+     4
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 88.64,
+    "op": "write",
+    "pos": [
+     6,
+     0
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 89.8,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     3,
+     1
+    ]
+   },
+   {
+    "t": 93.8,
+    "op": "surface",
+    "id": 66,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 100.0,
+    "op": "stamp"
+   }
+  ]
+ },
+ {
+  "label": "E05",
+  "reset": true,
+  "hz": 10,
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 85.28,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 85.28,
+     "op": "deploy",
+     "name": "マントラ",
+     "pos": [
+      2,
+      1
+     ],
+     "cost": 40,
+     "facing": "right"
+    }
+   },
+   "through": 85.28
+  },
+  "strict_99": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 85.28,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 85.28,
+     "op": "deploy",
+     "name": "マントラ",
+     "pos": [
+      2,
+      1
+     ],
+     "cost": 40,
+     "facing": "right"
+    }
+   },
+   "through": 85.28
+  },
+  "diagnostic": true,
+  "added_fish": [],
+  "ines_at_99_7": true,
+  "trag_at_117_8": true,
+  "losses": [
+   {
+    "t": 80.6,
+    "event": "death",
+    "name": "彷徨の檻@3,3",
+    "pos": [
+     3,
+     3
+    ]
+   }
+  ],
+  "hits": [],
+  "cage_bursts": [],
+  "timeline": [
+   {
+    "t": 60.0,
+    "op": "stamp"
+   },
+   {
+    "t": 60.3,
+    "op": "print",
+    "blocked": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "t": 60.3,
+    "op": "unreachable",
+    "pos": [
+     0,
+     5
+    ],
+    "name": "餉事"
+   },
+   {
+    "t": 63.6,
+    "op": "write",
+    "pos": [
+     9,
+     4
+    ],
+    "glyph": "Camp",
+    "id": 11
+   },
+   {
+    "t": 88.2,
+    "op": "wall_removed",
+    "pos": [
+     0,
+     4
+    ]
+   },
+   {
+    "t": 88.2,
+    "op": "extract",
+    "pos": [
+     0,
+     4
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 88.64,
+    "op": "write",
+    "pos": [
+     6,
+     0
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 100.0,
+    "op": "stamp"
+   }
+  ]
+ },
+ {
+  "label": "D02",
+  "reset": false,
+  "hz": 15,
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "defeat",
+   "complete": false,
+   "error_count": 0,
+   "first_error": null,
+   "through": 104.2
+  },
+  "strict_99": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 99.7,
+   "score": {
+    "kills": 11,
+    "defense": 99.7,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "トラゴーディア",
+     "マゼラン",
+     "指揮センター",
+     "マントラ"
+    ]
+   }
+  },
+  "diagnostic": true,
+  "added_fish": [
+   {
+    "t": 70.3333333,
+    "event": "spawn",
+    "id": 66,
+    "name": "浪裏玄跳",
+    "pos": [
+     5,
+     5
+    ],
+    "route": 20
+   }
+  ],
+  "ines_at_99_7": false,
+  "trag_at_117_8": true,
+  "losses": [
+   {
+    "t": 60.0,
+    "event": "death",
+    "name": "指揮センター",
+    "pos": [
+     2,
+     0
+    ]
+   },
+   {
+    "t": 80.6,
+    "event": "death",
+    "name": "彷徨の檻@3,3",
+    "pos": [
+     3,
+     3
+    ]
+   },
+   {
+    "t": 99.6666667,
+    "event": "death",
+    "name": "イネス",
+    "pos": [
+     3,
+     0
+    ]
+   }
+  ],
+  "hits": [
+   {
+    "t": 99.6666667,
+    "event": "hit",
+    "source": 66,
+    "target": "イネス",
+    "amount": 1210.5,
+    "kind": "physical"
+   }
+  ],
+  "cage_bursts": [
+   {
+    "t": 113.8666667,
+    "event": "burst",
+    "id": 9,
+    "pos": [
+     7.0,
+     2.2075000162499974
+    ]
+   },
+   {
+    "t": 114.6666667,
+    "event": "burst",
+    "id": 7,
+    "pos": [
+     7.0,
+     2.14
+    ]
+   },
+   {
+    "t": 114.6666667,
+    "event": "burst",
+    "id": 11,
+    "pos": [
+     6.76541667874999,
+     3.0
+    ]
+   }
+  ],
+  "timeline": [
+   {
+    "t": 60.0,
+    "op": "stamp"
+   },
+   {
+    "t": 60.33333,
+    "op": "print",
+    "blocked": [
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "t": 60.33333,
+    "op": "unreachable",
+    "pos": [
+     0,
+     5
+    ],
+    "name": "餉事"
+   },
+   {
+    "t": 63.66667,
+    "op": "write",
+    "pos": [
+     9,
+     4
+    ],
+    "glyph": "Camp",
+    "id": 11
+   },
+   {
+    "t": 77.86667,
+    "op": "dive",
+    "id": 66,
+    "pos": [
+     4,
+     3
+    ]
+   },
+   {
+    "t": 81.86667,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     4,
+     2
+    ]
+   },
+   {
+    "t": 85.86667,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     3,
+     2
+    ]
+   },
+   {
+    "t": 88.2,
+    "op": "wall_removed",
+    "pos": [
+     0,
+     4
+    ]
+   },
+   {
+    "t": 88.2,
+    "op": "extract",
+    "pos": [
+     0,
+     4
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 88.64,
+    "op": "write",
+    "pos": [
+     6,
+     0
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 89.86667,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     3,
+     1
+    ]
+   },
+   {
+    "t": 93.86667,
+    "op": "surface",
+    "id": 66,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 100.0,
+    "op": "stamp"
+   }
+  ]
+ },
+ {
+  "label": "D02",
+  "reset": true,
+  "hz": 15,
+  "strict": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 117.8,
+   "score": {
+    "kills": 15,
+    "defense": 117.8,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "イネス",
+     "ウァン",
+     "トラゴーディア",
+     "マゼラン",
+     "指揮センター",
+     "マントラ",
+     "彷徨の檻@7,1",
+     "彷徨の檻@7,2",
+     "彷徨の檻@7,3",
+     "彷徨の檻@3,1"
+    ]
+   }
+  },
+  "strict_99": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 99.7,
+   "score": {
+    "kills": 11,
+    "defense": 99.7,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "イネス",
+     "ウァン",
+     "トラゴーディア",
+     "マゼラン",
+     "指揮センター",
+     "マントラ"
+    ]
+   }
+  },
+  "diagnostic": false,
+  "added_fish": [],
+  "ines_at_99_7": true,
+  "trag_at_117_8": true,
+  "losses": [
+   {
+    "t": 80.6,
+    "event": "death",
+    "name": "彷徨の檻@3,3",
+    "pos": [
+     3,
+     3
+    ]
+   }
+  ],
+  "hits": [],
+  "cage_bursts": [
+   {
+    "t": 113.8666667,
+    "event": "burst",
+    "id": 9,
+    "pos": [
+     7.0,
+     2.2075000162499974
+    ]
+   },
+   {
+    "t": 114.6666667,
+    "event": "burst",
+    "id": 7,
+    "pos": [
+     7.0,
+     2.14
+    ]
+   },
+   {
+    "t": 114.6666667,
+    "event": "burst",
+    "id": 11,
+    "pos": [
+     6.76541667874999,
+     3.0
+    ]
+   }
+  ],
+  "timeline": [
+   {
+    "t": 60.0,
+    "op": "stamp"
+   },
+   {
+    "t": 60.33333,
+    "op": "print",
+    "blocked": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "t": 60.33333,
+    "op": "unreachable",
+    "pos": [
+     0,
+     5
+    ],
+    "name": "餉事"
+   },
+   {
+    "t": 63.66667,
+    "op": "write",
+    "pos": [
+     9,
+     4
+    ],
+    "glyph": "Camp",
+    "id": 11
+   },
+   {
+    "t": 88.2,
+    "op": "wall_removed",
+    "pos": [
+     0,
+     4
+    ]
+   },
+   {
+    "t": 88.2,
+    "op": "extract",
+    "pos": [
+     0,
+     4
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 88.64,
+    "op": "write",
+    "pos": [
+     6,
+     0
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 100.0,
+    "op": "stamp"
+   }
+  ]
+ },
+ {
+  "label": "E05",
+  "reset": false,
+  "hz": 15,
+  "strict": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 117.8,
+   "score": {
+    "kills": 15,
+    "defense": 117.8,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "トラゴーディア",
+     "スズラン",
+     "指揮センター",
+     "マントラ",
+     "彷徨の檻@3,0"
+    ]
+   }
+  },
+  "strict_99": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 99.7,
+   "score": {
+    "kills": 10,
+    "defense": 99.7,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "トラゴーディア",
+     "スズラン",
+     "指揮センター",
+     "マントラ"
+    ]
+   }
+  },
+  "diagnostic": false,
+  "added_fish": [
+   {
+    "t": 70.3333333,
+    "event": "spawn",
+    "id": 66,
+    "name": "浪裏玄跳",
+    "pos": [
+     5,
+     5
+    ],
+    "route": 20
+   }
+  ],
+  "ines_at_99_7": false,
+  "trag_at_117_8": true,
+  "losses": [
+   {
+    "t": 60.0,
+    "event": "death",
+    "name": "指揮センター",
+    "pos": [
+     2,
+     0
+    ]
+   },
+   {
+    "t": 80.6,
+    "event": "death",
+    "name": "彷徨の檻@3,3",
+    "pos": [
+     3,
+     3
+    ]
+   },
+   {
+    "t": 99.6666667,
+    "event": "death",
+    "name": "イネス",
+    "pos": [
+     3,
+     0
+    ]
+   }
+  ],
+  "hits": [
+   {
+    "t": 99.6666667,
+    "event": "hit",
+    "source": 66,
+    "target": "イネス",
+    "amount": 1210.5,
+    "kind": "physical"
+   }
+  ],
+  "cage_bursts": [],
+  "timeline": [
+   {
+    "t": 60.0,
+    "op": "stamp"
+   },
+   {
+    "t": 60.33333,
+    "op": "print",
+    "blocked": [
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "t": 60.33333,
+    "op": "unreachable",
+    "pos": [
+     0,
+     5
+    ],
+    "name": "餉事"
+   },
+   {
+    "t": 63.66667,
+    "op": "write",
+    "pos": [
+     9,
+     4
+    ],
+    "glyph": "Camp",
+    "id": 11
+   },
+   {
+    "t": 77.86667,
+    "op": "dive",
+    "id": 66,
+    "pos": [
+     4,
+     3
+    ]
+   },
+   {
+    "t": 81.86667,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     4,
+     2
+    ]
+   },
+   {
+    "t": 85.86667,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     3,
+     2
+    ]
+   },
+   {
+    "t": 88.2,
+    "op": "wall_removed",
+    "pos": [
+     0,
+     4
+    ]
+   },
+   {
+    "t": 88.2,
+    "op": "extract",
+    "pos": [
+     0,
+     4
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 88.64,
+    "op": "write",
+    "pos": [
+     6,
+     0
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 89.86667,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     3,
+     1
+    ]
+   },
+   {
+    "t": 93.86667,
+    "op": "surface",
+    "id": 66,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 100.0,
+    "op": "stamp"
+   }
+  ]
+ },
+ {
+  "label": "E05",
+  "reset": true,
+  "hz": 15,
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 85.28,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 85.28,
+     "op": "deploy",
+     "name": "マントラ",
+     "pos": [
+      2,
+      1
+     ],
+     "cost": 40,
+     "facing": "right"
+    }
+   },
+   "through": 85.28
+  },
+  "strict_99": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 85.28,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 85.28,
+     "op": "deploy",
+     "name": "マントラ",
+     "pos": [
+      2,
+      1
+     ],
+     "cost": 40,
+     "facing": "right"
+    }
+   },
+   "through": 85.28
+  },
+  "diagnostic": true,
+  "added_fish": [],
+  "ines_at_99_7": true,
+  "trag_at_117_8": true,
+  "losses": [
+   {
+    "t": 80.6,
+    "event": "death",
+    "name": "彷徨の檻@3,3",
+    "pos": [
+     3,
+     3
+    ]
+   }
+  ],
+  "hits": [],
+  "cage_bursts": [],
+  "timeline": [
+   {
+    "t": 60.0,
+    "op": "stamp"
+   },
+   {
+    "t": 60.33333,
+    "op": "print",
+    "blocked": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "t": 60.33333,
+    "op": "unreachable",
+    "pos": [
+     0,
+     5
+    ],
+    "name": "餉事"
+   },
+   {
+    "t": 63.66667,
+    "op": "write",
+    "pos": [
+     9,
+     4
+    ],
+    "glyph": "Camp",
+    "id": 11
+   },
+   {
+    "t": 88.2,
+    "op": "wall_removed",
+    "pos": [
+     0,
+     4
+    ]
+   },
+   {
+    "t": 88.2,
+    "op": "extract",
+    "pos": [
+     0,
+     4
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 88.64,
+    "op": "write",
+    "pos": [
+     6,
+     0
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 100.0,
+    "op": "stamp"
+   }
+  ]
+ },
+ {
+  "label": "D02",
+  "reset": false,
+  "hz": 30,
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "defeat",
+   "complete": false,
+   "error_count": 0,
+   "first_error": null,
+   "through": 104.1666667
+  },
+  "strict_99": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 99.7,
+   "score": {
+    "kills": 10,
+    "defense": 99.7,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "トラゴーディア",
+     "マゼラン",
+     "指揮センター",
+     "マントラ"
+    ]
+   }
+  },
+  "diagnostic": true,
+  "added_fish": [
+   {
+    "t": 70.3,
+    "event": "spawn",
+    "id": 66,
+    "name": "浪裏玄跳",
+    "pos": [
+     5,
+     5
+    ],
+    "route": 20
+   }
+  ],
+  "ines_at_99_7": false,
+  "trag_at_117_8": true,
+  "losses": [
+   {
+    "t": 60.0,
+    "event": "death",
+    "name": "指揮センター",
+    "pos": [
+     2,
+     0
+    ]
+   },
+   {
+    "t": 80.4666667,
+    "event": "death",
+    "name": "彷徨の檻@3,3",
+    "pos": [
+     3,
+     3
+    ]
+   },
+   {
+    "t": 99.5333333,
+    "event": "death",
+    "name": "イネス",
+    "pos": [
+     3,
+     0
+    ]
+   }
+  ],
+  "hits": [
+   {
+    "t": 99.5333333,
+    "event": "hit",
+    "source": 66,
+    "target": "イネス",
+    "amount": 1210.5,
+    "kind": "physical"
+   }
+  ],
+  "cage_bursts": [
+   {
+    "t": 113.8,
+    "event": "burst",
+    "id": 9,
+    "pos": [
+     7.0,
+     2.1824999912500003
+    ]
+   },
+   {
+    "t": 114.6,
+    "event": "burst",
+    "id": 7,
+    "pos": [
+     7.0,
+     2.1281249912500293
+    ]
+   },
+   {
+    "t": 114.6,
+    "event": "burst",
+    "id": 11,
+    "pos": [
+     6.765416678750068,
+     3.0
+    ]
+   }
+  ],
+  "timeline": [
+   {
+    "t": 60.0,
+    "op": "stamp"
+   },
+   {
+    "t": 60.3,
+    "op": "print",
+    "blocked": [
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "t": 60.3,
+    "op": "unreachable",
+    "pos": [
+     0,
+     5
+    ],
+    "name": "餉事"
+   },
+   {
+    "t": 63.63333,
+    "op": "write",
+    "pos": [
+     9,
+     4
+    ],
+    "glyph": "Camp",
+    "id": 11
+   },
+   {
+    "t": 77.83333,
+    "op": "dive",
+    "id": 66,
+    "pos": [
+     4,
+     3
+    ]
+   },
+   {
+    "t": 81.83333,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     4,
+     2
+    ]
+   },
+   {
+    "t": 85.83333,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     3,
+     2
+    ]
+   },
+   {
+    "t": 88.16667,
+    "op": "wall_removed",
+    "pos": [
+     0,
+     4
+    ]
+   },
+   {
+    "t": 88.16667,
+    "op": "extract",
+    "pos": [
+     0,
+     4
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 88.64,
+    "op": "write",
+    "pos": [
+     6,
+     0
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 89.83333,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     3,
+     1
+    ]
+   },
+   {
+    "t": 93.83333,
+    "op": "surface",
+    "id": 66,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 100.0,
+    "op": "stamp"
+   }
+  ]
+ },
+ {
+  "label": "D02",
+  "reset": true,
+  "hz": 30,
+  "strict": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 117.8,
+   "score": {
+    "kills": 14,
+    "defense": 117.8,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "イネス",
+     "ウァン",
+     "トラゴーディア",
+     "マゼラン",
+     "指揮センター",
+     "マントラ",
+     "彷徨の檻@3,1",
+     "彷徨の檻@7,1",
+     "彷徨の檻@7,2",
+     "彷徨の檻@7,3"
+    ]
+   }
+  },
+  "strict_99": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 99.7,
+   "score": {
+    "kills": 11,
+    "defense": 99.7,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "イネス",
+     "ウァン",
+     "トラゴーディア",
+     "マゼラン",
+     "指揮センター",
+     "マントラ"
+    ]
+   }
+  },
+  "diagnostic": false,
+  "added_fish": [],
+  "ines_at_99_7": true,
+  "trag_at_117_8": true,
+  "losses": [
+   {
+    "t": 80.4666667,
+    "event": "death",
+    "name": "彷徨の檻@3,3",
+    "pos": [
+     3,
+     3
+    ]
+   }
+  ],
+  "hits": [],
+  "cage_bursts": [
+   {
+    "t": 113.8,
+    "event": "burst",
+    "id": 9,
+    "pos": [
+     7.0,
+     2.1824999912500003
+    ]
+   },
+   {
+    "t": 114.6,
+    "event": "burst",
+    "id": 7,
+    "pos": [
+     7.0,
+     2.1281249912500293
+    ]
+   },
+   {
+    "t": 114.6,
+    "event": "burst",
+    "id": 11,
+    "pos": [
+     6.765416678750068,
+     3.0
+    ]
+   }
+  ],
+  "timeline": [
+   {
+    "t": 60.0,
+    "op": "stamp"
+   },
+   {
+    "t": 60.3,
+    "op": "print",
+    "blocked": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "t": 60.3,
+    "op": "unreachable",
+    "pos": [
+     0,
+     5
+    ],
+    "name": "餉事"
+   },
+   {
+    "t": 63.63333,
+    "op": "write",
+    "pos": [
+     9,
+     4
+    ],
+    "glyph": "Camp",
+    "id": 11
+   },
+   {
+    "t": 88.16667,
+    "op": "wall_removed",
+    "pos": [
+     0,
+     4
+    ]
+   },
+   {
+    "t": 88.16667,
+    "op": "extract",
+    "pos": [
+     0,
+     4
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 88.64,
+    "op": "write",
+    "pos": [
+     6,
+     0
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 100.0,
+    "op": "stamp"
+   }
+  ]
+ },
+ {
+  "label": "E05",
+  "reset": false,
+  "hz": 30,
+  "strict": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 117.8,
+   "score": {
+    "kills": 15,
+    "defense": 117.8,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "トラゴーディア",
+     "スズラン",
+     "指揮センター",
+     "マントラ",
+     "彷徨の檻@3,0"
+    ]
+   }
+  },
+  "strict_99": {
+   "valid": true,
+   "diagnostic": false,
+   "status": "ongoing",
+   "complete": true,
+   "error_count": 0,
+   "first_error": null,
+   "through": 99.7,
+   "score": {
+    "kills": 10,
+    "defense": 99.7,
+    "life": 1,
+    "cause": null,
+    "min_dp": -5,
+    "min_slots": 3,
+    "alive": [
+     "クロージャ",
+     "ウァン",
+     "トラゴーディア",
+     "スズラン",
+     "指揮センター",
+     "マントラ"
+    ]
+   }
+  },
+  "diagnostic": false,
+  "added_fish": [
+   {
+    "t": 70.3,
+    "event": "spawn",
+    "id": 66,
+    "name": "浪裏玄跳",
+    "pos": [
+     5,
+     5
+    ],
+    "route": 20
+   }
+  ],
+  "ines_at_99_7": false,
+  "trag_at_117_8": true,
+  "losses": [
+   {
+    "t": 60.0,
+    "event": "death",
+    "name": "指揮センター",
+    "pos": [
+     2,
+     0
+    ]
+   },
+   {
+    "t": 80.4666667,
+    "event": "death",
+    "name": "彷徨の檻@3,3",
+    "pos": [
+     3,
+     3
+    ]
+   },
+   {
+    "t": 99.5333333,
+    "event": "death",
+    "name": "イネス",
+    "pos": [
+     3,
+     0
+    ]
+   }
+  ],
+  "hits": [
+   {
+    "t": 99.5333333,
+    "event": "hit",
+    "source": 66,
+    "target": "イネス",
+    "amount": 1210.5,
+    "kind": "physical"
+   }
+  ],
+  "cage_bursts": [],
+  "timeline": [
+   {
+    "t": 60.0,
+    "op": "stamp"
+   },
+   {
+    "t": 60.3,
+    "op": "print",
+    "blocked": [
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "t": 60.3,
+    "op": "unreachable",
+    "pos": [
+     0,
+     5
+    ],
+    "name": "餉事"
+   },
+   {
+    "t": 63.63333,
+    "op": "write",
+    "pos": [
+     9,
+     4
+    ],
+    "glyph": "Camp",
+    "id": 11
+   },
+   {
+    "t": 77.83333,
+    "op": "dive",
+    "id": 66,
+    "pos": [
+     4,
+     3
+    ]
+   },
+   {
+    "t": 81.83333,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     4,
+     2
+    ]
+   },
+   {
+    "t": 85.83333,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     3,
+     2
+    ]
+   },
+   {
+    "t": 88.16667,
+    "op": "wall_removed",
+    "pos": [
+     0,
+     4
+    ]
+   },
+   {
+    "t": 88.16667,
+    "op": "extract",
+    "pos": [
+     0,
+     4
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 88.64,
+    "op": "write",
+    "pos": [
+     6,
+     0
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 89.83333,
+    "op": "swim",
+    "id": 66,
+    "pos": [
+     3,
+     1
+    ]
+   },
+   {
+    "t": 93.83333,
+    "op": "surface",
+    "id": 66,
+    "pos": [
+     3,
+     0
+    ],
+    "printed": false
+   },
+   {
+    "t": 100.0,
+    "op": "stamp"
+   }
+  ]
+ },
+ {
+  "label": "E05",
+  "reset": true,
+  "hz": 30,
+  "strict": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 85.28,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 85.28,
+     "op": "deploy",
+     "name": "マントラ",
+     "pos": [
+      2,
+      1
+     ],
+     "cost": 40,
+     "facing": "right"
+    }
+   },
+   "through": 85.28
+  },
+  "strict_99": {
+   "valid": false,
+   "diagnostic": false,
+   "status": "invalid",
+   "complete": false,
+   "error_count": 1,
+   "first_error": {
+    "t": 85.28,
+    "reason": "insufficient DP",
+    "action": {
+     "t": 85.28,
+     "op": "deploy",
+     "name": "マントラ",
+     "pos": [
+      2,
+      1
+     ],
+     "cost": 40,
+     "facing": "right"
+    }
+   },
+   "through": 85.28
+  },
+  "diagnostic": true,
+  "added_fish": [],
+  "ines_at_99_7": true,
+  "trag_at_117_8": true,
+  "losses": [
+   {
+    "t": 80.4666667,
+    "event": "death",
+    "name": "彷徨の檻@3,3",
+    "pos": [
+     3,
+     3
+    ]
+   }
+  ],
+  "hits": [],
+  "cage_bursts": [],
+  "timeline": [
+   {
+    "t": 60.0,
+    "op": "stamp"
+   },
+   {
+    "t": 60.3,
+    "op": "print",
+    "blocked": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "t": 60.3,
+    "op": "unreachable",
+    "pos": [
+     0,
+     5
+    ],
+    "name": "餉事"
+   },
+   {
+    "t": 63.63333,
+    "op": "write",
+    "pos": [
+     9,
+     4
+    ],
+    "glyph": "Camp",
+    "id": 11
+   },
+   {
+    "t": 88.16667,
+    "op": "wall_removed",
+    "pos": [
+     0,
+     4
+    ]
+   },
+   {
+    "t": 88.16667,
+    "op": "extract",
+    "pos": [
+     0,
+     4
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 88.64,
+    "op": "write",
+    "pos": [
+     6,
+     0
+    ],
+    "glyph": "Highland"
+   },
+   {
+    "t": 100.0,
+    "op": "stamp"
+   }
+  ]
+ }
+]

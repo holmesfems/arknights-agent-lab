@@ -1,0 +1,20 @@
+{
+ "actors": {
+  "enemy_10058_cjfrog": 0.2,
+  "enemy_10164_tjgxb": 0.2,
+  "enemy_10166_tjgdlb": 0.2,
+  "enemy_10167_tjgsfj_2": 0.2,
+  "enemy_10168_tjgly": 0.2,
+  "enemy_10169_tjgtsz_2": 0.2,
+  "enemy_1123_spsbr_2": 0.2,
+  "enemy_3012_tjgcb": 0.2
+ },
+ "field": "_halfBodyWidth",
+ "files": {
+  "battle/enm_pfb_1.cc92d4.ab": "3453eda448e9843e6fc9a32860ecbd7e510cf57354d60f22f8f8d502f3a595fd",
+  "battle/enm_pfb_29.7778b2.ab": "7b383d33498324d28026a1dfc56b4bee9bc0e79f866c92d751868dff78d5e0f9",
+  "battle/enm_pfb_30.7eedf5.ab": "eb55aabb18f6b9369135e0df7870ead18b1c3ce5b0f7e6930ef24db2b434cb0d",
+  "battle/enm_pfb_6.35a3e6.ab": "e7579e4ecc1d8ef7b4020a07191c507a17ed78259fb5b82acea423d5e987281b"
+ },
+ "version": "26-12-04-09-48-45-58069949"
+}

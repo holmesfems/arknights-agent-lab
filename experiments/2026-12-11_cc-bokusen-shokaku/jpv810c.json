@@ -1,0 +1,45 @@
+{
+ "steps": [
+  {
+   "id": "cat2",
+   "op": "device",
+   "card_x": 196,
+   "tx": 1140,
+   "ty": 450,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "mark2",
+   "op": "shot",
+   "name": "mark2"
+  },
+  {
+   "id": "see2",
+   "op": "run",
+   "ms": 4570
+  },
+  {
+   "id": "cloak2",
+   "op": "shot",
+   "name": "cloak2"
+  },
+  {
+   "id": "third",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 2,
+    "target": 98.76,
+    "range": [
+     80,
+     94
+    ]
+   }
+  },
+  {
+   "id": "pre_cut3",
+   "op": "shot",
+   "name": "pre_cut3"
+  }
+ ]
+}

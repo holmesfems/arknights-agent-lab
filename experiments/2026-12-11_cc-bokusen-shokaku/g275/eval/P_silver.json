@@ -1,0 +1,1365 @@
+{
+ "data": {
+  "C+": {
+   "silver_16dfb5f7a2343674_1797075632530794000": {
+    "end": 117.8,
+    "valid": true,
+    "hp": {
+     "36.8": 791.19
+    },
+    "first": [],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 1117.0,
+      "armor": 891.2,
+      "amount": 42.0,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 876.0,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 662.54,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     }
+    ],
+    "deaths": []
+   },
+   "silver_1bce1c389308c047_1797074983442846400": {
+    "end": 83.09,
+    "valid": true,
+    "hp": {
+     "36.8": 791.19
+    },
+    "first": [],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 1117.0,
+      "armor": 891.2,
+      "amount": 42.0,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 876.0,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 662.54,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     }
+    ],
+    "deaths": []
+   },
+   "silver_246d58e2b97a4e67_1797075849410136700": {
+    "end": 117.88,
+    "valid": true,
+    "hp": {
+     "36.8": 791.19
+    },
+    "first": [],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 1117.0,
+      "armor": 891.2,
+      "amount": 42.0,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 876.0,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 662.54,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     }
+    ],
+    "deaths": []
+   },
+   "silver_356bca2091140c35_1797076123216345600": {
+    "end": 138.47,
+    "valid": false,
+    "hp": {
+     "36.8": 791.19
+    },
+    "first": [
+     {
+      "t": 120.55,
+      "reason": "no free clone",
+      "action": {
+       "t": 120.55,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 1117.0,
+      "armor": 891.2,
+      "amount": 42.0,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 876.0,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 662.54,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     }
+    ],
+    "deaths": []
+   },
+   "silver_70f3e8554512a21e_1797074634749691700": {
+    "end": 10.69,
+    "valid": true,
+    "hp": {},
+    "first": [],
+    "hits": [],
+    "deaths": []
+   },
+   "silver_9e2cf2d135fc702e_1797076362515865300": {
+    "end": 102.0,
+    "valid": true,
+    "hp": {
+     "36.8": 791.19
+    },
+    "first": [],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 1117.0,
+      "armor": 891.2,
+      "amount": 42.0,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 876.0,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 662.54,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     }
+    ],
+    "deaths": []
+   },
+   "silver_c2d4588f38cbed0d_1797074150560216400": {
+    "end": 2.4,
+    "valid": true,
+    "hp": {},
+    "first": [],
+    "hits": [],
+    "deaths": []
+   },
+   "silver_d166bfb7a24ed289_1797074410815992200": {
+    "end": 22.12,
+    "valid": true,
+    "hp": {},
+    "first": [],
+    "hits": [],
+    "deaths": []
+   },
+   "silver_df03c929ec09d455_1797075370141081400": {
+    "end": 117.88,
+    "valid": true,
+    "hp": {
+     "36.8": 791.19
+    },
+    "first": [],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 1117.0,
+      "armor": 891.2,
+      "amount": 42.0,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 876.0,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 662.54,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     }
+    ],
+    "deaths": []
+   }
+  },
+  "C+ adjusted": {
+   "silver_16dfb5f7a2343674_1797075632530794000": {
+    "end": 117.8,
+    "valid": false,
+    "hp": {
+     "36.8": null
+    },
+    "first": [
+     {
+      "t": 67.51,
+      "reason": "absent",
+      "action": {
+       "t": 67.51,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 850.2,
+      "armor": 891.2,
+      "amount": 308.8,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 276.74,
+      "armor": 557,
+      "amount": 643.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 0.0,
+      "armor": 557,
+      "amount": 346.28,
+      "kind": "physical"
+     }
+    ],
+    "deaths": [
+     {
+      "t": 33.1,
+      "event": "death",
+      "name": "凛御シルバーアッシュ",
+      "pos": [
+       3,
+       0
+      ]
+     }
+    ]
+   },
+   "silver_1bce1c389308c047_1797074983442846400": {
+    "end": 83.09,
+    "valid": false,
+    "hp": {
+     "36.8": null
+    },
+    "first": [
+     {
+      "t": 67.62,
+      "reason": "absent",
+      "action": {
+       "t": 67.62,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 850.2,
+      "armor": 891.2,
+      "amount": 308.8,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 276.74,
+      "armor": 557,
+      "amount": 643.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 0.0,
+      "armor": 557,
+      "amount": 346.28,
+      "kind": "physical"
+     }
+    ],
+    "deaths": [
+     {
+      "t": 33.1,
+      "event": "death",
+      "name": "凛御シルバーアッシュ",
+      "pos": [
+       3,
+       0
+      ]
+     }
+    ]
+   },
+   "silver_246d58e2b97a4e67_1797075849410136700": {
+    "end": 117.88,
+    "valid": false,
+    "hp": {
+     "36.8": null
+    },
+    "first": [
+     {
+      "t": 67.51,
+      "reason": "absent",
+      "action": {
+       "t": 67.51,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 850.2,
+      "armor": 891.2,
+      "amount": 308.8,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 276.74,
+      "armor": 557,
+      "amount": 643.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 0.0,
+      "armor": 557,
+      "amount": 346.28,
+      "kind": "physical"
+     }
+    ],
+    "deaths": [
+     {
+      "t": 33.1,
+      "event": "death",
+      "name": "凛御シルバーアッシュ",
+      "pos": [
+       3,
+       0
+      ]
+     }
+    ]
+   },
+   "silver_356bca2091140c35_1797076123216345600": {
+    "end": 138.47,
+    "valid": false,
+    "hp": {
+     "36.8": null
+    },
+    "first": [
+     {
+      "t": 67.62,
+      "reason": "absent",
+      "action": {
+       "t": 67.62,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 850.2,
+      "armor": 891.2,
+      "amount": 308.8,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 276.74,
+      "armor": 557,
+      "amount": 643.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 0.0,
+      "armor": 557,
+      "amount": 346.28,
+      "kind": "physical"
+     }
+    ],
+    "deaths": [
+     {
+      "t": 33.1,
+      "event": "death",
+      "name": "凛御シルバーアッシュ",
+      "pos": [
+       3,
+       0
+      ]
+     }
+    ]
+   },
+   "silver_70f3e8554512a21e_1797074634749691700": {
+    "end": 10.69,
+    "valid": true,
+    "hp": {},
+    "first": [],
+    "hits": [],
+    "deaths": []
+   },
+   "silver_9e2cf2d135fc702e_1797076362515865300": {
+    "end": 102.0,
+    "valid": false,
+    "hp": {
+     "36.8": null
+    },
+    "first": [
+     {
+      "t": 67.62,
+      "reason": "absent",
+      "action": {
+       "t": 67.62,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 850.2,
+      "armor": 891.2,
+      "amount": 308.8,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 276.74,
+      "armor": 557,
+      "amount": 643.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 0.0,
+      "armor": 557,
+      "amount": 346.28,
+      "kind": "physical"
+     }
+    ],
+    "deaths": [
+     {
+      "t": 33.1,
+      "event": "death",
+      "name": "凛御シルバーアッシュ",
+      "pos": [
+       3,
+       0
+      ]
+     }
+    ]
+   },
+   "silver_c2d4588f38cbed0d_1797074150560216400": {
+    "end": 2.4,
+    "valid": true,
+    "hp": {},
+    "first": [],
+    "hits": [],
+    "deaths": []
+   },
+   "silver_d166bfb7a24ed289_1797074410815992200": {
+    "end": 22.12,
+    "valid": true,
+    "hp": {},
+    "first": [],
+    "hits": [],
+    "deaths": []
+   },
+   "silver_df03c929ec09d455_1797075370141081400": {
+    "end": 117.88,
+    "valid": false,
+    "hp": {
+     "36.8": null
+    },
+    "first": [
+     {
+      "t": 67.51,
+      "reason": "absent",
+      "action": {
+       "t": 67.51,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 850.2,
+      "armor": 891.2,
+      "amount": 308.8,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 276.74,
+      "armor": 557,
+      "amount": 643.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 0.0,
+      "armor": 557,
+      "amount": 346.28,
+      "kind": "physical"
+     }
+    ],
+    "deaths": [
+     {
+      "t": 33.1,
+      "event": "death",
+      "name": "凛御シルバーアッシュ",
+      "pos": [
+       3,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "P base": {
+   "silver_16dfb5f7a2343674_1797075632530794000": {
+    "end": 117.8,
+    "valid": true,
+    "hp": {
+     "36.8": 791.19
+    },
+    "first": [],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 1117.0,
+      "armor": 891.2,
+      "amount": 42.0,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 876.0,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 662.54,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     }
+    ],
+    "deaths": []
+   },
+   "silver_1bce1c389308c047_1797074983442846400": {
+    "end": 83.09,
+    "valid": true,
+    "hp": {
+     "36.8": 791.19
+    },
+    "first": [],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 1117.0,
+      "armor": 891.2,
+      "amount": 42.0,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 876.0,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 662.54,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     }
+    ],
+    "deaths": []
+   },
+   "silver_246d58e2b97a4e67_1797075849410136700": {
+    "end": 117.88,
+    "valid": true,
+    "hp": {
+     "36.8": 791.19
+    },
+    "first": [],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 1117.0,
+      "armor": 891.2,
+      "amount": 42.0,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 876.0,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 662.54,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     }
+    ],
+    "deaths": []
+   },
+   "silver_356bca2091140c35_1797076123216345600": {
+    "end": 138.47,
+    "valid": false,
+    "hp": {
+     "36.8": 791.19
+    },
+    "first": [
+     {
+      "t": 120.55,
+      "reason": "no free clone",
+      "action": {
+       "t": 120.55,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 1117.0,
+      "armor": 891.2,
+      "amount": 42.0,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 876.0,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 662.54,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     }
+    ],
+    "deaths": []
+   },
+   "silver_70f3e8554512a21e_1797074634749691700": {
+    "end": 10.69,
+    "valid": true,
+    "hp": {},
+    "first": [],
+    "hits": [],
+    "deaths": []
+   },
+   "silver_9e2cf2d135fc702e_1797076362515865300": {
+    "end": 102.0,
+    "valid": true,
+    "hp": {
+     "36.8": 791.19
+    },
+    "first": [],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 1117.0,
+      "armor": 891.2,
+      "amount": 42.0,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 876.0,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 662.54,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     }
+    ],
+    "deaths": []
+   },
+   "silver_c2d4588f38cbed0d_1797074150560216400": {
+    "end": 2.4,
+    "valid": true,
+    "hp": {},
+    "first": [],
+    "hits": [],
+    "deaths": []
+   },
+   "silver_d166bfb7a24ed289_1797074410815992200": {
+    "end": 22.12,
+    "valid": true,
+    "hp": {},
+    "first": [],
+    "hits": [],
+    "deaths": []
+   },
+   "silver_df03c929ec09d455_1797075370141081400": {
+    "end": 117.88,
+    "valid": true,
+    "hp": {
+     "36.8": 791.19
+    },
+    "first": [],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 1117.0,
+      "armor": 891.2,
+      "amount": 42.0,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 876.0,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 662.54,
+      "armor": 557,
+      "amount": 283.0,
+      "kind": "physical"
+     }
+    ],
+    "deaths": []
+   }
+  },
+  "P": {
+   "silver_16dfb5f7a2343674_1797075632530794000": {
+    "end": 117.8,
+    "valid": false,
+    "hp": {
+     "36.8": null
+    },
+    "first": [
+     {
+      "t": 67.51,
+      "reason": "absent",
+      "action": {
+       "t": 67.51,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 850.2,
+      "armor": 891.2,
+      "amount": 308.8,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 276.74,
+      "armor": 557,
+      "amount": 643.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 0.0,
+      "armor": 557,
+      "amount": 346.28,
+      "kind": "physical"
+     }
+    ],
+    "deaths": [
+     {
+      "t": 33.1,
+      "event": "death",
+      "name": "凛御シルバーアッシュ",
+      "pos": [
+       3,
+       0
+      ]
+     }
+    ]
+   },
+   "silver_1bce1c389308c047_1797074983442846400": {
+    "end": 83.09,
+    "valid": false,
+    "hp": {
+     "36.8": null
+    },
+    "first": [
+     {
+      "t": 67.62,
+      "reason": "absent",
+      "action": {
+       "t": 67.62,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 850.2,
+      "armor": 891.2,
+      "amount": 308.8,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 276.74,
+      "armor": 557,
+      "amount": 643.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 0.0,
+      "armor": 557,
+      "amount": 346.28,
+      "kind": "physical"
+     }
+    ],
+    "deaths": [
+     {
+      "t": 33.1,
+      "event": "death",
+      "name": "凛御シルバーアッシュ",
+      "pos": [
+       3,
+       0
+      ]
+     }
+    ]
+   },
+   "silver_246d58e2b97a4e67_1797075849410136700": {
+    "end": 117.88,
+    "valid": false,
+    "hp": {
+     "36.8": null
+    },
+    "first": [
+     {
+      "t": 67.51,
+      "reason": "absent",
+      "action": {
+       "t": 67.51,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 850.2,
+      "armor": 891.2,
+      "amount": 308.8,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 276.74,
+      "armor": 557,
+      "amount": 643.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 0.0,
+      "armor": 557,
+      "amount": 346.28,
+      "kind": "physical"
+     }
+    ],
+    "deaths": [
+     {
+      "t": 33.1,
+      "event": "death",
+      "name": "凛御シルバーアッシュ",
+      "pos": [
+       3,
+       0
+      ]
+     }
+    ]
+   },
+   "silver_356bca2091140c35_1797076123216345600": {
+    "end": 138.47,
+    "valid": false,
+    "hp": {
+     "36.8": null
+    },
+    "first": [
+     {
+      "t": 67.62,
+      "reason": "absent",
+      "action": {
+       "t": 67.62,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 850.2,
+      "armor": 891.2,
+      "amount": 308.8,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 276.74,
+      "armor": 557,
+      "amount": 643.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 0.0,
+      "armor": 557,
+      "amount": 346.28,
+      "kind": "physical"
+     }
+    ],
+    "deaths": [
+     {
+      "t": 33.1,
+      "event": "death",
+      "name": "凛御シルバーアッシュ",
+      "pos": [
+       3,
+       0
+      ]
+     }
+    ]
+   },
+   "silver_70f3e8554512a21e_1797074634749691700": {
+    "end": 10.69,
+    "valid": true,
+    "hp": {},
+    "first": [],
+    "hits": [],
+    "deaths": []
+   },
+   "silver_9e2cf2d135fc702e_1797076362515865300": {
+    "end": 102.0,
+    "valid": false,
+    "hp": {
+     "36.8": null
+    },
+    "first": [
+     {
+      "t": 67.62,
+      "reason": "absent",
+      "action": {
+       "t": 67.62,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 850.2,
+      "armor": 891.2,
+      "amount": 308.8,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 276.74,
+      "armor": 557,
+      "amount": 643.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 0.0,
+      "armor": 557,
+      "amount": 346.28,
+      "kind": "physical"
+     }
+    ],
+    "deaths": [
+     {
+      "t": 33.1,
+      "event": "death",
+      "name": "凛御シルバーアッシュ",
+      "pos": [
+       3,
+       0
+      ]
+     }
+    ]
+   },
+   "silver_c2d4588f38cbed0d_1797074150560216400": {
+    "end": 2.4,
+    "valid": true,
+    "hp": {},
+    "first": [],
+    "hits": [],
+    "deaths": []
+   },
+   "silver_d166bfb7a24ed289_1797074410815992200": {
+    "end": 22.12,
+    "valid": true,
+    "hp": {},
+    "first": [],
+    "hits": [],
+    "deaths": []
+   },
+   "silver_df03c929ec09d455_1797075370141081400": {
+    "end": 117.88,
+    "valid": false,
+    "hp": {
+     "36.8": null
+    },
+    "first": [
+     {
+      "t": 67.51,
+      "reason": "absent",
+      "action": {
+       "t": 67.51,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "hits": [
+     {
+      "t": 29.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 850.2,
+      "armor": 891.2,
+      "amount": 308.8,
+      "kind": "physical"
+     },
+     {
+      "t": 31.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 276.74,
+      "armor": 557,
+      "amount": 643.0,
+      "kind": "physical"
+     },
+     {
+      "t": 33.1,
+      "event": "hit",
+      "source": 4,
+      "target": "凛御シルバーアッシュ",
+      "hp": 0.0,
+      "armor": 557,
+      "amount": 346.28,
+      "kind": "physical"
+     }
+    ],
+    "deaths": [
+     {
+      "t": 33.1,
+      "event": "death",
+      "name": "凛御シルバーアッシュ",
+      "pos": [
+       3,
+       0
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "sha": "655316885606ca3046fc6b6342caba270f52b9db7e3f57a1bfa905ce71ea43e8"
+}

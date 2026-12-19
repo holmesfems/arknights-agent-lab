@@ -1,0 +1,22 @@
+{
+ "steps": [
+  {
+   "id": "bag2ready",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 123.55,
+    "range": [
+     110,
+     117
+    ]
+   }
+  },
+  {
+   "id": "bag2_hand",
+   "op": "shot",
+   "name": "bag2_hand"
+  }
+ ]
+}

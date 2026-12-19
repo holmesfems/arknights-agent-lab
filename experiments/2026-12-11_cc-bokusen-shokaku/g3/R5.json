@@ -1,0 +1,37 @@
+{
+  "g28/plans/center.json": {
+    "valid": true,
+    "diagnostic": false,
+    "status": "defeat",
+    "complete": true,
+    "outcome": "DEFEAT",
+    "error_count": 0,
+    "first_error": null,
+    "through": 150.3333333,
+    "score": {
+      "kills": 22,
+      "defense": 150.3333333,
+      "censored": false,
+      "life": 0,
+      "cause": {
+        "t": 150.3333333,
+        "id": 19,
+        "name": "浪裏玄跳",
+        "hp": 48812.1,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "min_dp": -5,
+      "min_slots": 3,
+      "alive": [
+        "クロージャ",
+        "ウァン",
+        "トラゴーディア",
+        "マゼラン",
+        "マントラ"
+      ]
+    }
+  }
+}

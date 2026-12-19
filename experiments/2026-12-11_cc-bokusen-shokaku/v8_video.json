@@ -1,0 +1,217 @@
+{
+  "contract": "five",
+  "loadout": {
+    "テンニンカ": 1,
+    "クロージャ": 2,
+    "イネス": 2,
+    "凛御シルバーアッシュ": 3,
+    "トラゴーディア": 2,
+    "バグパイプ": 3,
+    "マントラ": 3,
+    "ケルシー・エスペランタ": 3,
+    "アスカロン": 2,
+    "イーサン": 2
+  },
+  "events": [
+    {
+      "t": 0,
+      "name": "クロージャ",
+      "op": "deploy",
+      "pos": [
+        2,
+        2
+      ],
+      "facing": "right"
+    },
+    {
+      "op": "device",
+      "value": "Center",
+      "t": 0.03,
+      "pos": [
+        4,
+        2
+      ]
+    },
+    {
+      "t": 0.1,
+      "name": "クロージャ",
+      "op": "skill",
+      "slot": 2
+    },
+    {
+      "t": 0.3,
+      "name": "テンニンカ",
+      "op": "deploy",
+      "pos": [
+        3,
+        3
+      ],
+      "facing": "up"
+    },
+    {
+      "t": 0.65,
+      "name": "イネス",
+      "op": "deploy",
+      "pos": [
+        7,
+        4
+      ],
+      "facing": "right"
+    },
+    {
+      "t": 0.85,
+      "name": "イネス",
+      "op": "skill",
+      "slot": 2
+    },
+    {
+      "t": 1.4,
+      "name": "テンニンカ",
+      "op": "skill",
+      "slot": 1
+    },
+    {
+      "t": 4.6,
+      "name": "凛御シルバーアッシュ",
+      "op": "deploy",
+      "pos": [
+        2,
+        0
+      ],
+      "facing": "right"
+    },
+    {
+      "t": 4.8,
+      "name": "凛御シルバーアッシュ",
+      "op": "skill",
+      "slot": 3
+    },
+    {
+      "t": 7.1,
+      "name": "バグパイプ",
+      "op": "deploy",
+      "pos": [
+        4,
+        3
+      ],
+      "facing": "right"
+    },
+    {
+      "t": 7.3,
+      "name": "バグパイプ",
+      "op": "retreat"
+    },
+    {
+      "t": 7.5,
+      "name": "トラゴーディア",
+      "op": "deploy",
+      "pos": [
+        5,
+        2
+      ],
+      "facing": "up"
+    },
+    {
+      "op": "device",
+      "value": "Knife",
+      "t": 10.01,
+      "pos": [
+        0,
+        4
+      ]
+    },
+    {
+      "op": "device",
+      "value": "Highland",
+      "t": 18.8,
+      "pos": [
+        4,
+        3
+      ]
+    },
+    {
+      "t": 19,
+      "name": "テンニンカ",
+      "op": "retreat"
+    },
+    {
+      "t": 28.5,
+      "name": "ケルシー・エスペランタ",
+      "op": "deploy",
+      "pos": [
+        4,
+        1
+      ],
+      "facing": "right"
+    },
+    {
+      "t": 30.35,
+      "name": "クロージャ",
+      "op": "retreat"
+    },
+    {
+      "t": 30.8,
+      "name": "マントラ",
+      "op": "deploy",
+      "pos": [
+        6,
+        2
+      ],
+      "facing": "right"
+    },
+    {
+      "op": "device",
+      "value": "Cat",
+      "t": 34.33,
+      "pos": [
+        9,
+        3
+      ]
+    },
+    {
+      "t": 36.2,
+      "name": "マントラ",
+      "op": "skill",
+      "slot": 3
+    },
+    {
+      "t": 38.5,
+      "name": "イネス",
+      "op": "skill",
+      "slot": 2
+    },
+    {
+      "op": "device",
+      "value": "Knife",
+      "t": 48.3,
+      "pos": [
+        9,
+        3
+      ]
+    },
+    {
+      "t": 50,
+      "name": "凛御シルバーアッシュ",
+      "op": "retreat"
+    },
+    {
+      "t": 56.7,
+      "name": "アスカロン",
+      "op": "deploy",
+      "pos": [
+        6,
+        1
+      ],
+      "facing": "down"
+    },
+    {
+      "t": 57.1,
+      "name": "アスカロン",
+      "op": "skill",
+      "slot": 2
+    }
+  ],
+  "model": {
+    "trago_potential": 6
+  }
+}

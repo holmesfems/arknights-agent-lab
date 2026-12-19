@@ -1,0 +1,78 @@
+{
+  "trial": "G3A14",
+  "battle": "G3A14",
+  "arguments": [
+    "--retry"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.741,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.964,
+      88.0
+    ],
+    [
+      "align99",
+      95.755,
+      99.7
+    ],
+    [
+      "flock",
+      109.532,
+      113.55
+    ],
+    [
+      "before_print",
+      135.755,
+      139.1
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "after_stamp",
+  "game_s": 143.99,
+  "last_seen_kills": 21,
+  "kills_at_s": 143.99,
+  "first_error": {
+    "id": "air_dp",
+    "game_t": 143.99,
+    "error": "condition timeout",
+    "cost": -3,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 7209,
+  "screen": "fail_air_dp.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2058
+    ],
+    [
+      "mountain",
+      4989
+    ],
+    [
+      "ines4",
+      6143
+    ],
+    [
+      "retire_ines",
+      6170
+    ],
+    [
+      "after_stamp",
+      7060
+    ],
+    [
+      "air_dp",
+      7149
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

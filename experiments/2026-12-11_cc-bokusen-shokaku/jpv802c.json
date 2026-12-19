@@ -1,0 +1,35 @@
+{
+ "steps": [
+  {
+   "id": "a33",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "dp",
+   "op": "until",
+   "cost": 0,
+   "timeout": 3
+  },
+  {
+   "id": "cat",
+   "op": "device",
+   "card_x": 69,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "a31",
+   "op": "skill",
+   "x": 950,
+   "y": 350
+  },
+  {
+   "id": "burst",
+   "op": "run",
+   "ms": 6800
+  }
+ ]
+}

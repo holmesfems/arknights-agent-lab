@@ -1,0 +1,380 @@
+{
+ "Run50": {
+  "upper": 17115,
+  "lower": 17114,
+  "flash": 17153,
+  "damage": 17153,
+  "coin1": 17157,
+  "coin2": 17258,
+  "upper_F": 19.0,
+  "lower_F": 19.5,
+  "visible_F": 21.0,
+  "gap_F": 50.5,
+  "scores": [
+   0.973,
+   0.78
+  ],
+  "flash_px": 89,
+  "prev_px": 0
+ },
+ "G3S02": {
+  "upper": 8556,
+  "lower": 8555,
+  "flash": 8574,
+  "damage": 8573,
+  "coin1": 8576,
+  "coin2": 8627,
+  "upper_F": 17.988,
+  "lower_F": 18.009,
+  "visible_F": 19.98,
+  "gap_F": 51.006,
+  "scores": [
+   0.935,
+   0.758
+  ],
+  "flash_px": 57,
+  "prev_px": 0
+ },
+ "G3S03": {
+  "upper": 8545,
+  "lower": 8544,
+  "flash": 8562,
+  "damage": 8563,
+  "coin1": 8564,
+  "coin2": 8616,
+  "upper_F": 17.007,
+  "lower_F": 19.02,
+  "visible_F": 18.975,
+  "gap_F": 52.077,
+  "scores": [
+   0.926,
+   0.76
+  ],
+  "flash_px": 55,
+  "prev_px": 0
+ },
+ "G3S05": {
+  "upper": 8558,
+  "lower": 8557,
+  "flash": 8576,
+  "damage": 8576,
+  "coin1": 8578,
+  "coin2": 8629,
+  "upper_F": 17.994,
+  "lower_F": 19.005,
+  "visible_F": 20.037,
+  "gap_F": 50.964,
+  "scores": [
+   0.934,
+   0.749
+  ],
+  "flash_px": 76,
+  "prev_px": 3
+ },
+ "G3S06": {
+  "upper": 8582,
+  "lower": 8581,
+  "flash": 8600,
+  "damage": 8600,
+  "coin1": 8602,
+  "coin2": 8654,
+  "upper_F": 18.006,
+  "lower_F": 18.984,
+  "visible_F": 19.995,
+  "gap_F": 51.999,
+  "scores": [
+   0.932,
+   0.752
+  ],
+  "flash_px": 60,
+  "prev_px": 1
+ },
+ "G3S07": {
+  "upper": 8533,
+  "lower": 8532,
+  "flash": 8550,
+  "damage": 8550,
+  "coin1": 8551,
+  "coin2": 8603,
+  "upper_F": 17.004,
+  "lower_F": 17.997,
+  "visible_F": 17.994,
+  "gap_F": 52.008,
+  "scores": [
+   0.928,
+   0.759
+  ],
+  "flash_px": 44,
+  "prev_px": 3
+ },
+ "G3S08": {
+  "upper": 8537,
+  "lower": 8536,
+  "flash": 8555,
+  "damage": 8555,
+  "coin1": 8557,
+  "coin2": 8608,
+  "upper_F": 18.0,
+  "lower_F": 18.984,
+  "visible_F": 20.004,
+  "gap_F": 50.994,
+  "scores": [
+   0.928,
+   0.756
+  ],
+  "flash_px": 57,
+  "prev_px": 0
+ },
+ "G3S09": {
+  "upper": 8562,
+  "lower": 8561,
+  "flash": 8579,
+  "damage": 8580,
+  "coin1": 8581,
+  "coin2": 8632,
+  "upper_F": 17.019,
+  "lower_F": 18.993,
+  "visible_F": 18.981,
+  "gap_F": 50.949,
+  "scores": [
+   0.93,
+   0.755
+  ],
+  "flash_px": 54,
+  "prev_px": 0
+ },
+ "G3S10": {
+  "upper": 8510,
+  "lower": 8509,
+  "flash": 8527,
+  "damage": 8526,
+  "coin1": 8528,
+  "coin2": 8580,
+  "upper_F": 17.001,
+  "lower_F": 17.001,
+  "visible_F": 17.994,
+  "gap_F": 52.002,
+  "scores": [
+   0.927,
+   0.759
+  ],
+  "flash_px": 48,
+  "prev_px": 2
+ },
+ "G3S11": {
+  "upper": 8526,
+  "lower": 8525,
+  "flash": 8543,
+  "damage": 8544,
+  "coin1": 8544,
+  "coin2": 8597,
+  "upper_F": 17.016,
+  "lower_F": 19.002,
+  "visible_F": 18.0,
+  "gap_F": 53.007,
+  "scores": [
+   0.929,
+   0.765
+  ],
+  "flash_px": 54,
+  "prev_px": 3
+ },
+ "G3S12": {
+  "upper": 8563,
+  "lower": 8562,
+  "flash": 8581,
+  "damage": 8581,
+  "coin1": 8583,
+  "coin2": 8634,
+  "upper_F": 18.006,
+  "lower_F": 18.996,
+  "visible_F": 20.01,
+  "gap_F": 50.997,
+  "scores": [
+   0.932,
+   0.756
+  ],
+  "flash_px": 57,
+  "prev_px": 0
+ },
+ "G3S13": {
+  "upper": 8545,
+  "lower": 8544,
+  "flash": 8562,
+  "damage": 8561,
+  "coin1": 8563,
+  "coin2": 8615,
+  "upper_F": 17.007,
+  "lower_F": 17.004,
+  "visible_F": 18.0,
+  "gap_F": 52.005,
+  "scores": [
+   0.926,
+   0.751
+  ],
+  "flash_px": 49,
+  "prev_px": 2
+ },
+ "G3S15": {
+  "upper": 8589,
+  "lower": 8588,
+  "flash": 8607,
+  "damage": 8607,
+  "coin1": 8609,
+  "coin2": 8660,
+  "upper_F": 17.973,
+  "lower_F": 19.008,
+  "visible_F": 19.977,
+  "gap_F": 51.012,
+  "scores": [
+   0.937,
+   0.765
+  ],
+  "flash_px": 81,
+  "prev_px": 2
+ },
+ "G3S16": {
+  "upper": 8608,
+  "lower": 8607,
+  "flash": 8627,
+  "damage": 8627,
+  "coin1": null,
+  "coin2": null,
+  "upper_F": 18.996,
+  "lower_F": 20.01,
+  "visible_F": null,
+  "gap_F": null,
+  "scores": [
+   0.446,
+   0.757
+  ],
+  "flash_px": 77,
+  "prev_px": 4
+ },
+ "G3S17": {
+  "upper": 8536,
+  "lower": 8535,
+  "flash": 8554,
+  "damage": 8554,
+  "coin1": 8556,
+  "coin2": 8606,
+  "upper_F": 18.003,
+  "lower_F": 18.999,
+  "visible_F": 20.076,
+  "gap_F": 49.926,
+  "scores": [
+   0.936,
+   0.751
+  ],
+  "flash_px": 76,
+  "prev_px": 1
+ },
+ "G3S18": {
+  "upper": 8596,
+  "lower": 8595,
+  "flash": 8615,
+  "damage": 8615,
+  "coin1": null,
+  "coin2": null,
+  "upper_F": 19.023,
+  "lower_F": 19.989,
+  "visible_F": null,
+  "gap_F": null,
+  "scores": [
+   0.261,
+   0.766
+  ],
+  "flash_px": 32,
+  "prev_px": 3
+ },
+ "G3S19": {
+  "upper": 8605,
+  "lower": 8604,
+  "flash": 8623,
+  "damage": 8624,
+  "coin1": 8625,
+  "coin2": 8675,
+  "upper_F": 17.988,
+  "lower_F": 19.977,
+  "visible_F": 19.977,
+  "gap_F": 49.998,
+  "scores": [
+   0.935,
+   0.763
+  ],
+  "flash_px": 56,
+  "prev_px": 0
+ },
+ "G3S20": {
+  "upper": 8539,
+  "lower": 8539,
+  "flash": 8557,
+  "damage": 8556,
+  "coin1": 8559,
+  "coin2": 8610,
+  "upper_F": 17.988,
+  "lower_F": 16.998,
+  "visible_F": 19.992,
+  "gap_F": 50.997,
+  "scores": [
+   0.933,
+   0.762
+  ],
+  "flash_px": 58,
+  "prev_px": 0
+ },
+ "G3S22": {
+  "upper": 8555,
+  "lower": 8554,
+  "flash": 8573,
+  "damage": 8572,
+  "coin1": 8575,
+  "coin2": 8626,
+  "upper_F": 18.021,
+  "lower_F": 18.045,
+  "visible_F": 20.004,
+  "gap_F": 51.018,
+  "scores": [
+   0.934,
+   0.758
+  ],
+  "flash_px": 62,
+  "prev_px": 2
+ },
+ "G3S26": {
+  "upper": 8548,
+  "lower": 8547,
+  "flash": 8565,
+  "damage": 8565,
+  "coin1": 8567,
+  "coin2": 8619,
+  "upper_F": 17.001,
+  "lower_F": 17.985,
+  "visible_F": 19.008,
+  "gap_F": 51.987,
+  "scores": [
+   0.915,
+   0.76
+  ],
+  "flash_px": 54,
+  "prev_px": 0
+ },
+ "G3S27": {
+  "upper": 8536,
+  "lower": 8535,
+  "flash": 8553,
+  "damage": 8552,
+  "coin1": 8555,
+  "coin2": 8606,
+  "upper_F": 17.025,
+  "lower_F": 17.067,
+  "visible_F": 19.008,
+  "gap_F": 50.967,
+  "scores": [
+   0.937,
+   0.76
+  ],
+  "flash_px": 55,
+  "prev_px": 1
+ }
+}

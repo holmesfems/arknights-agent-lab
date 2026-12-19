@@ -1,0 +1,51 @@
+{
+ "steps": [
+  {
+   "id": "kal",
+   "op": "deploy",
+   "card_x": 799,
+   "tx": 840,
+   "ty": 280,
+   "dir": "right"
+  },
+  {
+   "id": "refund",
+   "op": "run",
+   "ms": 250
+  },
+  {
+   "id": "kal_refund",
+   "op": "shot",
+   "name": "kal_refund"
+  },
+  {
+   "id": "closure_out",
+   "op": "retreat",
+   "x": 540,
+   "y": 350
+  },
+  {
+   "id": "pre_mantra",
+   "op": "shot",
+   "name": "pre_mantra"
+  },
+  {
+   "id": "mantra",
+   "op": "deploy",
+   "card_x": 69,
+   "tx": 1040,
+   "ty": 352,
+   "dir": "right"
+  },
+  {
+   "id": "left",
+   "op": "run",
+   "ms": 2100
+  },
+  {
+   "id": "test_block",
+   "op": "shot",
+   "name": "test_block"
+  }
+ ]
+}

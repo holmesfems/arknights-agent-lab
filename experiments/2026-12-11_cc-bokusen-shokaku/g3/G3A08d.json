@@ -1,0 +1,33 @@
+{
+  "trial": "G3A08d",
+  "battle": "G3A08",
+  "arguments": [
+    "--from",
+    "stone6below"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "stone6below",
+  "game_s": 4.1,
+  "last_seen_kills": 22,
+  "kills_at_s": 0.0,
+  "first_error": {
+    "id": "watch164",
+    "game_t": 4.1,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 308,
+  "screen": "fail_watch164.jpg",
+  "estimated_frames": [
+    [
+      "watch164",
+      248
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,679 @@
+{
+ "empty_plan_five": {
+  "valid": true,
+  "diagnostic": false,
+  "status": "defeat",
+  "complete": true,
+  "error_count": 0,
+  "through": 24.0,
+  "score": {
+   "kills": 0,
+   "defense": 24.0,
+   "life": 0,
+   "cause": {
+    "t": 24.0,
+    "id": 3,
+    "name": "真面目な「クヒツム」",
+    "hp": 3500,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "min_dp": 12,
+   "min_slots": 5,
+   "alive": []
+  },
+  "first_error": null
+ },
+ "empty_plan_seven": {
+  "valid": true,
+  "diagnostic": false,
+  "status": "defeat",
+  "complete": true,
+  "error_count": 0,
+  "through": 24.0,
+  "score": {
+   "kills": 0,
+   "defense": 24.0,
+   "life": 0,
+   "cause": {
+    "t": 24.0,
+    "id": 3,
+    "name": "真面目な「クヒツム」",
+    "hp": 3500,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "min_dp": 10,
+   "min_slots": 9,
+   "alive": []
+  },
+  "first_error": null
+ },
+ "center_only": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": true,
+  "error_count": 1,
+  "through": 0.0,
+  "first_error": {
+   "t": 0.0,
+   "reason": "center tile",
+   "action": {
+    "t": 0,
+    "op": "device",
+    "pos": [
+     2,
+     0
+    ],
+    "value": "Center"
+   }
+  }
+ },
+ "unknown_field_observation": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": false,
+  "error_count": 1,
+  "first_error": {
+   "t": 0,
+   "reason": "unknown plan field or observation input"
+  }
+ },
+ "negative_time": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": false,
+  "error_count": 1,
+  "first_error": {
+   "t": 0,
+   "reason": "event order"
+  }
+ },
+ "unsorted": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": false,
+  "error_count": 1,
+  "first_error": {
+   "t": 0,
+   "reason": "event order"
+  }
+ },
+ "bad_facing": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": true,
+  "error_count": 1,
+  "through": 0.13,
+  "first_error": {
+   "t": 0.13,
+   "reason": "facing",
+   "action": {
+    "t": 0.13,
+    "op": "deploy",
+    "name": "クロージャ",
+    "pos": [
+     2,
+     3
+    ],
+    "cost": 14,
+    "facing": "north"
+   }
+  }
+ },
+ "unknown_operator": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": false,
+  "error_count": 1,
+  "first_error": {
+   "t": 0,
+   "reason": "'存在しない'"
+  }
+ },
+ "float_pos": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": true,
+  "error_count": 1,
+  "through": 0.13,
+  "first_error": {
+   "t": 0.13,
+   "reason": "invalid coordinate",
+   "action": {
+    "t": 0.13,
+    "op": "deploy",
+    "name": "クロージャ",
+    "pos": [
+     2.0,
+     3
+    ],
+    "cost": 14,
+    "facing": "up"
+   }
+  }
+ },
+ "nan_time": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": false,
+  "error_count": 1,
+  "first_error": {
+   "t": 0,
+   "reason": "event order"
+  }
+ },
+ "bool_seed": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": false,
+  "error_count": 1,
+  "first_error": {
+   "t": 0,
+   "reason": "integer seed and phase required"
+  }
+ },
+ "cheap_cost_claim": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": true,
+  "error_count": 1,
+  "through": 0.13,
+  "first_error": {
+   "t": 0.13,
+   "reason": "cost mismatch: expected 14",
+   "action": {
+    "t": 0.13,
+    "op": "deploy",
+    "name": "クロージャ",
+    "pos": [
+     2,
+     3
+    ],
+    "cost": 1,
+    "facing": "up"
+   }
+  }
+ },
+ "dp_insufficient": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": true,
+  "error_count": 1,
+  "through": 0.0,
+  "first_error": {
+   "t": 0.0,
+   "reason": "illegal tile",
+   "action": {
+    "t": 0,
+    "op": "deploy",
+    "name": "トラゴーディア",
+    "pos": [
+     3,
+     0
+    ],
+    "facing": "down"
+   }
+  }
+ },
+ "double_deploy_same_tile": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": true,
+  "error_count": 1,
+  "through": 0.0,
+  "first_error": {
+   "t": 0.0,
+   "reason": "occupied or duplicate",
+   "action": {
+    "t": 0,
+    "op": "deploy",
+    "name": "イネス",
+    "pos": [
+     2,
+     3
+    ],
+    "cost": 14,
+    "facing": "up"
+   }
+  }
+ },
+ "skill_without_sp": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": true,
+  "error_count": 1,
+  "through": 0.1,
+  "first_error": {
+   "t": 0.1,
+   "reason": "insufficient SP",
+   "action": {
+    "t": 0.1,
+    "op": "skill",
+    "name": "クロージャ",
+    "slot": 2
+   }
+  }
+ },
+ "wrong_slot": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "defeat",
+  "complete": false,
+  "error_count": 0,
+  "through": 24.0,
+  "first_error": null
+ },
+ "retreat_absent": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": true,
+  "error_count": 1,
+  "through": 0.0,
+  "first_error": {
+   "t": 0.0,
+   "reason": "absent",
+   "action": {
+    "t": 0,
+    "op": "retreat",
+    "name": "イネス"
+   }
+  }
+ },
+ "immediate_retreat_redeploy": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": true,
+  "error_count": 1,
+  "through": 0.2,
+  "first_error": {
+   "t": 0.2,
+   "reason": "redeploy cooldown",
+   "action": {
+    "t": 0.2,
+    "op": "deploy",
+    "name": "クロージャ",
+    "pos": [
+     2,
+     3
+    ],
+    "cost": 14,
+    "facing": "up"
+   }
+  }
+ },
+ "until_huge": {
+  "valid": true,
+  "diagnostic": false,
+  "status": "defeat",
+  "complete": true,
+  "error_count": 0,
+  "through": 24.0,
+  "score": {
+   "kills": 0,
+   "defense": 24.0,
+   "life": 0,
+   "cause": {
+    "t": 24.0,
+    "id": 3,
+    "name": "真面目な「クヒツム」",
+    "hp": 3500,
+    "pos": [
+     4,
+     -1
+    ]
+   },
+   "min_dp": 12,
+   "min_slots": 5,
+   "alive": []
+  },
+  "first_error": null
+ },
+ "until_over": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": false,
+  "error_count": 1,
+  "first_error": {
+   "t": 0,
+   "reason": "time or rate"
+  }
+ },
+ "hz_invalid": {
+  "valid": false,
+  "diagnostic": false,
+  "status": "invalid",
+  "complete": false,
+  "error_count": 1,
+  "first_error": {
+   "t": 0,
+   "reason": "time or rate"
+  }
+ },
+ "damage_hand": {
+  "phys_1000_vs_def_300": [
+   700,
+   700
+  ],
+  "phys_min_5pct": [
+   50.0,
+   50
+  ],
+  "arts_1000_res_30": [
+   700.0,
+   700
+  ],
+  "arts_res_100_min": [
+   50.0,
+   50
+  ],
+  "true_ignores": [
+   1000,
+   1000
+  ]
+ },
+ "no_attacker_diag": {
+  "kills": 0,
+  "leaks": 31,
+  "status": "invalid"
+ },
+ "strict_empty_defeat_time": {
+  "kills": 0,
+  "defense": 24.0,
+  "leaks": [
+   {
+    "t": 24.0,
+    "id": 3,
+    "name": "真面目な「クヒツム」",
+    "hp": 3500,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "deaths": [],
+  "alive": [],
+  "min_dp": 12,
+  "min_slots": 5,
+  "operators": {
+   "印字": {
+    "effective": 12000,
+    "overkill": 0
+   }
+  },
+  "credit": {
+   "0": {
+    "印字": 3000
+   },
+   "1": {
+    "印字": 3000
+   },
+   "2": {
+    "印字": 3000
+   },
+   "4": {
+    "印字": 3000
+   }
+  },
+  "cause": {
+   "t": 24.0,
+   "id": 3,
+   "name": "真面目な「クヒツム」",
+   "hp": 3500,
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "life": 0
+ },
+ "center_counterfactual_ines_alive_at_99_7": {
+  "hz5": {
+   "D02": [
+    true,
+    11
+   ],
+   "D02_noreset": [
+    true,
+    11
+   ],
+   "E05": [
+    true,
+    10
+   ]
+  },
+  "hz10": {
+   "D02": [
+    true,
+    11
+   ],
+   "D02_noreset": [
+    false,
+    11
+   ],
+   "E05": [
+    false,
+    10
+   ]
+  },
+  "hz15": {
+   "D02": [
+    true,
+    11
+   ],
+   "D02_noreset": [
+    false,
+    11
+   ],
+   "E05": [
+    false,
+    10
+   ]
+  },
+  "hz30": {
+   "D02": [
+    true,
+    11
+   ],
+   "D02_noreset": [
+    false,
+    10
+   ],
+   "E05": [
+    false,
+    10
+   ]
+  },
+  "hz60": {
+   "D02": [
+    true,
+    10
+   ],
+   "D02_noreset": [
+    false,
+    10
+   ],
+   "E05": [
+    false,
+    10
+   ]
+  },
+  "delay0.3": {
+   "D02": [
+    true,
+    11
+   ],
+   "D02_noreset": [
+    false,
+    11
+   ],
+   "E05": [
+    false,
+    10
+   ]
+  },
+  "delay0.7": {
+   "D02": [
+    true,
+    10
+   ],
+   "D02_noreset": [
+    false,
+    10
+   ],
+   "E05": [
+    false,
+    9
+   ]
+  },
+  "windup0.5": {
+   "D02": [
+    true,
+    11
+   ],
+   "D02_noreset": [
+    false,
+    11
+   ],
+   "E05": [
+    false,
+    10
+   ]
+  },
+  "windup0.9": {
+   "D02": [
+    true,
+    11
+   ],
+   "D02_noreset": [
+    true,
+    11
+   ],
+   "E05": [
+    false,
+    10
+   ]
+  },
+  "block_r0.5": {
+   "D02": [
+    true,
+    11
+   ],
+   "D02_noreset": [
+    false,
+    11
+   ],
+   "E05": [
+    false,
+    10
+   ]
+  },
+  "paired0.2": {
+   "D02": [
+    true,
+    11
+   ],
+   "D02_noreset": [
+    true,
+    11
+   ],
+   "E05": [
+    true,
+    9
+   ]
+  },
+  "cage1": {
+   "D02": [
+    false,
+    11
+   ],
+   "D02_noreset": [
+    false,
+    11
+   ],
+   "E05": [
+    false,
+    10
+   ]
+  },
+  "reach0": {
+   "D02": [
+    true,
+    11
+   ],
+   "D02_noreset": [
+    false,
+    11
+   ],
+   "E05": [
+    false,
+    10
+   ]
+  }
+ },
+ "D02_center_events": [
+  {
+   "t": 0.0,
+   "op": "device",
+   "pos": [
+    2,
+    0
+   ],
+   "value": "Center",
+   "cost": 0
+  },
+  {
+   "t": 22.34,
+   "op": "device",
+   "pos": [
+    2,
+    0
+   ],
+   "value": "ResetCenter",
+   "cost": 0
+  },
+  {
+   "t": 62.52,
+   "op": "device",
+   "pos": [
+    2,
+    0
+   ],
+   "value": "ResetCenter",
+   "cost": 0
+  }
+ ],
+ "E05_center_events": [
+  {
+   "t": 0.0,
+   "op": "device",
+   "pos": [
+    2,
+    0
+   ],
+   "value": "Center",
+   "cost": 0
+  }
+ ]
+}

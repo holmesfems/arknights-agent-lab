@@ -1,0 +1,53 @@
+{
+ "steps": [
+  {
+   "id": "eyja",
+   "op": "deploy",
+   "card_x": 643,
+   "tx": 1040,
+   "ty": 352,
+   "dir": "up"
+  },
+  {
+   "id": "eyja_pos",
+   "op": "shot",
+   "name": "eyja_pos"
+  },
+  {
+   "id": "wait_dps",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 204.98,
+    "range": [
+     195,
+     204.88
+    ]
+   }
+  },
+  {
+   "id": "new_flock",
+   "op": "shot",
+   "name": "new_flock"
+  },
+  {
+   "id": "knife5_decide",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 210.76,
+    "range": [
+     203.5,
+     210.5
+    ]
+   }
+  },
+  {
+   "id": "tile_check",
+   "op": "shot",
+   "name": "tile_check"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+  "profile": {
+    "hz": 30,
+    "auto": 42,
+    "manual": 44
+  },
+  "fps": 60,
+  "frame_base": 0,
+  "sources": [
+    {
+      "file": "2026-12-13 21-14-04.mp4",
+      "stage": "墨染めの書閣",
+      "pairs": [
+        {
+          "dp": 932,
+          "auto_landing": 955,
+          "first_damage": 1015,
+          "second_damage": 1019,
+          "first_frames": 83,
+          "second_frames": 87,
+          "gap": 4
+        },
+        {
+          "dp": 1205,
+          "auto_landing": 1228,
+          "first_damage": 1289,
+          "second_damage": 1292,
+          "first_frames": 84,
+          "second_frames": 87,
+          "gap": 3
+        },
+        {
+          "dp": 1466,
+          "auto_landing": 1489,
+          "first_damage": 1550,
+          "second_damage": 1554,
+          "first_frames": 84,
+          "second_frames": 88,
+          "gap": 4
+        }
+      ],
+      "dp_per_second": 1,
+      "dp_cost": 2,
+      "dp_contract": false
+    },
+    {
+      "file": "2026-12-13 21-04-21.mp4",
+      "stage": "16-12",
+      "auto_only": [
+        {
+          "placement_flash": 2601,
+          "auto_landing": 2623,
+          "first_damage": 2683,
+          "frames": 82
+        },
+        {
+          "placement_flash": 3153,
+          "auto_landing": 3175,
+          "first_damage": 3236,
+          "frames": 83
+        }
+      ],
+      "ready_entries": [
+        {
+          "first_damage": 1551,
+          "bar_left_px": 1192,
+          "estimated_center_px": 1257,
+          "stone_x_px": 1317,
+          "abs_dx_tiles": 0.504
+        },
+        {
+          "first_damage": 1787,
+          "bar_left_px": 1310,
+          "estimated_center_px": 1375,
+          "stone_x_px": 1436,
+          "abs_dx_tiles": 0.513
+        },
+        {
+          "first_damage": 2292,
+          "bar_left_px": 1070,
+          "estimated_center_px": 1135,
+          "stone_x_px": 1079,
+          "abs_dx_tiles": 0.471
+        },
+        {
+          "first_damage": 2533,
+          "bar_left_px": 952,
+          "estimated_center_px": 1017,
+          "stone_x_px": 960,
+          "abs_dx_tiles": 0.479
+        },
+        {
+          "first_damage": 3072,
+          "bar_left_px": 834,
+          "estimated_center_px": 899,
+          "stone_x_px": 841,
+          "abs_dx_tiles": 0.487
+        },
+        {
+          "first_damage": 3528,
+          "bar_left_px": 716,
+          "estimated_center_px": 781,
+          "stone_x_px": 722,
+          "abs_dx_tiles": 0.496
+        }
+      ]
+    }
+  ]
+}

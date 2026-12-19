@@ -1,0 +1,36 @@
+patched classes 4
+development Q+S {'n': 5, 'mean': 0.2} {'n': 5, 'mean': 0.28577}
+battle {'n': 346, 'kill_mae': 0.28902, 'dp_mae': 1.32081, 'slots': 0.95087} 0.8 6 0.66667
+median {'n': 346, 'kill_mae': 0.32803, 'dp_mae': 2.42486, 'slots': 0.68497} 0.45455 6 0
+neighbor {'n': 346, 'kill_mae': 0.50578, 'dp_mae': 2.67341, 'slots': 0.7052} 0.50909 6 0.16667
+mean {'n': 346, 'kill_mae': 0.59971, 'dp_mae': 2.75361, 'slots': 0.01156} 0.05455 6 0
+strict_prefix {'n': 266, 'kill_mae': 0.10526, 'dp_mae': 0.9812, 'slots': 0.98872} 1 4 0.5
+{'observed': 84, 'event_mae': {'n': 78, 'mean': 1.89215}, 'first8': {'n': 32, 'mean': 0.45766}, 'inferred_cause': {'n': 16, 'mean': 1}, 'stamp_mae': {'n': 15, 'mean': 0.06853}, 'presence': {'n': 7, 'mean': 0.71429}, 'position_mae': {'n': 1, 'mean': 0.505}, 'leak_mae': {'n': 2, 'mean': 15.895}, 'leak_mae_revised': {'n': 2, 'mean': 15.535}, 'fish': {'n': 2, 'mean': 1}}
+validation Q+S {'n': 11, 'mean': 0.72727} {'n': 11, 'mean': 0.20678}
+battle {'n': 499, 'kill_mae': 0.08617, 'dp_mae': 1.03808, 'slots': 0.98397} 1 27 0.62963
+median {'n': 499, 'kill_mae': 0.09218, 'dp_mae': 1.41483, 'slots': 0.94589} 1 27 0
+neighbor {'n': 499, 'kill_mae': 0.11423, 'dp_mae': 0.91583, 'slots': 0.96994} 1 27 0.18519
+mean {'n': 499, 'kill_mae': 0.23447, 'dp_mae': 1.78918, 'slots': 0.01603} 0.15385 27 0
+strict_prefix {'n': 461, 'kill_mae': 0.06508, 'dp_mae': 1.07158, 'slots': 0.98265} 1 13 0.76923
+{'observed': 0, 'event_mae': {'n': 0, 'mean': None}, 'first8': {'n': 0, 'mean': None}, 'inferred_cause': {'n': 0, 'mean': None}, 'stamp_mae': {'n': 0, 'mean': None}, 'presence': {'n': 0, 'mean': None}, 'position_mae': {'n': 0, 'mean': None}, 'leak_mae': {'n': 0, 'mean': None}, 'leak_mae_revised': {'n': 0, 'mean': None}, 'fish': {'n': 0, 'mean': None}}
+holdout Q+S {'n': 4, 'mean': 0.25} {'n': 4, 'mean': 0.18941}
+battle {'n': 231, 'kill_mae': 0.15584, 'dp_mae': 1.21212, 'slots': 0.99567} 0.91667 0 None
+median {'n': 231, 'kill_mae': 0.12987, 'dp_mae': 1.21212, 'slots': 0.93939} 0.83333 0 None
+neighbor {'n': 231, 'kill_mae': 0.16883, 'dp_mae': 1.28139, 'slots': 0.95238} 0.75 0 None
+mean {'n': 231, 'kill_mae': 0.31255, 'dp_mae': 1.70563, 'slots': 0.01299} 0.08333 0 None
+strict_prefix {'n': 187, 'kill_mae': 0.05882, 'dp_mae': 1.29947, 'slots': 1} 1 0 None
+{'observed': 0, 'event_mae': {'n': 0, 'mean': None}, 'first8': {'n': 0, 'mean': None}, 'inferred_cause': {'n': 0, 'mean': None}, 'stamp_mae': {'n': 0, 'mean': None}, 'presence': {'n': 0, 'mean': None}, 'position_mae': {'n': 0, 'mean': None}, 'leak_mae': {'n': 0, 'mean': None}, 'leak_mae_revised': {'n': 0, 'mean': None}, 'fish': {'n': 0, 'mean': None}}
+secondary Q+S {'n': 10, 'mean': 0.3} {'n': 10, 'mean': 0.17222}
+battle {'n': 360, 'kill_mae': 0.35833, 'dp_mae': 1.47222, 'slots': 0.75556} 0 0 None
+median {'n': 360, 'kill_mae': 0.7, 'dp_mae': 4.56944, 'slots': 0} 0 0 None
+neighbor {'n': 360, 'kill_mae': 0.38889, 'dp_mae': 3.77778, 'slots': 0.53611} 0.75 0 None
+mean {'n': 360, 'kill_mae': 0.67222, 'dp_mae': 4.26, 'slots': 0} 0 0 None
+strict_prefix {'n': 252, 'kill_mae': 0.09524, 'dp_mae': 0.98016, 'slots': 0.78968} None 0 None
+{'observed': 0, 'event_mae': {'n': 0, 'mean': None}, 'first8': {'n': 0, 'mean': None}, 'inferred_cause': {'n': 0, 'mean': None}, 'stamp_mae': {'n': 0, 'mean': None}, 'presence': {'n': 0, 'mean': None}, 'position_mae': {'n': 0, 'mean': None}, 'leak_mae': {'n': 0, 'mean': None}, 'leak_mae_revised': {'n': 0, 'mean': None}, 'fish': {'n': 0, 'mean': None}}
+ice Q+S {'n': 8, 'mean': 0} {'n': 8, 'mean': 0.18561}
+battle {'n': 510, 'kill_mae': 0.33137, 'dp_mae': 0.80196, 'slots': 0.93333} 0.60606 1 0
+median {'n': 510, 'kill_mae': 0.5902, 'dp_mae': 4.87059, 'slots': 0} 0 1 0
+neighbor {'n': 510, 'kill_mae': 0.20196, 'dp_mae': 1.48235, 'slots': 0.93529} 0.93939 1 0
+mean {'n': 510, 'kill_mae': 0.56745, 'dp_mae': 4.16235, 'slots': 0} 0 1 0
+strict_prefix {'n': 434, 'kill_mae': 0.1682, 'dp_mae': 0.74885, 'slots': 0.99078} None 0 None
+{'observed': 0, 'event_mae': {'n': 0, 'mean': None}, 'first8': {'n': 0, 'mean': None}, 'inferred_cause': {'n': 0, 'mean': None}, 'stamp_mae': {'n': 0, 'mean': None}, 'presence': {'n': 0, 'mean': None}, 'position_mae': {'n': 0, 'mean': None}, 'leak_mae': {'n': 0, 'mean': None}, 'leak_mae_revised': {'n': 0, 'mean': None}, 'fish': {'n': 0, 'mean': None}}

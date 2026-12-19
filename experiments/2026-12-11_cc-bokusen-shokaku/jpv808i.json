@@ -1,0 +1,30 @@
+{
+ "steps": [
+  {
+   "id": "stamp3",
+   "op": "run",
+   "ms": 8150
+  },
+  {
+   "id": "prekal2",
+   "op": "shot",
+   "name": "prekal2"
+  },
+  {
+   "id": "kal_s2b",
+   "op": "skill",
+   "x": 748,
+   "y": 267
+  },
+  {
+   "id": "post3",
+   "op": "run",
+   "ms": 6210
+  },
+  {
+   "id": "after3",
+   "op": "shot",
+   "name": "after3"
+  }
+ ]
+}

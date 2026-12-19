@@ -1,0 +1,36 @@
+{
+ "steps": [
+  {
+   "id": "a26",
+   "op": "deploy",
+   "card_x": 941,
+   "tx": 840,
+   "ty": 280,
+   "dir": "right"
+  },
+  {
+   "id": "refund",
+   "op": "run",
+   "ms": 220
+  },
+  {
+   "id": "a28",
+   "op": "retreat",
+   "x": 540,
+   "y": 350
+  },
+  {
+   "id": "a29",
+   "op": "deploy",
+   "card_x": 220,
+   "tx": 1040,
+   "ty": 352,
+   "dir": "right"
+  },
+  {
+   "id": "catwait",
+   "op": "run",
+   "ms": 2930
+  }
+ ]
+}

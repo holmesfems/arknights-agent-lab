@@ -1,0 +1,144 @@
+{
+ "measured": {
+  "old": {
+   "launch": {
+    "n": 42,
+    "median": 10.462,
+    "p90": 15.521,
+    "mae": 10.519
+   },
+   "interval": {
+    "n": 34,
+    "median": 1.0,
+    "p90": 3.006,
+    "mae": 1.299
+   },
+   "count_match": 1,
+   "predicted": 42,
+   "observed": 45,
+   "dp": {
+    "n": 40,
+    "median": 1.0,
+    "p90": 2,
+    "mae": 0.775
+   }
+  },
+  "3d": {
+   "launch": {
+    "n": 42,
+    "median": 10.462,
+    "p90": 14.407,
+    "mae": 9.9
+   },
+   "interval": {
+    "n": 34,
+    "median": 1.007,
+    "p90": 3.212,
+    "mae": 1.532
+   },
+   "count_match": 1,
+   "predicted": 42,
+   "observed": 45,
+   "dp": {
+    "n": 40,
+    "median": 1.0,
+    "p90": 2,
+    "mae": 0.775
+   }
+  },
+  "release": {
+   "launch": {
+    "n": 42,
+    "median": 7.462,
+    "p90": 12.521,
+    "mae": 7.519
+   },
+   "interval": {
+    "n": 34,
+    "median": 1.0,
+    "p90": 3.006,
+    "mae": 1.299
+   },
+   "count_match": 1,
+   "predicted": 42,
+   "observed": 45,
+   "dp": {
+    "n": 40,
+    "median": 1.0,
+    "p90": 2,
+    "mae": 0.675
+   }
+  }
+ },
+ "independent": {
+  "old": {
+   "launch": {
+    "n": 44,
+    "median": 8.794,
+    "p90": 13.217,
+    "mae": 9.388
+   },
+   "interval": {
+    "n": 36,
+    "median": 1.002,
+    "p90": 2.204,
+    "mae": 1.107
+   },
+   "count_match": 2,
+   "predicted": 44,
+   "observed": 46,
+   "dp": {
+    "n": 40,
+    "median": 1.0,
+    "p90": 2,
+    "mae": 0.85
+   }
+  },
+  "3d": {
+   "launch": {
+    "n": 44,
+    "median": 8.364,
+    "p90": 14.38,
+    "mae": 8.661
+   },
+   "interval": {
+    "n": 36,
+    "median": 1.093,
+    "p90": 3.008,
+    "mae": 1.55
+   },
+   "count_match": 2,
+   "predicted": 44,
+   "observed": 46,
+   "dp": {
+    "n": 40,
+    "median": 1.0,
+    "p90": 2,
+    "mae": 0.85
+   }
+  },
+  "release": {
+   "launch": {
+    "n": 44,
+    "median": 5.795,
+    "p90": 10.217,
+    "mae": 6.388
+   },
+   "interval": {
+    "n": 36,
+    "median": 1.002,
+    "p90": 2.204,
+    "mae": 1.107
+   },
+   "count_match": 2,
+   "predicted": 44,
+   "observed": 46,
+   "dp": {
+    "n": 40,
+    "median": 0.5,
+    "p90": 2,
+    "mae": 0.7
+   }
+  }
+ }
+}

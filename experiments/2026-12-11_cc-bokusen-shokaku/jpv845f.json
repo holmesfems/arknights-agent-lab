@@ -1,0 +1,113 @@
+{
+ "steps": [
+  {
+   "id": "cat5_aim",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 216.12,
+    "range": [
+     207.6,
+     216.07
+    ]
+   }
+  },
+  {
+   "id": "ready5",
+   "op": "shot",
+   "name": "ready5"
+  },
+  {
+   "id": "cat5",
+   "op": "device",
+   "card_x": 192,
+   "tx": 1380,
+   "ty": 550,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "five",
+   "op": "shot",
+   "name": "five"
+  },
+  {
+   "id": "ethan2_aim",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 217.04,
+    "range": [
+     215.66,
+     217.16
+    ]
+   }
+  },
+  {
+   "id": "ethan_s2_2",
+   "op": "skill",
+   "x": 847,
+   "y": 191,
+   "wait_ready_ms": 2760
+  },
+  {
+   "id": "ethan2",
+   "op": "shot",
+   "name": "ethan2"
+  },
+  {
+   "id": "print6_aim",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 219.46,
+    "range": [
+     216.9,
+     219.38
+    ]
+   }
+  },
+  {
+   "id": "stamp6",
+   "op": "run",
+   "ms": 3460
+  },
+  {
+   "id": "wave6",
+   "op": "shot",
+   "name": "wave6"
+  },
+  {
+   "id": "ines6",
+   "op": "skill",
+   "x": 646,
+   "y": 192,
+   "wait_ready_ms": 2350
+  },
+  {
+   "id": "after_ines6",
+   "op": "shot",
+   "name": "after_ines6"
+  },
+  {
+   "id": "knife5_aim",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 6,
+    "target": 231.35,
+    "range": [
+     222.0,
+     231.2
+    ]
+   }
+  },
+  {
+   "id": "top_fortune",
+   "op": "shot",
+   "name": "top_fortune"
+  }
+ ]
+}

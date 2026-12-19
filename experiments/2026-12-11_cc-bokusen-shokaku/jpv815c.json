@@ -1,0 +1,57 @@
+{
+ "steps": [
+  {
+   "id": "ines4_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 109.16,
+    "range": [
+     104.1,
+     109.12
+    ]
+   }
+  },
+  {
+   "id": "ines4",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "observe3",
+   "op": "run",
+   "ms": 6440
+  },
+  {
+   "id": "flock",
+   "op": "shot",
+   "name": "flock"
+  },
+  {
+   "id": "ines_end",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 121.12,
+    "range": [
+     114,
+     121.0
+    ]
+   }
+  },
+  {
+   "id": "ines_out",
+   "op": "retreat",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "bag_hand",
+   "op": "shot",
+   "name": "bag_hand"
+  }
+ ]
+}

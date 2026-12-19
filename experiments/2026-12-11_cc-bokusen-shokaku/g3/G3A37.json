@@ -1,0 +1,71 @@
+{
+  "trial": "G3A37",
+  "battle": "G3A37",
+  "arguments": [
+    "--retry",
+    "--to",
+    "to_lower"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.124,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.416,
+      87.14
+    ],
+    [
+      "to107",
+      98.357,
+      99.7
+    ],
+    [
+      "flock",
+      109.6,
+      113.75
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "retire_ines",
+  "game_s": 120.56,
+  "last_seen_kills": 17,
+  "kills_at_s": 120.56,
+  "first_error": {
+    "id": "coin_drone",
+    "game_t": 120.56,
+    "error": "deploy/device did not take effect (cost=2, deploy_left=4)",
+    "cost": 2,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 6548,
+  "screen": "fail_coin_drone.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2062
+    ],
+    [
+      "mountain",
+      4947
+    ],
+    [
+      "ines4",
+      6313
+    ],
+    [
+      "retire_ines",
+      6377
+    ],
+    [
+      "coin_drone",
+      6488
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

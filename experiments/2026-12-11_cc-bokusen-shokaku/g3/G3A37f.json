@@ -1,0 +1,39 @@
+{
+  "trial": "G3A37f",
+  "battle": "G3A37",
+  "arguments": [
+    "--from",
+    "upper160",
+    "--to",
+    "wait_right"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "check_wave",
+  "game_s": 8.23,
+  "last_seen_kills": 21,
+  "kills_at_s": 4.91,
+  "first_error": {
+    "id": "wait_right",
+    "game_t": 8.23,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 506,
+  "screen": "fail_wait_right.jpg",
+  "estimated_frames": [
+    [
+      "upper160",
+      112
+    ],
+    [
+      "wait_right",
+      446
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

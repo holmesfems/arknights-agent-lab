@@ -1,0 +1,52 @@
+{
+  "D02": {
+    "valid": false,
+    "diagnostic": true,
+    "status": "invalid",
+    "complete": true,
+    "outcome": "UNKNOWN",
+    "error_count": 3,
+    "first_error": {
+      "t": 141.32,
+      "reason": "insufficient DP (diagnostic overdraft)",
+      "action": {
+        "t": 141.32,
+        "op": "device",
+        "pos": [
+          3,
+          1
+        ],
+        "value": "Drone",
+        "cost": 3
+      }
+    },
+    "through": 180.0,
+    "diagnosis": {
+      "kills": 23,
+      "defense": 177.4,
+      "censored": false,
+      "life": 0,
+      "cause": {
+        "t": 177.4,
+        "id": 34,
+        "name": "浪裏玄跳",
+        "hp": 67424.7,
+        "pos": [
+          4,
+          -1
+        ]
+      },
+      "min_dp": -7,
+      "min_slots": 3,
+      "alive": [
+        "クロージャ",
+        "ウァン",
+        "トラゴーディア",
+        "マゼラン",
+        "マントラ",
+        "指揮センター",
+        "イネス"
+      ]
+    }
+  }
+}

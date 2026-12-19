@@ -1,0 +1,48 @@
+{
+  "trial": "G3S09",
+  "battle": "G3S09",
+  "arguments": [
+    "--retry"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "s040_align",
+      72.818,
+      105.8
+    ],
+    [
+      "s292_approach",
+      136.303,
+      143.85
+    ],
+    [
+      "s326_align",
+      145.56,
+      153.0
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "s511_deploy_anchor",
+  "game_s": 212.81,
+  "last_seen_kills": 40,
+  "kills_at_s": 211.01,
+  "first_error": {
+    "id": "s521_wait",
+    "game_t": 212.81,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 10031,
+  "screen": "fail_s521_wait.jpg",
+  "estimated_frames": [
+    [
+      "s521_wait",
+      9971
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

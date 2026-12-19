@@ -1,0 +1,74 @@
+{
+ "steps": [
+  {
+   "id": "m_exit",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 139.28,
+    "range": [
+     135,
+     139.22
+    ]
+   }
+  },
+  {
+   "id": "mantra_ret",
+   "op": "retreat",
+   "x": 960,
+   "y": 351
+  },
+  {
+   "id": "no_bag",
+   "op": "shot",
+   "name": "no_bag"
+  },
+  {
+   "id": "myrtle_dp",
+   "op": "until",
+   "cost": 5,
+   "timeout": 1.5
+  },
+  {
+   "id": "myrtle2",
+   "op": "deploy",
+   "card_x": 306,
+   "tx": 1140,
+   "ty": 450,
+   "dir": "right"
+  },
+  {
+   "id": "flag2",
+   "op": "skill",
+   "x": 1081,
+   "y": 446
+  },
+  {
+   "id": "earn",
+   "op": "run",
+   "ms": 7800
+  },
+  {
+   "id": "earned",
+   "op": "shot",
+   "name": "earned"
+  },
+  {
+   "id": "lastdp",
+   "op": "run",
+   "ms": 510
+  },
+  {
+   "id": "flag_ret",
+   "op": "retreat",
+   "x": 1088,
+   "y": 452
+  },
+  {
+   "id": "cards",
+   "op": "shot",
+   "name": "cards"
+  }
+ ]
+}

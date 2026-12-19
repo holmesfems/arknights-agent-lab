@@ -1,0 +1,35 @@
+{
+ "steps": [
+  {
+   "id": "trigger_bounce",
+   "op": "run",
+   "ms": 180
+  },
+  {
+   "id": "asc2",
+   "op": "skill",
+   "x": 960,
+   "y": 264
+  },
+  {
+   "id": "jump",
+   "op": "run",
+   "ms": 4590
+  },
+  {
+   "id": "k4",
+   "op": "shot",
+   "name": "k4"
+  },
+  {
+   "id": "fourth_stamp",
+   "op": "run",
+   "ms": 8050
+  },
+  {
+   "id": "p4",
+   "op": "shot",
+   "name": "p4"
+  }
+ ]
+}

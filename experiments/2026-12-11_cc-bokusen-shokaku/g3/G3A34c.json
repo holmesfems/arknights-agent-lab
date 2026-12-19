@@ -1,0 +1,35 @@
+{
+  "trial": "G3A34c",
+  "battle": "G3A34",
+  "arguments": [
+    "--from",
+    "wave2f",
+    "--to",
+    "to_pipe"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": null,
+  "game_s": 0.0,
+  "last_seen_kills": 19,
+  "kills_at_s": 0.0,
+  "first_error": {
+    "id": "wave2f",
+    "game_t": 0.0,
+    "error": "deploy/device did not take effect (cost=6, deploy_left=4)",
+    "cost": 6,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 176,
+  "screen": "fail_wave2f.jpg",
+  "estimated_frames": [
+    [
+      "wave2f",
+      116
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,1694 @@
+[
+ {
+  "i": 0,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.043,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.59300000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.268,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 1,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.039,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.589,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.329,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.5
+ },
+ {
+  "i": 2,
+  "valid": true,
+  "launch": [],
+  "gone": [
+   {
+    "t": 150.148,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": false,
+  "defense": 161.6
+ },
+ {
+  "i": 3,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.912,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.46200000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.276,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.7
+ },
+ {
+  "i": 4,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.912,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.46200000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.441,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 5,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.885,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.435,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.421,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.2
+ },
+ {
+  "i": 6,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.018,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.568,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.059,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 7,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.85,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.4,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.154,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 159.5
+ },
+ {
+  "i": 8,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.855,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.405,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.288,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.7
+ },
+ {
+  "i": 9,
+  "valid": true,
+  "launch": [],
+  "gone": [
+   {
+    "t": 150.119,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": false,
+  "defense": 160.9
+ },
+ {
+  "i": 10,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.165,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.715,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.428,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 11,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.129,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.679,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.147,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.7
+ },
+ {
+  "i": 12,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.003,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.553,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.051,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 13,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.867,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.417,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.179,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 159.2
+ },
+ {
+  "i": 14,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.116,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.66600000000003,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.312,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 15,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.11,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.66000000000003,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.39,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.7
+ },
+ {
+  "i": 16,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.09,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.64000000000001,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.126,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 17,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.024,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.574,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.058,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 18,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.879,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.429,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.055,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 160.5
+ },
+ {
+  "i": 19,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.872,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.42200000000003,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.061,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 20,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.82,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.37,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.289,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 21,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.981,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.531,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.167,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.3
+ },
+ {
+  "i": 22,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.052,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.602,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.207,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.5
+ },
+ {
+  "i": 23,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.817,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.36700000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.19,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.7
+ },
+ {
+  "i": 24,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.94,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.49,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.408,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.5
+ },
+ {
+  "i": 25,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.011,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.561,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.195,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.2
+ },
+ {
+  "i": 26,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.965,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.51500000000001,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.448,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.7
+ },
+ {
+  "i": 27,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.992,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.542,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.142,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 28,
+  "valid": false,
+  "launch": [
+   {
+    "t": 149.805,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.35500000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.355,
+    "event": "death",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": false,
+  "defense": null
+ },
+ {
+  "i": 29,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.146,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.696,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.171,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.5
+ },
+ {
+  "i": 30,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.034,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.584,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.104,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.4
+ },
+ {
+  "i": 31,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.809,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.359,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.167,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 32,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.01,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.56,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.169,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.7
+ },
+ {
+  "i": 33,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.101,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.651,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.364,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 34,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.949,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.49900000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.119,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 35,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.923,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.473,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.184,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 36,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.165,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.715,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.292,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.1
+ },
+ {
+  "i": 37,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.965,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.51500000000001,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.137,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 38,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.116,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.66600000000003,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.164,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 159.3
+ },
+ {
+  "i": 39,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.103,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.65300000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.201,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.5
+ },
+ {
+  "i": 40,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.922,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.472,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.07,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.575
+ },
+ {
+  "i": 41,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.198,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.74800000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.232,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 42,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.984,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.53400000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.215,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 43,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.888,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.43800000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.437,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 44,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.002,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.55200000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.169,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.7
+ },
+ {
+  "i": 45,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.909,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.459,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.394,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 159.9
+ },
+ {
+  "i": 46,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.02,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.57000000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.131,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 47,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.008,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.55800000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.141,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 48,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.844,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.394,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.131,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 160.6
+ },
+ {
+  "i": 49,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.936,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.48600000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.269,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.4
+ },
+ {
+  "i": 50,
+  "valid": true,
+  "launch": [],
+  "gone": [
+   {
+    "t": 150.089,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": false,
+  "defense": 161.6
+ },
+ {
+  "i": 51,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.806,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.35600000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.097,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 52,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.946,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.496,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.124,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 53,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.892,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.442,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.108,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.1
+ },
+ {
+  "i": 54,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.931,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.48100000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.109,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 55,
+  "valid": true,
+  "launch": [],
+  "gone": [
+   {
+    "t": 150.166,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": false,
+  "defense": 161.5
+ },
+ {
+  "i": 56,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.861,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.411,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.259,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.5
+ },
+ {
+  "i": 57,
+  "valid": false,
+  "launch": [
+   {
+    "t": 149.812,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.36200000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.362,
+    "event": "death",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": false,
+  "defense": null
+ },
+ {
+  "i": 58,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.839,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.389,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.146,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 59,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.022,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.572,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.43,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 60,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.128,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.678,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.153,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 160.7
+ },
+ {
+  "i": 61,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.944,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.494,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.363,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 62,
+  "valid": true,
+  "launch": [
+   {
+    "t": 150.196,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.746,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.325,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 161.6
+ },
+ {
+  "i": 63,
+  "valid": true,
+  "launch": [
+   {
+    "t": 149.877,
+    "event": "coin",
+    "id": 31,
+    "target": "バグパイプ",
+    "due": 150.42700000000002,
+    "left": 1
+   }
+  ],
+  "gone": [
+   {
+    "t": 150.197,
+    "event": "retreat",
+    "name": "バグパイプ",
+    "pos": [
+     7,
+     1
+    ]
+   }
+  ],
+  "intercept": true,
+  "defense": 159.7
+ }
+]

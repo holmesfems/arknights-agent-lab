@@ -1,0 +1,475 @@
+{
+ "steps": [
+  {
+   "id": "ines4_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 108.81,
+    "range": [
+     104.7,
+     108.76
+    ]
+   }
+  },
+  {
+   "id": "ines4",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "observe3",
+   "op": "run",
+   "ms": 6440
+  },
+  {
+   "id": "flock",
+   "op": "shot",
+   "name": "flock"
+  },
+  {
+   "id": "ines_end",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 122.92,
+    "range": [
+     114,
+     122.7
+    ]
+   }
+  },
+  {
+   "id": "ines_out",
+   "op": "retreat",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "bag_hand",
+   "op": "shot",
+   "name": "bag_hand"
+  },
+  {
+   "id": "bag_wait2",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 123.59,
+    "range": [
+     122.6,
+     123.47
+    ]
+   }
+  },
+  {
+   "id": "bag2",
+   "op": "deploy",
+   "card_x": 801,
+   "tx": 1031,
+   "ty": 221,
+   "dir": "right"
+  },
+  {
+   "id": "field_bag2",
+   "op": "shot",
+   "name": "field_bag2"
+  },
+  {
+   "id": "cat3_ready",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 126.55,
+    "range": [
+     122.9,
+     126.4
+    ]
+   }
+  },
+  {
+   "id": "cat3",
+   "op": "device",
+   "card_x": 191,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "m2_ready",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 131.09,
+    "range": [
+     126,
+     130.9
+    ]
+   }
+  },
+  {
+   "id": "m2",
+   "op": "skill",
+   "x": 955,
+   "y": 362
+  },
+  {
+   "id": "bag_lag",
+   "op": "run",
+   "ms": 164
+  },
+  {
+   "id": "bag2_swing",
+   "op": "run",
+   "ms": 110
+  },
+  {
+   "id": "asc_lag",
+   "op": "run",
+   "ms": 1830
+  },
+  {
+   "id": "as2",
+   "op": "skill",
+   "x": 960,
+   "y": 265
+  },
+  {
+   "id": "aoe",
+   "op": "run",
+   "ms": 1350
+  },
+  {
+   "id": "after_jump",
+   "op": "shot",
+   "name": "after_jump"
+  },
+  {
+   "id": "bag_until",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 136.25,
+    "range": [
+     133.9,
+     136.22
+    ]
+   }
+  },
+  {
+   "id": "aim_bag",
+   "op": "shot",
+   "name": "aim_bag"
+  },
+  {
+   "id": "bag_ret",
+   "op": "retreat",
+   "x": 938,
+   "y": 201
+  },
+  {
+   "id": "flag_hand",
+   "op": "shot",
+   "name": "flag_hand"
+  },
+  {
+   "id": "bag_refund_ok",
+   "op": "until",
+   "cost": 13,
+   "timeout": 0.07
+  },
+  {
+   "id": "myrtle2",
+   "op": "deploy",
+   "card_x": 358,
+   "tx": 1140,
+   "ty": 450,
+   "dir": "right"
+  },
+  {
+   "id": "flag2",
+   "op": "skill",
+   "x": 1081,
+   "y": 446
+  },
+  {
+   "id": "printed_flag",
+   "op": "shot",
+   "name": "printed_flag"
+  },
+  {
+   "id": "aim_credit",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 139.35,
+    "range": [
+     134,
+     138.99
+    ]
+   }
+  },
+  {
+   "id": "mantra_ready",
+   "op": "shot",
+   "name": "mantra_ready"
+  },
+  {
+   "id": "mantra_checkpoint",
+   "op": "shot",
+   "name": "mantra_checkpoint"
+  },
+  {
+   "id": "mantra_ret",
+   "op": "retreat",
+   "x": 958,
+   "y": 356
+  },
+  {
+   "id": "ethan_hand",
+   "op": "shot",
+   "name": "ethan_hand"
+  },
+  {
+   "id": "ethan_credit",
+   "op": "until",
+   "cost": 12,
+   "timeout": 5.7
+  },
+  {
+   "id": "ethan",
+   "op": "deploy",
+   "card_x": 796,
+   "tx": 936,
+   "ty": 222,
+   "dir": "right"
+  },
+  {
+   "id": "ethan_in",
+   "op": "shot",
+   "name": "ethan_in"
+  },
+  {
+   "id": "stamp4",
+   "op": "run",
+   "ms": 1710
+  },
+  {
+   "id": "field4",
+   "op": "shot",
+   "name": "field4"
+  },
+  {
+   "id": "flag_active",
+   "op": "shot",
+   "name": "flag_active"
+  },
+  {
+   "id": "flag_end",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 144.75,
+    "range": [
+     141.2,
+     144.65
+    ]
+   }
+  },
+  {
+   "id": "flag_ret",
+   "op": "retreat",
+   "x": 1088,
+   "y": 452
+  },
+  {
+   "id": "next_hand",
+   "op": "shot",
+   "name": "next_hand"
+  },
+  {
+   "id": "fish",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 150.33,
+    "range": [
+     143.5,
+     150.22
+    ]
+   }
+  },
+  {
+   "id": "silver2_wait",
+   "op": "shot",
+   "name": "silver2_wait"
+  },
+  {
+   "id": "ash2_dp",
+   "op": "until",
+   "cost": 11,
+   "timeout": 7
+  },
+  {
+   "id": "silver2_ready",
+   "op": "shot",
+   "name": "silver2_ready"
+  },
+  {
+   "id": "ash2",
+   "op": "deploy",
+   "card_x": 501,
+   "tx": 747,
+   "ty": 227,
+   "dir": "right"
+  },
+  {
+   "id": "ash2_place",
+   "op": "shot",
+   "name": "ash2_place"
+  },
+  {
+   "id": "ash_s3",
+   "op": "skill",
+   "x": 646,
+   "y": 192
+  },
+  {
+   "id": "to_bind",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 161.6,
+    "range": [
+     149,
+     161.48
+    ]
+   }
+  },
+  {
+   "id": "ethan_s2",
+   "op": "skill",
+   "x": 847,
+   "y": 191,
+   "wait_ready_ms": 3400
+  },
+  {
+   "id": "to_knife",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 165.35,
+    "range": [
+     159,
+     165.3
+    ]
+   }
+  },
+  {
+   "id": "check_tiles",
+   "op": "shot",
+   "name": "check_tiles"
+  },
+  {
+   "id": "kal3_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 168.89,
+    "range": [
+     164,
+     168.8
+    ]
+   }
+  },
+  {
+   "id": "kal3",
+   "op": "skill",
+   "x": 743,
+   "y": 268,
+   "wait_ready_ms": 5000
+  },
+  {
+   "id": "kal3_field",
+   "op": "shot",
+   "name": "kal3_field"
+  },
+  {
+   "id": "cat4_wait",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 172.33,
+    "range": [
+     168,
+     172.3
+    ]
+   }
+  },
+  {
+   "id": "cat4_hand",
+   "op": "shot",
+   "name": "cat4_hand"
+  },
+  {
+   "id": "cat4",
+   "op": "device",
+   "card_x": 68,
+   "tx": 1140,
+   "ty": 450,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "see4",
+   "op": "run",
+   "ms": 3250
+  },
+  {
+   "id": "lured4",
+   "op": "shot",
+   "name": "lured4"
+  },
+  {
+   "id": "pre5",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 179.08,
+    "range": [
+     171.2,
+     178.9
+    ]
+   }
+  },
+  {
+   "id": "pre_fifth",
+   "op": "shot",
+   "name": "pre_fifth"
+  },
+  {
+   "id": "print5",
+   "op": "run",
+   "ms": 4120
+  },
+  {
+   "id": "fifth",
+   "op": "shot",
+   "name": "fifth"
+  }
+ ]
+}

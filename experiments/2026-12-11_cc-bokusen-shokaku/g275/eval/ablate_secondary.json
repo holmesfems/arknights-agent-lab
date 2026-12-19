@@ -1,0 +1,2238 @@
+{
+ "C": {
+  "mods": {},
+  "summary": {
+   "n": 289,
+   "kill_mae": 0.14533,
+   "dp_mae": 0.52595,
+   "slots": 0.99308
+  },
+  "metrics": {
+   "observed": 0,
+   "event_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "first8": {
+    "n": 0,
+    "mean": null
+   },
+   "inferred_cause": {
+    "n": 0,
+    "mean": null
+   },
+   "stamp_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "presence": {
+    "n": 0,
+    "mean": null
+   },
+   "position_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae_revised": {
+    "n": 0,
+    "mean": null
+   },
+   "fish": {
+    "n": 0,
+    "mean": null
+   }
+  },
+  "valid": 8,
+  "audit": {
+   "silver_16dfb5f7a2343674_1797075632530794000": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 144.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72378.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_1bce1c389308c047_1797074983442846400": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 115.9,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72492.4,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_246d58e2b97a4e67_1797075849410136700": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 144.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72487.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_356bca2091140c35_1797076123216345600": {
+    "first_error": [
+     {
+      "t": 120.55,
+      "reason": "no free clone",
+      "action": {
+       "t": 120.55,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 144.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72392.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_70f3e8554512a21e_1797074634749691700": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 60.3,
+     "id": 10,
+     "name": "真面目な「クヒツム」",
+     "hp": 2254.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": null
+   },
+   "silver_9e2cf2d135fc702e_1797076362515865300": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 115.2,
+     "id": 16,
+     "name": "抜山",
+     "hp": 9733.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_c2d4588f38cbed0d_1797074150560216400": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 43.9,
+     "id": 4,
+     "name": "真面目な「クヒツム」",
+     "hp": 3041.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 508.19,
+    "first_diff": null
+   },
+   "silver_d166bfb7a24ed289_1797074410815992200": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 67.5,
+     "id": 6,
+     "name": "抜山",
+     "hp": 19246.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": null
+   },
+   "silver_df03c929ec09d455_1797075370141081400": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 144.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72378.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   }
+  }
+ },
+ "C - shadow": {
+  "mods": {
+   "shadow_seconds": 0
+  },
+  "summary": {
+   "n": 289,
+   "kill_mae": 0.14533,
+   "dp_mae": 0.52595,
+   "slots": 0.88235
+  },
+  "metrics": {
+   "observed": 0,
+   "event_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "first8": {
+    "n": 0,
+    "mean": null
+   },
+   "inferred_cause": {
+    "n": 0,
+    "mean": null
+   },
+   "stamp_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "presence": {
+    "n": 0,
+    "mean": null
+   },
+   "position_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae_revised": {
+    "n": 0,
+    "mean": null
+   },
+   "fish": {
+    "n": 0,
+    "mean": null
+   }
+  },
+  "valid": 8,
+  "audit": {
+   "silver_16dfb5f7a2343674_1797075632530794000": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 144.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72378.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_1bce1c389308c047_1797074983442846400": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 115.9,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72492.4,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_246d58e2b97a4e67_1797075849410136700": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 144.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72487.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_356bca2091140c35_1797076123216345600": {
+    "first_error": [
+     {
+      "t": 120.55,
+      "reason": "no free clone",
+      "action": {
+       "t": 120.55,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 144.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72392.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_70f3e8554512a21e_1797074634749691700": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 60.3,
+     "id": 10,
+     "name": "真面目な「クヒツム」",
+     "hp": 2254.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": null
+   },
+   "silver_9e2cf2d135fc702e_1797076362515865300": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 115.2,
+     "id": 16,
+     "name": "抜山",
+     "hp": 9733.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_c2d4588f38cbed0d_1797074150560216400": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 43.9,
+     "id": 4,
+     "name": "真面目な「クヒツム」",
+     "hp": 3041.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 508.19,
+    "first_diff": null
+   },
+   "silver_d166bfb7a24ed289_1797074410815992200": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 67.5,
+     "id": 6,
+     "name": "抜山",
+     "hp": 19246.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": null
+   },
+   "silver_df03c929ec09d455_1797075370141081400": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 144.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72378.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   }
+  }
+ },
+ "C - ash_trait": {
+  "mods": {
+   "ash_trait": false
+  },
+  "summary": {
+   "n": 289,
+   "kill_mae": 0.14533,
+   "dp_mae": 0.52595,
+   "slots": 0.99308
+  },
+  "metrics": {
+   "observed": 0,
+   "event_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "first8": {
+    "n": 0,
+    "mean": null
+   },
+   "inferred_cause": {
+    "n": 0,
+    "mean": null
+   },
+   "stamp_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "presence": {
+    "n": 0,
+    "mean": null
+   },
+   "position_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae_revised": {
+    "n": 0,
+    "mean": null
+   },
+   "fish": {
+    "n": 0,
+    "mean": null
+   }
+  },
+  "valid": 8,
+  "audit": {
+   "silver_16dfb5f7a2343674_1797075632530794000": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 144.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72378.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 428.2,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_1bce1c389308c047_1797074983442846400": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 115.9,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72492.4,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 428.2,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_246d58e2b97a4e67_1797075849410136700": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 144.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72487.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 428.2,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_356bca2091140c35_1797076123216345600": {
+    "first_error": [
+     {
+      "t": 120.55,
+      "reason": "no free clone",
+      "action": {
+       "t": 120.55,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 144.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72392.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 428.2,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_70f3e8554512a21e_1797074634749691700": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 46.9,
+     "id": 5,
+     "name": "真面目な「クヒツム」",
+     "hp": 1041.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 428.2,
+    "first_diff": null
+   },
+   "silver_9e2cf2d135fc702e_1797076362515865300": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 115.2,
+     "id": 16,
+     "name": "抜山",
+     "hp": 9733.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 428.2,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   },
+   "silver_c2d4588f38cbed0d_1797074150560216400": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 41.9,
+     "id": 4,
+     "name": "真面目な「クヒツム」",
+     "hp": 3082.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 85.2,
+    "first_diff": null
+   },
+   "silver_d166bfb7a24ed289_1797074410815992200": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 59.9,
+     "id": 10,
+     "name": "真面目な「クヒツム」",
+     "hp": 189.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 428.2,
+    "first_diff": null
+   },
+   "silver_df03c929ec09d455_1797075370141081400": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 144.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 72378.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 428.2,
+    "first_diff": [
+     50.21,
+     [
+      7,
+      0,
+      0
+     ],
+     [
+      6,
+      0,
+      0
+     ]
+    ]
+   }
+  }
+ },
+ "C - transfer": {
+  "mods": {
+   "base_transfer": false
+  },
+  "summary": {
+   "n": 289,
+   "kill_mae": 0.26298,
+   "dp_mae": 1.3218,
+   "slots": 0.75087
+  },
+  "metrics": {
+   "observed": 0,
+   "event_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "first8": {
+    "n": 0,
+    "mean": null
+   },
+   "inferred_cause": {
+    "n": 0,
+    "mean": null
+   },
+   "stamp_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "presence": {
+    "n": 0,
+    "mean": null
+   },
+   "position_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae_revised": {
+    "n": 0,
+    "mean": null
+   },
+   "fish": {
+    "n": 0,
+    "mean": null
+   }
+  },
+  "valid": 3,
+  "audit": {
+   "silver_16dfb5f7a2343674_1797075632530794000": {
+    "first_error": [
+     {
+      "t": 67.51,
+      "reason": "absent",
+      "action": {
+       "t": 67.51,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 144.3,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 61053.4,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_1bce1c389308c047_1797074983442846400": {
+    "first_error": [
+     {
+      "t": 67.62,
+      "reason": "absent",
+      "action": {
+       "t": 67.62,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 110.2,
+     "id": 16,
+     "name": "抜山",
+     "hp": 7105.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_246d58e2b97a4e67_1797075849410136700": {
+    "first_error": [
+     {
+      "t": 67.51,
+      "reason": "absent",
+      "action": {
+       "t": 67.51,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 127.9,
+     "id": 16,
+     "name": "抜山",
+     "hp": 4530.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_356bca2091140c35_1797076123216345600": {
+    "first_error": [
+     {
+      "t": 67.62,
+      "reason": "absent",
+      "action": {
+       "t": 67.62,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 137.8,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 54487.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_70f3e8554512a21e_1797074634749691700": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 42.6,
+     "id": 5,
+     "name": "真面目な「クヒツム」",
+     "hp": 3028.8,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "silver_9e2cf2d135fc702e_1797076362515865300": {
+    "first_error": [
+     {
+      "t": 67.62,
+      "reason": "absent",
+      "action": {
+       "t": 67.62,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 110.2,
+     "id": 16,
+     "name": "抜山",
+     "hp": 10226.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_c2d4588f38cbed0d_1797074150560216400": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 37.9,
+     "id": 4,
+     "name": "真面目な「クヒツム」",
+     "hp": 3198.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "silver_d166bfb7a24ed289_1797074410815992200": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 42.6,
+     "id": 5,
+     "name": "真面目な「クヒツム」",
+     "hp": 2537.8,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "silver_df03c929ec09d455_1797075370141081400": {
+    "first_error": [
+     {
+      "t": 67.51,
+      "reason": "absent",
+      "action": {
+       "t": 67.51,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 127.9,
+     "id": 16,
+     "name": "抜山",
+     "hp": 6440.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "C - both": {
+  "mods": {
+   "base_transfer": false,
+   "ash_trait": false
+  },
+  "summary": {
+   "n": 289,
+   "kill_mae": 0.26298,
+   "dp_mae": 1.3218,
+   "slots": 0.75087
+  },
+  "metrics": {
+   "observed": 0,
+   "event_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "first8": {
+    "n": 0,
+    "mean": null
+   },
+   "inferred_cause": {
+    "n": 0,
+    "mean": null
+   },
+   "stamp_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "presence": {
+    "n": 0,
+    "mean": null
+   },
+   "position_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae_revised": {
+    "n": 0,
+    "mean": null
+   },
+   "fish": {
+    "n": 0,
+    "mean": null
+   }
+  },
+  "valid": 3,
+  "audit": {
+   "silver_16dfb5f7a2343674_1797075632530794000": {
+    "first_error": [
+     {
+      "t": 67.51,
+      "reason": "absent",
+      "action": {
+       "t": 67.51,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 144.3,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 61053.4,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_1bce1c389308c047_1797074983442846400": {
+    "first_error": [
+     {
+      "t": 67.62,
+      "reason": "absent",
+      "action": {
+       "t": 67.62,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 110.2,
+     "id": 16,
+     "name": "抜山",
+     "hp": 7105.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_246d58e2b97a4e67_1797075849410136700": {
+    "first_error": [
+     {
+      "t": 67.51,
+      "reason": "absent",
+      "action": {
+       "t": 67.51,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 127.9,
+     "id": 16,
+     "name": "抜山",
+     "hp": 4530.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_356bca2091140c35_1797076123216345600": {
+    "first_error": [
+     {
+      "t": 67.62,
+      "reason": "absent",
+      "action": {
+       "t": 67.62,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 137.8,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 54487.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_70f3e8554512a21e_1797074634749691700": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 42.6,
+     "id": 5,
+     "name": "真面目な「クヒツム」",
+     "hp": 3028.8,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "silver_9e2cf2d135fc702e_1797076362515865300": {
+    "first_error": [
+     {
+      "t": 67.62,
+      "reason": "absent",
+      "action": {
+       "t": 67.62,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 110.2,
+     "id": 16,
+     "name": "抜山",
+     "hp": 10226.7,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_c2d4588f38cbed0d_1797074150560216400": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 37.9,
+     "id": 4,
+     "name": "真面目な「クヒツム」",
+     "hp": 3198.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "silver_d166bfb7a24ed289_1797074410815992200": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 42.6,
+     "id": 5,
+     "name": "真面目な「クヒツム」",
+     "hp": 2537.8,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "silver_df03c929ec09d455_1797075370141081400": {
+    "first_error": [
+     {
+      "t": 67.51,
+      "reason": "absent",
+      "action": {
+       "t": 67.51,
+       "op": "retreat",
+       "name": "凛御シルバーアッシュ"
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 127.9,
+     "id": 16,
+     "name": "抜山",
+     "hp": 6440.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "B": {
+  "mods": {
+   "interval_slow": false,
+   "shadow_seconds": 0,
+   "base_transfer": false,
+   "paired_slow": 1
+  },
+  "summary": {
+   "n": 289,
+   "kill_mae": 1.70934,
+   "dp_mae": 3.01384,
+   "slots": 0.39792
+  },
+  "metrics": {
+   "observed": 0,
+   "event_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "first8": {
+    "n": 0,
+    "mean": null
+   },
+   "inferred_cause": {
+    "n": 0,
+    "mean": null
+   },
+   "stamp_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "presence": {
+    "n": 0,
+    "mean": null
+   },
+   "position_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae_revised": {
+    "n": 0,
+    "mean": null
+   },
+   "fish": {
+    "n": 0,
+    "mean": null
+   }
+  },
+  "valid": 3,
+  "audit": {
+   "silver_16dfb5f7a2343674_1797075632530794000": {
+    "first_error": [
+     {
+      "t": 50.21,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.21,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_1bce1c389308c047_1797074983442846400": {
+    "first_error": [
+     {
+      "t": 50.21,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.21,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_246d58e2b97a4e67_1797075849410136700": {
+    "first_error": [
+     {
+      "t": 50.21,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.21,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_356bca2091140c35_1797076123216345600": {
+    "first_error": [
+     {
+      "t": 50.21,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.21,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_70f3e8554512a21e_1797074634749691700": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 42.6,
+     "id": 5,
+     "name": "真面目な「クヒツム」",
+     "hp": 3028.8,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "silver_9e2cf2d135fc702e_1797076362515865300": {
+    "first_error": [
+     {
+      "t": 50.21,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.21,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   },
+   "silver_c2d4588f38cbed0d_1797074150560216400": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 37.9,
+     "id": 4,
+     "name": "真面目な「クヒツム」",
+     "hp": 3198.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "silver_d166bfb7a24ed289_1797074410815992200": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 42.6,
+     "id": 5,
+     "name": "真面目な「クヒツム」",
+     "hp": 2537.8,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": null
+   },
+   "silver_df03c929ec09d455_1797075370141081400": {
+    "first_error": [
+     {
+      "t": 50.21,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.21,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": null,
+    "first_diff": [
+     41.04,
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "B + transfer": {
+  "mods": {
+   "interval_slow": false,
+   "shadow_seconds": 0,
+   "base_transfer": true,
+   "paired_slow": 1
+  },
+  "summary": {
+   "n": 289,
+   "kill_mae": 1.59516,
+   "dp_mae": 4.36332,
+   "slots": 0.48097
+  },
+  "metrics": {
+   "observed": 0,
+   "event_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "first8": {
+    "n": 0,
+    "mean": null
+   },
+   "inferred_cause": {
+    "n": 0,
+    "mean": null
+   },
+   "stamp_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "presence": {
+    "n": 0,
+    "mean": null
+   },
+   "position_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae": {
+    "n": 0,
+    "mean": null
+   },
+   "leak_mae_revised": {
+    "n": 0,
+    "mean": null
+   },
+   "fish": {
+    "n": 0,
+    "mean": null
+   }
+  },
+  "valid": 3,
+  "audit": {
+   "silver_16dfb5f7a2343674_1797075632530794000": {
+    "first_error": [
+     {
+      "t": 50.21,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.21,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     46.19,
+     [
+      6,
+      5,
+      0
+     ],
+     [
+      5,
+      4,
+      1
+     ]
+    ]
+   },
+   "silver_1bce1c389308c047_1797074983442846400": {
+    "first_error": [
+     {
+      "t": 50.21,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.21,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     46.19,
+     [
+      6,
+      5,
+      0
+     ],
+     [
+      5,
+      4,
+      1
+     ]
+    ]
+   },
+   "silver_246d58e2b97a4e67_1797075849410136700": {
+    "first_error": [
+     {
+      "t": 50.21,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.21,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     46.19,
+     [
+      6,
+      5,
+      0
+     ],
+     [
+      5,
+      4,
+      1
+     ]
+    ]
+   },
+   "silver_356bca2091140c35_1797076123216345600": {
+    "first_error": [
+     {
+      "t": 50.21,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.21,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     46.19,
+     [
+      6,
+      5,
+      0
+     ],
+     [
+      5,
+      4,
+      1
+     ]
+    ]
+   },
+   "silver_70f3e8554512a21e_1797074634749691700": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 60.3,
+     "id": 10,
+     "name": "真面目な「クヒツム」",
+     "hp": 2254.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": null
+   },
+   "silver_9e2cf2d135fc702e_1797076362515865300": {
+    "first_error": [
+     {
+      "t": 50.21,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.21,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     46.19,
+     [
+      6,
+      5,
+      0
+     ],
+     [
+      5,
+      4,
+      1
+     ]
+    ]
+   },
+   "silver_c2d4588f38cbed0d_1797074150560216400": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 43.9,
+     "id": 4,
+     "name": "真面目な「クヒツム」",
+     "hp": 3041.3,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 508.19,
+    "first_diff": null
+   },
+   "silver_d166bfb7a24ed289_1797074410815992200": {
+    "first_error": [],
+    "valid": true,
+    "leak": {
+     "t": 67.5,
+     "id": 6,
+     "name": "抜山",
+     "hp": 19246.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": null
+   },
+   "silver_df03c929ec09d455_1797075370141081400": {
+    "first_error": [
+     {
+      "t": 50.21,
+      "reason": "stone unavailable",
+      "action": {
+       "t": 50.21,
+       "op": "device",
+       "pos": [
+        7,
+        2
+       ],
+       "value": "Stone",
+       "cost": 2
+      }
+     }
+    ],
+    "valid": false,
+    "leak": {
+     "t": 90.1,
+     "id": 14,
+     "name": "真面目な「クヒツム」",
+     "hp": 3500,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "ash_hp": 791.19,
+    "first_diff": [
+     46.19,
+     [
+      6,
+      4,
+      0
+     ],
+     [
+      5,
+      4,
+      1
+     ]
+    ]
+   }
+  }
+ }
+}

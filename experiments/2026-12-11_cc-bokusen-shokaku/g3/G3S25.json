@@ -1,0 +1,48 @@
+{
+  "trial": "G3S25",
+  "battle": "G3S25",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "s040_align",
+      72.681,
+      105.8
+    ],
+    [
+      "s292_approach",
+      136.577,
+      143.85
+    ],
+    [
+      "s326_align",
+      145.766,
+      153.0
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "s357_retreat_suzuran",
+  "game_s": 184.36,
+  "last_seen_kills": 28,
+  "kills_at_s": 173.95,
+  "first_error": {
+    "id": "s394_wait",
+    "game_t": 184.36,
+    "error": "battle exited during wait",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 8529,
+  "screen": "fail_s394_wait.jpg",
+  "estimated_frames": [
+    [
+      "s394_wait",
+      8469
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

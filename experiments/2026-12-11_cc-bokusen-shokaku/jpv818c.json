@@ -1,0 +1,95 @@
+{
+ "steps": [
+  {
+   "id": "cat3",
+   "op": "device",
+   "card_x": 191,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "bag3",
+   "op": "skill",
+   "x": 939,
+   "y": 200
+  },
+  {
+   "id": "m2_ready",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 133.45,
+    "range": [
+     127.3,
+     133.35
+    ]
+   }
+  },
+  {
+   "id": "m2",
+   "op": "skill",
+   "x": 955,
+   "y": 362
+  },
+  {
+   "id": "confirm_press",
+   "op": "run",
+   "ms": 165
+  },
+  {
+   "id": "kal_last",
+   "op": "shot",
+   "name": "kal_last"
+  },
+  {
+   "id": "wait_asc",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 135.03,
+    "range": [
+     133,
+     134.99
+    ]
+   }
+  },
+  {
+   "id": "as2",
+   "op": "skill",
+   "x": 960,
+   "y": 264
+  },
+  {
+   "id": "bag_until",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 136.39,
+    "range": [
+     134,
+     136.38
+    ]
+   }
+  },
+  {
+   "id": "aim_bag",
+   "op": "shot",
+   "name": "aim_bag"
+  },
+  {
+   "id": "bag_ret",
+   "op": "retreat",
+   "x": 938,
+   "y": 201
+  },
+  {
+   "id": "flag_hand",
+   "op": "shot",
+   "name": "flag_hand"
+  }
+ ]
+}

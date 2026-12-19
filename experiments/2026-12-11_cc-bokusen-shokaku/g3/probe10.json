@@ -1,0 +1,149 @@
+{
+  "name": "G3P 上魚",
+  "steps": [
+    {
+      "id": "initial",
+      "op": "until",
+      "cost": 10,
+      "timeout": 0.5,
+      "expect": {
+        "deploy_left": 9
+      }
+    },
+    {
+      "id": "guard",
+      "op": "deploy",
+      "card_x": 634,
+      "tx": 747,
+      "ty": 310,
+      "dir": "down",
+      "expect": {
+        "deploy_left": 8
+      }
+    },
+    {
+      "id": "save",
+      "op": "run",
+      "ms": 16500
+    },
+    {
+      "id": "trago",
+      "op": "deploy",
+      "tx": 845,
+      "ty": 295,
+      "dir": "down",
+      "card_x": 1080,
+      "expect": {
+        "deploy_left": 7
+      }
+    },
+    {
+      "id": "charge",
+      "op": "run",
+      "ms": 23500
+    },
+    {
+      "id": "clean",
+      "op": "skill",
+      "x": 748,
+      "y": 249,
+      "wait_ready_ms": 900
+    },
+    {
+      "id": "quiet",
+      "op": "run",
+      "ms": 33400
+    },
+    {
+      "id": "ig",
+      "op": "skill",
+      "x": 638,
+      "y": 255,
+      "wait_ready_ms": 400
+    },
+    {
+      "id": "defend",
+      "op": "run",
+      "ms": 12500
+    },
+    {
+      "id": "mantra",
+      "op": "deploy",
+      "card_x": 1380,
+      "tx": 1210,
+      "ty": 289,
+      "dir": "up",
+      "expect": {
+        "deploy_left": 6
+      },
+      "shot": "mantra"
+    },
+    {
+      "id": "prebag",
+      "op": "run",
+      "ms": 10300
+    },
+    {
+      "id": "bag",
+      "op": "deploy",
+      "card_x": 1230,
+      "tx": 1210,
+      "ty": 212,
+      "dir": "right",
+      "expect": {
+        "deploy_left": 5
+      },
+      "shot": "bag"
+    },
+    {
+      "id": "precast",
+      "op": "run",
+      "ms": 3900,
+      "sync": {
+        "cycle": 2,
+        "range": [
+          95,
+          100
+        ],
+        "target": 101.75
+      }
+    },
+    {
+      "id": "m3",
+      "op": "skill",
+      "x": 1180,
+      "y": 306,
+      "wait_ready_ms": 1200
+    },
+    {
+      "id": "inside",
+      "op": "run",
+      "ms": 2870
+    },
+    {
+      "id": "b3",
+      "op": "skill",
+      "x": 1134,
+      "y": 193,
+      "wait_ready_ms": 1400
+    },
+    {
+      "id": "contact",
+      "op": "run",
+      "ms": 810
+    },
+    {
+      "id": "release",
+      "op": "retreat",
+      "x": 1134,
+      "y": 193,
+      "expect": {}
+    },
+    {
+      "id": "walk",
+      "op": "run",
+      "ms": 4620,
+      "shot": "walk"
+    }
+  ]
+}

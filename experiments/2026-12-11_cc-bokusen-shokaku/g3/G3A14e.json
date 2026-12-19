@@ -1,0 +1,21 @@
+{
+  "trial": "G3A14e",
+  "battle": "G3A14",
+  "arguments": [
+    "--from",
+    "five"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "plan_end",
+  "last_ok": "watch",
+  "game_s": 4.16,
+  "last_seen_kills": 21,
+  "kills_at_s": 4.16,
+  "first_error": null,
+  "last_frame": 307,
+  "screen": "end.jpg",
+  "estimated_frames": [],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

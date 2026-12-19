@@ -1,0 +1,122 @@
+{
+  "rows": [
+    {
+      "video": "21-04-21",
+      "placed": 750,
+      "line_flash": 761,
+      "damage": 1787,
+      "phase": [
+        6,
+        18,
+        24
+      ],
+      "link_F": 12,
+      "after_link_F": 546
+    },
+    {
+      "video": "21-04-21",
+      "placed": 1464,
+      "line_flash": 1487,
+      "damage": 2292,
+      "phase": [
+        12,
+        24,
+        24
+      ],
+      "link_F": 12,
+      "after_link_F": 390
+    },
+    {
+      "video": "21-04-21",
+      "placed": 2052,
+      "line_flash": 2073,
+      "damage": 3072,
+      "phase": [
+        24,
+        5,
+        11
+      ],
+      "link_F": 11,
+      "after_link_F": 486
+    },
+    {
+      "video": "21-04-21",
+      "placed": 2601,
+      "line_flash": 2623,
+      "damage": 2683,
+      "phase": [
+        15,
+        27,
+        27
+      ],
+      "link_F": 12,
+      "after_link_F": 30
+    },
+    {
+      "video": "21-04-21",
+      "placed": 3153,
+      "line_flash": 3176,
+      "damage": 3236,
+      "phase": [
+        8,
+        19,
+        19
+      ],
+      "link_F": 11,
+      "after_link_F": 30
+    },
+    {
+      "video": "21-14-04",
+      "placed": 932,
+      "line_flash": 955,
+      "damage": 1015,
+      "phase": [
+        2,
+        14,
+        14
+      ],
+      "link_F": 12,
+      "after_link_F": 30
+    },
+    {
+      "video": "21-14-04",
+      "placed": 1205,
+      "line_flash": 1229,
+      "damage": 1289,
+      "phase": [
+        2,
+        14,
+        14
+      ],
+      "link_F": 12,
+      "after_link_F": 30
+    },
+    {
+      "video": "21-14-04",
+      "placed": 1466,
+      "line_flash": 1490,
+      "damage": 1550,
+      "phase": [
+        22,
+        4,
+        4
+      ],
+      "link_F": 12,
+      "after_link_F": 30
+    }
+  ],
+  "from_link": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "from_ready": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    12
+  ]
+}

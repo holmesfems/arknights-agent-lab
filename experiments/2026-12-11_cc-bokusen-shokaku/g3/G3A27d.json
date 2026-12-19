@@ -1,0 +1,29 @@
+{
+  "trial": "G3A27d",
+  "battle": "G3A27",
+  "arguments": [
+    "--from",
+    "hold_cage",
+    "--to",
+    "fish137"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "fish137",
+      125.348,
+      137.3
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "fish137",
+  "game_s": 137.3,
+  "last_seen_kills": 18,
+  "kills_at_s": 137.3,
+  "first_error": null,
+  "last_frame": 789,
+  "screen": "end.jpg",
+  "estimated_frames": [],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

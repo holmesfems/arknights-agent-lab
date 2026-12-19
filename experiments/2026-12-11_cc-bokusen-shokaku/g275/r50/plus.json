@@ -1,0 +1,2485 @@
+{
+ "C": [
+  {
+   "seed": 16,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 63,
+   "total": 71,
+   "kills": 45,
+   "life": 0,
+   "finish": null,
+   "end": 264.7,
+   "leak": [
+    {
+     "t": 264.7,
+     "id": 38,
+     "name": "浪裏玄跳",
+     "hp": 4107.5,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 44,
+   "slots": 2,
+   "n": 78,
+   "abs_error": [
+    79,
+    30,
+    5
+   ],
+   "t56": null,
+   "alive192": [
+    "トラゴーディア",
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 9,
+    "操戈": 34,
+    "浪裏玄跳": 2
+   },
+   "remaining": {
+    "浪裏玄跳": 1,
+    "操戈": 6
+   },
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    }
+   ]
+  },
+  {
+   "seed": 2000,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 52,
+   "total": 71,
+   "kills": 36,
+   "life": 0,
+   "finish": null,
+   "end": 205.7,
+   "leak": [
+    {
+     "t": 205.7,
+     "id": 34,
+     "name": "浪裏玄跳",
+     "hp": 28478.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 4,
+   "slots": 1,
+   "n": 63,
+   "abs_error": [
+    90,
+    22,
+    15
+   ],
+   "t56": null,
+   "alive192": [
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 6,
+    "操戈": 20,
+    "浪裏玄跳": 1
+   },
+   "remaining": {
+    "浪裏玄跳": 1
+   },
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    }
+   ]
+  },
+  {
+   "seed": 2001,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 52,
+   "total": 71,
+   "kills": 36,
+   "life": 0,
+   "finish": null,
+   "end": 205.7,
+   "leak": [
+    {
+     "t": 205.7,
+     "id": 34,
+     "name": "浪裏玄跳",
+     "hp": 28478.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 4,
+   "slots": 1,
+   "n": 63,
+   "abs_error": [
+    88,
+    22,
+    15
+   ],
+   "t56": null,
+   "alive192": [
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 6,
+    "操戈": 20,
+    "浪裏玄跳": 1
+   },
+   "remaining": {
+    "浪裏玄跳": 1
+   },
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    }
+   ]
+  },
+  {
+   "seed": 2002,
+   "strict": "INVALID",
+   "prefix": "INVALID",
+   "executed": 40,
+   "total": 71,
+   "kills": 25,
+   "life": 1,
+   "finish": null,
+   "end": 171.58,
+   "leak": [],
+   "errors": [
+    {
+     "t": 171.58,
+     "reason": "absent or wrong slot",
+     "action": {
+      "op": "skill",
+      "t": 171.58,
+      "name": "トラゴーディア",
+      "slot": 3
+     }
+    }
+   ],
+   "dp": 5,
+   "slots": 1,
+   "n": 49,
+   "abs_error": [
+    58,
+    22,
+    7
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 4,
+    "操戈": 12
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2003,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 52,
+   "total": 71,
+   "kills": 36,
+   "life": 0,
+   "finish": null,
+   "end": 205.7,
+   "leak": [
+    {
+     "t": 205.7,
+     "id": 34,
+     "name": "浪裏玄跳",
+     "hp": 28478.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 4,
+   "slots": 1,
+   "n": 63,
+   "abs_error": [
+    90,
+    22,
+    15
+   ],
+   "t56": null,
+   "alive192": [
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 6,
+    "操戈": 20,
+    "浪裏玄跳": 1
+   },
+   "remaining": {
+    "浪裏玄跳": 1
+   },
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    }
+   ]
+  },
+  {
+   "seed": 2004,
+   "strict": "INVALID",
+   "prefix": "INVALID",
+   "executed": 40,
+   "total": 71,
+   "kills": 26,
+   "life": 1,
+   "finish": null,
+   "end": 171.58,
+   "leak": [],
+   "errors": [
+    {
+     "t": 171.58,
+     "reason": "absent or wrong slot",
+     "action": {
+      "op": "skill",
+      "t": 171.58,
+      "name": "トラゴーディア",
+      "slot": 3
+     }
+    }
+   ],
+   "dp": 5,
+   "slots": 1,
+   "n": 49,
+   "abs_error": [
+    52,
+    22,
+    7
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 4,
+    "操戈": 12
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2005,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 52,
+   "total": 71,
+   "kills": 36,
+   "life": 0,
+   "finish": null,
+   "end": 205.7,
+   "leak": [
+    {
+     "t": 205.7,
+     "id": 34,
+     "name": "浪裏玄跳",
+     "hp": 28478.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 4,
+   "slots": 1,
+   "n": 63,
+   "abs_error": [
+    81,
+    22,
+    15
+   ],
+   "t56": null,
+   "alive192": [
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 6,
+    "操戈": 20,
+    "浪裏玄跳": 1
+   },
+   "remaining": {
+    "浪裏玄跳": 1
+   },
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    }
+   ]
+  },
+  {
+   "seed": 2006,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 32,
+   "total": 71,
+   "kills": 23,
+   "life": 0,
+   "finish": null,
+   "end": 142.95,
+   "leak": [
+    {
+     "t": 142.95,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 5816.2,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 24,
+   "slots": 0,
+   "n": 39,
+   "abs_error": [
+    19,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 4,
+    "操戈": 12
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2007,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 52,
+   "total": 71,
+   "kills": 36,
+   "life": 0,
+   "finish": null,
+   "end": 205.7,
+   "leak": [
+    {
+     "t": 205.7,
+     "id": 34,
+     "name": "浪裏玄跳",
+     "hp": 28478.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 4,
+   "slots": 1,
+   "n": 63,
+   "abs_error": [
+    96,
+    22,
+    15
+   ],
+   "t56": null,
+   "alive192": [
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 6,
+    "操戈": 20,
+    "浪裏玄跳": 1
+   },
+   "remaining": {
+    "浪裏玄跳": 1
+   },
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    }
+   ]
+  },
+  {
+   "seed": 2008,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 52,
+   "total": 71,
+   "kills": 36,
+   "life": 0,
+   "finish": null,
+   "end": 205.7,
+   "leak": [
+    {
+     "t": 205.7,
+     "id": 34,
+     "name": "浪裏玄跳",
+     "hp": 28478.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 4,
+   "slots": 1,
+   "n": 63,
+   "abs_error": [
+    90,
+    22,
+    15
+   ],
+   "t56": null,
+   "alive192": [
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 6,
+    "操戈": 20,
+    "浪裏玄跳": 1
+   },
+   "remaining": {
+    "浪裏玄跳": 1
+   },
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    }
+   ]
+  },
+  {
+   "seed": 2009,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 52,
+   "total": 71,
+   "kills": 36,
+   "life": 0,
+   "finish": null,
+   "end": 205.7,
+   "leak": [
+    {
+     "t": 205.7,
+     "id": 34,
+     "name": "浪裏玄跳",
+     "hp": 28478.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 4,
+   "slots": 1,
+   "n": 63,
+   "abs_error": [
+    88,
+    22,
+    15
+   ],
+   "t56": null,
+   "alive192": [
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 6,
+    "操戈": 20,
+    "浪裏玄跳": 1
+   },
+   "remaining": {
+    "浪裏玄跳": 1
+   },
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    }
+   ]
+  },
+  {
+   "seed": 2010,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 52,
+   "total": 71,
+   "kills": 36,
+   "life": 0,
+   "finish": null,
+   "end": 205.7,
+   "leak": [
+    {
+     "t": 205.7,
+     "id": 34,
+     "name": "浪裏玄跳",
+     "hp": 28478.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 4,
+   "slots": 1,
+   "n": 63,
+   "abs_error": [
+    82,
+    22,
+    15
+   ],
+   "t56": null,
+   "alive192": [
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 6,
+    "操戈": 20,
+    "浪裏玄跳": 1
+   },
+   "remaining": {
+    "浪裏玄跳": 1
+   },
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    }
+   ]
+  },
+  {
+   "seed": 2011,
+   "strict": "INVALID",
+   "prefix": "VICTORY",
+   "executed": 69,
+   "total": 71,
+   "kills": 57,
+   "life": 1,
+   "finish": 297.9,
+   "end": 297.9,
+   "leak": [],
+   "errors": [
+    {
+     "t": 299.36,
+     "reason": "operation after clear",
+     "action": {
+      "op": "retreat",
+      "t": 299.36,
+      "name": "サイラッハ"
+     }
+    }
+   ],
+   "dp": 23,
+   "slots": 0,
+   "n": 87,
+   "abs_error": [
+    99,
+    39,
+    5
+   ],
+   "t56": 296.5,
+   "alive192": [
+    "トラゴーディア",
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 9,
+    "操戈": 34,
+    "浪裏玄跳": 2
+   },
+   "remaining": {},
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    }
+   ]
+  },
+  {
+   "seed": 2012,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 52,
+   "total": 71,
+   "kills": 36,
+   "life": 0,
+   "finish": null,
+   "end": 205.7,
+   "leak": [
+    {
+     "t": 205.7,
+     "id": 34,
+     "name": "浪裏玄跳",
+     "hp": 28478.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 4,
+   "slots": 1,
+   "n": 63,
+   "abs_error": [
+    90,
+    22,
+    15
+   ],
+   "t56": null,
+   "alive192": [
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 6,
+    "操戈": 20,
+    "浪裏玄跳": 1
+   },
+   "remaining": {
+    "浪裏玄跳": 1
+   },
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    }
+   ]
+  },
+  {
+   "seed": 2013,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 32,
+   "total": 71,
+   "kills": 23,
+   "life": 0,
+   "finish": null,
+   "end": 142.9,
+   "leak": [
+    {
+     "t": 142.9,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 2646.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 24,
+   "slots": 0,
+   "n": 39,
+   "abs_error": [
+    19,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 4,
+    "操戈": 12
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2014,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 52,
+   "total": 71,
+   "kills": 36,
+   "life": 0,
+   "finish": null,
+   "end": 205.7,
+   "leak": [
+    {
+     "t": 205.7,
+     "id": 34,
+     "name": "浪裏玄跳",
+     "hp": 28478.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 4,
+   "slots": 1,
+   "n": 63,
+   "abs_error": [
+    90,
+    22,
+    15
+   ],
+   "t56": null,
+   "alive192": [
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 6,
+    "操戈": 20,
+    "浪裏玄跳": 1
+   },
+   "remaining": {
+    "浪裏玄跳": 1
+   },
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    }
+   ]
+  },
+  {
+   "seed": 2015,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 52,
+   "total": 71,
+   "kills": 36,
+   "life": 0,
+   "finish": null,
+   "end": 205.7,
+   "leak": [
+    {
+     "t": 205.7,
+     "id": 34,
+     "name": "浪裏玄跳",
+     "hp": 28478.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 4,
+   "slots": 1,
+   "n": 63,
+   "abs_error": [
+    90,
+    22,
+    15
+   ],
+   "t56": null,
+   "alive192": [
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 6,
+    "操戈": 20,
+    "浪裏玄跳": 1
+   },
+   "remaining": {
+    "浪裏玄跳": 1
+   },
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    }
+   ]
+  },
+  {
+   "seed": 2065,
+   "strict": "VICTORY",
+   "prefix": "VICTORY",
+   "executed": 71,
+   "total": 71,
+   "kills": 57,
+   "life": 1,
+   "finish": 307.95,
+   "end": 307.95,
+   "leak": [],
+   "errors": [],
+   "dp": 11,
+   "slots": 0,
+   "n": 90,
+   "abs_error": [
+    85,
+    39,
+    5
+   ],
+   "t56": 300.5,
+   "alive192": [
+    "トラゴーディア",
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 11,
+    "操戈": 42,
+    "浪裏玄跳": 3
+   },
+   "remaining": {
+    "操戈": 8,
+    "浪裏玄跳": 1
+   },
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    },
+    {
+     "t": 300.0,
+     "upper": true,
+     "frog": false
+    }
+   ]
+  },
+  {
+   "seed": 27597,
+   "strict": "VICTORY",
+   "prefix": "VICTORY",
+   "executed": 71,
+   "total": 71,
+   "kills": 57,
+   "life": 1,
+   "finish": 306.9,
+   "end": 306.9,
+   "leak": [],
+   "errors": [],
+   "dp": 5,
+   "slots": 0,
+   "n": 90,
+   "abs_error": [
+    89,
+    39,
+    5
+   ],
+   "t56": 297.7,
+   "alive192": [
+    "トラゴーディア",
+    "斬業ホシグマ"
+   ],
+   "extra": {
+    "餉事": 10,
+    "操戈": 42,
+    "浪裏玄跳": 2
+   },
+   "remaining": {
+    "操戈": 8
+   },
+   "stamps": [
+    {
+     "t": 180.0,
+     "upper": true,
+     "frog": false
+    },
+    {
+     "t": 300.0,
+     "upper": false,
+     "frog": true
+    }
+   ]
+  }
+ ],
+ "camp": [
+  {
+   "seed": 16,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 25823.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2000,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 25823.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2001,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 21,
+   "life": 0,
+   "finish": null,
+   "end": 115.9,
+   "leak": [
+    {
+     "t": 115.9,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 71561.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 43,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    16,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {
+    "操戈": 2
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2002,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 25823.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2003,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 25823.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2004,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 22336.2,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2005,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 25823.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2006,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 25823.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2007,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 22336.2,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2008,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 25823.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2009,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 25823.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2010,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 25823.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2011,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 22336.2,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2012,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 25823.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2013,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 25823.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2014,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 25823.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2015,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 25823.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 2065,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 25823.1,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  },
+  {
+   "seed": 27597,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 22,
+   "life": 0,
+   "finish": null,
+   "end": 129.5,
+   "leak": [
+    {
+     "t": 129.5,
+     "id": 18,
+     "name": "浪裏玄跳",
+     "hp": 22336.2,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 59,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    18,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {},
+   "stamps": []
+  }
+ ],
+ "C+": [
+  {
+   "seed": 16,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2000,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2001,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 28,
+   "total": 71,
+   "kills": 21,
+   "life": 0,
+   "finish": null,
+   "end": 115.9,
+   "leak": [
+    {
+     "t": 115.9,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 71561.3,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 43,
+   "slots": 0,
+   "n": 35,
+   "abs_error": [
+    16,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 14
+   },
+   "remaining": {
+    "操戈": 2
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2002,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2003,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2004,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2005,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2006,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2007,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2008,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2009,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2010,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2011,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2012,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2013,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2014,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2015,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 2065,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  },
+  {
+   "seed": 27597,
+   "strict": "DEFEAT",
+   "prefix": "DEFEAT",
+   "executed": 25,
+   "total": 71,
+   "kills": 15,
+   "life": 0,
+   "finish": null,
+   "end": 110.5,
+   "leak": [
+    {
+     "t": 110.5,
+     "id": 64,
+     "name": "操戈",
+     "hp": 6678.6,
+     "pos": [
+      4,
+      -1
+     ]
+    }
+   ],
+   "errors": [],
+   "dp": 36,
+   "slots": 0,
+   "n": 29,
+   "abs_error": [
+    14,
+    15,
+    0
+   ],
+   "t56": null,
+   "alive192": null,
+   "extra": {
+    "餉事": 3,
+    "操戈": 18
+   },
+   "remaining": {
+    "操戈": 6
+   },
+   "stamps": []
+  }
+ ],
+ "detectors_sha256": "7d7f3bb9d9354918edb91b14ce144b41294f16dbbee4a117bce047fbe715b02b"
+}

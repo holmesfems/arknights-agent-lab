@@ -1,0 +1,33 @@
+{
+  "trial": "G3A14g",
+  "battle": "G3A14",
+  "arguments": [
+    "--from",
+    "eight"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "eight",
+  "game_s": 4.17,
+  "last_seen_kills": 21,
+  "kills_at_s": 0.0,
+  "first_error": {
+    "id": "hold172",
+    "game_t": 4.17,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 307,
+  "screen": "fail_hold172.jpg",
+  "estimated_frames": [
+    [
+      "hold172",
+      247
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

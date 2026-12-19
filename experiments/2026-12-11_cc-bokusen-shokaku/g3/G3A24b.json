@@ -1,0 +1,33 @@
+{
+  "trial": "G3A24b",
+  "battle": "G3A24",
+  "arguments": [
+    "--from",
+    "below_monkey"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "below_monkey",
+  "game_s": 4.16,
+  "last_seen_kills": 22,
+  "kills_at_s": 0.0,
+  "first_error": {
+    "id": "test168",
+    "game_t": 4.16,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 308,
+  "screen": "fail_test168.jpg",
+  "estimated_frames": [
+    [
+      "test168",
+      248
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,65 @@
+{
+  "summary": "Independent fish verification across unused 30fps HD G01, water8, and run50 cross-checked against g275/shoal.py (Q) and HUMAN_RULINGS.md.",
+  "cases": [
+    {
+      "id": "F-IND-01",
+      "recording": "G01 (unused 30fps HD)",
+      "frames": "f=6470..6530 (128.0..130.0s)",
+      "observed": "Submerged fish at (4,3) -> (4,2) when (4,2) Empty",
+      "matches_Q": true,
+      "note": "Normal upward swim on open character tile."
+    },
+    {
+      "id": "F-IND-02",
+      "recording": "G01 (unused 30fps HD)",
+      "frames": "f=7470..7882 (146.63..154.34s)",
+      "observed": "Submerged Fish2 at (4,2) jumps BACKWARD to (4,3) at f=7666 (150.04s) despite NO glyph on (3,2) (only Magallan S1 drone + frozen physical fish); then at f=7870 (153.90s), while (4,2) is 100% visually EMPTY, Fish2 on (4,3) SURFACES LEFT onto (3,3) instead of jumping back up to (4,2).",
+      "matches_Q": false,
+      "counterexample_severity": "CRITICAL_MATHEMATICAL_COUNTEREXAMPLE",
+      "proof": "Because column x=2 is all HIGHLAND, every ground path from (4,2) and (4,3) to goal (4,-1) satisfies weight((4,2)) <= weight((3,3)) regardless of (3,2) or (3,1) state. Because (4,2) is visibly Empty while (3,3) is road (None), Q's tie-breaker (weight, glyph is None, order, q) MUST strictly choose (4,2) over (3,3) and can NEVER surface onto (3,3) at f=7870. Also Q ignores ally/drone occupancy on (3,2) at f=7666.",
+      "candidate_mechanisms": [
+        "Previous-tile / anti-backtrack exclusion (Fish2 just left (4,2) at 150.04s, so (4,2) is excluded on next hop at 153.90s)",
+        "No Empty-over-road priority tie-break (direction order left (3,3) beats up (4,2) on equal path weight)",
+        "Ally unit / Magallan drone occupancy on (3,2) blocks submerged fish entry at 150.04s"
+      ],
+      "evidence": [
+        "phase3_fish/G01_FIND02_superzoom_lifecycle.png",
+        "phase3_fish/G01_FIND02_micro_7572_7688.png",
+        "phase3_fish/G01_FIND02_micro_7780_7895.png",
+        "phase3_fish/G01_FIND02_before_after.png"
+      ]
+    },
+    {
+      "id": "F-IND-03",
+      "recording": "G01 (unused 30fps HD)",
+      "frames": "f=7485..7530 (147.12..148.61s)",
+      "observed": "Submerged fish on (4,3) surfaces left onto (3,3) at f=7500 (147.62s) while (4,2) is occupied by another Fish glyph (Fish2).",
+      "matches_Q": true,
+      "note": "Consistent with D02-20/21, W8-15/16, and Q."
+    },
+    {
+      "id": "F-IND-04",
+      "recording": "water8 (8fps)",
+      "frames": "f=1982..2001 (153.0..155.7s)",
+      "observed": "Submerged fish at (4,2) moves backward to (4,3) when (3,2)/(3,1) blocked.",
+      "matches_Q": true,
+      "note": "Matches Q backward detour rule."
+    },
+    {
+      "id": "F-IND-05",
+      "recording": "water8 (8fps)",
+      "frames": "f=1944..2044 (149.49..156.72s)",
+      "observed": "SELF-CORRECTION: High-resolution 3-frame strip (water8_upper_micro_1944_2044.png) confirms TWO separate upper-lane fish: (1) surfaced fish appearing at (3,0) during f=1980..1983 (152.7..155.0s) and leaking at f=2044 (156.72s), matching HUMAN_RULINGS W8-03 & W8-05; (2) trailing upper-lane fish walking (7,0)->(6,0)->(5,0) without submerging on isolated (6,0), still at (5,0) at f=2044.",
+      "matches_Q": true,
+      "note": "Confirms W8-03/W8-05 and corrects earlier GEMINI_OBSERVATION conflation; also confirms fish do NOT submerge on isolated post-mountain (6,0)."
+    },
+    {
+      "id": "F-IND-06",
+      "recording": "run50 (4fps)",
+      "frames": "f=670..685 (~108..112s)",
+      "observed": "Fish reaches checkpoint (5,3) and turns upward/left; does not enter (4,3) prematurely.",
+      "matches_Q": true,
+      "note": "Consistent with route 20/21/33 checkpoint geometry."
+    }
+  ]
+}

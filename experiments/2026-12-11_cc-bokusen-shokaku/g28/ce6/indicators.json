@@ -1,0 +1,196 @@
+{
+ "level_sha256": "7b50fd977ba7ad72eb82a3650418c90213057c1960b6ecee736d629132eb63f2",
+ "marks": [
+  {
+   "kind": "preview",
+   "fragment": 0,
+   "route": 0,
+   "nominal": 150,
+   "fragment_start": 60
+  },
+  {
+   "kind": "preview",
+   "fragment": 0,
+   "route": 1,
+   "nominal": 420,
+   "fragment_start": 60
+  },
+  {
+   "kind": "preview",
+   "fragment": 1,
+   "route": 6,
+   "nominal": 1440,
+   "fragment_start": 1200
+  },
+  {
+   "kind": "preview",
+   "fragment": 3,
+   "route": 11,
+   "nominal": 2640,
+   "fragment_start": 2550
+  },
+  {
+   "kind": "info",
+   "fragment": 4,
+   "route": 16,
+   "nominal": 3600,
+   "fragment_start": 3240
+  }
+ ],
+ "actions": [
+  [
+   [
+    90,
+    0,
+    true
+   ],
+   [
+    360,
+    1,
+    true
+   ],
+   [
+    600,
+    2,
+    true
+   ],
+   [
+    600,
+    3,
+    true
+   ]
+  ],
+  [
+   [
+    0,
+    4,
+    true
+   ],
+   [
+    90,
+    5,
+    true
+   ],
+   [
+    240,
+    6,
+    true
+   ]
+  ],
+  [
+   [
+    0,
+    7,
+    true
+   ],
+   [
+    0,
+    8,
+    true
+   ]
+  ],
+  [
+   [
+    0,
+    9,
+    true
+   ],
+   [
+    0,
+    10,
+    true
+   ],
+   [
+    90,
+    11,
+    true
+   ]
+  ],
+  [
+   [
+    0,
+    12,
+    true
+   ],
+   [
+    30,
+    13,
+    true
+   ],
+   [
+    180,
+    14,
+    true
+   ],
+   [
+    210,
+    15,
+    true
+   ],
+   [
+    360,
+    16,
+    false
+   ],
+   [
+    360,
+    17,
+    true
+   ],
+   [
+    0,
+    18,
+    true
+   ]
+  ],
+  [
+   [
+    0,
+    19,
+    true
+   ],
+   [
+    0,
+    20,
+    true
+   ],
+   [
+    0,
+    21,
+    true
+   ]
+  ],
+  [
+   [
+    0,
+    22,
+    true
+   ],
+   [
+    0,
+    23,
+    true
+   ],
+   [
+    360,
+    24,
+    true
+   ],
+   [
+    360,
+    25,
+    true
+   ],
+   [
+    180,
+    26,
+    true
+   ],
+   [
+    180,
+    27,
+    true
+   ]
+  ]
+ ]
+}

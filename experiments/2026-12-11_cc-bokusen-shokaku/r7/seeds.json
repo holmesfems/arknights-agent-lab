@@ -1,0 +1,441 @@
+{
+ "G3A14": {
+  "pull": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(0, None)": 16
+   },
+   "occupants": {
+    "[]": 16
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 0,
+   "target_sequences": 4,
+   "targets_only": 4,
+   "trag_only": 1,
+   "captures": 1,
+   "strict_stops": {
+    "148.1": 2,
+    "147.77": 2,
+    "148.07": 1,
+    "148.03": 3,
+    "147.9": 2,
+    "147.8": 1,
+    "148.17": 1,
+    "148.23": 2,
+    "148.0": 1,
+    "147.83": 1
+   }
+  },
+  "retain": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(0, None)": 16
+   },
+   "occupants": {
+    "[]": 16
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 0,
+   "target_sequences": 2,
+   "targets_only": 2,
+   "trag_only": 2,
+   "captures": 1,
+   "strict_stops": {
+    "148.1": 10,
+    "149.52": 6
+   }
+  },
+  "both": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(0, None)": 16
+   },
+   "occupants": {
+    "[]": 16
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 0,
+   "target_sequences": 8,
+   "targets_only": 8,
+   "trag_only": 2,
+   "captures": 1,
+   "strict_stops": {
+    "148.1": 1,
+    "149.52": 6,
+    "148.07": 1,
+    "148.03": 3,
+    "147.9": 2,
+    "147.8": 1,
+    "148.23": 1,
+    "148.0": 1
+   }
+  }
+ },
+ "G3A15": {
+  "pull": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(0, None)": 16
+   },
+   "occupants": {
+    "[]": 16
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 0,
+   "target_sequences": 4,
+   "targets_only": 4,
+   "trag_only": 2,
+   "captures": 1,
+   "strict_stops": {
+    "119.66": 16
+   }
+  },
+  "retain": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(0, None)": 16
+   },
+   "occupants": {
+    "[]": 16
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 0,
+   "target_sequences": 1,
+   "targets_only": 1,
+   "trag_only": 1,
+   "captures": 1,
+   "strict_stops": {
+    "119.66": 16
+   }
+  },
+  "both": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(0, None)": 16
+   },
+   "occupants": {
+    "[]": 16
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 0,
+   "target_sequences": 4,
+   "targets_only": 4,
+   "trag_only": 2,
+   "captures": 1,
+   "strict_stops": {
+    "119.66": 16
+   }
+  }
+ },
+ "G3A16": {
+  "pull": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(3, 2)": 12,
+    "(3, 1)": 4
+   },
+   "occupants": {
+    "[(7, '挟潮・来'), (9, '挟潮・来'), (11, '挟潮・来')]": 16
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 6,
+   "target_sequences": 6,
+   "targets_only": 5,
+   "trag_only": 2,
+   "captures": 2,
+   "strict_stops": {
+    "137.67": 6,
+    "137.63": 7,
+    "137.4": 2,
+    "137.37": 1
+   }
+  },
+  "retain": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(3, 2)": 16
+   },
+   "occupants": {
+    "[(7, '挟潮・来'), (9, '挟潮・来'), (11, '挟潮・来')]": 16
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 0,
+   "target_sequences": 2,
+   "targets_only": 2,
+   "trag_only": 1,
+   "captures": 2,
+   "strict_stops": {
+    "137.67": 11,
+    "137.63": 5
+   }
+  },
+  "both": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(3, 2)": 11,
+    "(3, 1)": 5
+   },
+   "occupants": {
+    "[(7, '挟潮・来'), (9, '挟潮・来'), (11, '挟潮・来')]": 16
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 7,
+   "target_sequences": 9,
+   "targets_only": 8,
+   "trag_only": 2,
+   "captures": 4,
+   "strict_stops": {
+    "137.67": 7,
+    "137.63": 5,
+    "137.4": 3,
+    "137.37": 1
+   }
+  }
+ },
+ "G3A18": {
+  "pull": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(3, 2)": 8,
+    "(3, 1)": 8
+   },
+   "occupants": {
+    "[(7, '挟潮・来'), (9, '挟潮・来'), (11, '挟潮・来')]": 16
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 8,
+   "target_sequences": 6,
+   "targets_only": 5,
+   "trag_only": 2,
+   "captures": 3,
+   "strict_stops": {
+    "137.67": 6,
+    "137.63": 8,
+    "137.37": 1,
+    "137.4": 1
+   }
+  },
+  "retain": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(3, 2)": 11,
+    "(0, None)": 5
+   },
+   "occupants": {
+    "[(7, '挟潮・来'), (9, '挟潮・来'), (11, '挟潮・来')]": 11,
+    "[]": 5
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 0,
+   "target_sequences": 2,
+   "targets_only": 2,
+   "trag_only": 2,
+   "captures": 2,
+   "strict_stops": {
+    "137.67": 11,
+    "119.66": 5
+   }
+  },
+  "both": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(3, 2)": 7,
+    "(0, None)": 3,
+    "(3, 1)": 6
+   },
+   "occupants": {
+    "[(7, '挟潮・来'), (9, '挟潮・来'), (11, '挟潮・来')]": 13,
+    "[]": 3
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 6,
+   "target_sequences": 8,
+   "targets_only": 8,
+   "trag_only": 3,
+   "captures": 4,
+   "strict_stops": {
+    "137.67": 6,
+    "119.66": 3,
+    "137.37": 1,
+    "137.63": 5,
+    "137.4": 1
+   }
+  }
+ },
+ "G3A19": {
+  "pull": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(3, 2)": 8,
+    "(3, 1)": 8
+   },
+   "occupants": {
+    "[(7, '挟潮・来'), (9, '挟潮・来'), (11, '挟潮・来')]": 16
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 8,
+   "target_sequences": 6,
+   "targets_only": 5,
+   "trag_only": 2,
+   "captures": 3,
+   "strict_stops": {
+    "137.67": 6,
+    "137.63": 8,
+    "137.37": 1,
+    "137.4": 1
+   }
+  },
+  "retain": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(3, 2)": 11,
+    "(0, None)": 5
+   },
+   "occupants": {
+    "[(7, '挟潮・来'), (9, '挟潮・来'), (11, '挟潮・来')]": 11,
+    "[]": 5
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 0,
+   "target_sequences": 2,
+   "targets_only": 2,
+   "trag_only": 2,
+   "captures": 2,
+   "strict_stops": {
+    "137.67": 11,
+    "119.66": 5
+   }
+  },
+  "both": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(3, 2)": 7,
+    "(0, None)": 3,
+    "(3, 1)": 6
+   },
+   "occupants": {
+    "[(7, '挟潮・来'), (9, '挟潮・来'), (11, '挟潮・来')]": 13,
+    "[]": 3
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 6,
+   "target_sequences": 7,
+   "targets_only": 7,
+   "trag_only": 3,
+   "captures": 4,
+   "strict_stops": {
+    "137.67": 6,
+    "119.66": 3,
+    "137.37": 1,
+    "137.63": 5,
+    "137.4": 1
+   }
+  }
+ },
+ "G3A20": {
+  "pull": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(3, 2)": 8,
+    "(3, 1)": 8
+   },
+   "occupants": {
+    "[(7, '挟潮・来'), (9, '挟潮・来'), (11, '挟潮・来')]": 16
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 8,
+   "target_sequences": 6,
+   "targets_only": 5,
+   "trag_only": 2,
+   "captures": 3,
+   "strict_stops": {
+    "137.67": 6,
+    "137.63": 8,
+    "137.37": 1,
+    "137.4": 1
+   }
+  },
+  "retain": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(3, 2)": 11,
+    "(0, None)": 5
+   },
+   "occupants": {
+    "[(7, '挟潮・来'), (9, '挟潮・来'), (11, '挟潮・来')]": 11,
+    "[]": 5
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 0,
+   "target_sequences": 2,
+   "targets_only": 2,
+   "trag_only": 2,
+   "captures": 2,
+   "strict_stops": {
+    "137.67": 11,
+    "119.66": 5
+   }
+  },
+  "both": {
+   "n": 16,
+   "reached": 16,
+   "blk_hp": {
+    "(3, 2)": 6,
+    "(0, None)": 4,
+    "(3, 1)": 6
+   },
+   "occupants": {
+    "[(7, '挟潮・来'), (9, '挟潮・来'), (11, '挟潮・来')]": 12,
+    "[]": 4
+   },
+   "matched": 0,
+   "d_empty": 0,
+   "at117": 6,
+   "target_sequences": 9,
+   "targets_only": 9,
+   "trag_only": 3,
+   "captures": 4,
+   "strict_stops": {
+    "137.67": 5,
+    "137.63": 6,
+    "119.66": 4,
+    "137.37": 1
+   }
+  }
+ }
+}

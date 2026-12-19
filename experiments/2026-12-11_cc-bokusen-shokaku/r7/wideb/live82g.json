@@ -1,0 +1,61 @@
+{
+  "name": "astra-seven-live",
+  "steps": [
+    {
+      "id": "gate_first",
+      "op": "device",
+      "card_x": 1085,
+      "tx": 1126,
+      "ty": 210,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "shot": "east_pair"
+    },
+    {
+      "id": "next_slot",
+      "op": "run",
+      "ms": 4800,
+      "sync": {
+        "cycle": 4,
+        "range": [
+          162.4,
+          163.45
+        ],
+        "target": 167.7
+      },
+      "shot": "frame_next_slot"
+    },
+    {
+      "id": "gate_second",
+      "op": "device",
+      "card_x": 1085,
+      "tx": 762,
+      "ty": 209,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "shot": "gate_second"
+    },
+    {
+      "id": "to_trago3",
+      "op": "run",
+      "ms": 8590,
+      "sync": {
+        "cycle": 4,
+        "range": [
+          166.25,
+          175.1
+        ],
+        "target": 175.39
+      },
+      "shot": "frame_to_trago3"
+    },
+    {
+      "id": "trago3",
+      "op": "skill",
+      "x": 748,
+      "y": 249,
+      "wait_ready_ms": 2500,
+      "shot": "trace_trago3"
+    }
+  ]
+}

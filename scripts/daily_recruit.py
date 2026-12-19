@@ -7,7 +7,7 @@
    - pick the best guaranteed combination, or
    - refresh the tags while 联络次数 lasts (free), or
    - recruit with no tags.
-   Time is always 09:00:00 (hour ▼ once from 01 wraps to 09; verified on screen).
+   JP robot pickups use 03:50 before refreshing. Otherwise use 09:00.
 3. A slot showing 高级资深干员 / 上級エリート (possible ★6), or with a tag that cannot
    be read, is left alone for the user.
 
@@ -80,6 +80,8 @@ REGIONS = {
 }
 CN = REGIONS["cn"]
 TOP_TAG = CN.top_tag
+GALLUS2 = "GALLUS²"
+PU_OPERATORS = [GALLUS2]  # JP ★1 robots, in preference order. [] disables pickups.
 
 TAP = {
     "home_recruit": (1295, 640),
@@ -87,6 +89,8 @@ TAP = {
     "center": (800, 450),  # gap between the slot cards on the list; also taps through the result
     "skip": (1530, 55),
     "hour_down": (562, 370),
+    "hour_up": (562, 185),
+    "minute_down": (770, 370),
     "refresh": (1212, 510),
     "refresh_ok": (1053, 618),
     "confirm": (1222, 727),
@@ -137,11 +141,52 @@ def best_combo(combos: Sequence[tuple[list[str], list[int]]], min_star: int = 4)
     return tags, star
 
 
-def query_combos(tags: Sequence[str], region: Region = CN) -> list[tuple[list[str], list[int]]]:
+@dataclass
+class Options:
+    combos: list[tuple[list[str], list[int]]]
+    pickup: tuple[list[str], str] | None = None
+
+
+def query_options(tags: Sequence[str], region: Region = CN) -> Options:
     from recruit_api import query_tags
 
-    combos = parse_reply(query_tags([region.to_api(t) for t in tags]).get("reply", ""))
-    return [([region.from_api(n) for n in names], stars) for names, stars in combos]
+    targets = PU_OPERATORS if region.name == "jp" else []
+    # The API accepts full JP class names, but shortens them in its reply.
+    reply = query_tags(list(tags), pickup_operators=targets)["reply"]
+    options = Options([])
+    candidates = []
+    lines = reply.splitlines() + [""]
+    for line, detail in zip(lines, lines[1:]):
+        for names, stars in parse_reply(line):
+            combo = [region.from_api(n) for n in names]
+            options.combos.append((combo, stars))
+            if 1 not in stars or not targets:
+                continue
+            # Mixed pools show e.g. GALLUS²(他★1が3人). Robot-only pools list names.
+            robots = re.sub(r"\(他★1が\d+人\)", "", detail).split(", ")
+            extra = re.search(r"他★1が(\d+)人", detail)
+            count = len(robots) + (int(extra[1]) if extra else 0)
+            for priority, target in enumerate(targets):
+                if target in robots:
+                    candidates.append((priority, stars != [1], count, len(combo), combo, target))
+    if candidates:
+        *_, combo, target = min(candidates)
+        options.pickup = combo, target
+    return options
+
+
+def choose(options: Options, region: Region) -> tuple[list[str], int | None, str | None] | None:
+    combos = options.combos
+    if region.name == "jp":
+        # ★1/2 in pickup replies cannot appear at nine hours.
+        combos = [(tags, [s for s in stars if s >= 3]) for tags, stars in combos if max(stars) >= 3]
+    regular = best_combo(combos)
+    if regular:
+        return *regular, None
+    if options.pickup:
+        tags, target = options.pickup
+        return tags, None, target
+    return None
 
 
 def tag_selected(bgr: np.ndarray, box: tuple[int, int, int, int]) -> bool:
@@ -160,6 +205,8 @@ class SlotReport:
     tags: list[str | None] = field(default_factory=list)
     chosen: list[str] = field(default_factory=list)
     guaranteed: int | None = None
+    pickup: str | None = None
+    duration: str | None = None
     refreshes: int = 0
     note: str = ""
 
@@ -182,7 +229,7 @@ class DailyRecruit(ScreenRunner):
                  template_dir: Path | None = None, **kw: Any) -> None:
         super().__init__(be, ocr, detector, save_dir, **kw)
         self.region = region
-        self.combos = combos or (lambda tags: query_combos(tags, region))
+        self.options = (lambda tags: Options(combos(tags))) if combos else (lambda tags: query_options(tags, region))
         template_dir = template_dir or region.template_dir
         meta = json.loads((template_dir / "templates.json").read_text(encoding="utf-8"))
         self.rel = meta["search"]
@@ -273,7 +320,7 @@ class DailyRecruit(ScreenRunner):
                 return rep
             known = [t for t in tags if t]
             try:
-                choice = best_combo(self.combos(known)) if known else None
+                choice = choose(self.options(known), self.region)
             except Exception as e:  # noqa: BLE001  (network): no refresh on a guess
                 rep.note = f"recruit API failed: {type(e).__name__}"
                 choice = None
@@ -288,12 +335,37 @@ class DailyRecruit(ScreenRunner):
             self.sleep(2.0)
             rep.refreshes += 1
         if choice:
-            tags_sel, star = choice
+            tags_sel, star, rep.pickup = choice
             for t in tags_sel:
                 k = rep.tags.index(t)
                 self.tap(f"tag_{t}", ((TAG_BOXES[k][0] + TAG_BOXES[k][2]) // 2, (TAG_BOXES[k][1] + TAG_BOXES[k][3]) // 2))
                 self.sleep(0.6)
             rep.chosen, rep.guaranteed = list(tags_sel), star
+        bgr = self.set_pickup_time(i) if rep.pickup else self.set_nine_hours(i, bgr)
+        rep.duration = "03:50" if rep.pickup else "09:00"
+        sel = [rep.tags[k] for k, box in enumerate(TAG_BOXES) if tag_selected(bgr, box)]
+        if sorted(t for t in sel if t) != sorted(rep.chosen):
+            self.snapshot(bgr, f"slot{i + 1}_tags")
+            raise NeedsAttention(f"slot {i + 1}: selected {sel}, wanted {rep.chosen}")
+        self.tap_expect("confirm", ["recruit_list"], "recruit_setup", timeout_s=6)
+        rep.action = "started"
+        self.sleep(1.0)
+        return rep
+
+    def set_pickup_time(self, i: int) -> np.ndarray:
+        for key in ("hour_up", "hour_up", "minute_down"):
+            self.tap(key)
+            self.sleep(0.6)
+        bgr = self.frame()
+        boxes = [(490, 235, 640, 335), (695, 235, 837, 335)]
+        readings = self.ocr.read([ocr_crop(bgr, box, scale, False) for scale in (1, 2) for box in boxes])
+        digits = [re.sub(r"\s", "", t).replace("O", "0") for t in readings]
+        if not self.seen(bgr, "recruit_setup") or digits != ["03", "50"] * 2:
+            self.snapshot(bgr, f"slot{i + 1}_time")
+            raise NeedsAttention(f"slot {i + 1}: cannot verify 03:50 ({readings})")
+        return bgr
+
+    def set_nine_hours(self, i: int, bgr: np.ndarray) -> np.ndarray:
         # A refresh toast can swallow the tap. A second decrement from 09
         # would select 08, so retry only on a positively identified 01.
         for attempt in range(3):
@@ -309,14 +381,7 @@ class DailyRecruit(ScreenRunner):
         if not self.seen(bgr, "recruit_hour_09"):
             self.snapshot(bgr, f"slot{i + 1}_time")
             raise NeedsAttention(f"slot {i + 1}: time is not 09:00:00")
-        sel = [rep.tags[k] for k, box in enumerate(TAG_BOXES) if tag_selected(bgr, box)]
-        if sorted(t for t in sel if t) != sorted(rep.chosen):
-            self.snapshot(bgr, f"slot{i + 1}_tags")
-            raise NeedsAttention(f"slot {i + 1}: selected {sel}, wanted {rep.chosen}")
-        self.tap_expect("confirm", ["recruit_list"], "recruit_setup", timeout_s=6)
-        rep.action = "started"
-        self.sleep(1.0)
-        return rep
+        return bgr
 
     def run(self, refresh: bool = True, go_home: bool = True) -> RecruitResult:
         r = self.result
@@ -363,7 +428,8 @@ def main() -> None:
                                   region=region)
             if args.cmd == "read-tags":
                 tags = runner.read_tags(runner.frame())
-                print(json.dumps({"tags": tags, "combos": query_combos([t for t in tags if t], region)}, ensure_ascii=False))
+                options = query_options([t for t in tags if t], region)
+                print(json.dumps({"tags": tags, **vars(options)}, ensure_ascii=False))
                 sys.exit(0)
             res = runner.run(refresh=not args.no_refresh, go_home=not args.stay)
         out = {k: v for k, v in res.__dict__.items() if k != "slots"}

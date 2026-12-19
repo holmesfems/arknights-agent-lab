@@ -1,0 +1,48 @@
+{
+  "trial": "G3S02",
+  "battle": "G3S02",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "s040_align",
+      72.681,
+      105.8
+    ],
+    [
+      "s292_approach",
+      136.44,
+      143.85
+    ],
+    [
+      "s326_align",
+      145.697,
+      153.0
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "s608_ascalon_s3",
+  "game_s": 259.17,
+  "last_seen_kills": 46,
+  "kills_at_s": 252.28,
+  "first_error": {
+    "id": "s644_wait",
+    "game_t": 259.17,
+    "error": "battle exited during wait",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 11743,
+  "screen": "fail_s644_wait.jpg",
+  "estimated_frames": [
+    [
+      "s644_wait",
+      11683
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

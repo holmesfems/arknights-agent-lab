@@ -1,0 +1,123 @@
+{
+ "steps": [
+  {
+   "id": "myrtle2",
+   "op": "deploy",
+   "card_x": 358,
+   "tx": 1140,
+   "ty": 450,
+   "dir": "right"
+  },
+  {
+   "id": "flag2",
+   "op": "skill",
+   "x": 1081,
+   "y": 446
+  },
+  {
+   "id": "printed_flag",
+   "op": "shot",
+   "name": "printed_flag"
+  },
+  {
+   "id": "aim_credit",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 139.35,
+    "range": [
+     134,
+     138.99
+    ]
+   }
+  },
+  {
+   "id": "mantra_ready",
+   "op": "shot",
+   "name": "mantra_ready"
+  },
+  {
+   "id": "mantra_ret",
+   "op": "retreat",
+   "x": 958,
+   "y": 356
+  },
+  {
+   "id": "ethan_hand",
+   "op": "shot",
+   "name": "ethan_hand"
+  },
+  {
+   "id": "ethan_credit",
+   "op": "until",
+   "cost": 12,
+   "timeout": 1.6
+  },
+  {
+   "id": "ethan",
+   "op": "deploy",
+   "card_x": 796,
+   "tx": 936,
+   "ty": 222,
+   "dir": "right"
+  },
+  {
+   "id": "ethan_in",
+   "op": "shot",
+   "name": "ethan_in"
+  },
+  {
+   "id": "stamp4",
+   "op": "run",
+   "ms": 3940
+  },
+  {
+   "id": "field4",
+   "op": "shot",
+   "name": "field4"
+  },
+  {
+   "id": "flag_end",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 144.47,
+    "range": [
+     142.3,
+     144.39
+    ]
+   }
+  },
+  {
+   "id": "flag_ret",
+   "op": "retreat",
+   "x": 1088,
+   "y": 452
+  },
+  {
+   "id": "next_hand",
+   "op": "shot",
+   "name": "next_hand"
+  },
+  {
+   "id": "fish",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 4,
+    "target": 149.83,
+    "range": [
+     144.2,
+     149.5
+    ]
+   }
+  },
+  {
+   "id": "fish_top",
+   "op": "shot",
+   "name": "fish_top"
+  }
+ ]
+}

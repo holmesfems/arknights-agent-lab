@@ -1,0 +1,98 @@
+{
+ "steps": [
+  {
+   "id": "asc3",
+   "op": "skill",
+   "x": 956,
+   "y": 264
+  },
+  {
+   "id": "asc_early",
+   "op": "shot",
+   "name": "asc_early"
+  },
+  {
+   "id": "closure6",
+   "op": "until",
+   "cost": 6,
+   "timeout": 1.5
+  },
+  {
+   "id": "closure_out2",
+   "op": "retreat",
+   "x": 954,
+   "y": 350
+  },
+  {
+   "id": "ines_hand",
+   "op": "shot",
+   "name": "ines_hand"
+  },
+  {
+   "id": "closure_credit",
+   "op": "until",
+   "cost": 16,
+   "timeout": 0.12
+  },
+  {
+   "id": "ines2",
+   "op": "deploy",
+   "card_x": 334,
+   "tx": 747,
+   "ty": 227,
+   "dir": "right"
+  },
+  {
+   "id": "ines2_pl",
+   "op": "shot",
+   "name": "ines2_pl"
+  },
+  {
+   "id": "ines5",
+   "op": "skill",
+   "x": 645,
+   "y": 191
+  },
+  {
+   "id": "alive_core",
+   "op": "shot",
+   "name": "alive_core"
+  },
+  {
+   "id": "ref_asc",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 200.69,
+    "range": [
+     189.35,
+     200.6
+    ]
+   }
+  },
+  {
+   "id": "after_asc",
+   "op": "shot",
+   "name": "after_asc"
+  },
+  {
+   "id": "decide_knife",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 208.91,
+    "range": [
+     200.1,
+     208.82
+    ]
+   }
+  },
+  {
+   "id": "read_cards",
+   "op": "shot",
+   "name": "read_cards"
+  }
+ ]
+}

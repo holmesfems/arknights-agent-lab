@@ -1,0 +1,1004 @@
+{
+ "contract": "seven",
+ "mode": "observed",
+ "source": "E05",
+ "events": [
+  {
+   "t": 0.0,
+   "op": "deploy",
+   "name": "クロージャ",
+   "pos": [
+    2,
+    3
+   ],
+   "cost": 15,
+   "facing": "up"
+  },
+  {
+   "t": 0.0,
+   "op": "anchor",
+   "dp": -5,
+   "step": "closure"
+  },
+  {
+   "t": 0.0,
+   "op": "anchor",
+   "dp": -5,
+   "step": "center"
+  },
+  {
+   "t": 0.14,
+   "op": "anchor",
+   "dp": -5,
+   "step": "charge"
+  },
+  {
+   "t": 0.26,
+   "op": "skill",
+   "name": "クロージャ",
+   "slot": 2
+  },
+  {
+   "t": 0.26,
+   "op": "anchor",
+   "dp": -5,
+   "step": "closure_s2"
+  },
+  {
+   "t": 0.71,
+   "op": "anchor",
+   "dp": 5,
+   "step": "income"
+  },
+  {
+   "t": 2.64,
+   "op": "anchor",
+   "dp": 6,
+   "step": "pipe_dp"
+  },
+  {
+   "t": 2.64,
+   "op": "deploy",
+   "name": "バグパイプ",
+   "pos": [
+    3,
+    0
+   ],
+   "cost": 11,
+   "facing": "up"
+  },
+  {
+   "t": 2.64,
+   "op": "anchor",
+   "dp": -5,
+   "step": "pipe"
+  },
+  {
+   "t": 2.99,
+   "op": "anchor",
+   "dp": 0,
+   "step": "refund"
+  },
+  {
+   "t": 3.1,
+   "op": "retreat",
+   "name": "バグパイプ",
+   "refund": 11
+  },
+  {
+   "t": 3.1,
+   "op": "anchor",
+   "dp": 11,
+   "step": "withdraw_pipe"
+  },
+  {
+   "t": 3.1,
+   "op": "deploy",
+   "name": "イネス",
+   "pos": [
+    3,
+    0
+   ],
+   "cost": 9,
+   "facing": "down"
+  },
+  {
+   "t": 3.1,
+   "op": "anchor",
+   "dp": 0,
+   "step": "ines"
+  },
+  {
+   "t": 12.31,
+   "op": "anchor",
+   "dp": 11,
+   "step": "charge_ines"
+  },
+  {
+   "t": 12.42,
+   "op": "skill",
+   "name": "イネス",
+   "slot": 2
+  },
+  {
+   "t": 12.42,
+   "op": "anchor",
+   "dp": 11,
+   "step": "ines_s2"
+  },
+  {
+   "t": 15.83,
+   "op": "anchor",
+   "dp": 15,
+   "step": "wang_dp"
+  },
+  {
+   "t": 15.83,
+   "op": "deploy",
+   "name": "ウァン",
+   "pos": [
+    1,
+    1
+   ],
+   "cost": 20,
+   "facing": "right"
+  },
+  {
+   "t": 15.83,
+   "op": "anchor",
+   "dp": -5,
+   "step": "wang"
+  },
+  {
+   "t": 15.97,
+   "op": "anchor",
+   "dp": 3,
+   "step": "recover"
+  },
+  {
+   "t": 17.71,
+   "op": "anchor",
+   "dp": 7,
+   "step": "income2"
+  },
+  {
+   "t": 18.91,
+   "op": "anchor",
+   "dp": 10,
+   "step": "trago_dp"
+  },
+  {
+   "t": 18.91,
+   "op": "deploy",
+   "name": "トラゴーディア",
+   "pos": [
+    4,
+    1
+   ],
+   "cost": 15,
+   "facing": "right"
+  },
+  {
+   "t": 18.91,
+   "op": "anchor",
+   "dp": -5,
+   "step": "trago"
+  },
+  {
+   "t": 20.68,
+   "op": "anchor",
+   "dp": -3,
+   "step": "gain"
+  },
+  {
+   "t": 20.68,
+   "op": "anchor",
+   "dp": -5,
+   "step": "stone"
+  },
+  {
+   "t": 22.23,
+   "op": "anchor",
+   "dp": -4,
+   "step": "after_print"
+  },
+  {
+   "t": 24.83,
+   "op": "anchor",
+   "dp": 0,
+   "step": "wait2"
+  },
+  {
+   "t": 24.83,
+   "op": "anchor",
+   "dp": -2,
+   "step": "stone2"
+  },
+  {
+   "t": 28.88,
+   "op": "anchor",
+   "dp": 1,
+   "step": "gap3"
+  },
+  {
+   "t": 28.88,
+   "op": "anchor",
+   "dp": -1,
+   "step": "stone3"
+  },
+  {
+   "t": 32.93,
+   "op": "anchor",
+   "dp": 0,
+   "step": "gap4"
+  },
+  {
+   "t": 32.93,
+   "op": "anchor",
+   "dp": -2,
+   "step": "stone4"
+  },
+  {
+   "t": 34.73,
+   "op": "anchor",
+   "dp": -1,
+   "step": "before_trago"
+  },
+  {
+   "t": 34.84,
+   "op": "skill",
+   "name": "トラゴーディア",
+   "slot": 3
+  },
+  {
+   "t": 34.84,
+   "op": "anchor",
+   "dp": -1,
+   "step": "trago_s3"
+  },
+  {
+   "t": 37.1,
+   "op": "anchor",
+   "dp": -1,
+   "step": "gap5"
+  },
+  {
+   "t": 37.1,
+   "op": "anchor",
+   "dp": -3,
+   "step": "stone5"
+  },
+  {
+   "t": 41.15,
+   "op": "anchor",
+   "dp": -3,
+   "step": "gap6"
+  },
+  {
+   "t": 41.15,
+   "op": "anchor",
+   "dp": -5,
+   "step": "stone6"
+  },
+  {
+   "t": 46.3,
+   "op": "anchor",
+   "dp": -4,
+   "step": "blast"
+  },
+  {
+   "t": 46.41,
+   "op": "skill",
+   "name": "イネス",
+   "slot": 2
+  },
+  {
+   "t": 46.41,
+   "op": "anchor",
+   "dp": -4,
+   "step": "ines_again"
+  },
+  {
+   "t": 48.59,
+   "op": "anchor",
+   "dp": -2,
+   "step": "post_birds"
+  },
+  {
+   "t": 50.36,
+   "op": "anchor",
+   "dp": 1,
+   "step": "pre_stone"
+  },
+  {
+   "t": 50.64,
+   "op": "anchor",
+   "dp": 2,
+   "step": "stone_dp"
+  },
+  {
+   "t": 50.64,
+   "op": "anchor",
+   "dp": 0,
+   "step": "horse_start"
+  },
+  {
+   "t": 57.94,
+   "op": "anchor",
+   "dp": 14,
+   "step": "mag_dp"
+  },
+  {
+   "t": 57.94,
+   "op": "deploy",
+   "name": "スズラン",
+   "pos": [
+    2,
+    2
+   ],
+   "cost": 15,
+   "facing": "right"
+  },
+  {
+   "t": 57.94,
+   "op": "anchor",
+   "dp": -1,
+   "step": "mag"
+  },
+  {
+   "t": 60.5,
+   "op": "anchor",
+   "dp": 0,
+   "step": "to59"
+  },
+  {
+   "t": 62.41,
+   "op": "anchor",
+   "dp": 1,
+   "step": "stamp60"
+  },
+  {
+   "t": 70.86,
+   "op": "anchor",
+   "dp": 8,
+   "step": "pre_closure"
+  },
+  {
+   "t": 70.97,
+   "op": "skill",
+   "name": "クロージャ",
+   "slot": 2
+  },
+  {
+   "t": 70.97,
+   "op": "anchor",
+   "dp": 8,
+   "step": "closure_again"
+  },
+  {
+   "t": 75.85,
+   "op": "anchor",
+   "dp": 21,
+   "step": "align_mag"
+  },
+  {
+   "t": 78.91,
+   "op": "skill",
+   "name": "イネス",
+   "slot": 2
+  },
+  {
+   "t": 78.91,
+   "op": "anchor",
+   "dp": 23,
+   "step": "ines3"
+  },
+  {
+   "t": 79.71,
+   "op": "anchor",
+   "dp": 24,
+   "step": "mag_wait"
+  },
+  {
+   "t": 79.82,
+   "op": "skill",
+   "name": "スズラン",
+   "slot": 3
+  },
+  {
+   "t": 79.82,
+   "op": "anchor",
+   "dp": 25,
+   "step": "mag_s1"
+  },
+  {
+   "t": 85.28,
+   "op": "anchor",
+   "dp": 35,
+   "step": "mantra_dp"
+  },
+  {
+   "t": 85.28,
+   "op": "deploy",
+   "name": "マントラ",
+   "pos": [
+    2,
+    1
+   ],
+   "cost": 40,
+   "facing": "right"
+  },
+  {
+   "t": 85.28,
+   "op": "anchor",
+   "dp": -5,
+   "step": "mantra"
+  },
+  {
+   "t": 87.14,
+   "op": "anchor",
+   "dp": 16,
+   "step": "to_knife"
+  },
+  {
+   "t": 87.14,
+   "op": "anchor",
+   "dp": 16,
+   "step": "knife_dp"
+  },
+  {
+   "t": 87.14,
+   "op": "anchor",
+   "dp": -4,
+   "step": "knife"
+  },
+  {
+   "t": 88.64,
+   "op": "anchor",
+   "dp": -1,
+   "step": "harvest"
+  },
+  {
+   "t": 88.64,
+   "op": "anchor",
+   "dp": -1,
+   "step": "mountain"
+  },
+  {
+   "t": 93.59,
+   "op": "anchor",
+   "dp": 8,
+   "step": "charge_mantra"
+  },
+  {
+   "t": 94.28,
+   "op": "skill",
+   "name": "マントラ",
+   "slot": 3
+  },
+  {
+   "t": 94.28,
+   "op": "anchor",
+   "dp": 8,
+   "step": "mantra_s3"
+  },
+  {
+   "t": 98.2,
+   "op": "anchor",
+   "dp": 11,
+   "step": "check95"
+  },
+  {
+   "t": 99.7,
+   "op": "retreat",
+   "name": "イネス",
+   "refund": 0,
+   "source": "absence observed by this checkpoint"
+  },
+  {
+   "t": 99.7,
+   "op": "anchor",
+   "dp": 13,
+   "step": "to107"
+  },
+  {
+   "t": 104.99,
+   "op": "anchor",
+   "dp": 15,
+   "step": "to_trago"
+  },
+  {
+   "t": 105.1,
+   "op": "skill",
+   "name": "トラゴーディア",
+   "slot": 3
+  },
+  {
+   "t": 105.1,
+   "op": "anchor",
+   "dp": 15,
+   "step": "trago_again"
+  }
+ ],
+ "glyphs": [
+  {
+   "t": 87.14,
+   "pos": [
+    0,
+    4
+   ],
+   "value": "Empty"
+  },
+  {
+   "t": 88.64,
+   "pos": [
+    6,
+    0
+   ],
+   "value": "Highland"
+  }
+ ],
+ "observations": [
+  [
+   0.0,
+   "closure",
+   0,
+   -5,
+   8
+  ],
+  [
+   0.0,
+   "center",
+   0,
+   -5,
+   8
+  ],
+  [
+   0.14,
+   "charge",
+   0,
+   -5,
+   8
+  ],
+  [
+   0.26,
+   "closure_s2",
+   0,
+   -5,
+   8
+  ],
+  [
+   0.71,
+   "income",
+   0,
+   5,
+   8
+  ],
+  [
+   2.64,
+   "pipe_dp",
+   0,
+   6,
+   8
+  ],
+  [
+   2.64,
+   "pipe",
+   0,
+   -5,
+   7
+  ],
+  [
+   2.99,
+   "refund",
+   0,
+   0,
+   7
+  ],
+  [
+   3.1,
+   "withdraw_pipe",
+   0,
+   11,
+   8
+  ],
+  [
+   3.1,
+   "ines",
+   0,
+   0,
+   7
+  ],
+  [
+   12.31,
+   "charge_ines",
+   0,
+   11,
+   7
+  ],
+  [
+   12.42,
+   "ines_s2",
+   0,
+   11,
+   7
+  ],
+  [
+   15.83,
+   "wang_dp",
+   0,
+   15,
+   7
+  ],
+  [
+   15.83,
+   "wang",
+   0,
+   -5,
+   6
+  ],
+  [
+   15.97,
+   "recover",
+   0,
+   3,
+   6
+  ],
+  [
+   17.71,
+   "income2",
+   0,
+   7,
+   6
+  ],
+  [
+   18.91,
+   "trago_dp",
+   0,
+   10,
+   6
+  ],
+  [
+   18.91,
+   "trago",
+   0,
+   -5,
+   5
+  ],
+  [
+   20.68,
+   "gain",
+   1,
+   -3,
+   5
+  ],
+  [
+   20.68,
+   "stone",
+   1,
+   -5,
+   5
+  ],
+  [
+   22.23,
+   "after_print",
+   1,
+   -4,
+   5
+  ],
+  [
+   24.83,
+   "wait2",
+   1,
+   0,
+   5
+  ],
+  [
+   24.83,
+   "stone2",
+   1,
+   -2,
+   5
+  ],
+  [
+   28.88,
+   "gap3",
+   1,
+   1,
+   5
+  ],
+  [
+   28.88,
+   "stone3",
+   1,
+   -1,
+   5
+  ],
+  [
+   32.93,
+   "gap4",
+   1,
+   0,
+   5
+  ],
+  [
+   32.93,
+   "stone4",
+   1,
+   -2,
+   5
+  ],
+  [
+   34.73,
+   "before_trago",
+   1,
+   -1,
+   5
+  ],
+  [
+   34.84,
+   "trago_s3",
+   1,
+   -1,
+   5
+  ],
+  [
+   37.1,
+   "gap5",
+   2,
+   -1,
+   5
+  ],
+  [
+   37.1,
+   "stone5",
+   2,
+   -3,
+   5
+  ],
+  [
+   41.15,
+   "gap6",
+   3,
+   -3,
+   5
+  ],
+  [
+   41.15,
+   "stone6",
+   3,
+   -5,
+   5
+  ],
+  [
+   46.3,
+   "blast",
+   6,
+   -4,
+   5
+  ],
+  [
+   46.41,
+   "ines_again",
+   6,
+   -4,
+   5
+  ],
+  [
+   48.59,
+   "post_birds",
+   6,
+   -2,
+   5
+  ],
+  [
+   50.36,
+   "pre_stone",
+   7,
+   1,
+   5
+  ],
+  [
+   50.64,
+   "stone_dp",
+   7,
+   2,
+   5
+  ],
+  [
+   50.64,
+   "horse_start",
+   7,
+   0,
+   5
+  ],
+  [
+   57.94,
+   "mag_dp",
+   7,
+   14,
+   5
+  ],
+  [
+   57.94,
+   "mag",
+   7,
+   -1,
+   4
+  ],
+  [
+   60.5,
+   "to59",
+   7,
+   0,
+   4
+  ],
+  [
+   62.41,
+   "stamp60",
+   7,
+   1,
+   4
+  ],
+  [
+   70.86,
+   "pre_closure",
+   8,
+   8,
+   4
+  ],
+  [
+   70.97,
+   "closure_again",
+   8,
+   8,
+   4
+  ],
+  [
+   75.85,
+   "align_mag",
+   8,
+   21,
+   4
+  ],
+  [
+   78.91,
+   "ines3",
+   8,
+   23,
+   4
+  ],
+  [
+   79.71,
+   "mag_wait",
+   8,
+   24,
+   4
+  ],
+  [
+   79.82,
+   "mag_s1",
+   8,
+   25,
+   4
+  ],
+  [
+   85.28,
+   "mantra_dp",
+   8,
+   35,
+   4
+  ],
+  [
+   85.28,
+   "mantra",
+   8,
+   -5,
+   3
+  ],
+  [
+   87.14,
+   "to_knife",
+   8,
+   16,
+   3
+  ],
+  [
+   87.14,
+   "knife_dp",
+   8,
+   16,
+   3
+  ],
+  [
+   87.14,
+   "knife",
+   8,
+   -4,
+   3
+  ],
+  [
+   88.64,
+   "harvest",
+   9,
+   -1,
+   3
+  ],
+  [
+   88.64,
+   "mountain",
+   9,
+   -1,
+   3
+  ],
+  [
+   93.59,
+   "charge_mantra",
+   9,
+   8,
+   3
+  ],
+  [
+   94.28,
+   "mantra_s3",
+   9,
+   8,
+   3
+  ],
+  [
+   98.2,
+   "check95",
+   9,
+   11,
+   3
+  ],
+  [
+   99.7,
+   "to107",
+   9,
+   13,
+   4
+  ],
+  [
+   104.99,
+   "to_trago",
+   11,
+   15,
+   4
+  ],
+  [
+   105.1,
+   "trago_again",
+   11,
+   15,
+   4
+  ]
+ ],
+ "through": 105.1,
+ "failed_check": {
+  "scene": "battle_paused",
+  "speed": "1x",
+  "cost": 16,
+  "enemies": [
+   14,
+   57
+  ],
+  "life": 1,
+  "deploy_left": 4,
+  "id": "to_horse",
+  "op": "run",
+  "game_t": 107.29,
+  "checkpoint": "trace_to_horse",
+  "error": "deploy_left expected 3, got 4"
+ },
+ "vanguard_sp": 8,
+ "loadout": {
+  "クロージャ": 2,
+  "イネス": 2,
+  "トラゴーディア": 3,
+  "スズラン": 3,
+  "マントラ": 3,
+  "ウァン": 2,
+  "バグパイプ": 3
+ }
+}

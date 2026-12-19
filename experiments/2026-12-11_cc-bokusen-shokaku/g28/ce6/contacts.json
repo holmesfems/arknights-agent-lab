@@ -1,0 +1,165 @@
+{
+ "actors": {
+  "enemy_1010_demon": [
+   {
+    "enabled": 1,
+    "layer": 9,
+    "offset": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "radius": 0.10000000149011612,
+    "scale": {
+     "x": 1.0,
+     "y": 1.0,
+     "z": 1.0
+    },
+    "trigger": true
+   },
+   {
+    "_blockVolume": 1,
+    "_delayToBorn": 0.0,
+    "_disableRenderLocateRange": 0,
+    "_ignoreBlockMode": 0,
+    "_keepMoveAnimScale": 0,
+    "_onlyDelayToBornOnTileStart": 0,
+    "_scaleMoveBySpeed": 0,
+    "_specificBlockMask": 0,
+    "_useMoveDirAsFaceDir": 0
+   },
+   {
+    "_halfBodyWidth": 0.20000000298023224
+   }
+  ],
+  "enemy_1010_demon_2": [
+   {
+    "enabled": 1,
+    "layer": 9,
+    "offset": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "radius": 0.10000000149011612,
+    "scale": {
+     "x": 1.0,
+     "y": 1.0,
+     "z": 1.0
+    },
+    "trigger": true
+   },
+   {
+    "_halfBodyWidth": 0.20000000298023224
+   },
+   {
+    "_blockVolume": 1,
+    "_delayToBorn": 0.0,
+    "_disableRenderLocateRange": 0,
+    "_ignoreBlockMode": 0,
+    "_keepMoveAnimScale": 0,
+    "_onlyDelayToBornOnTileStart": 0,
+    "_scaleMoveBySpeed": 0,
+    "_specificBlockMask": 0,
+    "_useMoveDirAsFaceDir": 0
+   }
+  ],
+  "enemy_1015_litamr_2": [
+   {
+    "enabled": 1,
+    "layer": 9,
+    "offset": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "radius": 0.10000000149011612,
+    "scale": {
+     "x": 1.0,
+     "y": 1.0,
+     "z": 1.0
+    },
+    "trigger": true
+   },
+   {
+    "_halfBodyWidth": 0.20000000298023224
+   },
+   {
+    "_blockVolume": 1,
+    "_delayToBorn": 0.0,
+    "_disableRenderLocateRange": 0,
+    "_ignoreBlockMode": 0,
+    "_keepMoveAnimScale": 0,
+    "_onlyDelayToBornOnTileStart": 0,
+    "_scaleMoveBySpeed": 0,
+    "_specificBlockMask": 0,
+    "_useMoveDirAsFaceDir": 0
+   }
+  ],
+  "enemy_1045_hammer": [
+   {
+    "enabled": 1,
+    "layer": 9,
+    "offset": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "radius": 0.10000000149011612,
+    "scale": {
+     "x": 1.0,
+     "y": 1.0,
+     "z": 1.0
+    },
+    "trigger": true
+   },
+   {
+    "_blockVolume": 1,
+    "_delayToBorn": 0.0,
+    "_disableRenderLocateRange": 0,
+    "_ignoreBlockMode": 0,
+    "_keepMoveAnimScale": 0,
+    "_onlyDelayToBornOnTileStart": 0,
+    "_scaleMoveBySpeed": 0,
+    "_specificBlockMask": 0,
+    "_useMoveDirAsFaceDir": 0
+   },
+   {
+    "_halfBodyWidth": 0.20000000298023224
+   }
+  ],
+  "enemy_1140_merhd_2": [
+   {
+    "enabled": 1,
+    "layer": 9,
+    "offset": {
+     "x": 0.0,
+     "y": 0.0
+    },
+    "radius": 0.10000000149011612,
+    "scale": {
+     "x": 1.0,
+     "y": 1.0,
+     "z": 1.0
+    },
+    "trigger": true
+   },
+   {
+    "_halfBodyWidth": 0.20000000298023224
+   },
+   {
+    "_blockVolume": 1,
+    "_delayToBorn": 0.0,
+    "_disableRenderLocateRange": 0,
+    "_ignoreBlockMode": 0,
+    "_keepMoveAnimScale": 0,
+    "_onlyDelayToBornOnTileStart": 0,
+    "_scaleMoveBySpeed": 0,
+    "_specificBlockMask": 0,
+    "_useMoveDirAsFaceDir": 0
+   }
+  ]
+ },
+ "files": {
+  "battle/enm_pfb_3.92bc89.ab": "b32ab7ce04bf7a6b3904e61edc85b2ad2fa0e6b58b469880232af84de59ff3cc",
+  "battle/enm_pfb_4.1f0648.ab": "22d52ab573a8608228f0155790ce5173106601d6bfcb8fe80d50dca6d18d7ac8",
+  "battle/enm_pfb_7.5d554c.ab": "ca24f53326abd819655b2690c813759067741187d05059e1e07249a103b4ea4b"
+ },
+ "version": "26-12-04-09-48-45-58069949"
+}

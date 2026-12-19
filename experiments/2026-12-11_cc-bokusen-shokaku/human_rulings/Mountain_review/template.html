@@ -1,0 +1,18 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>山と抜山の録画確認</title>
+<style>body{background:#10171e;color:#eff5fb;margin:16px auto;max-width:1080px;font:17px system-ui;padding:0 12px}button,select{padding:8px;border:1px solid #597085;color:white;background:#243849;border-radius:6px;font:inherit;cursor:pointer}img{width:100%;max-height:63vh;object-fit:contain;background:black}input{width:98%;accent-color:#74dac7}output{color:#8be8d6;font-variant-numeric:tabular-nums}p{margin:10px 0}small{color:#bac9d6}</style>
+<select id="trial"><option>D02</option><option>water8</option></select> <output></output>
+<p><img alt="山と抜山の拡大"></p><input aria-label="録画フレーム" type="range" min="0" value="0">
+<p><button onclick="jump(0)">先頭</button> <button onclick="jump(i-1)">← 前のコマ</button> <button id="play">再生</button> <button onclick="jump(i+1)">次のコマ →</button> <select id="rate"><option value=".25">¼速</option><option value=".5">½速</option><option value="1">等速</option></select> <button id="near">消失の約1秒前</button></p>
+<small>左右キーで1コマずつ、スペースで再生・停止。操作による一時停止も含みます。戦闘時刻は推定値です。</small>
+<script>
+const data=/*DATA*/,el=x=>document.querySelector(x),s=el('input'),p=el('#play'),t=el('#trial'),r=el('#rate');
+let i=0,timer,fps,frames;
+function show(){const [f,sec,img]=frames[i];s.value=i;el('output').textContent=' f'+f+'　戦闘 約'+Number(sec).toFixed(2)+'秒　録画 '+(f/fps).toFixed(3)+'秒　'+fps+'fps';el('img').src='data:image/webp;base64,'+img}
+function stop(){clearTimeout(timer);timer=null;p.textContent='再生'}
+function jump(n){stop();i=Math.min(frames.length-1,Math.max(0,n));show()}
+function init(){[fps,frames]=data[t.value];s.max=frames.length-1;jump(0)}
+function tick(){if(i>=frames.length-1)return stop();timer=setTimeout(()=>{i++;show();tick()},1000/fps/Number(r.value))}
+p.onclick=()=>{if(timer)return stop();if(i===frames.length-1)jump(0);p.textContent='停止';tick()};
+el('#near').onclick=()=>jump((t.value==='D02'?7716:1952)-fps-frames[0][0]);t.onchange=init;s.oninput=()=>jump(+s.value);
+document.onkeydown=e=>{if(['ArrowLeft','ArrowRight',' '].includes(e.key)){e.preventDefault();if(e.key===' ')p.click();else jump(i+(e.key==='ArrowLeft'?-1:1))}};init()
+</script></html>

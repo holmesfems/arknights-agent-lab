@@ -1,0 +1,13 @@
+{
+ "actor": "enemy_10167_tjgsfj_2",
+ "versions": [
+  "26-12-04-09-48-45-58069949",
+  "26-12-02-09-30-43_0b971b"
+ ],
+ "animations": [
+  "Black_Skill"
+ ],
+ "hz": 30,
+ "event": 20.0,
+ "length": 35.0
+}

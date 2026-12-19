@@ -1,0 +1,8317 @@
+[
+ {
+  "option": [
+   true,
+   95.8,
+   105.3,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   105.3,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 141.6,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 1
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   105.3,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 141.6,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 1
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   110,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   110,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 144.3,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   110,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 146.9,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   113,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   113,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 0,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   113,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 131.31,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 131.31,
+     "op": "device",
+     "pos": [
+      9,
+      3
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 0,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   116.2,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   116.2,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 131.31,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 131.31,
+     "op": "device",
+     "pos": [
+      9,
+      3
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 5,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   116.2,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 131.31,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 131.31,
+     "op": "device",
+     "pos": [
+      9,
+      3
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 5,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   118.6,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   118.6,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 155.2,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   118.6,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 155.1,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 85.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   105.3,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   97,
+   105.3,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 141.6,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 1
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   105.3,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 141.6,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 1
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   110,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   97,
+   110,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 144.3,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   110,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 146.9,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   113,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   97,
+   113,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 0,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   113,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 131.31,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 131.31,
+     "op": "device",
+     "pos": [
+      9,
+      3
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 0,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   116.2,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   97,
+   116.2,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 131.31,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 131.31,
+     "op": "device",
+     "pos": [
+      9,
+      3
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 5,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   116.2,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 131.31,
+    "reason": "stone unavailable",
+    "action": {
+     "t": 131.31,
+     "op": "device",
+     "pos": [
+      9,
+      3
+     ],
+     "value": "Stone",
+     "cost": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 5,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   118.6,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   97,
+   118.6,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 153.5,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   118.6,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 153.6,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 85.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   99,
+   105.3,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   99,
+   105.3,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   99,
+   105.3,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   99,
+   110,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   99,
+   110,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   99,
+   110,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   99,
+   113,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   99,
+   113,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   99,
+   113,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   99,
+   116.2,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   99,
+   116.2,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   99,
+   116.2,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   99,
+   118.6,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   99,
+   118.6,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   99,
+   118.6,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   105.3,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   105.3,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   105.3,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   110,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   110,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   110,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   113,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   113,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   113,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   116.2,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   116.2,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   116.2,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   118.6,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   118.6,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   101.5,
+   118.6,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   104,
+   105.3,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   104,
+   105.3,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   104,
+   105.3,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   104,
+   110,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   104,
+   110,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   104,
+   110,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   104,
+   113,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   104,
+   113,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   104,
+   113,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   104,
+   116.2,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   104,
+   116.2,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   104,
+   116.2,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   104,
+   118.6,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   104,
+   118.6,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   104,
+   118.6,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   106,
+   105.3,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   106,
+   105.3,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   106,
+   105.3,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   106,
+   110,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   106,
+   110,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 14,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   106,
+   110,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 14,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   106,
+   113,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   106,
+   113,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 14,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   106,
+   113,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 14,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   106,
+   116.2,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   106,
+   116.2,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   106,
+   116.2,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   106,
+   118.6,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   106,
+   118.6,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   106,
+   118.6,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   105.3,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   105.3,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 141.6,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   105.3,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 141.6,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   110,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   110,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 144.3,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   110,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 146.9,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   113,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   113,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 151.6,
+  "kills": 22,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   113,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 151.6,
+  "kills": 22,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   116.2,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   116.2,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 151.5,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   116.2,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 151.7,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   118.6,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   118.6,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 155.2,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   118.6,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 155.2,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   105.3,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   97,
+   105.3,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 141.6,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   105.3,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 141.6,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   110,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   97,
+   110,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 144.3,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   110,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 146.9,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   113,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   97,
+   113,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 151.6,
+  "kills": 22,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   113,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 151.6,
+  "kills": 22,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   116.2,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   97,
+   116.2,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 151.5,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   116.2,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 151.7,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   118.6,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   97,
+   118.6,
+   121.7
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 155.2,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   118.6,
+   124.75
+  ],
+  "hz": 10,
+  "valid": true,
+  "errors": [],
+  "defense": 155.2,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   99,
+   105.3,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   99,
+   105.3,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   99,
+   105.3,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   99,
+   110,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   99,
+   110,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   99,
+   110,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   99,
+   113,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   99,
+   113,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   99,
+   113,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   99,
+   116.2,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   99,
+   116.2,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   99,
+   116.2,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   99,
+   118.6,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   99,
+   118.6,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   99,
+   118.6,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   105.3,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   105.3,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   105.3,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   110,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   110,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   110,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   113,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   113,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   113,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   116.2,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   116.2,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   116.2,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   118.6,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   118.6,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   101.5,
+   118.6,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   104,
+   105.3,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   104,
+   105.3,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   104,
+   105.3,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   104,
+   110,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   104,
+   110,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   104,
+   110,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   104,
+   113,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   104,
+   113,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   104,
+   113,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   104,
+   116.2,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   104,
+   116.2,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   104,
+   116.2,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   104,
+   118.6,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   104,
+   118.6,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   104,
+   118.6,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   106,
+   105.3,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   106,
+   105.3,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   106,
+   105.3,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   106,
+   110,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   106,
+   110,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 14,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   106,
+   110,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 14,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   106,
+   113,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.0,
+    "reason": "insufficient SP",
+    "action": {
+     "t": 119,
+     "op": "skill",
+     "name": "マゼラン",
+     "slot": 1
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   106,
+   113,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 14,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   106,
+   113,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [
+   {
+    "t": 119.55,
+    "reason": "absent or wrong slot",
+    "action": {
+     "t": 119.55,
+     "op": "skill",
+     "name": "イネス",
+     "slot": 2
+    }
+   }
+  ],
+  "defense": null,
+  "kills": null,
+  "119.5": {
+   "dp": -2,
+   "kills": 14,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   106,
+   116.2,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   106,
+   116.2,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   106,
+   116.2,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   106,
+   118.6,
+   119
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   106,
+   118.6,
+   121.7
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   false,
+   106,
+   118.6,
+   124.75
+  ],
+  "hz": 10,
+  "valid": false,
+  "errors": [],
+  "defense": null,
+  "kills": null
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   118.6,
+   121.7
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 154.4,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 0,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   118.6,
+   121.7
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 155.05,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   118.6,
+   121.7
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 154.6333333,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   118.6,
+   124.75
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 155.4,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 0,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 85.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 8,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   118.6,
+   124.75
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 155.2,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 85.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   118.6,
+   124.75
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 154.6333333,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 85.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   118.6,
+   124.75
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 155.4,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 0,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 85.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 8,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   118.6,
+   124.75
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 155.2,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 85.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   118.6,
+   124.75
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 154.6333333,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 85.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   118.6,
+   121.7
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 154.4,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 0,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   118.6,
+   121.7
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 155.05,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   118.6,
+   121.7
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 154.6333333,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   110,
+   124.75
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 146.8,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   110,
+   124.75
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 146.8,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   110,
+   124.75
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 146.6666667,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,-1": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   110,
+   124.75
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 146.8,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   110,
+   124.75
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 146.8,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   110,
+   124.75
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 146.7666667,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,-1": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   110,
+   121.7
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 144.2,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   110,
+   121.7
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 144.3,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   110,
+   121.7
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 144.1666667,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,-1": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   110,
+   121.7
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 144.4,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   110,
+   121.7
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 144.3,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   110,
+   121.7
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 144.2666667,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,-1": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   105.3,
+   121.7
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 144.0,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   105.3,
+   121.7
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 141.45,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 1
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   105.3,
+   121.7
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 141.6,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 1
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   105.3,
+   124.75
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 146.4,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   105.3,
+   124.75
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 141.45,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 1
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   95.8,
+   105.3,
+   124.75
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 141.7,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 1
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   105.3,
+   121.7
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 144.0,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   105.3,
+   121.7
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 141.45,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 1
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   105.3,
+   121.7
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 138.8666667,
+  "kills": 18,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   105.3,
+   124.75
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 146.4,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   105.3,
+   124.75
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 141.45,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 1
+   }
+  }
+ },
+ {
+  "option": [
+   true,
+   97,
+   105.3,
+   124.75
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 138.8666667,
+  "kills": 18,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   118.6,
+   121.7
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 154.5,
+  "kills": 22,
+  "119.5": {
+   "dp": -1,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   118.6,
+   121.7
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 155.05,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,3": 2,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   118.6,
+   121.7
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 154.6333333,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   118.6,
+   124.75
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 155.4,
+  "kills": 22,
+  "119.5": {
+   "dp": -1,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 22,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   118.6,
+   124.75
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 155.2,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   118.6,
+   124.75
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 154.6333333,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   118.6,
+   121.7
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 154.5,
+  "kills": 22,
+  "119.5": {
+   "dp": -1,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   118.6,
+   121.7
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 155.2,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 0,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   118.6,
+   121.7
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 154.6333333,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   118.6,
+   124.75
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 155.4,
+  "kills": 22,
+  "119.5": {
+   "dp": -1,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 22,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   118.6,
+   124.75
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 155.05,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 0,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   118.6,
+   124.75
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 154.6333333,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   116.2,
+   124.75
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 151.6,
+  "kills": 22,
+  "119.5": {
+   "dp": -1,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   116.2,
+   124.75
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 151.05,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   116.2,
+   124.75
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 151.0333333,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   116.2,
+   124.75
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 151.6,
+  "kills": 22,
+  "119.5": {
+   "dp": -1,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   116.2,
+   124.75
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 151.05,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   116.2,
+   124.75
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 151.0333333,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   113,
+   121.7
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 146.4,
+  "kills": 21,
+  "119.5": {
+   "dp": -1,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   113,
+   121.7
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 151.6,
+  "kills": 22,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   113,
+   121.7
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 151.0333333,
+  "kills": 22,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   113,
+   124.75
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 146.975,
+  "kills": 22,
+  "119.5": {
+   "dp": -1,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   113,
+   124.75
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 151.05,
+  "kills": 22,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   113,
+   124.75
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 151.0333333,
+  "kills": 22,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   113,
+   121.7
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 146.2,
+  "kills": 22,
+  "119.5": {
+   "dp": -1,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   113,
+   121.7
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 151.6,
+  "kills": 22,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   113,
+   121.7
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 151.0333333,
+  "kills": 22,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   113,
+   124.75
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 146.975,
+  "kills": 22,
+  "119.5": {
+   "dp": -1,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   113,
+   124.75
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 151.05,
+  "kills": 22,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   113,
+   124.75
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 151.0333333,
+  "kills": 22,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   116.2,
+   121.7
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 155.4,
+  "kills": 22,
+  "119.5": {
+   "dp": -1,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 22,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   116.2,
+   121.7
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 151.45,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   116.2,
+   121.7
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 151.0333333,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   116.2,
+   121.7
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 155.4,
+  "kills": 22,
+  "119.5": {
+   "dp": -1,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  },
+  "155": {
+   "dp": 9,
+   "kills": 22,
+   "hp": {
+    "ウァン": 815.0,
+    "マゼラン": 776.5
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   116.2,
+   121.7
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 151.45,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   116.2,
+   121.7
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 151.0333333,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 15,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": 2,
+   "kills": 16,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "140": {
+   "dp": 0,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 1,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   110,
+   124.75
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 146.8,
+  "kills": 22,
+  "119.5": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 22,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   110,
+   124.75
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 146.8,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   95.8,
+   110,
+   124.75
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 146.6666667,
+  "kills": 22,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 22,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,-1": 2,
+    "彷徨の檻@5,3": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   110,
+   124.75
+  ],
+  "hz": 5,
+  "valid": true,
+  "errors": [],
+  "defense": 146.8,
+  "kills": 22,
+  "119.5": {
+   "dp": -1,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -3,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@5,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 22,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   110,
+   124.75
+  ],
+  "hz": 20,
+  "valid": true,
+  "errors": [],
+  "defense": 146.8,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,0": 2
+   }
+  }
+ },
+ {
+  "option": [
+   false,
+   97,
+   110,
+   124.75
+  ],
+  "hz": 30,
+  "valid": true,
+  "errors": [],
+  "defense": 146.7666667,
+  "kills": 21,
+  "119.5": {
+   "dp": -2,
+   "kills": 17,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5
+   }
+  },
+  "125": {
+   "dp": -4,
+   "kills": 18,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@4,3": 2
+   }
+  },
+  "140": {
+   "dp": -1,
+   "kills": 21,
+   "hp": {
+    "ウァン": 815.0,
+    "トラゴーディア": 850.0,
+    "マゼラン": 776.5,
+    "彷徨の檻@3,0": 1,
+    "彷徨の檻@4,-1": 2
+   }
+  }
+ }
+]

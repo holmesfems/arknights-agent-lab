@@ -1,0 +1,6 @@
+{
+ "development":["water8","seven23","A04","D02","E05"],
+ "validation":["A01","A02","A03","A05","D01","D03","E01","E02","E03","E04","E06"],
+ "holdout":["B01","C01","F01","G01","H01"],
+ "rule":"Group by first three characters in film. Reserve all switch/intercept/stay/upstream/seal strategies. Only the first clip with deployment plan and nonempty last_run.json is eligible. Censor before first error. No continuation counted separately. H01 is reserved but missing last_run.json. E00 lacks deployments. Other root and rec clips excluded for non-standard logs or contracts. Historical E05 includes E05b. shadow138 is seven23."
+}

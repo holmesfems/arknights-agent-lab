@@ -1,0 +1,22 @@
+{
+ "steps": [
+  {
+   "id": "mantra",
+   "op": "deploy",
+   "card_x": 69,
+   "tx": 1040,
+   "ty": 352,
+   "dir": "right"
+  },
+  {
+   "id": "watch",
+   "op": "run",
+   "ms": 4280
+  },
+  {
+   "id": "route",
+   "op": "shot",
+   "name": "route"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "trial": "G3A27b",
+  "battle": "G3A27",
+  "arguments": [
+    "--from",
+    "to_horse",
+    "--to",
+    "flock"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "flock",
+      107.341,
+      113.75
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "flock",
+  "game_s": 113.75,
+  "last_seen_kills": 15,
+  "kills_at_s": 113.75,
+  "first_error": null,
+  "last_frame": 399,
+  "screen": "end.jpg",
+  "estimated_frames": [],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

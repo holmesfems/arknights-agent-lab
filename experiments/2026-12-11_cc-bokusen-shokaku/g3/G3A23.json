@@ -1,0 +1,94 @@
+{
+  "trial": "G3A23",
+  "battle": "G3A23",
+  "arguments": [
+    "--start",
+    "--to",
+    "strike"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.124,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.416,
+      87.14
+    ],
+    [
+      "to107",
+      98.357,
+      99.7
+    ],
+    [
+      "flock",
+      109.6,
+      113.75
+    ],
+    [
+      "to_pipe",
+      142.411,
+      149.13
+    ],
+    [
+      "to_lower",
+      151.996,
+      154.44
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "strike",
+  "game_s": 159.91,
+  "last_seen_kills": 21,
+  "kills_at_s": 159.91,
+  "first_error": null,
+  "last_frame": 8317,
+  "screen": "end.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2013
+    ],
+    [
+      "mountain",
+      4894
+    ],
+    [
+      "ines4",
+      6261
+    ],
+    [
+      "release_middle",
+      6290
+    ],
+    [
+      "retire_ines",
+      6351
+    ],
+    [
+      "to_print",
+      7178
+    ],
+    [
+      "decoy",
+      7686
+    ],
+    [
+      "aim",
+      7739
+    ],
+    [
+      "retreat_decoy",
+      7813
+    ],
+    [
+      "ines_return",
+      8108
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

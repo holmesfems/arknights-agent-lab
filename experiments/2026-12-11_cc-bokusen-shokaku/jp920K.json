@@ -1,0 +1,1 @@
+{"steps":[{"id":"a0","op":"until","cost":25,"timeout":9},{"id":"a1","op":"deploy","card_x":1525,"tx":937,"ty":350,"dir":"left"},{"id":"a2","op":"shot","name":"trag"},{"id":"a3","op":"run","ms":7000},{"id":"a4","op":"shot","name":"hand"}]}

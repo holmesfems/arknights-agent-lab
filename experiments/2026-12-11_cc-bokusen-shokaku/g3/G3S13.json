@@ -1,0 +1,48 @@
+{
+  "trial": "G3S13",
+  "battle": "G3S13",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "s040_align",
+      72.818,
+      105.8
+    ],
+    [
+      "s292_approach",
+      136.371,
+      143.85
+    ],
+    [
+      "s326_align",
+      145.697,
+      153.0
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "s672_suzuran_s3",
+  "game_s": 282.83,
+  "last_seen_kills": 48,
+  "kills_at_s": 280.6,
+  "first_error": {
+    "id": "s678_wait",
+    "game_t": 282.83,
+    "error": "battle exited during wait",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 13125,
+  "screen": "fail_s678_wait.jpg",
+  "estimated_frames": [
+    [
+      "s678_wait",
+      13065
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

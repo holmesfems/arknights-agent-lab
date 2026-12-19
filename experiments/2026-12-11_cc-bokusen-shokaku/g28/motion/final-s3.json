@@ -1,0 +1,902 @@
+{
+ "5": {
+  "observed": [
+   {
+    "cast": 39.5765,
+    "frame": 2510,
+    "contact": 39.7432,
+    "end": 2515
+   },
+   {
+    "cast": 41.16,
+    "frame": 2611,
+    "contact": 41.3601,
+    "end": 2617
+   },
+   {
+    "cast": 42.7596,
+    "frame": 2659,
+    "contact": 42.9597,
+    "end": 2665
+   }
+  ],
+  "skill": 34.85,
+  "old": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.546666654999993,
+     0.0
+    ],
+    "impact": 40.1666667,
+    "cast_error": 2.705,
+    "impact_error": 12.704,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6,
+     0
+    ],
+    "impact": 41.7666667,
+    "cast_error": 3.2,
+    "impact_error": 12.197,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0
+    ],
+    "impact": 43.3666667,
+    "cast_error": 3.212,
+    "impact_error": 12.209,
+    "upper": true
+   }
+  ],
+  "release": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.546666654999993,
+     0.0,
+     0.0
+    ],
+    "impact": 40.1666667,
+    "cast_error": 2.705,
+    "impact_error": 12.704,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 41.7666667,
+    "cast_error": 3.2,
+    "impact_error": 12.197,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.3666667,
+    "cast_error": 3.212,
+    "impact_error": 12.209,
+    "upper": true
+   }
+  ],
+  "direct": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.651666654999991,
+     0.0,
+     0.0
+    ],
+    "impact": 39.8666667,
+    "cast_error": 2.705,
+    "impact_error": 3.704,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6.091666654999999,
+     0.0,
+     0.0
+    ],
+    "impact": 41.4666667,
+    "cast_error": 3.2,
+    "impact_error": 3.197,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.0666667,
+    "cast_error": 3.212,
+    "impact_error": 3.209,
+    "upper": true
+   }
+  ],
+  "direct-writer": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.651666654999991,
+     0.0,
+     0.0
+    ],
+    "impact": 39.8666667,
+    "cast_error": 2.705,
+    "impact_error": 3.704,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6.091666654999999,
+     0.0,
+     0.0
+    ],
+    "impact": 41.4666667,
+    "cast_error": 3.2,
+    "impact_error": 3.197,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.0666667,
+    "cast_error": 3.212,
+    "impact_error": 3.209,
+    "upper": true
+   }
+  ],
+  "direct-retry": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.651666654999991,
+     0.0,
+     0.0
+    ],
+    "impact": 39.8666667,
+    "cast_error": 2.705,
+    "impact_error": 3.704,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6.091666654999999,
+     0.0,
+     0.0
+    ],
+    "impact": 41.4666667,
+    "cast_error": 3.2,
+    "impact_error": 3.197,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.0666667,
+    "cast_error": 3.212,
+    "impact_error": 3.209,
+    "upper": true
+   }
+  ]
+ },
+ "3": {
+  "observed": [
+   {
+    "cast": 39.5431,
+    "frame": 2507,
+    "contact": 39.7429,
+    "end": 2513
+   },
+   {
+    "cast": 41.16,
+    "frame": 2609,
+    "contact": 41.3269,
+    "end": 2614
+   },
+   {
+    "cast": 42.7599,
+    "frame": 2657,
+    "contact": 42.9266,
+    "end": 2662
+   }
+  ],
+  "skill": 34.85,
+  "old": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.546666654999993,
+     0.0
+    ],
+    "impact": 40.1666667,
+    "cast_error": 3.707,
+    "impact_error": 12.713,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6,
+     0
+    ],
+    "impact": 41.7666667,
+    "cast_error": 3.2,
+    "impact_error": 13.193,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0
+    ],
+    "impact": 43.3666667,
+    "cast_error": 3.203,
+    "impact_error": 13.202,
+    "upper": true
+   }
+  ],
+  "release": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.546666654999993,
+     0.0,
+     0.0
+    ],
+    "impact": 40.1666667,
+    "cast_error": 3.707,
+    "impact_error": 12.713,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 41.7666667,
+    "cast_error": 3.2,
+    "impact_error": 13.193,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.3666667,
+    "cast_error": 3.203,
+    "impact_error": 13.202,
+    "upper": true
+   }
+  ],
+  "direct": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.651666654999991,
+     0.0,
+     0.0
+    ],
+    "impact": 39.8666667,
+    "cast_error": 3.707,
+    "impact_error": 3.713,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6.091666654999999,
+     0.0,
+     0.0
+    ],
+    "impact": 41.4666667,
+    "cast_error": 3.2,
+    "impact_error": 4.193,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.0666667,
+    "cast_error": 3.203,
+    "impact_error": 4.202,
+    "upper": true
+   }
+  ],
+  "direct-writer": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.651666654999991,
+     0.0,
+     0.0
+    ],
+    "impact": 39.8666667,
+    "cast_error": 3.707,
+    "impact_error": 3.713,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6.091666654999999,
+     0.0,
+     0.0
+    ],
+    "impact": 41.4666667,
+    "cast_error": 3.2,
+    "impact_error": 4.193,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.0666667,
+    "cast_error": 3.203,
+    "impact_error": 4.202,
+    "upper": true
+   }
+  ],
+  "direct-retry": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.651666654999991,
+     0.0,
+     0.0
+    ],
+    "impact": 39.8666667,
+    "cast_error": 3.707,
+    "impact_error": 3.713,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6.091666654999999,
+     0.0,
+     0.0
+    ],
+    "impact": 41.4666667,
+    "cast_error": 3.2,
+    "impact_error": 4.193,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.0666667,
+    "cast_error": 3.203,
+    "impact_error": 4.202,
+    "upper": true
+   }
+  ]
+ },
+ "4": {
+  "observed": [
+   {
+    "cast": 39.5871,
+    "frame": 2514,
+    "contact": 39.7868,
+    "end": 2520
+   },
+   {
+    "cast": 41.17,
+    "frame": 2616,
+    "contact": 41.3368,
+    "end": 2621
+   },
+   {
+    "cast": 42.7368,
+    "frame": 2663,
+    "contact": 42.9037,
+    "end": 2668
+   }
+  ],
+  "skill": 34.86,
+  "old": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.546666654999993,
+     0.0
+    ],
+    "impact": 40.1666667,
+    "cast_error": 2.387,
+    "impact_error": 11.396,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6,
+     0
+    ],
+    "impact": 41.7666667,
+    "cast_error": 2.9,
+    "impact_error": 12.896,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0
+    ],
+    "impact": 43.3666667,
+    "cast_error": 3.896,
+    "impact_error": 13.889,
+    "upper": true
+   }
+  ],
+  "release": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.546666654999993,
+     0.0,
+     0.0
+    ],
+    "impact": 40.1666667,
+    "cast_error": 2.387,
+    "impact_error": 11.396,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 41.7666667,
+    "cast_error": 2.9,
+    "impact_error": 12.896,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.3666667,
+    "cast_error": 3.896,
+    "impact_error": 13.889,
+    "upper": true
+   }
+  ],
+  "direct": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.651666654999991,
+     0.0,
+     0.0
+    ],
+    "impact": 39.8666667,
+    "cast_error": 2.387,
+    "impact_error": 2.396,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6.091666654999999,
+     0.0,
+     0.0
+    ],
+    "impact": 41.4666667,
+    "cast_error": 2.9,
+    "impact_error": 3.896,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.0666667,
+    "cast_error": 3.896,
+    "impact_error": 4.889,
+    "upper": true
+   }
+  ],
+  "direct-writer": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.651666654999991,
+     0.0,
+     0.0
+    ],
+    "impact": 39.8666667,
+    "cast_error": 2.387,
+    "impact_error": 2.396,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6.091666654999999,
+     0.0,
+     0.0
+    ],
+    "impact": 41.4666667,
+    "cast_error": 2.9,
+    "impact_error": 3.896,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.0666667,
+    "cast_error": 3.896,
+    "impact_error": 4.889,
+    "upper": true
+   }
+  ],
+  "direct-retry": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.651666654999991,
+     0.0,
+     0.0
+    ],
+    "impact": 39.8666667,
+    "cast_error": 2.387,
+    "impact_error": 2.396,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6.091666654999999,
+     0.0,
+     0.0
+    ],
+    "impact": 41.4666667,
+    "cast_error": 2.9,
+    "impact_error": 3.896,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.0666667,
+    "cast_error": 3.896,
+    "impact_error": 4.889,
+    "upper": true
+   }
+  ]
+ },
+ "116": {
+  "observed": [
+   {
+    "cast": 39.6323,
+    "frame": 2419,
+    "contact": 39.7993,
+    "end": 2424
+   },
+   {
+    "cast": 41.35,
+    "frame": 2524,
+    "contact": 41.4168,
+    "end": 2526
+   },
+   {
+    "cast": 42.8167,
+    "frame": 2568,
+    "contact": 43.0167,
+    "end": 2574
+   }
+  ],
+  "skill": 33.25,
+  "old": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.546666654999993,
+     0.0
+    ],
+    "impact": 40.1666667,
+    "cast_error": 1.031,
+    "impact_error": 11.021,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6,
+     0
+    ],
+    "impact": 41.7666667,
+    "cast_error": -2.5,
+    "impact_error": 10.496,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0
+    ],
+    "impact": 43.3666667,
+    "cast_error": 1.499,
+    "impact_error": 10.499,
+    "upper": true
+   }
+  ],
+  "release": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.546666654999993,
+     0.0,
+     0.0
+    ],
+    "impact": 40.1666667,
+    "cast_error": 1.031,
+    "impact_error": 11.021,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 41.7666667,
+    "cast_error": -2.5,
+    "impact_error": 10.496,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.3666667,
+    "cast_error": 1.499,
+    "impact_error": 10.499,
+    "upper": true
+   }
+  ],
+  "direct": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.651666654999991,
+     0.0,
+     0.0
+    ],
+    "impact": 39.8666667,
+    "cast_error": 1.031,
+    "impact_error": 2.021,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6.091666654999998,
+     0.0,
+     0.0
+    ],
+    "impact": 41.4666667,
+    "cast_error": -2.5,
+    "impact_error": 1.496,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.0666667,
+    "cast_error": 1.499,
+    "impact_error": 1.499,
+    "upper": true
+   }
+  ],
+  "direct-writer": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.651666654999991,
+     0.0,
+     0.0
+    ],
+    "impact": 39.8666667,
+    "cast_error": 1.031,
+    "impact_error": 2.021,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6.091666654999998,
+     0.0,
+     0.0
+    ],
+    "impact": 41.4666667,
+    "cast_error": -2.5,
+    "impact_error": 1.496,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.0666667,
+    "cast_error": 1.499,
+    "impact_error": 1.499,
+    "upper": true
+   }
+  ],
+  "direct-retry": [
+   {
+    "start": 39.6666667,
+    "target": 8,
+    "position": [
+     6.651666654999991,
+     0.0,
+     0.0
+    ],
+    "impact": 39.8666667,
+    "cast_error": 1.031,
+    "impact_error": 2.021,
+    "upper": true
+   },
+   {
+    "start": 41.2666667,
+    "target": 8,
+    "position": [
+     6.091666654999998,
+     0.0,
+     0.0
+    ],
+    "impact": 41.4666667,
+    "cast_error": -2.5,
+    "impact_error": 1.496,
+    "upper": true
+   },
+   {
+    "start": 42.8666667,
+    "target": 8,
+    "position": [
+     6,
+     0,
+     0.0
+    ],
+    "impact": 43.0666667,
+    "cast_error": 1.499,
+    "impact_error": 1.499,
+    "upper": true
+   }
+  ]
+ }
+}

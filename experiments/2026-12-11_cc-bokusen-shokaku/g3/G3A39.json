@@ -1,0 +1,107 @@
+{
+  "trial": "G3A39",
+  "battle": "G3A39",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.193,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.485,
+      87.14
+    ],
+    [
+      "to107",
+      98.425,
+      99.7
+    ],
+    [
+      "flock",
+      109.6,
+      113.75
+    ],
+    [
+      "to_pipe",
+      144.465,
+      149.13
+    ],
+    [
+      "to_lower",
+      152.065,
+      154.44
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "wait_right",
+  "game_s": 168.24,
+  "last_seen_kills": 22,
+  "kills_at_s": 168.24,
+  "first_error": {
+    "id": "replace168",
+    "game_t": 168.24,
+    "error": "deploy/device did not take effect (cost=10, deploy_left=3)",
+    "cost": 10,
+    "deploy_left": 3,
+    "scene": "battle_paused"
+  },
+  "last_frame": 8808,
+  "screen": "fail_replace168.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2007
+    ],
+    [
+      "mountain",
+      4902
+    ],
+    [
+      "ines4",
+      6279
+    ],
+    [
+      "release_middle",
+      6306
+    ],
+    [
+      "retire_ines",
+      6368
+    ],
+    [
+      "to_print",
+      7194
+    ],
+    [
+      "decoy",
+      7702
+    ],
+    [
+      "aim",
+      7755
+    ],
+    [
+      "retreat_decoy",
+      7830
+    ],
+    [
+      "ines_return",
+      8122
+    ],
+    [
+      "upper160",
+      8318
+    ],
+    [
+      "replace168",
+      8748
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

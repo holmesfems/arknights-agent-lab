@@ -1,0 +1,62 @@
+{
+  "trial": "G3A28",
+  "battle": "G3A28",
+  "arguments": [
+    "--retry",
+    "--to",
+    "to107"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.193,
+      59.0
+    ],
+    [
+      "to_knife",
+      83.225,
+      86.6
+    ],
+    [
+      "to107",
+      96.303,
+      99.7
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "check95",
+  "game_s": 99.7,
+  "last_seen_kills": 9,
+  "kills_at_s": 96.32,
+  "first_error": {
+    "id": "to107",
+    "game_t": 99.7,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 5342,
+  "screen": "fail_to107.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2021
+    ],
+    [
+      "mountain",
+      4856
+    ],
+    [
+      "retire_ines",
+      5015
+    ],
+    [
+      "to107",
+      5282
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,27 @@
+{
+ "steps": [
+  {
+   "id": "cat2ready",
+   "op": "run",
+   "ms": 1340
+  },
+  {
+   "id": "cat2",
+   "op": "device",
+   "card_x": 110,
+   "tx": 1140,
+   "ty": 452,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "observe",
+   "op": "run",
+   "ms": 7680
+  },
+  {
+   "id": "rush",
+   "op": "shot",
+   "name": "rush"
+  }
+ ]
+}

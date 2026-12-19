@@ -1,0 +1,40 @@
+{
+ "steps": [
+  {
+   "id": "ref_asc",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 201.3,
+    "range": [
+     197,
+     201.2
+    ]
+   }
+  },
+  {
+   "id": "after_asc",
+   "op": "shot",
+   "name": "after_asc"
+  },
+  {
+   "id": "decide_knife",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 208.91,
+    "range": [
+     200,
+     208.8
+    ]
+   }
+  },
+  {
+   "id": "read_cards",
+   "op": "shot",
+   "name": "read_cards"
+  }
+ ]
+}

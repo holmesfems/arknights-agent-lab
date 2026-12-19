@@ -1,0 +1,146 @@
+{
+ "audit": [
+  {
+   "name": "マントラ",
+   "indices": [
+    24,
+    27
+   ],
+   "raw": [
+    85.42,
+    94.4
+   ],
+   "gauge": [
+    85.41621621621621,
+    94.45405405405405
+   ],
+   "ready": true,
+   "frames": [
+    [
+     "G3A19",
+     4664
+    ],
+    [
+     "G3A19",
+     5186
+    ]
+   ],
+   "required": 9,
+   "missing": 0.02,
+   "aligned": [
+    85.4333333,
+    94.4333333
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "part": "G3A19",
+   "offset": 0,
+   "input_hash": "23d04adf7fc7039d8d84a914292429dc82b92b533d179f3cce914aa86a594097",
+   "log_hash": "4cac781ab07794cc7982ea8391f35f2b0ad56cca36167faec7e5cec02d729261",
+   "planned": 125,
+   "logged": 90,
+   "unexecuted": [
+    "second_drone",
+    "closure3",
+    "to_mag2",
+    "mag2",
+    "to_pipe",
+    "pipe_dp2",
+    "decoy",
+    "aim",
+    "retreat_decoy",
+    "after_decoy",
+    "to_lower",
+    "lower154",
+    "reserve",
+    "ines_budget",
+    "ines_return",
+    "land",
+    "ines5",
+    "strike",
+    "upper160",
+    "pay_drone",
+    "third_drone",
+    "cd164",
+    "below_monkey",
+    "check_wave",
+    "wait_right",
+    "remove_right",
+    "replace168",
+    "next",
+    "remove172",
+    "replace172",
+    "to_mantra2",
+    "mantra2",
+    "to176",
+    "trago3",
+    "print180"
+   ]
+  },
+  {
+   "part": "G3A19b",
+   "offset": 143.98,
+   "input_hash": "23d04adf7fc7039d8d84a914292429dc82b92b533d179f3cce914aa86a594097",
+   "log_hash": "3933347ae1ae0531872f85daf8d97c4a0f1b515130bdc68427dfec6454c7318a",
+   "planned": 125,
+   "logged": 9,
+   "unexecuted": [
+    "to_lower",
+    "lower154",
+    "reserve",
+    "ines_budget",
+    "ines_return",
+    "land",
+    "ines5",
+    "strike",
+    "upper160",
+    "pay_drone",
+    "third_drone",
+    "cd164",
+    "below_monkey",
+    "check_wave",
+    "wait_right",
+    "remove_right",
+    "replace168",
+    "next",
+    "remove172",
+    "replace172",
+    "to_mantra2",
+    "mantra2",
+    "to176",
+    "trago3",
+    "print180"
+   ]
+  },
+  {
+   "part": "G3A19c",
+   "offset": 152.6,
+   "input_hash": "23d04adf7fc7039d8d84a914292429dc82b92b533d179f3cce914aa86a594097",
+   "log_hash": "c43135e8e448c6a4c4d07dc1160b7f1bc17a8a8e08478531583cdeca90367ddd",
+   "planned": 125,
+   "logged": 8,
+   "unexecuted": [
+    "upper160",
+    "pay_drone",
+    "third_drone",
+    "cd164",
+    "below_monkey",
+    "check_wave",
+    "wait_right",
+    "remove_right",
+    "replace168",
+    "next",
+    "remove172",
+    "replace172",
+    "to_mantra2",
+    "mantra2",
+    "to176",
+    "trago3",
+    "print180"
+   ]
+  }
+ ],
+ "last": 160.01
+}

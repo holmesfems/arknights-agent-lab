@@ -1,0 +1,426 @@
+{
+ "field": {
+  "strict_error": [
+   [
+    94.41,
+    "insufficient SP"
+   ]
+  ],
+  "strict_leak": [],
+  "diagnostic_leak": [
+   [
+    157.2666667,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 3,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.621,
+    "paired": 36,
+    "slow": 0,
+    "dx": 0.366,
+    "median_abs_dx": 0.366
+   },
+   {
+    "n": 32,
+    "free_lag_s": 0.962,
+    "paired": 32,
+    "slow": 0,
+    "dx": 0.567,
+    "median_abs_dx": 0.567
+   },
+   {
+    "n": 33,
+    "free_lag_s": 1.327,
+    "paired": 33,
+    "slow": 0,
+    "dx": 0.786,
+    "median_abs_dx": 0.786
+   }
+  ],
+  "glyphs": {
+   "match": 53,
+   "miss": 19
+  },
+  "wall_last_seen": 148.71,
+  "wall_removed": 144.8,
+  "early_dives": [
+   116.46667,
+   130.7,
+   141.8
+  ]
+ },
+ "stamp22": {
+  "strict_error": [
+   [
+    94.41,
+    "insufficient SP"
+   ]
+  ],
+  "strict_leak": [],
+  "diagnostic_leak": [
+   [
+    168.5,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 4,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.621,
+    "paired": 36,
+    "slow": 0,
+    "dx": -0.03,
+    "median_abs_dx": 0.036
+   },
+   {
+    "n": 32,
+    "free_lag_s": 0.962,
+    "paired": 32,
+    "slow": 0,
+    "dx": 0.171,
+    "median_abs_dx": 0.171
+   },
+   {
+    "n": 33,
+    "free_lag_s": 1.327,
+    "paired": 33,
+    "slow": 0,
+    "dx": 0.258,
+    "median_abs_dx": 0.258
+   }
+  ],
+  "glyphs": {
+   "match": 58,
+   "miss": 14
+  },
+  "wall_last_seen": 148.71,
+  "wall_removed": 146.9,
+  "early_dives": [
+   117.13333,
+   134.13333,
+   142.46667
+  ]
+ },
+ "stamp30": {
+  "strict_error": [
+   [
+    88.64,
+    "glyph unavailable"
+   ]
+  ],
+  "strict_leak": [],
+  "diagnostic_leak": [
+   [
+    118.5333333,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 15,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.621,
+    "paired": 36,
+    "slow": 0,
+    "dx": -0.174,
+    "median_abs_dx": 0.174
+   },
+   {
+    "n": 32,
+    "free_lag_s": 0.962,
+    "paired": 32,
+    "slow": 0,
+    "dx": 0.027,
+    "median_abs_dx": 0.032
+   },
+   {
+    "n": 33,
+    "free_lag_s": 1.327,
+    "paired": 33,
+    "slow": 0,
+    "dx": 0.066,
+    "median_abs_dx": 0.066
+   }
+  ],
+  "glyphs": {
+   "match": 64,
+   "miss": 8
+  },
+  "wall_last_seen": 148.71,
+  "wall_removed": null,
+  "early_dives": [
+   110.73333,
+   134.86667,
+   142.7
+  ]
+ },
+ "wait": {
+  "strict_error": [
+   [
+    15.82,
+    "insufficient DP"
+   ]
+  ],
+  "strict_leak": [],
+  "diagnostic_leak": [
+   [
+    118.3,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 15,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.621,
+    "paired": 36,
+    "slow": 0,
+    "dx": -0.03,
+    "median_abs_dx": 0.036
+   },
+   {
+    "n": 32,
+    "free_lag_s": 0.962,
+    "paired": 32,
+    "slow": 0,
+    "dx": 0.171,
+    "median_abs_dx": 0.171
+   },
+   {
+    "n": 33,
+    "free_lag_s": 1.327,
+    "paired": 33,
+    "slow": 0,
+    "dx": 0.39,
+    "median_abs_dx": 0.39
+   }
+  ],
+  "glyphs": {
+   "match": 64,
+   "miss": 8
+  },
+  "wall_last_seen": 148.71,
+  "wall_removed": null,
+  "early_dives": [
+   110.46667,
+   134.63333,
+   142.46667
+  ]
+ },
+ "repeat": {
+  "strict_error": [
+   [
+    88.64,
+    "glyph unavailable"
+   ]
+  ],
+  "strict_leak": [],
+  "diagnostic_leak": [
+   [
+    116.4666667,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 11,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.621,
+    "paired": 36,
+    "slow": 0,
+    "dx": 0.166,
+    "median_abs_dx": 0.166
+   },
+   {
+    "n": 32,
+    "free_lag_s": 0.962,
+    "paired": 32,
+    "slow": 0,
+    "dx": 0.167,
+    "median_abs_dx": 0.167
+   },
+   {
+    "n": 33,
+    "free_lag_s": 1.327,
+    "paired": 33,
+    "slow": 0,
+    "dx": 0.186,
+    "median_abs_dx": 0.186
+   }
+  ],
+  "glyphs": {
+   "match": 60,
+   "miss": 12
+  },
+  "wall_last_seen": 148.71,
+  "wall_removed": null,
+  "early_dives": [
+   111.5,
+   134.63333,
+   142.46667
+  ]
+ },
+ "fragment": {
+  "strict_error": [
+   [
+    94.41,
+    "insufficient SP"
+   ]
+  ],
+  "strict_leak": [],
+  "diagnostic_leak": [
+   [
+    157.1,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 3,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.621,
+    "paired": 36,
+    "slow": 0,
+    "dx": -0.034,
+    "median_abs_dx": 0.037
+   },
+   {
+    "n": 32,
+    "free_lag_s": 0.962,
+    "paired": 32,
+    "slow": 0,
+    "dx": 0.167,
+    "median_abs_dx": 0.167
+   },
+   {
+    "n": 33,
+    "free_lag_s": 1.327,
+    "paired": 33,
+    "slow": 0,
+    "dx": 0.386,
+    "median_abs_dx": 0.386
+   }
+  ],
+  "glyphs": {
+   "match": 65,
+   "miss": 7
+  },
+  "wall_last_seen": 148.71,
+  "wall_removed": 146.93333,
+  "early_dives": [
+   132.26667,
+   134.56667,
+   142.46667
+  ]
+ },
+ "both": {
+  "strict_error": [
+   [
+    88.64,
+    "glyph unavailable"
+   ]
+  ],
+  "strict_leak": [],
+  "diagnostic_leak": [
+   [
+    117.9333333,
+    "挟潮・来"
+   ]
+  ],
+  "diagnostic_errors": 11,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.621,
+    "paired": 36,
+    "slow": 0,
+    "dx": -0.034,
+    "median_abs_dx": 0.037
+   },
+   {
+    "n": 32,
+    "free_lag_s": 0.962,
+    "paired": 32,
+    "slow": 0,
+    "dx": -0.033,
+    "median_abs_dx": 0.033
+   },
+   {
+    "n": 33,
+    "free_lag_s": 1.327,
+    "paired": 33,
+    "slow": 0,
+    "dx": -0.014,
+    "median_abs_dx": 0.021
+   }
+  ],
+  "glyphs": {
+   "match": 64,
+   "miss": 8
+  },
+  "wall_last_seen": 148.71,
+  "wall_removed": null,
+  "early_dives": [
+   110.5,
+   134.96667,
+   142.8
+  ]
+ },
+ "narrow": {
+  "strict_error": [
+   [
+    50.72,
+    "stone unavailable"
+   ]
+  ],
+  "strict_leak": [],
+  "diagnostic_leak": [
+   [
+    104.2666667,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 31,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.621,
+    "paired": 36,
+    "slow": 0,
+    "dx": 0.366,
+    "median_abs_dx": 0.366
+   },
+   {
+    "n": 32,
+    "free_lag_s": 0.962,
+    "paired": 32,
+    "slow": 0,
+    "dx": 0.567,
+    "median_abs_dx": 0.567
+   },
+   {
+    "n": 33,
+    "free_lag_s": 1.327,
+    "paired": 33,
+    "slow": 0,
+    "dx": 0.786,
+    "median_abs_dx": 0.786
+   }
+  ],
+  "glyphs": {
+   "match": 50,
+   "miss": 22
+  },
+  "wall_last_seen": 148.71,
+  "wall_removed": null,
+  "early_dives": [
+   117.83333,
+   133.96667,
+   141.8
+  ]
+ }
+}

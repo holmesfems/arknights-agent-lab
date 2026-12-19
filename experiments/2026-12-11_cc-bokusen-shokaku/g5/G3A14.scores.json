@@ -1,0 +1,452 @@
+{
+ "field": {
+  "strict_error": [],
+  "strict_leak": [
+   {
+    "t": 147.1333333,
+    "id": 19,
+    "name": "浪裏玄跳",
+    "hp": 53242.0,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "diagnostic_leak": [
+   [
+    147.1333333,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 2,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.62,
+    "paired": 36,
+    "slow": 0,
+    "dx": 0.363,
+    "median_abs_dx": 0.363
+   },
+   {
+    "n": 22,
+    "free_lag_s": 0.957,
+    "paired": 22,
+    "slow": 22,
+    "dx": -0.479,
+    "median_abs_dx": 0.479
+   },
+   {
+    "n": 0,
+    "free_lag_s": null,
+    "paired": 0,
+    "slow": 0,
+    "dx": null,
+    "median_abs_dx": null
+   }
+  ],
+  "glyphs": {
+   "match": 62,
+   "miss": 18
+  },
+  "wall_last_seen": 150.627,
+  "wall_removed": 142.06667,
+  "early_dives": [
+   116.46667,
+   132.46667,
+   141.8
+  ]
+ },
+ "stamp22": {
+  "strict_error": [],
+  "strict_leak": [
+   {
+    "t": 147.7333333,
+    "id": 19,
+    "name": "浪裏玄跳",
+    "hp": 59478.6,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "diagnostic_leak": [
+   [
+    147.7333333,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 5,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.62,
+    "paired": 36,
+    "slow": 0,
+    "dx": -0.033,
+    "median_abs_dx": 0.038
+   },
+   {
+    "n": 22,
+    "free_lag_s": 0.957,
+    "paired": 22,
+    "slow": 0,
+    "dx": 0.16,
+    "median_abs_dx": 0.16
+   },
+   {
+    "n": 0,
+    "free_lag_s": null,
+    "paired": 0,
+    "slow": 0,
+    "dx": null,
+    "median_abs_dx": null
+   }
+  ],
+  "glyphs": {
+   "match": 63,
+   "miss": 17
+  },
+  "wall_last_seen": 150.627,
+  "wall_removed": 148.7,
+  "early_dives": [
+   117.13333,
+   134.9,
+   142.13333
+  ]
+ },
+ "stamp30": {
+  "strict_error": [
+   [
+    149.52,
+    "insufficient DP"
+   ]
+  ],
+  "strict_leak": [],
+  "diagnostic_leak": [
+   [
+    165.8666667,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 5,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.62,
+    "paired": 36,
+    "slow": 0,
+    "dx": -0.177,
+    "median_abs_dx": 0.177
+   },
+   {
+    "n": 22,
+    "free_lag_s": 0.957,
+    "paired": 22,
+    "slow": 0,
+    "dx": 0.016,
+    "median_abs_dx": 0.034
+   },
+   {
+    "n": 0,
+    "free_lag_s": null,
+    "paired": 0,
+    "slow": 0,
+    "dx": null,
+    "median_abs_dx": null
+   }
+  ],
+  "glyphs": {
+   "match": 80
+  },
+  "wall_last_seen": 150.627,
+  "wall_removed": 148.93333,
+  "early_dives": [
+   141.16667
+  ]
+ },
+ "wait": {
+  "strict_error": [
+   [
+    15.92,
+    "insufficient DP"
+   ]
+  ],
+  "strict_leak": [],
+  "diagnostic_leak": [
+   [
+    141.2666667,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 5,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.62,
+    "paired": 36,
+    "slow": 0,
+    "dx": -0.033,
+    "median_abs_dx": 0.038
+   },
+   {
+    "n": 22,
+    "free_lag_s": 0.957,
+    "paired": 22,
+    "slow": 0,
+    "dx": 0.16,
+    "median_abs_dx": 0.16
+   },
+   {
+    "n": 0,
+    "free_lag_s": null,
+    "paired": 0,
+    "slow": 0,
+    "dx": null,
+    "median_abs_dx": null
+   }
+  ],
+  "glyphs": {
+   "match": 73,
+   "miss": 7
+  },
+  "wall_last_seen": 150.627,
+  "wall_removed": 142.73333,
+  "early_dives": [
+   110.46667,
+   142.13333
+  ]
+ },
+ "repeat": {
+  "strict_error": [],
+  "strict_leak": [
+   {
+    "t": 147.7333333,
+    "id": 19,
+    "name": "浪裏玄跳",
+    "hp": 53763.2,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "diagnostic_leak": [
+   [
+    147.7333333,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 1,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.62,
+    "paired": 36,
+    "slow": 0,
+    "dx": 0.163,
+    "median_abs_dx": 0.163
+   },
+   {
+    "n": 22,
+    "free_lag_s": 0.957,
+    "paired": 22,
+    "slow": 0,
+    "dx": 0.156,
+    "median_abs_dx": 0.156
+   },
+   {
+    "n": 0,
+    "free_lag_s": null,
+    "paired": 0,
+    "slow": 0,
+    "dx": null,
+    "median_abs_dx": null
+   }
+  ],
+  "glyphs": {
+   "match": 61,
+   "miss": 19
+  },
+  "wall_last_seen": 150.627,
+  "wall_removed": 142.4,
+  "early_dives": [
+   116.8,
+   132.9,
+   142.16667
+  ]
+ },
+ "fragment": {
+  "strict_error": [],
+  "strict_leak": [
+   {
+    "t": 137.6666667,
+    "id": 19,
+    "name": "浪裏玄跳",
+    "hp": 65195.8,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "diagnostic_leak": [
+   [
+    137.6666667,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 5,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.62,
+    "paired": 36,
+    "slow": 0,
+    "dx": -0.037,
+    "median_abs_dx": 0.042
+   },
+   {
+    "n": 22,
+    "free_lag_s": 0.957,
+    "paired": 22,
+    "slow": 0,
+    "dx": 0.156,
+    "median_abs_dx": 0.156
+   },
+   {
+    "n": 0,
+    "free_lag_s": null,
+    "paired": 0,
+    "slow": 0,
+    "dx": null,
+    "median_abs_dx": null
+   }
+  ],
+  "glyphs": {
+   "match": 58,
+   "miss": 22
+  },
+  "wall_last_seen": 150.627,
+  "wall_removed": 148.7,
+  "early_dives": [
+   116.9,
+   131.6,
+   142.16667
+  ]
+ },
+ "both": {
+  "strict_error": [],
+  "strict_leak": [
+   {
+    "t": 137.6333333,
+    "id": 19,
+    "name": "浪裏玄跳",
+    "hp": 71195.8,
+    "pos": [
+     4,
+     -1
+    ]
+   }
+  ],
+  "diagnostic_leak": [
+   [
+    137.6333333,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 4,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.62,
+    "paired": 36,
+    "slow": 0,
+    "dx": -0.037,
+    "median_abs_dx": 0.042
+   },
+   {
+    "n": 22,
+    "free_lag_s": 0.957,
+    "paired": 22,
+    "slow": 0,
+    "dx": -0.043,
+    "median_abs_dx": 0.043
+   },
+   {
+    "n": 0,
+    "free_lag_s": null,
+    "paired": 0,
+    "slow": 0,
+    "dx": null,
+    "median_abs_dx": null
+   }
+  ],
+  "glyphs": {
+   "match": 59,
+   "miss": 21
+  },
+  "wall_last_seen": 150.627,
+  "wall_removed": 148.7,
+  "early_dives": [
+   116.8,
+   131.7,
+   142.46667
+  ]
+ },
+ "narrow": {
+  "strict_error": [
+   [
+    51.59,
+    "stone unavailable"
+   ]
+  ],
+  "strict_leak": [],
+  "diagnostic_leak": [
+   [
+    104.2666667,
+    "浪裏玄跳"
+   ]
+  ],
+  "diagnostic_errors": 26,
+  "passes": [
+   {
+    "n": 36,
+    "free_lag_s": 0.62,
+    "paired": 36,
+    "slow": 0,
+    "dx": 0.363,
+    "median_abs_dx": 0.363
+   },
+   {
+    "n": 22,
+    "free_lag_s": 0.957,
+    "paired": 22,
+    "slow": 0,
+    "dx": 0.556,
+    "median_abs_dx": 0.556
+   },
+   {
+    "n": 0,
+    "free_lag_s": null,
+    "paired": 0,
+    "slow": 0,
+    "dx": null,
+    "median_abs_dx": null
+   }
+  ],
+  "glyphs": {
+   "match": 61,
+   "miss": 19
+  },
+  "wall_last_seen": 150.627,
+  "wall_removed": null,
+  "early_dives": [
+   117.83333,
+   133.16667,
+   141.8
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "trial": "G3A47b",
+  "battle": "G3A47",
+  "arguments": [
+    "--from",
+    "recall"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "recall",
+  "game_s": 1.32,
+  "last_seen_kills": 21,
+  "kills_at_s": 1.32,
+  "first_error": {
+    "id": "cashA",
+    "game_t": 1.32,
+    "error": "deploy/device did not take effect (cost=2, deploy_left=4)",
+    "cost": 2,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 230,
+  "screen": "fail_cashA.jpg",
+  "estimated_frames": [
+    [
+      "cashA",
+      170
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

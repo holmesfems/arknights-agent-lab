@@ -1,0 +1,498 @@
+{
+  "run24_gaps": [
+    [
+      88.5,
+      89.25
+    ],
+    [
+      241.0,
+      242.0
+    ],
+    [
+      252.5,
+      253.75
+    ]
+  ],
+  "actions": [
+    {
+      "id": "s001_deploy_saileach",
+      "ref_video_s": 54.9,
+      "run24_video_s": 33.75,
+      "ref_game_s": 0.14,
+      "run24_game_s": 0.08,
+      "late_s": -0.07,
+      "reference_at_run24_s": [
+        52.933,
+        53.0
+      ]
+    },
+    {
+      "id": "s002_deploy_ines_shadow",
+      "ref_video_s": 56.2,
+      "run24_video_s": 35.5,
+      "ref_game_s": 0.14,
+      "run24_game_s": 0.08,
+      "late_s": -0.07,
+      "reference_at_run24_s": [
+        52.933,
+        53.0
+      ]
+    },
+    {
+      "id": "s004_saileach_s1",
+      "ref_video_s": 61.2,
+      "run24_video_s": 41,
+      "ref_game_s": 3.16,
+      "run24_game_s": 4.46,
+      "late_s": 1.3,
+      "reference_at_run24_s": [
+        64.8,
+        64.8
+      ]
+    },
+    {
+      "id": "s006_deploy_closure",
+      "ref_video_s": 67.8,
+      "run24_video_s": 47.75,
+      "ref_game_s": 6.85,
+      "run24_game_s": 7.74,
+      "late_s": 0.89,
+      "reference_at_run24_s": [
+        69.767,
+        69.867
+      ]
+    },
+    {
+      "id": "s007_deploy_cmd_center",
+      "ref_video_s": 69.3,
+      "run24_video_s": 49.25,
+      "ref_game_s": 7.26,
+      "run24_game_s": 7.74,
+      "late_s": 0.48,
+      "reference_at_run24_s": [
+        69.767,
+        69.867
+      ]
+    },
+    {
+      "id": "s008_closure_s2",
+      "ref_video_s": 70.2,
+      "run24_video_s": 50,
+      "ref_game_s": 7.88,
+      "run24_game_s": 8.09,
+      "late_s": 0.21,
+      "reference_at_run24_s": [
+        70.3,
+        70.333
+      ]
+    },
+    {
+      "id": "s010_deploy_ines",
+      "ref_video_s": 71.6,
+      "run24_video_s": 53,
+      "ref_game_s": 8.43,
+      "run24_game_s": 8.36,
+      "late_s": -0.07,
+      "reference_at_run24_s": [
+        71.133,
+        71.433
+      ]
+    },
+    {
+      "id": "s012_deploy_silverash",
+      "ref_video_s": 73.9,
+      "run24_video_s": 56,
+      "ref_game_s": 8.77,
+      "run24_game_s": 8.7,
+      "late_s": -0.07,
+      "reference_at_run24_s": [
+        72.333,
+        72.567
+      ]
+    },
+    {
+      "id": "s013_silverash_s3",
+      "ref_video_s": 74.5,
+      "run24_video_s": 57,
+      "ref_game_s": 9.18,
+      "run24_game_s": 8.77,
+      "late_s": -0.41,
+      "reference_at_run24_s": [
+        72.6,
+        74.167
+      ]
+    },
+    {
+      "id": "s015_deploy_mantra",
+      "ref_video_s": 76.3,
+      "run24_video_s": 60,
+      "ref_game_s": 9.59,
+      "run24_game_s": 9.25,
+      "late_s": -0.34,
+      "reference_at_run24_s": [
+        75.1,
+        75.1
+      ]
+    },
+    {
+      "id": "s017_knife_mountain",
+      "ref_video_s": 80.8,
+      "run24_video_s": 67.5,
+      "ref_game_s": 14.86,
+      "run24_game_s": 12.81,
+      "late_s": -2.05,
+      "reference_at_run24_s": [
+        78.933,
+        78.933
+      ]
+    },
+    {
+      "id": "s019_place_mountain",
+      "ref_video_s": 82.5,
+      "run24_video_s": 70,
+      "ref_game_s": 16.17,
+      "run24_game_s": 14.11,
+      "late_s": -2.05,
+      "reference_at_run24_s": [
+        79.6,
+        79.6
+      ]
+    },
+    {
+      "id": "s021_retreat_ines",
+      "ref_video_s": 92.7,
+      "run24_video_s": 77,
+      "ref_game_s": 20.64,
+      "run24_game_s": 19.04,
+      "late_s": -1.6,
+      "reference_at_run24_s": [
+        90.633,
+        90.667
+      ]
+    },
+    {
+      "id": "s023_deploy_tragodia",
+      "ref_video_s": 94.1,
+      "run24_video_s": 79.5,
+      "ref_game_s": 20.64,
+      "run24_game_s": 19.04,
+      "late_s": -1.6,
+      "reference_at_run24_s": [
+        90.633,
+        90.667
+      ]
+    },
+    {
+      "id": "s024_mantra_s3",
+      "ref_video_s": 95.6,
+      "run24_video_s": 80,
+      "ref_game_s": 20.7,
+      "run24_game_s": 19.11,
+      "late_s": -1.59,
+      "reference_at_run24_s": [
+        90.7,
+        90.7
+      ]
+    },
+    {
+      "id": "s026_tragodia_s3_107",
+      "ref_video_s": 107.5,
+      "run24_video_s": 89.25,
+      "ref_game_s": 28.3,
+      "run24_game_s": 27.14,
+      "late_s": -1.16,
+      "reference_at_run24_s": [
+        101.967,
+        102.333
+      ]
+    },
+    {
+      "id": "s027_knife_wealth",
+      "ref_video_s": 110.7,
+      "run24_video_s": 91.5,
+      "ref_game_s": 28.3,
+      "run24_game_s": 27.14,
+      "late_s": -1.16,
+      "reference_at_run24_s": [
+        101.967,
+        102.333
+      ]
+    },
+    {
+      "id": "s029_saileach_s1_122",
+      "ref_video_s": 122.3,
+      "run24_video_s": 106,
+      "ref_game_s": 37.75,
+      "run24_game_s": 40.69,
+      "late_s": 2.94,
+      "reference_at_run24_s": [
+        132.0,
+        132.0
+      ]
+    },
+    {
+      "id": "s030_retreat_closure",
+      "ref_video_s": 123.8,
+      "run24_video_s": 107,
+      "ref_game_s": 38.71,
+      "run24_game_s": 40.69,
+      "late_s": 1.99,
+      "reference_at_run24_s": [
+        132.0,
+        132.0
+      ]
+    },
+    {
+      "id": "s032_deploy_hoshiguma",
+      "ref_video_s": 133,
+      "run24_video_s": 112,
+      "ref_game_s": 41.1,
+      "run24_game_s": 43.02,
+      "late_s": 1.92,
+      "reference_at_run24_s": [
+        136.467,
+        136.467
+      ]
+    },
+    {
+      "id": "s034_retreat_silverash",
+      "ref_video_s": 137.9,
+      "run24_video_s": 118,
+      "ref_game_s": 44.25,
+      "run24_game_s": 47.61,
+      "late_s": 3.35,
+      "reference_at_run24_s": [
+        141.2,
+        141.2
+      ]
+    },
+    {
+      "id": "s035_deploy_suzuran",
+      "ref_video_s": 138.8,
+      "run24_video_s": 120.5,
+      "ref_game_s": 44.25,
+      "run24_game_s": 47.61,
+      "late_s": 3.35,
+      "reference_at_run24_s": [
+        141.2,
+        141.2
+      ]
+    },
+    {
+      "id": "s037_suzuran_s3_150",
+      "ref_video_s": 150.6,
+      "run24_video_s": 138,
+      "ref_game_s": 60.97,
+      "run24_game_s": 64.12,
+      "late_s": 3.15,
+      "reference_at_run24_s": [
+        152.367,
+        152.367
+      ]
+    },
+    {
+      "id": "s039_saileach_s1_157",
+      "ref_video_s": 156.7,
+      "run24_video_s": 151,
+      "ref_game_s": 72.06,
+      "run24_game_s": 76.72,
+      "late_s": 4.66,
+      "reference_at_run24_s": [
+        159.067,
+        159.1
+      ]
+    },
+    {
+      "id": "s175_hoshiguma_s3",
+      "ref_video_s": 175.5,
+      "run24_video_s": 182,
+      "ref_game_s": 103.85,
+      "run24_game_s": 105.77,
+      "late_s": 1.92,
+      "reference_at_run24_s": [
+        179.2,
+        179.2
+      ]
+    },
+    {
+      "id": "s192_mantra_s3",
+      "ref_video_s": 192.3,
+      "run24_video_s": 189,
+      "ref_game_s": 111.31,
+      "run24_game_s": 111.79,
+      "late_s": 0.48,
+      "reference_at_run24_s": [
+        195.867,
+        196.167
+      ]
+    },
+    {
+      "id": "s199_tragodia_s3",
+      "ref_video_s": 199.5,
+      "run24_video_s": 190,
+      "ref_game_s": 112.34,
+      "run24_game_s": 112.27,
+      "late_s": -0.07,
+      "reference_at_run24_s": [
+        198.933,
+        199.367
+      ]
+    },
+    {
+      "id": "s203_saileach_s1",
+      "ref_video_s": 202,
+      "run24_video_s": 192,
+      "ref_game_s": 112.41,
+      "run24_game_s": 113.23,
+      "late_s": 0.82,
+      "reference_at_run24_s": [
+        204.033,
+        204.033
+      ]
+    },
+    {
+      "id": "s250_hoshiguma_stop",
+      "ref_video_s": 256.6,
+      "run24_video_s": 213,
+      "ref_game_s": 133.02,
+      "run24_game_s": 132.67,
+      "late_s": -0.34,
+      "reference_at_run24_s": [
+        252.767,
+        253.067
+      ]
+    },
+    {
+      "id": "s263_retreat_saileach",
+      "ref_video_s": 263.2,
+      "run24_video_s": 218.5,
+      "ref_game_s": 136.37,
+      "run24_game_s": 137.06,
+      "late_s": 0.68,
+      "reference_at_run24_s": [
+        270.133,
+        270.4
+      ]
+    },
+    {
+      "id": "s264_deploy_exusiai",
+      "ref_video_s": 264.5,
+      "run24_video_s": 221.5,
+      "ref_game_s": 136.37,
+      "run24_game_s": 137.06,
+      "late_s": 0.68,
+      "reference_at_run24_s": [
+        270.133,
+        270.4
+      ]
+    },
+    {
+      "id": "s266_deploy_delivery",
+      "ref_video_s": 266.4,
+      "run24_video_s": 224,
+      "ref_game_s": 136.37,
+      "run24_game_s": 137.06,
+      "late_s": 0.68,
+      "reference_at_run24_s": [
+        270.133,
+        270.4
+      ]
+    },
+    {
+      "id": "s296_exusiai_s3",
+      "ref_video_s": 296.6,
+      "run24_video_s": 233.25,
+      "ref_game_s": 144.53,
+      "run24_game_s": 145.15,
+      "late_s": 0.62,
+      "reference_at_run24_s": [
+        299.933,
+        301.233
+      ]
+    },
+    {
+      "id": "s302_retreat_exusiai",
+      "ref_video_s": 302.9,
+      "run24_video_s": 235.25,
+      "ref_game_s": 145.22,
+      "run24_game_s": 145.97,
+      "late_s": 0.75,
+      "reference_at_run24_s": [
+        311.067,
+        311.067
+      ]
+    },
+    {
+      "id": "s305_suzuran_s3",
+      "ref_video_s": 293.1,
+      "run24_video_s": 239.75,
+      "ref_game_s": 144.19,
+      "run24_game_s": 149.39,
+      "late_s": 5.2,
+      "reference_at_run24_s": [
+        320.467,
+        320.533
+      ]
+    },
+    {
+      "id": "s307_deploy_ines",
+      "ref_video_s": 307.2,
+      "run24_video_s": 242.5,
+      "ref_game_s": 145.35,
+      "run24_game_s": 149.39,
+      "late_s": 4.04,
+      "reference_at_run24_s": [
+        320.467,
+        320.533
+      ]
+    },
+    {
+      "id": "s326_retreat_ines",
+      "ref_video_s": 326.3,
+      "run24_video_s": 251,
+      "ref_game_s": 153.09,
+      "run24_game_s": 156.86,
+      "late_s": 3.77,
+      "reference_at_run24_s": [
+        335.3,
+        335.367
+      ]
+    },
+    {
+      "id": "s327_deploy_ascalon",
+      "ref_video_s": 327.8,
+      "run24_video_s": 254,
+      "ref_game_s": 153.09,
+      "run24_game_s": 156.86,
+      "late_s": 3.77,
+      "reference_at_run24_s": [
+        335.3,
+        335.367
+      ]
+    },
+    {
+      "id": "s329_place_wealth",
+      "ref_video_s": 329.6,
+      "run24_video_s": 255.75,
+      "ref_game_s": 153.09,
+      "run24_game_s": 157.06,
+      "late_s": 3.97,
+      "reference_at_run24_s": [
+        335.533,
+        335.533
+      ]
+    },
+    {
+      "id": "s335_hoshiguma_s3",
+      "ref_video_s": 335.1,
+      "run24_video_s": 260,
+      "ref_game_s": 156.65,
+      "run24_game_s": 160.55,
+      "late_s": 3.9,
+      "reference_at_run24_s": [
+        339.033,
+        339.067
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+ "steps": [
+  {
+   "id": "to_next",
+   "op": "run",
+   "ms": 6930
+  },
+  {
+   "id": "inesready",
+   "op": "shot",
+   "name": "inesready"
+  },
+  {
+   "id": "ines3",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "cat_next",
+   "op": "run",
+   "ms": 6910
+  },
+  {
+   "id": "next_cat",
+   "op": "shot",
+   "name": "next_cat"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "steps": [
+  {
+   "id": "after_failed_bait",
+   "op": "run",
+   "ms": 5600
+  },
+  {
+   "id": "late5",
+   "op": "shot",
+   "name": "late5"
+  },
+  {
+   "id": "fish_end",
+   "op": "run",
+   "ms": 6800
+  },
+  {
+   "id": "end5",
+   "op": "shot",
+   "name": "end5"
+  }
+ ]
+}

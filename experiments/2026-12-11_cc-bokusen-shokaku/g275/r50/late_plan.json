@@ -1,0 +1,531 @@
+{
+ "contract": "five",
+ "loadout": {
+  "サイラッハ": 1,
+  "イネス": 3,
+  "クロージャ": 2,
+  "凛御シルバーアッシュ": 3,
+  "マントラ": 3,
+  "トラゴーディア": 3,
+  "斬業ホシグマ": 3,
+  "スズラン": 3,
+  "新約エクシア": 3,
+  "ケルシー・エスペランタ": 3,
+  "バグパイプ": 3,
+  "エイヤフィヤトラ": 3
+ },
+ "events": [
+  {
+   "op": "deploy",
+   "t": 0.0,
+   "pos": [
+    6,
+    1
+   ],
+   "facing": "right",
+   "name": "サイラッハ"
+  },
+  {
+   "op": "deploy",
+   "t": 0.0,
+   "pos": [
+    9,
+    5
+   ],
+   "facing": "left",
+   "name": "イネス"
+  },
+  {
+   "op": "skill",
+   "t": 4.41,
+   "name": "サイラッハ",
+   "slot": 1
+  },
+  {
+   "op": "deploy",
+   "t": 7.65,
+   "pos": [
+    5,
+    2
+   ],
+   "facing": "right",
+   "name": "クロージャ"
+  },
+  {
+   "op": "device",
+   "t": 7.65,
+   "pos": [
+    7,
+    2
+   ],
+   "value": "Center",
+   "cost": 0
+  },
+  {
+   "op": "skill",
+   "t": 7.76,
+   "name": "クロージャ",
+   "slot": 2
+  },
+  {
+   "op": "deploy",
+   "t": 8.36,
+   "pos": [
+    7,
+    3
+   ],
+   "facing": "right",
+   "name": "イネス"
+  },
+  {
+   "op": "deploy",
+   "t": 8.64,
+   "pos": [
+    2,
+    0
+   ],
+   "facing": "right",
+   "name": "凛御シルバーアッシュ"
+  },
+  {
+   "op": "skill",
+   "t": 8.75,
+   "name": "凛御シルバーアッシュ",
+   "slot": 3
+  },
+  {
+   "op": "deploy",
+   "t": 9.25,
+   "pos": [
+    6,
+    2
+   ],
+   "facing": "right",
+   "name": "マントラ"
+  },
+  {
+   "op": "device",
+   "t": 12.75,
+   "pos": [
+    0,
+    4
+   ],
+   "value": "Knife",
+   "cost": 20
+  },
+  {
+   "op": "device",
+   "t": 14.05,
+   "pos": [
+    3,
+    1
+   ],
+   "value": "Highland",
+   "cost": 0
+  },
+  {
+   "op": "retreat",
+   "t": 18.23,
+   "name": "イネス"
+  },
+  {
+   "op": "deploy",
+   "t": 18.98,
+   "pos": [
+    8,
+    2
+   ],
+   "facing": "right",
+   "name": "トラゴーディア"
+  },
+  {
+   "op": "skill",
+   "t": 19.09,
+   "name": "マントラ",
+   "slot": 3
+  },
+  {
+   "op": "skill",
+   "t": 27.19,
+   "name": "トラゴーディア",
+   "slot": 3
+  },
+  {
+   "op": "device",
+   "t": 27.19,
+   "pos": [
+    0,
+    0
+   ],
+   "value": "Knife",
+   "cost": 20
+  },
+  {
+   "op": "skill",
+   "t": 39.02,
+   "name": "サイラッハ",
+   "slot": 1
+  },
+  {
+   "op": "retreat",
+   "t": 39.13,
+   "name": "クロージャ"
+  },
+  {
+   "op": "deploy",
+   "t": 41.36,
+   "pos": [
+    7,
+    0
+   ],
+   "facing": "down",
+   "name": "斬業ホシグマ"
+  },
+  {
+   "op": "retreat",
+   "t": 46.39,
+   "name": "凛御シルバーアッシュ"
+  },
+  {
+   "op": "deploy",
+   "t": 46.39,
+   "pos": [
+    5,
+    2
+   ],
+   "facing": "right",
+   "name": "スズラン"
+  },
+  {
+   "op": "skill",
+   "t": 60.7,
+   "name": "スズラン",
+   "slot": 3
+  },
+  {
+   "op": "skill",
+   "t": 73.31,
+   "name": "サイラッハ",
+   "slot": 1
+  },
+  {
+   "op": "skill",
+   "t": 105.91,
+   "name": "斬業ホシグマ",
+   "slot": 3
+  },
+  {
+   "op": "skill",
+   "t": 111.92,
+   "name": "マントラ",
+   "slot": 3
+  },
+  {
+   "op": "skill",
+   "t": 112.43,
+   "name": "トラゴーディア",
+   "slot": 3
+  },
+  {
+   "op": "skill",
+   "t": 113.44,
+   "name": "サイラッハ",
+   "slot": 1
+  },
+  {
+   "op": "skill",
+   "t": 133.15,
+   "stop": true,
+   "name": "斬業ホシグマ",
+   "slot": 3
+  },
+  {
+   "op": "retreat",
+   "t": 136.56,
+   "name": "サイラッハ"
+  },
+  {
+   "op": "deploy",
+   "t": 136.56,
+   "pos": [
+    4,
+    1
+   ],
+   "facing": "right",
+   "name": "新約エクシア"
+  },
+  {
+   "op": "device",
+   "t": 136.56,
+   "pos": [
+    6,
+    1
+   ],
+   "facing": "right",
+   "value": "Delivery",
+   "cost": 0
+  },
+  {
+   "op": "skill",
+   "t": 145.0,
+   "name": "新約エクシア",
+   "slot": 3
+  },
+  {
+   "op": "retreat",
+   "t": 145.61,
+   "name": "新約エクシア"
+  },
+  {
+   "op": "deploy",
+   "t": 145.61,
+   "pos": [
+    6,
+    0
+   ],
+   "facing": "right",
+   "name": "イネス"
+  },
+  {
+   "op": "skill",
+   "t": 145.72,
+   "name": "スズラン",
+   "slot": 3
+  },
+  {
+   "op": "retreat",
+   "t": 153.11,
+   "name": "イネス"
+  },
+  {
+   "op": "device",
+   "t": 153.11,
+   "pos": [
+    6,
+    0
+   ],
+   "value": "Fortune",
+   "cost": 0
+  },
+  {
+   "op": "skill",
+   "t": 156.82,
+   "name": "斬業ホシグマ",
+   "slot": 3
+  },
+  {
+   "op": "skill",
+   "t": 171.58,
+   "name": "トラゴーディア",
+   "slot": 3
+  },
+  {
+   "op": "retreat",
+   "t": 180.49,
+   "name": "スズラン"
+  },
+  {
+   "op": "skill",
+   "t": 182.6,
+   "stop": true,
+   "name": "斬業ホシグマ",
+   "slot": 3
+  },
+  {
+   "op": "skill",
+   "t": 197.62,
+   "name": "マントラ",
+   "slot": 3
+  },
+  {
+   "op": "deploy",
+   "t": 197.62,
+   "pos": [
+    5,
+    0
+   ],
+   "facing": "right",
+   "name": "凛御シルバーアッシュ"
+  },
+  {
+   "op": "skill",
+   "t": 198.68,
+   "name": "凛御シルバーアッシュ",
+   "slot": 3
+  },
+  {
+   "op": "deploy",
+   "t": 199.05,
+   "pos": [
+    8,
+    3
+   ],
+   "facing": "right",
+   "name": "クロージャ"
+  },
+  {
+   "op": "device",
+   "t": 199.05,
+   "pos": [
+    9,
+    3
+   ],
+   "value": "Center",
+   "cost": 0
+  },
+  {
+   "op": "skill",
+   "t": 199.16,
+   "name": "クロージャ",
+   "slot": 2
+  },
+  {
+   "op": "retreat",
+   "t": 199.74,
+   "name": "クロージャ"
+  },
+  {
+   "op": "deploy",
+   "t": 199.74,
+   "pos": [
+    8,
+    3
+   ],
+   "facing": "left",
+   "name": "ケルシー・エスペランタ"
+  },
+  {
+   "op": "skill",
+   "t": 210.85,
+   "name": "ケルシー・エスペランタ",
+   "slot": 3
+  },
+  {
+   "op": "device",
+   "t": 211.15,
+   "pos": [
+    5,
+    2
+   ],
+   "facing": "left",
+   "value": "Anchor",
+   "cost": 3
+  },
+  {
+   "op": "deploy",
+   "t": 212.95,
+   "pos": [
+    4,
+    1
+   ],
+   "facing": "right",
+   "name": "マントラ"
+  },
+  {
+   "op": "deploy",
+   "t": 212.95,
+   "pos": [
+    3,
+    1
+   ],
+   "facing": "right",
+   "name": "トラゴーディア"
+  },
+  {
+   "op": "retreat",
+   "t": 218.08,
+   "name": "ケルシー・エスペランタ"
+  },
+  {
+   "op": "skill",
+   "t": 219.58,
+   "name": "トラゴーディア",
+   "slot": 3
+  },
+  {
+   "op": "retreat",
+   "t": 247.34,
+   "name": "凛御シルバーアッシュ"
+  },
+  {
+   "op": "deploy",
+   "t": 247.34,
+   "pos": [
+    6,
+    1
+   ],
+   "facing": "right",
+   "name": "バグパイプ"
+  },
+  {
+   "op": "skill",
+   "t": 247.45,
+   "name": "バグパイプ",
+   "slot": 3
+  },
+  {
+   "op": "retreat",
+   "t": 249.2,
+   "name": "バグパイプ"
+  },
+  {
+   "op": "skill",
+   "t": 269.24,
+   "name": "マントラ",
+   "slot": 3
+  },
+  {
+   "op": "deploy",
+   "t": 272.3,
+   "pos": [
+    4,
+    2
+   ],
+   "facing": "left",
+   "name": "サイラッハ"
+  },
+  {
+   "op": "skill",
+   "t": 272.41,
+   "name": "サイラッハ",
+   "slot": 1
+  },
+  {
+   "op": "deploy",
+   "t": 273.63,
+   "pos": [
+    5,
+    2
+   ],
+   "facing": "up",
+   "name": "スズラン"
+  },
+  {
+   "op": "skill",
+   "t": 284.6,
+   "name": "トラゴーディア",
+   "slot": 3
+  },
+  {
+   "op": "skill",
+   "t": 285.7,
+   "name": "スズラン",
+   "slot": 3
+  },
+  {
+   "op": "retreat",
+   "t": 299.36,
+   "name": "サイラッハ"
+  },
+  {
+   "op": "deploy",
+   "t": 304.36,
+   "pos": [
+    3,
+    0
+   ],
+   "facing": "right",
+   "name": "イネス"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "trial": "G3A12b",
+  "battle": "G3A12",
+  "arguments": [
+    "--from",
+    "lower154"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "ines5",
+  "game_s": 5.57,
+  "last_seen_kills": 21,
+  "kills_at_s": 5.57,
+  "first_error": {
+    "id": "strike",
+    "game_t": 5.57,
+    "error": "card_count expected 4, got 5; check squad and support",
+    "cost": -1,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 469,
+  "screen": "fail_strike.jpg",
+  "estimated_frames": [
+    [
+      "ines_return",
+      295
+    ],
+    [
+      "strike",
+      409
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

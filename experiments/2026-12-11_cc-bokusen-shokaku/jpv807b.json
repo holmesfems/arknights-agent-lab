@@ -1,0 +1,44 @@
+{
+ "steps": [
+  {
+   "id": "aim_m",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 1,
+    "target": 38.23,
+    "range": [
+     34.5,
+     38.1
+    ]
+   }
+  },
+  {
+   "id": "mantra_s3",
+   "op": "skill",
+   "x": 950,
+   "y": 351
+  },
+  {
+   "id": "ines_pause",
+   "op": "run",
+   "ms": 470
+  },
+  {
+   "id": "ines_s2",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "first_wave",
+   "op": "run",
+   "ms": 4870
+  },
+  {
+   "id": "after_burst",
+   "op": "shot",
+   "name": "after_burst"
+  }
+ ]
+}

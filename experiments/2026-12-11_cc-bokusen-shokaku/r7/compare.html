@@ -1,0 +1,187 @@
+<!doctype html><html lang="ja"><meta charset="utf-8">
+<title>墨染めの書閣 ｜ 戦闘比較</title>
+<style>
+*{box-sizing:border-box}body{background:#0a111b;color:#e6edf6;margin:2vw auto;width:96%;max-width:1920px;font:15px "Yu Gothic UI",sans-serif;font-variant-numeric:tabular-nums}
+header,nav,.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{margin-bottom:18px}
+h1{font-size:22px;margin:0}b{color:#60e7d3}small,.bar,footer{color:#9fb4cc}small{font-size:14px}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}section,nav{background:#121f30;border-radius:9px;overflow:hidden}
+.bar{padding:10px 14px;min-height:52px}span:last-child{margin-left:auto}
+canvas,img{width:100%;display:block}figure{margin:0;position:relative;aspect-ratio:16/9;background:#050b12}#overlay{position:absolute;inset:0;pointer-events:none}
+button,select,input{accent-color:#52e3ce;background:#20354b;color:inherit;border:1px solid #38516b;padding:6px 11px;border-radius:5px;font:inherit;cursor:pointer}
+button:hover{background:#34516a}#play{background:#66e2cf;color:#071623;font-weight:bold;min-width:84px}nav{margin:12px 0;padding:13px}
+#seek{width:100%;padding:0}#time{width:100px}#board{cursor:crosshair}article{padding:3px 16px 14px;line-height:1.85;min-height:132px;white-space:pre-line}
+footer{margin-top:12px;line-height:1.8}strong{color:#ffd07c}#film{object-fit:contain;height:100%;position:absolute}
+@media(max-width:850px){main{grid-template-columns:1fr}}
+</style>
+<header><h1>墨染めの書閣</h1><b>CC 870　/　R7</b><small id="title"></small><span id="jumps"></span></header>
+<main>
+<section><div class="bar"><b>戦闘予測</b><span id="stats"></span></div><canvas id="board" width="960" height="540"></canvas></section>
+<section id="capture"><div class="bar"><b>実機録画</b><label><input type="checkbox" id="ghost">敵位置を重ねる</label><span id="stamp"></span></div>
+<figure><img id="film" alt="同期できる録画がありません"><canvas id="overlay" width="960" height="540"></canvas></figure></section>
+</main>
+<nav><input type="range" min="0" value="0" id="seek" aria-label="戦闘時間">
+<button id="play">▶ 再生</button><button id="prev">−1 F</button><button id="next">＋1 F</button>
+<select id="rate" aria-label="速度"><option>0.1</option><option>0.25</option><option selected>0.5</option><option>1</option><option>2</option></select>倍
+<input type="number" step="any" id="time" aria-label="秒"><small id="duration"></small>
+<span id="sync">録画補正　<button id="minus">−</button> <b id="offset">0 F</b> <button id="plus">＋</button> <button id="reset">リセット</button></span></nav>
+<main><section><div class="bar"><b>攻撃の進行</b><select id="pick" aria-label="敵ID"></select><span id="track"></span></div><article id="shots"></article></section>
+<section><div class="bar"><b>直近の判定</b><span>シミュレータのログ</span></div><article id="hits"></article></section></main>
+<footer>Space で再生・停止　／　← → で 1/30 秒ずつ移動　／　敵をクリックして絞り込み、空白で解除<br>
+<b>水色</b> 味方　<strong>黄</strong> スキル中・発射前　● 橙は敵、紫は潜行などの非表示状態。線と光点は予定時刻から補間した目安で、実弾道やモーションは未計算。<br>
+<span id="note"></span></footer>
+<script>
+const D=__PAYLOAD__, F=D.frames, C=D.clock, $=id=>document.getElementById(id);
+const ctx=$('board').getContext('2d'), ov=$('overlay').getContext('2d');
+const mint='#64eed6', gold='#ffcf74', orange='#ff937b', ink='#0a131e';
+let i=0, delta=0, selected=null, dots=[], timer=null;
+function nearest(a,t,key){
+ let l=0,r=a.length-1;while(l<r){let m=(l+r)>>1;if(key(a[m])<t)l=m+1;else r=m}
+ return l&&t-key(a[l-1])<key(a[l])-t?l-1:l
+}
+const frame=t=>nearest(F,t,f=>f.t), fmt=t=>t.toFixed(3);
+const pos=([x,y])=>[110+74*x,113+64*y];
+function label(s,x,y,color,size=16,width=125){
+ ctx.fillStyle=color;ctx.font='bold '+size+'px "Yu Gothic UI",sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(s,x,y,width)
+}
+function ball(x,y,r,color,c=ctx){c.fillStyle=color;c.beginPath();c.arc(x,y,r,0,7);c.fill()}
+function bar(u,x,y,w,col){
+ ctx.fillStyle='#06101b';ctx.fillRect(x-w/2,y,w,5);ctx.fillStyle=col;ctx.fillRect(x-w/2,y,w*Math.max(0,u.hp/u.max_hp),4)
+}
+const log=D.log.slice().sort((a,b)=>a.t-b.t);
+const attacks=log.filter(e=>e.event==='attack'||e.event==='coin').flatMap(e=>{
+ const coin=e.event==='coin', from=coin?e.id:e.name, launch=coin?e.t:e.launch, end=coin?e.due:e.impact;
+ if(!Number.isFinite(end)||!Number.isFinite(launch))return [];
+ const cancel=log.find(z=>z.event==='windup_cancel'&&z.name===from&&z.t>=e.t&&z.t<=launch);
+ return (coin?[e.target]:e.targets).map(to=>({from,to,start:e.t,launch,end,cancel:cancel?.t}))
+});
+const who=v=>typeof v==='number'?'#'+v:v;
+function locate(f,id){
+ const p=(typeof id==='number'?f.enemies[id]:f.units[id])?.pos;
+ if(p)return pos(p);
+ const match=String(id).match(/@(\d+),(-?\d+)/);
+ if(match)return pos(match.slice(1).map(Number));
+}
+const offsets=[];
+for(let y=-5;y<=5;y++)for(let x=-5;x<=5;x++)offsets.push([37*x,40*y]);
+offsets.sort(([x,y],[a,b])=>x*x+y*y-a*a-b*b);
+const ids=new Map();
+for(const f of F)for(const [id,u] of Object.entries(f.enemies))ids.set(+id,u.name);
+$("pick").add(new Option("全対象",""));
+for(const [id,n] of [...ids].sort(([a],[b])=>a-b))$("pick").add(new Option("#"+id+" "+n,id));
+$("pick").onchange=e=>{selected=e.target.value===""?null:+e.target.value;draw()};
+function draw(){
+ $("pick").value=selected??"";
+ const f=F[i],t=f.t;
+ $('stats').textContent=fmt(t)+' s　撃破 '+f.kills+'/57　耐久 '+f.life+'　DP '+f.dp;
+ $('seek').value=i;if(document.activeElement!==$('time'))$('time').value=fmt(t);
+ ctx.fillStyle='#0e1928';ctx.fillRect(0,0,960,540);dots=[];
+ ov.clearRect(0,0,960,540);
+ for(const [x,y,k,type] of D.tiles){
+  const [a,b]=pos([x,y]);ctx.fillStyle=type==='RANGED'?'#324b64':type==='MELEE'?'#1e3447':'#162537';
+  ctx.fillRect(a-36,b-31,72,62);
+  if(k==='character'){ctx.strokeStyle='#786548';ctx.strokeRect(a-34,b-29,68,58)}
+  const tag={start:'出現',end:'防衛',hole:'穴',flystart:'飛行'}[k];
+  if(tag)label(tag,a,b,k==='end'?'#80befa':orange);
+ }
+ for(let x=0;x<=10;x++)label(x,pos([x,0])[0],12,'#8ba6be',14);
+ for(let y=-1;y<=5;y++)label(y,50,pos([0,y])[1],'#8ba6be',14);
+ for(const [x,y,g] of f.stage.glyphs||[]){
+  const [a,b]=pos([x,y]);label(({Knife:'刀',Fish:'魚',Highland:'山',Fortune:'財',Camp:'兵'})[g]||'',a-24,b-19,gold)
+ }
+ for(const p of f.stage.walls||[])label('山',...pos(p),gold,24);
+ for(const p of f.stones){const [x,y]=pos(p);ball(x+24,y+20,7,'white');ball(x+24,y+20,4,ink)}
+ for(const p of f.drones)label('機',...pos(p),mint);
+ for(const [n,u] of Object.entries(f.units)){
+  const [x,y]=pos(u.pos),col=u.active?gold:mint;
+  ctx.fillStyle=col;ctx.fillRect(x-33,y-11,66,24);label(n.split('@')[0].slice(0,5),x,y,ink,15,62);bar(u,x,y+15,65,col)
+ }
+ for(const [id,u] of Object.entries(f.enemies).sort(([a],[b])=>Number(+a===selected)-Number(+b===selected))){
+  if(!u.pos||u.hidden&&u.swimming===false)continue;
+  const [a,b]=pos(u.pos),col=u.hidden?'#cfadfa':orange;
+  let x=a,y=b;
+  for(const [dx,dy] of offsets){
+   if(b+dy<31||b+dy>470||dots.some(d=>Math.hypot(d.x-a-dx,d.y-b-dy)<36))continue;
+   if(Object.values(f.units).some(v=>{const [j,k]=pos(v.pos);return Math.abs(a+dx-j)<48&&Math.abs(b+dy-k)<27}))continue;
+   x=a+dx;y=b+dy;break
+  }
+  ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(x,y);ctx.strokeStyle=col;ctx.stroke();ball(a,b,3,col);
+  dots.push({id:+id,x,y});ball(x,y,17,selected===+id?gold:ink);ball(x,y,14,col);label(id,x,y,ink,15);bar(u,x,y+15,30,col);
+  if($('ghost').checked&&(selected===null||selected===+id)){
+   const [j,k]=u.pos,px=480+(j-4.5)*60/(1-.035*k),py=123+44*k/(1-.035*k);
+   ball(px,py,12,'#081322bf',ov);ov.fillStyle=col;ov.font='bold 15px sans-serif';ov.textAlign='center';ov.fillText(id,px,py+5)
+  }
+ }
+ const active=[];
+ for(const s of attacks){
+  if(s.start>t||s.end<=t||s.cancel<=t||selected!==null&&s.to!==selected&&s.from!==selected)continue;
+  const pre=t<s.launch,col=pre?gold:mint;
+  const a=locate(F[frame(Math.min(t,s.launch))],s.from),b=locate(f,s.to);
+  if(a&&b){
+   ctx.strokeStyle=col;ctx.setLineDash(pre?[4,5]:[]);ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(...a);ctx.lineTo(...b);ctx.stroke();ctx.setLineDash([]);ctx.lineWidth=1;
+   const q=pre?0:(t-s.launch)/(s.end-s.launch);ball(a[0]+(b[0]-a[0])*q,a[1]+(b[1]-a[1])*q,5,col)
+  }
+  active.push((pre?'前隙':'飛行')+'　'+who(s.from)+' → '+who(s.to)+'　開始 '+fmt(s.start)+'　発射 '+fmt(s.launch)+'　着弾予定 '+fmt(s.end))
+ }
+ $('shots').textContent=active.join('\n')||'該当する攻撃予定なし';
+ const u=f.enemies[selected];
+ $('track').textContent=selected===null?'敵を選択して追跡':who(selected)+' '+(u?u.name+'　HP '+Math.ceil(u.hp)+'　('+u.pos.join(', ')+')':'盤面外');
+ const names={hit:'命中',windup_cancel:'中断',kill:'撃破',death:'戦闘不能',skill:'スキル',aim:'照準',coin:'投銭',leak:'侵入',deploy:'配置',retreat:'撤退',coin_miss:'投銭失敗'};
+ const events=[];
+ for(let j=log.length-1;j>=0&&events.length<5;j--){
+  const e=log[j];if(e.t>t||!names[e.event]||selected!==null&&![e.id,e.source,e.target].includes(selected))continue;
+  events.push(fmt(e.t)+'　'+names[e.event]+'　'+who(e.source??e.id??e.name??'')+(e.target!=null?' → '+who(e.target):'')+(e.amount!=null?'　'+Math.round(e.amount):''))
+ }
+ $('hits').textContent=events.join('\n')||'判定なし';
+ label('戦闘 '+fmt(t)+' s　｜　計算時刻 '+fmt(f.as_of)+' s　｜　'+(i===F.length-1?D.status:'R7'),480,505,'#9bb6ca',17,850);
+ if(C.length){
+  const j=nearest(C,t,v=>v[0])+delta,c=C[j],ok=c&&Math.abs(c[0]-t-delta/30)<.25;
+  $('film').hidden=!ok;$('film').style.display=ok?'block':'none';
+  if(ok)$('film').src=D.film+'/'+c[1]+'.jpg';else ov.clearRect(0,0,960,540);
+  $('stamp').textContent=ok?'推定 '+fmt(c[0])+' s　録画 '+fmt(c[2])+' s　#'+c[1]:'対応フレームなし';
+  $('offset').textContent=(delta>0?'+':'')+delta+' F'
+ }
+}
+function stop(){cancelAnimationFrame(timer);timer=null;$('play').textContent='▶ 再生'}
+function seek(j){stop();i=Math.max(0,Math.min(F.length-1,j));draw()}
+function toggle(){
+ if(timer!==null)return stop();
+ if(i===F.length-1)i=0;
+ const start=performance.now(),base=F[i].t;
+ $('play').textContent='Ⅱ 停止';
+ function tick(now){
+  const j=frame(base+(now-start)*Number($('rate').value)/1000);
+  if(i!==j){i=j;draw()}
+  if(i===F.length-1)stop();else timer=requestAnimationFrame(tick)
+ }
+ timer=requestAnimationFrame(tick)
+}
+$('play').onclick=toggle;$('prev').onclick=()=>seek(i-1);$('next').onclick=()=>seek(i+1);
+$('rate').onchange=()=>{if(timer!==null){stop();toggle()}};
+$('time').onchange=e=>{e.target.blur();seek(frame(+e.target.value))};
+$('time').onkeydown=e=>{if(e.key==='Enter')e.target.blur()};
+$('seek').max=F.length-1;$('seek').oninput=e=>seek(+e.target.value);
+$('duration').textContent='/ '+fmt(F.at(-1).t)+' 秒';
+$('plus').onclick=()=>{delta++;draw()};$('minus').onclick=()=>{delta--;draw()};$('reset').onclick=()=>{delta=0;draw()};
+$('ghost').onchange=draw;
+$('board').onclick=e=>{
+ const r=e.target.getBoundingClientRect(),x=(e.clientX-r.left)*960/r.width,y=(e.clientY-r.top)*540/r.height;
+ const id=dots.slice().reverse().find(p=>Math.hypot(x-p.x,y-p.y)<17)?.id;
+ selected=id===selected?null:id??null;draw()
+};
+document.onkeydown=e=>{
+ if(e.target.id==='time'||e.target.tagName==='SELECT')return;
+ if(['Space','ArrowLeft','ArrowRight'].includes(e.code)){
+  e.preventDefault();if(e.code==='Space')toggle();else seek(i+(e.code==='ArrowRight'?1:-1))
+ }
+};
+$('title').textContent=D.name+(D.preset?'　条件付き再生　seed 3185':'　'+D.status);
+$('note').textContent=(C.length?'同期は録画の再生区間と操作ログから推定。補正は停止中を除く録画フレーム単位。重ねた敵 ID は地面への概算投影。':'')+
+ (D.preset?' A116 は 104.811 秒で DP を補正。抜山の前隙、投銭、161 秒の経路と減速範囲に仮定あり。':'')+
+ (D.errors.length?' 操作エラー '+D.errors[0].reason:'');
+if(!C.length){$('capture').hidden=$('sync').hidden=true;$('board').closest('main').style.gridTemplateColumns='1fr'}
+if(D.preset)for(const [s,t] of [['投銭',148.4],['イネス',154],['上段',165.5],['檻',173.6],['侵入付近',176.3]]){
+ const b=document.createElement('button');b.textContent=s+' '+t;b.onclick=()=>seek(frame(t));$('jumps').append(b)
+}
+seek(frame(location.hash?Number(location.hash.slice(1)):D.preset?173.6:0))
+</script></html>
+

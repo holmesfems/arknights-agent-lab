@@ -1,0 +1,474 @@
+{
+ "05a021b04f560120/1797067327228787200.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "077e30ac133b6f5f/1797072722308434300.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "0cfdd759f4db1e5b/1797069435167309100.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "13d01c0cd8184711/1797072141172669400.json": {
+  "local": [
+   "ice-deep2.json"
+  ],
+  "near": [
+   "deep2.mp4",
+   "flank1.mp4"
+  ],
+  "eligible": false
+ },
+ "157f406df697621e/1797071441199482900.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "1736751b5c1c8fa6/1797070697429878800.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "1995d6792d655d06/1797067277202143800.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "1c33714cbfff126a/1797071914270892300.json": {
+  "local": [],
+  "near": [
+   "deep2.mp4"
+  ],
+  "eligible": false
+ },
+ "21307ff41e149c49/1797071357684920900.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "285dfa7dc33bc8f0/1797073092270455600.json": {
+  "local": [],
+  "near": [
+   "reach1.mp4"
+  ],
+  "eligible": false
+ },
+ "2aa4035f390791e9/1797068981031307800.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "2d037bff62b0694b/1797067722816715000.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "32aae4553e4491a5/1797068929553868600.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "356e4cb0a7fa8c09/1797071675149376300.json": {
+  "local": [],
+  "near": [
+   "deep2.mp4"
+  ],
+  "eligible": false
+ },
+ "37ed8355c7fdd2a2/1797067775457844600.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "39d7cce32f4a4f2e/1797073202816109200.json": {
+  "local": [],
+  "near": [
+   "reach1.mp4"
+  ],
+  "eligible": false
+ },
+ "3be3c75cdf917a40/1797073234151156900.json": {
+  "local": [],
+  "near": [
+   "reach1.mp4"
+  ],
+  "eligible": false
+ },
+ "3fb2786d7ab04d05/1797070682558659300.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "43ee974c192660fc/1797072486033628100.json": {
+  "local": [],
+  "near": [
+   "flank1.mp4"
+  ],
+  "eligible": false
+ },
+ "461687e61751d759/1797071051313197100.json": {
+  "local": [],
+  "near": [
+   "water11.mp4"
+  ],
+  "eligible": false
+ },
+ "487561af5710442c/1797068889283256200.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "552185433bb827dc/1797073108112302400.json": {
+  "local": [],
+  "near": [
+   "reach1.mp4"
+  ],
+  "eligible": false
+ },
+ "55f79ca414b5bdb0/1797073131549967000.json": {
+  "local": [],
+  "near": [
+   "reach1.mp4"
+  ],
+  "eligible": false
+ },
+ "55f79ca414b5bdb0/1797073148738043400.json": {
+  "local": [],
+  "near": [
+   "reach1.mp4"
+  ],
+  "eligible": false
+ },
+ "5758107b78c3dbeb/1797072411664342500.json": {
+  "local": [],
+  "near": [
+   "flank1.mp4"
+  ],
+  "eligible": false
+ },
+ "5a3001fef0601f3d/1797071334214453300.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "5ed4268afe0033c7/1797069019534011000.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "60fd46304ff4e100/1797073175987952300.json": {
+  "local": [],
+  "near": [
+   "reach1.mp4"
+  ],
+  "eligible": false
+ },
+ "638cdc4fa5ab423f/1797071007014380100.json": {
+  "local": [],
+  "near": [
+   "water11.mp4"
+  ],
+  "eligible": false
+ },
+ "6aabd9f967819758/1797067261166928800.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "709897216cfc8d57/1797073191832667700.json": {
+  "local": [
+   "ice-reach.json"
+  ],
+  "near": [
+   "reach1.mp4"
+  ],
+  "eligible": false
+ },
+ "7180c909e04fae36/1797067707811175500.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "7684c7b479c65bae/1797067345943233700.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "7711abf6090b745c/1797068942148943200.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "7d4cf5ca42bd15eb/1797067831096750700.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "800116b13eac1d1b/1797070667441343300.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "85d0898356d5d4db/1797067817291377600.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "8f3ecd66142d7878/1797069420952538700.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "911864d7b9c19885/1797068908998820600.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "94785a728f1f2085/1797073221422843700.json": {
+  "local": [],
+  "near": [
+   "reach1.mp4"
+  ],
+  "eligible": false
+ },
+ "9bebd01cb53adf97/1797072443611169400.json": {
+  "local": [],
+  "near": [
+   "flank1.mp4"
+  ],
+  "eligible": false
+ },
+ "9bebd01cb53adf97/1797072462100904200.json": {
+  "local": [],
+  "near": [
+   "flank1.mp4"
+  ],
+  "eligible": false
+ },
+ "9bebd01cb53adf97/1797072472345296300.json": {
+  "local": [],
+  "near": [
+   "flank1.mp4"
+  ],
+  "eligible": false
+ },
+ "9cde063ea2726906/1797069722810259900.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "9eaad0213d3da9d0/1797067292027041700.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "9ed25a9e73fd10b0/1797068958756988200.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "9f767ddfdb06f857/1797067315761795000.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "a3e30cbd9d84c6e2/1797071995583682900.json": {
+  "local": [],
+  "near": [
+   "deep2.mp4"
+  ],
+  "eligible": false
+ },
+ "ac11449433f6439f/1797073250828907800.json": {
+  "local": [],
+  "near": [
+   "reach1.mp4"
+  ],
+  "eligible": false
+ },
+ "ace382b768473c4c/1797072802315601700.json": {
+  "local": [],
+  "near": [
+   "reach1.mp4"
+  ],
+  "eligible": false
+ },
+ "b08e4b676eb860ad/1797071948762029700.json": {
+  "local": [],
+  "near": [
+   "deep2.mp4"
+  ],
+  "eligible": false
+ },
+ "b08e4b676eb860ad/1797071970075292400.json": {
+  "local": [],
+  "near": [
+   "deep2.mp4"
+  ],
+  "eligible": false
+ },
+ "bb9fbe54a9f96ae0/1797070359599964100.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "bc3e192db965d8d3/1797067683821432700.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "bd79bacba181d2cd/1797071040242775700.json": {
+  "local": [],
+  "near": [
+   "water11.mp4"
+  ],
+  "eligible": false
+ },
+ "c576991de3301ad2/1797071066431023700.json": {
+  "local": [
+   "ice-water11.json"
+  ],
+  "near": [
+   "water11.mp4"
+  ],
+  "eligible": false
+ },
+ "c604579dbdbc196d/1797072700967807800.json": {
+  "local": [
+   "ice-left.json"
+  ],
+  "near": [
+   "flank1.mp4"
+  ],
+  "eligible": false
+ },
+ "c87601d95f0d276d/1797071399962043900.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "c8bc5730ac5690e2/1797068863987163600.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "c9214634c2dc0644/1797071452432678500.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "ca8cd2f8926dd462/1797068999564883100.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "cac5a84969b24142/1797071422736789100.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "cb35d56c684d32f0/1797071379953152900.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "cd08ef7035984720/1797072502571896700.json": {
+  "local": [
+   "ice-flank.json"
+  ],
+  "near": [
+   "flank1.mp4"
+  ],
+  "eligible": false
+ },
+ "d2530f93bc00df7c/1797067797996499000.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "d57df61dde3ffaba/1797071981503010200.json": {
+  "local": [],
+  "near": [
+   "deep2.mp4"
+  ],
+  "eligible": false
+ },
+ "e00c39399d031ff5/1797073164059304100.json": {
+  "local": [],
+  "near": [
+   "reach1.mp4"
+  ],
+  "eligible": false
+ },
+ "e6bf1de6841b8584/1797067620098712400.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "eaba6dd2657fb02d/1797073211672206900.json": {
+  "local": [],
+  "near": [
+   "reach1.mp4"
+  ],
+  "eligible": false
+ },
+ "f03347b19ce8006a/1797067649724425900.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "f6442b891f10a165/1797071467273948900.json": {
+  "local": [
+   "ice-hold.json"
+  ],
+  "near": [],
+  "eligible": false
+ },
+ "f8c0b3f2e79ea9c6/1797069262217322500.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "f8c0b3f2e79ea9c6/1797069304496579800.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "f8c0b3f2e79ea9c6/1797069314885641300.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "f8c0b3f2e79ea9c6/1797069359513504900.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "f8c0b3f2e79ea9c6/1797069370543112800.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "f8c0b3f2e79ea9c6/1797069392451444600.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "f8c0b3f2e79ea9c6/1797069406765410400.json": {
+  "local": [],
+  "near": [],
+  "eligible": true
+ },
+ "fdb044fb5cad7eea/1797071024552716400.json": {
+  "local": [],
+  "near": [
+   "water11.mp4"
+  ],
+  "eligible": false
+ }
+}

@@ -1,0 +1,65 @@
+{
+  "trial": "G3A05",
+  "battle": "G3A05",
+  "arguments": [
+    "--retry"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.672,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.895,
+      88.0
+    ],
+    [
+      "align99",
+      95.823,
+      99.7
+    ],
+    [
+      "flock",
+      109.6,
+      113.55
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "gap2c",
+  "game_s": 122.43,
+  "last_seen_kills": 15,
+  "kills_at_s": 122.43,
+  "first_error": {
+    "id": "wave2c",
+    "game_t": 122.43,
+    "error": "deploy/device did not take effect (cost=-1, deploy_left=4)",
+    "cost": -1,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 6272,
+  "screen": "fail_wave2c.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2043
+    ],
+    [
+      "mountain",
+      4971
+    ],
+    [
+      "ines4",
+      6114
+    ],
+    [
+      "wave2c",
+      6212
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

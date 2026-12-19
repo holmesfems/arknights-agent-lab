@@ -1,0 +1,24 @@
+{
+ "steps": [
+  {
+   "id": "observe_weak",
+   "op": "run",
+   "ms": 5000
+  },
+  {
+   "id": "result_coins",
+   "op": "shot",
+   "name": "result_coins"
+  },
+  {
+   "id": "continue",
+   "op": "run",
+   "ms": 10122
+  },
+  {
+   "id": "after4",
+   "op": "shot",
+   "name": "after4"
+  }
+ ]
+}

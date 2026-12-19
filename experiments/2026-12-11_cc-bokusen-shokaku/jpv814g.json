@@ -1,0 +1,15 @@
+{
+ "steps": [
+  {
+   "id": "mantra_ret",
+   "op": "retreat",
+   "x": 958,
+   "y": 356
+  },
+  {
+   "id": "ethan_hand",
+   "op": "shot",
+   "name": "ethan_hand"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "actor": "projectile_chr_mantra_s3_2",
+  "bundle": "assets/AB/Android/battle/prefabs/[uc]projectiles.abf58c.ab",
+  "crc": 2038713510,
+  "fields": {
+    "_allowRepetitionIfNoTarget": 0,
+    "_atkScaleRatePerBounce": 1.0,
+    "_canHitSameTargetMultipleTimes": 0,
+    "_delayToBounce": 0.0,
+    "_delayToStart": 0.0,
+    "_hitTraceTargetIfNoOtherTarget": 0,
+    "_isChainLightingUse": 1,
+    "_moveType": 1,
+    "_onlyCheckHitWhenReachTarget": 1,
+    "_speed": 30.0,
+    "_speedAfterFirstReach": 4.0,
+    "_useMapPosIfTargetInvalid": 0
+  }
+}

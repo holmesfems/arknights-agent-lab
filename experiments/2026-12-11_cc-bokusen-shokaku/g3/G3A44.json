@@ -1,0 +1,61 @@
+{
+  "trial": "G3A44",
+  "battle": "G3A44",
+  "arguments": [
+    "--retry"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      58.357,
+      60.5
+    ],
+    [
+      "to_knife",
+      87.128,
+      89.4
+    ],
+    [
+      "to107",
+      98.014,
+      99.7
+    ],
+    [
+      "flock",
+      109.6,
+      112.24
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "drone_wait",
+  "game_s": 112.24,
+  "last_seen_kills": 15,
+  "kills_at_s": 112.24,
+  "first_error": {
+    "id": "flock",
+    "game_t": 112.24,
+    "error": "deploy_left expected 4, got 3",
+    "cost": 1,
+    "deploy_left": 3,
+    "scene": "battle_paused"
+  },
+  "last_frame": 5899,
+  "screen": "fail_flock.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2050
+    ],
+    [
+      "mountain",
+      5011
+    ],
+    [
+      "flock",
+      5839
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

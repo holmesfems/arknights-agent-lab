@@ -1,0 +1,33 @@
+{
+  "trial": "G3A09b",
+  "battle": "G3A09",
+  "arguments": [
+    "--from",
+    "upper160"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": null,
+  "game_s": 0.0,
+  "last_seen_kills": 21,
+  "kills_at_s": 0.0,
+  "first_error": {
+    "id": "upper160",
+    "game_t": 0.0,
+    "error": "deploy/device did not take effect (cost=3, deploy_left=4)",
+    "cost": 3,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 174,
+  "screen": "fail_upper160.jpg",
+  "estimated_frames": [
+    [
+      "upper160",
+      114
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

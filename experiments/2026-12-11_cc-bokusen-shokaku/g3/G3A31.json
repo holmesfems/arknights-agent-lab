@@ -1,0 +1,58 @@
+{
+  "trial": "G3A31",
+  "battle": "G3A31",
+  "arguments": [
+    "--retry",
+    "--to",
+    "wait_closure"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.124,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.416,
+      87.14
+    ],
+    [
+      "to107",
+      98.357,
+      99.7
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "trago_again",
+  "game_s": 105.52,
+  "last_seen_kills": 12,
+  "kills_at_s": 105.52,
+  "first_error": {
+    "id": "retire_ines",
+    "game_t": 105.52,
+    "error": "deploy_left expected 4, got 3",
+    "cost": 14,
+    "deploy_left": 3,
+    "scene": "battle_paused"
+  },
+  "last_frame": 5681,
+  "screen": "fail_retire_ines.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2050
+    ],
+    [
+      "mountain",
+      4905
+    ],
+    [
+      "retire_ines",
+      5621
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,866 @@
+[
+  {
+    "seed": 1088,
+    "cue": "010",
+    "route": "early",
+    "end": 201.5,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1089,
+    "cue": "010",
+    "route": "early",
+    "end": 202.4333333,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1090,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1091,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 282.4,
+    "kills": 47,
+    "outcome": "DEFEAT",
+    "cause": 49
+  },
+  {
+    "seed": 1092,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1093,
+    "cue": "010",
+    "route": "early",
+    "end": 295.7,
+    "kills": 48,
+    "outcome": "INVALID",
+    "cause": "drone unavailable"
+  },
+  {
+    "seed": 1094,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 201.6,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1095,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1096,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 202.0,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1097,
+    "cue": "010",
+    "route": "early",
+    "end": 201.5,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1098,
+    "cue": "010",
+    "route": "early",
+    "end": 201.5,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1099,
+    "cue": "010",
+    "route": "early",
+    "end": 248.0,
+    "kills": 40,
+    "outcome": "DEFEAT",
+    "cause": 19
+  },
+  {
+    "seed": 1100,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 201.4666667,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1101,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1102,
+    "cue": "010",
+    "route": "early",
+    "end": 204.2333333,
+    "kills": 31,
+    "outcome": "DEFEAT",
+    "cause": 31
+  },
+  {
+    "seed": 1103,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1104,
+    "cue": "010",
+    "route": "early",
+    "end": 240.7,
+    "kills": 39,
+    "outcome": "DEFEAT",
+    "cause": 37
+  },
+  {
+    "seed": 1105,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 201.6,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1106,
+    "cue": "010",
+    "route": "early",
+    "end": 201.5666667,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1107,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1108,
+    "cue": "010",
+    "route": "early",
+    "end": 201.4333333,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1109,
+    "cue": "010",
+    "route": "early",
+    "end": 247.9,
+    "kills": 40,
+    "outcome": "DEFEAT",
+    "cause": 19
+  },
+  {
+    "seed": 1110,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 275.6666667,
+    "kills": 44,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1111,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 280.7,
+    "kills": 44,
+    "outcome": "DEFEAT",
+    "cause": 49
+  },
+  {
+    "seed": 1112,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 202.2333333,
+    "kills": 31,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1113,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1114,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1115,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 285.7,
+    "kills": 48,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1116,
+    "cue": "010",
+    "route": "early",
+    "end": 201.9333333,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1117,
+    "cue": "010",
+    "route": "early",
+    "end": 201.5333333,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1118,
+    "cue": "010",
+    "route": "early",
+    "end": 201.7,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1119,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 285.9333333,
+    "kills": 49,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1120,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1121,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 280.7666667,
+    "kills": 44,
+    "outcome": "DEFEAT",
+    "cause": 41
+  },
+  {
+    "seed": 1122,
+    "cue": "010",
+    "route": "early",
+    "end": 201.5666667,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1123,
+    "cue": "010",
+    "route": "early",
+    "end": 202.2666667,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1124,
+    "cue": "010",
+    "route": "early",
+    "end": 247.9,
+    "kills": 40,
+    "outcome": "DEFEAT",
+    "cause": 19
+  },
+  {
+    "seed": 1125,
+    "cue": "010",
+    "route": "early",
+    "end": 201.5333333,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1126,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 281.3,
+    "kills": 46,
+    "outcome": "DEFEAT",
+    "cause": 37
+  },
+  {
+    "seed": 1127,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1128,
+    "cue": "010",
+    "route": "early",
+    "end": 247.9,
+    "kills": 40,
+    "outcome": "DEFEAT",
+    "cause": 19
+  },
+  {
+    "seed": 1129,
+    "cue": "010",
+    "route": "early",
+    "end": 212.4333333,
+    "kills": 36,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1130,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 294.3,
+    "kills": 51,
+    "outcome": "INVALID",
+    "cause": "occupied or duplicate"
+  },
+  {
+    "seed": 1131,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1132,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 311.5,
+    "kills": 55,
+    "outcome": "INVALID",
+    "cause": "stone tile"
+  },
+  {
+    "seed": 1133,
+    "cue": "010",
+    "route": "early",
+    "end": 202.1333333,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1134,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1135,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1136,
+    "cue": "010",
+    "route": "early",
+    "end": 294.0666667,
+    "kills": 49,
+    "outcome": "DEFEAT",
+    "cause": 50
+  },
+  {
+    "seed": 1137,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 201.7,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1138,
+    "cue": "010",
+    "route": "early",
+    "end": 247.9,
+    "kills": 40,
+    "outcome": "DEFEAT",
+    "cause": 19
+  },
+  {
+    "seed": 1139,
+    "cue": "010",
+    "route": "early",
+    "end": 202.0666667,
+    "kills": 31,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1140,
+    "cue": "010",
+    "route": "early",
+    "end": 212.7333333,
+    "kills": 35,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1141,
+    "cue": "010",
+    "route": "early",
+    "end": 211.3916667,
+    "kills": 35,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1142,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 311.5,
+    "kills": 55,
+    "outcome": "INVALID",
+    "cause": "stone tile"
+  },
+  {
+    "seed": 1143,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 284.4333333,
+    "kills": 48,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1144,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 292.9333333,
+    "kills": 50,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1145,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 202.3333333,
+    "kills": 31,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1146,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 358.3,
+    "kills": 57,
+    "outcome": "VICTORY",
+    "cause": null
+  },
+  {
+    "seed": 1147,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 282.2,
+    "kills": 47,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1148,
+    "cue": "010",
+    "route": "early",
+    "end": 201.4333333,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1149,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1150,
+    "cue": "010",
+    "route": "early",
+    "end": 230.4333333,
+    "kills": 38,
+    "outcome": "DEFEAT",
+    "cause": 39
+  },
+  {
+    "seed": 1151,
+    "cue": "010",
+    "route": "early",
+    "end": 212.4333333,
+    "kills": 36,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1152,
+    "cue": "010",
+    "route": "early",
+    "end": 201.7333333,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 34
+  },
+  {
+    "seed": 1153,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1154,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 201.5,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1155,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 202.1333333,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 34
+  },
+  {
+    "seed": 1156,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1157,
+    "cue": "110",
+    "route": "other",
+    "end": 201.6,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1158,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 201.6,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1159,
+    "cue": "010",
+    "route": "early",
+    "end": 201.8333333,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1160,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 202.0333333,
+    "kills": 31,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1161,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 294.3,
+    "kills": 51,
+    "outcome": "INVALID",
+    "cause": "occupied or duplicate"
+  },
+  {
+    "seed": 1162,
+    "cue": "010",
+    "route": "early",
+    "end": 247.9333333,
+    "kills": 40,
+    "outcome": "DEFEAT",
+    "cause": 19
+  },
+  {
+    "seed": 1163,
+    "cue": "010",
+    "route": "early",
+    "end": 201.5333333,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1164,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 284.4,
+    "kills": 46,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1165,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1166,
+    "cue": "010",
+    "route": "early",
+    "end": 201.7666667,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1167,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 282.4,
+    "kills": 45,
+    "outcome": "DEFEAT",
+    "cause": 49
+  },
+  {
+    "seed": 1168,
+    "cue": "010",
+    "route": "early",
+    "end": 212.4666667,
+    "kills": 36,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1169,
+    "cue": "010",
+    "route": "early",
+    "end": 201.5333333,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1170,
+    "cue": "010",
+    "route": "early",
+    "end": 201.5,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1171,
+    "cue": "010",
+    "route": "early",
+    "end": 201.5666667,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1172,
+    "cue": "010",
+    "route": "early",
+    "end": 201.5666667,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1173,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 202.1333333,
+    "kills": 31,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1174,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 294.3,
+    "kills": 51,
+    "outcome": "INVALID",
+    "cause": "occupied or duplicate"
+  },
+  {
+    "seed": 1175,
+    "cue": "010",
+    "route": "early",
+    "end": 248.0,
+    "kills": 40,
+    "outcome": "DEFEAT",
+    "cause": 19
+  },
+  {
+    "seed": 1176,
+    "cue": "010",
+    "route": "early",
+    "end": 201.4333333,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1177,
+    "cue": "010",
+    "route": "early",
+    "end": 201.5666667,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1178,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 281.2666667,
+    "kills": 47,
+    "outcome": "DEFEAT",
+    "cause": 37
+  },
+  {
+    "seed": 1179,
+    "cue": "010",
+    "route": "early",
+    "end": 202.0,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1180,
+    "cue": "010",
+    "route": "early",
+    "end": 201.6,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1181,
+    "cue": "010",
+    "route": "early",
+    "end": 201.7666667,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1182,
+    "cue": "101",
+    "route": "horizontal",
+    "end": 231.1333333,
+    "kills": 38,
+    "outcome": "DEFEAT",
+    "cause": 39
+  },
+  {
+    "seed": 1183,
+    "cue": "010",
+    "route": "early",
+    "end": 202.4666667,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  }
+]

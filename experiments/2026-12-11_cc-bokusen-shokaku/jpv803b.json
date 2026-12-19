@@ -1,0 +1,55 @@
+{
+ "steps": [
+  {
+   "id": "a14",
+   "op": "deploy",
+   "card_x": 509,
+   "tx": 660,
+   "ty": 226,
+   "dir": "right"
+  },
+  {
+   "id": "t_ret",
+   "op": "retreat",
+   "x": 749,
+   "y": 450
+  },
+  {
+   "id": "i_wait",
+   "op": "until",
+   "cost": 3,
+   "timeout": 3
+  },
+  {
+   "id": "ines",
+   "op": "deploy",
+   "card_x": 68,
+   "tx": 1140,
+   "ty": 533,
+   "dir": "right"
+  },
+  {
+   "id": "a10",
+   "op": "skill",
+   "x": 1085,
+   "y": 550
+  },
+  {
+   "id": "ash_s3",
+   "op": "skill",
+   "x": 560,
+   "y": 195
+  },
+  {
+   "id": "bag_wait",
+   "op": "until",
+   "cost": 5,
+   "timeout": 3
+  },
+  {
+   "id": "after_ash",
+   "op": "shot",
+   "name": "after_ash"
+  }
+ ]
+}

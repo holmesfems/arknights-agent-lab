@@ -1,0 +1,48 @@
+{
+  "trial": "G3S14",
+  "battle": "G3S14",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "s040_align",
+      72.75,
+      105.8
+    ],
+    [
+      "s292_approach",
+      136.44,
+      143.85
+    ],
+    [
+      "s326_align",
+      145.697,
+      153.0
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "s394_hoshiguma_stop",
+  "game_s": 185.88,
+  "last_seen_kills": 29,
+  "kills_at_s": 185.5,
+  "first_error": {
+    "id": "s421_wait",
+    "game_t": 185.88,
+    "error": "battle exited during wait",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 8589,
+  "screen": "fail_s421_wait.jpg",
+  "estimated_frames": [
+    [
+      "s421_wait",
+      8529
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

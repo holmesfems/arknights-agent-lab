@@ -1,0 +1,276 @@
+{
+  "name": "870-shadow-open",
+  "steps": [
+    {
+      "id": "initial",
+      "op": "run",
+      "ms": 130
+    },
+    {
+      "card_x": 1054,
+      "dir": "up",
+      "expect": {
+        "deploy_left": 4
+      },
+      "id": "closure",
+      "op": "deploy",
+      "tx": 630,
+      "ty": 463
+    },
+    {
+      "card_x": 55,
+      "dir": "none",
+      "id": "center",
+      "op": "device",
+      "tx": 665,
+      "ty": 245
+    },
+    {
+      "id": "charge",
+      "ms": 145,
+      "op": "run"
+    },
+    {
+      "id": "closure_s2",
+      "op": "skill",
+      "x": 515,
+      "y": 423
+    },
+    {
+      "id": "income",
+      "ms": 450,
+      "op": "run"
+    },
+    {
+      "card_x": 200,
+      "dir": "down",
+      "expect": {
+        "deploy_left": 3
+      },
+      "id": "texas_open",
+      "op": "deploy",
+      "tx": 762,
+      "ty": 246
+    },
+    {
+      "id": "wait_open",
+      "op": "run",
+      "ms": 12200
+    },
+    {
+      "cost": 15,
+      "id": "wang_dp",
+      "op": "until",
+      "timeout": 20
+    },
+    {
+      "card_x": 1380,
+      "dir": "right",
+      "expect": {
+        "deploy_left": 2
+      },
+      "id": "wang",
+      "op": "deploy",
+      "tx": 563,
+      "ty": 321
+    },
+    {
+      "id": "recover",
+      "ms": 145,
+      "op": "run"
+    },
+    {
+      "id": "sword1",
+      "op": "skill",
+      "x": 650,
+      "y": 193,
+      "wait_ready_ms": 1800
+    },
+    {
+      "id": "collect",
+      "op": "run",
+      "ms": 420
+    },
+    {
+      "cost": 10,
+      "id": "trago_dp",
+      "op": "until",
+      "timeout": 8
+    },
+    {
+      "card_x": 1230,
+      "dir": "right",
+      "expect": {
+        "deploy_left": 1
+      },
+      "id": "trago",
+      "op": "deploy",
+      "tx": 845,
+      "ty": 295
+    },
+    {
+      "op": "run",
+      "id": "gain",
+      "ms": 2700,
+      "sync": {
+        "cycle": 0,
+        "range": [
+          12,
+          19.9
+        ],
+        "target": 20.57
+      }
+    },
+    {
+      "card_x": 190,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "id": "stone",
+      "op": "device",
+      "tx": 1420,
+      "ty": 638
+    },
+    {
+      "id": "after_print",
+      "ms": 1550,
+      "op": "run"
+    },
+    {
+      "expect": {
+        "deploy_left": 1
+      },
+      "id": "reset_center",
+      "op": "withdraw_token",
+      "x": 539,
+      "y": 189
+    },
+    {
+      "id": "wait2",
+      "ms": 2490,
+      "op": "run"
+    },
+    {
+      "card_x": 190,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "id": "stone2",
+      "op": "device",
+      "tx": 1420,
+      "ty": 638
+    },
+    {
+      "id": "gap3",
+      "ms": 4050,
+      "op": "run"
+    },
+    {
+      "card_x": 190,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "id": "stone3",
+      "op": "device",
+      "tx": 1420,
+      "ty": 638
+    },
+    {
+      "id": "before_trago",
+      "ms": 590,
+      "op": "run"
+    },
+    {
+      "id": "trago_s3",
+      "op": "skill",
+      "wait_ready_ms": 2500,
+      "x": 748,
+      "y": 249
+    },
+    {
+      "id": "gap4",
+      "ms": 3380,
+      "op": "run"
+    },
+    {
+      "card_x": 190,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "id": "stone4",
+      "op": "device",
+      "tx": 1420,
+      "ty": 638
+    },
+    {
+      "id": "gap5",
+      "ms": 4060,
+      "op": "run"
+    },
+    {
+      "card_x": 190,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "id": "stone5",
+      "op": "device",
+      "tx": 1360,
+      "ty": 425
+    },
+    {
+      "id": "gap6",
+      "ms": 4050,
+      "op": "run"
+    },
+    {
+      "card_x": 190,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "id": "stone6",
+      "op": "device",
+      "tx": 1360,
+      "ty": 425
+    },
+    {
+      "id": "blast",
+      "ms": 5150,
+      "op": "run"
+    },
+    {
+      "expect": {
+        "abort_below_enemies": 6,
+        "deploy_left": 1
+      },
+      "id": "post_birds",
+      "ms": 2180,
+      "op": "run"
+    },
+    {
+      "id": "pre_stone",
+      "ms": 1770,
+      "op": "run"
+    },
+    {
+      "card_x": 190,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "id": "horse_start",
+      "op": "device",
+      "tx": 1145,
+      "ty": 401
+    },
+    {
+      "op": "run",
+      "id": "wait_sword2",
+      "ms": 5260
+    },
+    {
+      "id": "sword2",
+      "op": "skill",
+      "x": 650,
+      "y": 193,
+      "wait_ready_ms": 1800
+    },
+    {
+      "op": "run",
+      "id": "see_cash",
+      "ms": 390,
+      "shot": "trace_cash"
+    }
+  ]
+}

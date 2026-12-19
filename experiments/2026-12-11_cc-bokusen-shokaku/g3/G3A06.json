@@ -1,0 +1,67 @@
+{
+  "trial": "G3A06",
+  "battle": "G3A06",
+  "arguments": [
+    "--retry"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.672,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.895,
+      88.0
+    ],
+    [
+      "align99",
+      95.823,
+      99.7
+    ],
+    [
+      "flock",
+      109.532,
+      113.55
+    ],
+    [
+      "before_print",
+      135.755,
+      139.1
+    ]
+  ],
+  "result": "plan_end",
+  "last_ok": "observe",
+  "game_s": 153.4,
+  "last_seen_kills": 21,
+  "kills_at_s": 153.4,
+  "first_error": null,
+  "last_frame": 7518,
+  "screen": "end.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2035
+    ],
+    [
+      "mountain",
+      4963
+    ],
+    [
+      "ines4",
+      6116
+    ],
+    [
+      "retire_ines",
+      6529
+    ],
+    [
+      "after_stamp",
+      7076
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

@@ -1,0 +1,36 @@
+{
+  "name": "astra-seven-live",
+  "steps": [
+    {
+      "id": "withdraw_closure_side",
+      "op": "retreat",
+      "x": 515,
+      "y": 423,
+      "expect": {
+        "deploy_left": 5,
+        "card_count": 6
+      },
+      "shot": "after_closure"
+    },
+    {
+      "id": "side96",
+      "op": "device",
+      "card_x": 780,
+      "tx": 665,
+      "ty": 245,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "shot": "after_side",
+      "lab_pos": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "observe_side",
+      "op": "run",
+      "ms": 550,
+      "shot": "side_generated"
+    }
+  ]
+}

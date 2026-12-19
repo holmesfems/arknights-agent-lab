@@ -1,0 +1,41 @@
+{
+ "steps": [
+  {
+   "id": "a1",
+   "op": "deploy",
+   "card_x": 855,
+   "tx": 650,
+   "ty": 360,
+   "dir": "right"
+  },
+  {
+   "id": "a2",
+   "op": "device",
+   "card_x": 62,
+   "tx": 840,
+   "ty": 393
+  },
+  {
+   "id": "a3",
+   "op": "shot",
+   "name": "center"
+  },
+  {
+   "id": "a4",
+   "op": "skill",
+   "x": 540,
+   "y": 350
+  },
+  {
+   "id": "a5",
+   "op": "until",
+   "cost": 7,
+   "timeout": 2
+  },
+  {
+   "id": "a6",
+   "op": "shot",
+   "name": "income"
+  }
+ ]
+}

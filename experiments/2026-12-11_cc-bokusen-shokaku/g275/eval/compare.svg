@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Yu Gothic, sans-serif"><title>870 少人数戦略の再生検証</title>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#0a1828"/>
+<text x="64" y="64" font-weight="500" font-size="26" fill="#b7c9df">墨染めの書閣  /  評価値870      研究  2.75</text>
+<text x="64" y="144" font-weight="700" font-size="48" fill="#f7f9fd">銀灰先行を含む旧10本で改善。新たな8本では逆転</text>
+<text x="64" y="201" font-weight="500" font-size="30" fill="#b7c9df">通常モードで記録された全操作が成立した試行数</text>
+<rect x="64" y="242" width="720" height="443" rx="14" fill="#13283e"/>
+<text x="96" y="301" font-weight="700" font-size="30" fill="#f7f9fd">旧追加群   /   銀灰先行9本を含む</text>
+<text x="96" y="352" font-weight="600" font-size="25" fill="#9cbbea">A   前回</text>
+<rect x="96.0" y="370" width="45.4" height="25" rx="3" fill="#9cbbea"/>
+<rect x="146.4" y="370" width="45.4" height="25" rx="3" fill="#9cbbea"/>
+<rect x="196.8" y="370" width="45.4" height="25" rx="3" fill="#9cbbea"/>
+<rect x="247.2" y="370" width="45.4" height="25" rx="3" fill="#9cbbea"/>
+<rect x="297.6" y="370" width="45.4" height="25" rx="3" fill="#304863"/>
+<rect x="348.0" y="370" width="45.4" height="25" rx="3" fill="#304863"/>
+<rect x="398.4" y="370" width="45.4" height="25" rx="3" fill="#304863"/>
+<rect x="448.8" y="370" width="45.4" height="25" rx="3" fill="#304863"/>
+<rect x="499.2" y="370" width="45.4" height="25" rx="3" fill="#304863"/>
+<rect x="549.5999999999999" y="370" width="45.4" height="25" rx="3" fill="#304863"/>
+<text x="621" y="390" font-weight="700" font-size="37" fill="#9cbbea">4 / 10</text>
+<text x="96" y="459" font-weight="600" font-size="25" fill="#f49b89">B   人間の判定を反映</text>
+<rect x="96.0" y="477" width="45.4" height="25" rx="3" fill="#f49b89"/>
+<rect x="146.4" y="477" width="45.4" height="25" rx="3" fill="#f49b89"/>
+<rect x="196.8" y="477" width="45.4" height="25" rx="3" fill="#f49b89"/>
+<rect x="247.2" y="477" width="45.4" height="25" rx="3" fill="#304863"/>
+<rect x="297.6" y="477" width="45.4" height="25" rx="3" fill="#304863"/>
+<rect x="348.0" y="477" width="45.4" height="25" rx="3" fill="#304863"/>
+<rect x="398.4" y="477" width="45.4" height="25" rx="3" fill="#304863"/>
+<rect x="448.8" y="477" width="45.4" height="25" rx="3" fill="#304863"/>
+<rect x="499.2" y="477" width="45.4" height="25" rx="3" fill="#304863"/>
+<rect x="549.5999999999999" y="477" width="45.4" height="25" rx="3" fill="#304863"/>
+<text x="621" y="497" font-weight="700" font-size="37" fill="#f49b89">3 / 10</text>
+<text x="96" y="566" font-weight="600" font-size="25" fill="#6de0cd">C   追加仮説を統合</text>
+<rect x="96.0" y="584" width="45.4" height="25" rx="3" fill="#6de0cd"/>
+<rect x="146.4" y="584" width="45.4" height="25" rx="3" fill="#6de0cd"/>
+<rect x="196.8" y="584" width="45.4" height="25" rx="3" fill="#6de0cd"/>
+<rect x="247.2" y="584" width="45.4" height="25" rx="3" fill="#6de0cd"/>
+<rect x="297.6" y="584" width="45.4" height="25" rx="3" fill="#6de0cd"/>
+<rect x="348.0" y="584" width="45.4" height="25" rx="3" fill="#6de0cd"/>
+<rect x="398.4" y="584" width="45.4" height="25" rx="3" fill="#6de0cd"/>
+<rect x="448.8" y="584" width="45.4" height="25" rx="3" fill="#6de0cd"/>
+<rect x="499.2" y="584" width="45.4" height="25" rx="3" fill="#304863"/>
+<rect x="549.5999999999999" y="584" width="45.4" height="25" rx="3" fill="#304863"/>
+<text x="621" y="604" font-weight="700" font-size="37" fill="#6de0cd">8 / 10</text>
+<rect x="816" y="242" width="720" height="443" rx="14" fill="#13283e"/>
+<text x="848" y="301" font-weight="700" font-size="30" fill="#f7f9fd">新予約群   /   水影系列</text>
+<text x="848" y="352" font-weight="600" font-size="25" fill="#9cbbea">A   前回</text>
+<rect x="848.0" y="370" width="58.0" height="25" rx="3" fill="#9cbbea"/>
+<rect x="911.0" y="370" width="58.0" height="25" rx="3" fill="#9cbbea"/>
+<rect x="974.0" y="370" width="58.0" height="25" rx="3" fill="#9cbbea"/>
+<rect x="1037.0" y="370" width="58.0" height="25" rx="3" fill="#9cbbea"/>
+<rect x="1100.0" y="370" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="1163.0" y="370" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="1226.0" y="370" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="1289.0" y="370" width="58.0" height="25" rx="3" fill="#304863"/>
+<text x="1373" y="390" font-weight="700" font-size="37" fill="#9cbbea">4 / 8</text>
+<text x="848" y="459" font-weight="600" font-size="25" fill="#f49b89">B   人間の判定を反映</text>
+<rect x="848.0" y="477" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="911.0" y="477" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="974.0" y="477" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="1037.0" y="477" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="1100.0" y="477" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="1163.0" y="477" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="1226.0" y="477" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="1289.0" y="477" width="58.0" height="25" rx="3" fill="#304863"/>
+<text x="1373" y="497" font-weight="700" font-size="37" fill="#f49b89">0 / 8</text>
+<text x="848" y="566" font-weight="600" font-size="25" fill="#6de0cd">C   追加仮説を統合</text>
+<rect x="848.0" y="584" width="58.0" height="25" rx="3" fill="#6de0cd"/>
+<rect x="911.0" y="584" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="974.0" y="584" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="1037.0" y="584" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="1100.0" y="584" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="1163.0" y="584" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="1226.0" y="584" width="58.0" height="25" rx="3" fill="#304863"/>
+<rect x="1289.0" y="584" width="58.0" height="25" rx="3" fill="#304863"/>
+<text x="1373" y="604" font-weight="700" font-size="37" fill="#6de0cd">1 / 8</text>
+<text x="64" y="761" font-weight="600" font-size="27" fill="#ffca79">新予約群のCは残枠99.6%一致。右の檻がない3本、水影を使えない3本、早期侵入1本。</text>
+<text x="64" y="822" font-weight="500" font-size="24" fill="#b7c9df">旧群は開発に使用。新予約群はモデル固定後に開いた既存記録で、全8本が共通の開幕を持つ。</text>
+<text x="64" y="862" font-weight="500" font-size="24" fill="#b7c9df">実機の最初の操作エラーで記録を打ち切り。全操作成立には戦闘途中の記録も含む。</text>
+</svg>

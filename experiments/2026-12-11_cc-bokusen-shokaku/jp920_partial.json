@@ -1,0 +1,298 @@
+{
+  "steps": [
+    {
+      "id": "s0",
+      "op": "shot",
+      "name": "start"
+    },
+    {
+      "id": "s1",
+      "op": "deploy",
+      "card_x": 800,
+      "tx": 650,
+      "ty": 360,
+      "dir": "right"
+    },
+    {
+      "id": "s2",
+      "op": "device",
+      "card_x": 62,
+      "tx": 840,
+      "ty": 393
+    },
+    {
+      "id": "s3",
+      "op": "shot",
+      "name": "center"
+    },
+    {
+      "id": "s4",
+      "op": "skill",
+      "x": 540,
+      "y": 350
+    },
+    {
+      "id": "s5",
+      "op": "until",
+      "cost": 7,
+      "timeout": 2
+    },
+    {
+      "id": "s6",
+      "op": "shot",
+      "name": "income"
+    },
+    {
+      "id": "s7",
+      "op": "deploy",
+      "card_x": 185,
+      "tx": 737,
+      "ty": 467,
+      "dir": "up"
+    },
+    {
+      "id": "s8",
+      "op": "until",
+      "cost": 3,
+      "timeout": 2
+    },
+    {
+      "id": "s9",
+      "op": "deploy",
+      "card_x": 220,
+      "tx": 1140,
+      "ty": 533,
+      "dir": "right"
+    },
+    {
+      "id": "s10",
+      "op": "skill",
+      "x": 1085,
+      "y": 550
+    },
+    {
+      "id": "s11",
+      "op": "skill",
+      "x": 640,
+      "y": 450
+    },
+    {
+      "id": "s12",
+      "op": "until",
+      "cost": 6,
+      "timeout": 6
+    },
+    {
+      "id": "s13",
+      "op": "shot",
+      "name": "ash"
+    },
+    {
+      "id": "s14",
+      "op": "deploy",
+      "card_x": 575,
+      "tx": 754,
+      "ty": 228,
+      "dir": "right"
+    },
+    {
+      "id": "s15",
+      "op": "skill",
+      "x": 653,
+      "y": 195
+    },
+    {
+      "id": "s16",
+      "op": "until",
+      "cost": 5,
+      "timeout": 3
+    },
+    {
+      "id": "s17",
+      "op": "shot",
+      "name": "hand"
+    },
+    {
+      "id": "s18",
+      "op": "deploy",
+      "card_x": 488,
+      "tx": 839,
+      "ty": 452,
+      "dir": "right"
+    },
+    {
+      "id": "s19",
+      "op": "run",
+      "ms": 230
+    },
+    {
+      "id": "s20",
+      "op": "retreat",
+      "x": 749,
+      "y": 450
+    },
+    {
+      "id": "s21",
+      "op": "until",
+      "cost": 23,
+      "timeout": 6
+    },
+    {
+      "id": "s22",
+      "op": "deploy",
+      "card_x": 1520,
+      "tx": 937,
+      "ty": 350,
+      "dir": "left"
+    },
+    {
+      "id": "s23",
+      "op": "run",
+      "ms": 12900
+    },
+    {
+      "id": "s24",
+      "op": "retreat",
+      "x": 640,
+      "y": 451
+    },
+    {
+      "id": "s25",
+      "op": "shot",
+      "name": "post"
+    },
+    {
+      "id": "s26",
+      "op": "deploy",
+      "card_x": 930,
+      "tx": 840,
+      "ty": 280,
+      "dir": "right"
+    },
+    {
+      "id": "s27",
+      "op": "run",
+      "ms": 2450
+    },
+    {
+      "id": "s28",
+      "op": "retreat",
+      "x": 540,
+      "y": 350
+    },
+    {
+      "id": "s29",
+      "op": "deploy",
+      "card_x": 335,
+      "tx": 1040,
+      "ty": 352,
+      "dir": "right"
+    },
+    {
+      "id": "s30",
+      "op": "run",
+      "ms": 5250
+    },
+    {
+      "id": "s31",
+      "op": "skill",
+      "x": 950,
+      "y": 350
+    },
+    {
+      "id": "s32",
+      "op": "run",
+      "ms": 3700
+    },
+    {
+      "id": "s33",
+      "op": "skill",
+      "x": 1085,
+      "y": 550
+    },
+    {
+      "id": "s34",
+      "op": "run",
+      "ms": 780
+    },
+    {
+      "id": "s35",
+      "op": "shot",
+      "name": "catready"
+    },
+    {
+      "op": "device",
+      "card_x": 190,
+      "tx": 1360,
+      "ty": 438,
+      "expect_cost_drop": true,
+      "id": "s36"
+    },
+    {
+      "id": "s37",
+      "op": "run",
+      "ms": 5920
+    },
+    {
+      "id": "s38",
+      "op": "shot",
+      "name": "hand"
+    },
+    {
+      "id": "s39",
+      "op": "retreat",
+      "x": 1085,
+      "y": 550
+    },
+    {
+      "id": "s40",
+      "op": "deploy",
+      "card_x": 1230,
+      "tx": 750,
+      "ty": 313,
+      "dir": "right"
+    },
+    {
+      "id": "s41",
+      "op": "skill",
+      "x": 751,
+      "y": 271
+    },
+    {
+      "id": "s42",
+      "op": "run",
+      "ms": 5110
+    },
+    {
+      "id": "s43",
+      "op": "skill",
+      "x": 643,
+      "y": 269
+    },
+    {
+      "id": "s44",
+      "op": "shot",
+      "name": "hand"
+    },
+    {
+      "id": "s45",
+      "op": "run",
+      "ms": 8400
+    },
+    {
+      "id": "s46",
+      "op": "shot",
+      "name": "middle"
+    },
+    {
+      "id": "s47",
+      "op": "run",
+      "ms": 6800
+    },
+    {
+      "id": "s48",
+      "op": "shot",
+      "name": "after"
+    }
+  ]
+}

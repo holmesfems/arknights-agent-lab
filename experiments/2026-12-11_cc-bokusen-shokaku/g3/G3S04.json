@@ -1,0 +1,48 @@
+{
+  "trial": "G3S04",
+  "battle": "G3S04",
+  "arguments": [
+    "--retry"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "s040_align",
+      72.75,
+      105.8
+    ],
+    [
+      "s292_approach",
+      136.44,
+      143.85
+    ],
+    [
+      "s326_align",
+      145.697,
+      153.0
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "s350_tragodia_s3",
+  "game_s": 180.84,
+  "last_seen_kills": 28,
+  "kills_at_s": 172.57,
+  "first_error": {
+    "id": "s394_wait",
+    "game_t": 180.84,
+    "error": "battle exited during wait",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 8577,
+  "screen": "fail_s394_wait.jpg",
+  "estimated_frames": [
+    [
+      "s394_wait",
+      8517
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

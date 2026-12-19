@@ -1,0 +1,3687 @@
+[
+  {
+    "seed": 896,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 897,
+    "route": "horizontal",
+    "hp": 1,
+    "prior": {
+      "end": 284.4333,
+      "kills": 48,
+      "cause": 26
+    },
+    "fast": {
+      "end": 281.8667,
+      "kills": 47,
+      "cause": 26
+    },
+    "react": {
+      "end": 284.5333,
+      "kills": 48,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 898,
+    "route": "diagonal",
+    "prior": {
+      "end": 213.2,
+      "kills": 36,
+      "cause": 38
+    },
+    "fast": {
+      "end": 213.2,
+      "kills": 36,
+      "cause": 38
+    },
+    "react": {
+      "end": 213.2,
+      "kills": 36,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 899,
+    "route": "diagonal",
+    "prior": {
+      "end": 214.8333,
+      "kills": 35,
+      "cause": 38
+    },
+    "fast": {
+      "end": 214.8333,
+      "kills": 35,
+      "cause": 38
+    },
+    "react": {
+      "end": 214.8333,
+      "kills": 35,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 900,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    },
+    "fast": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    },
+    "react": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 901,
+    "route": "other",
+    "prior": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "fast": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "react": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    }
+  },
+  {
+    "seed": 902,
+    "route": "diagonal",
+    "prior": {
+      "end": 264.0667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 264.0667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 264.0667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 903,
+    "route": "horizontal",
+    "prior": {
+      "end": 202.0,
+      "kills": 30,
+      "cause": 34
+    },
+    "fast": {
+      "end": 202.0,
+      "kills": 30,
+      "cause": 34
+    },
+    "react": {
+      "end": 202.0,
+      "kills": 30,
+      "cause": 34
+    }
+  },
+  {
+    "seed": 904,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 289.6667,
+      "kills": 48,
+      "cause": 45
+    },
+    "fast": {
+      "end": 282.8,
+      "kills": 48,
+      "cause": 49
+    },
+    "react": {
+      "end": 282.8,
+      "kills": 48,
+      "cause": 49
+    }
+  },
+  {
+    "seed": 905,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 290.4333,
+      "kills": 49,
+      "cause": 49
+    },
+    "fast": {
+      "end": 280.7,
+      "kills": 44,
+      "cause": 45
+    },
+    "react": {
+      "end": 280.7,
+      "kills": 44,
+      "cause": 45
+    }
+  },
+  {
+    "seed": 906,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9333,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9333,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9333,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 907,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 282.7333,
+      "kills": 47,
+      "cause": 26
+    },
+    "fast": {
+      "end": 294.3,
+      "kills": 51,
+      "cause": "occupied or duplicate"
+    },
+    "react": {
+      "end": 294.3,
+      "kills": 51,
+      "cause": "occupied or duplicate"
+    }
+  },
+  {
+    "seed": 908,
+    "route": "diagonal",
+    "prior": {
+      "end": 214.0333,
+      "kills": 36,
+      "cause": 38
+    },
+    "fast": {
+      "end": 214.0333,
+      "kills": 36,
+      "cause": 38
+    },
+    "react": {
+      "end": 214.0333,
+      "kills": 36,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 909,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9333,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9333,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9333,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 910,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    },
+    "fast": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    },
+    "react": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 911,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.4667,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.4667,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.4667,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 912,
+    "route": "other",
+    "prior": {
+      "end": 214.8,
+      "kills": 36,
+      "cause": 38
+    },
+    "fast": {
+      "end": 214.8,
+      "kills": 36,
+      "cause": 38
+    },
+    "react": {
+      "end": 214.8,
+      "kills": 36,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 913,
+    "route": "other",
+    "prior": {
+      "end": 201.2333,
+      "kills": 29,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.2333,
+      "kills": 29,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.2333,
+      "kills": 29,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 914,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 915,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.4333,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.4333,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.4333,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 916,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.5333,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.5333,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.5333,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 917,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.2667,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.2667,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.2667,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 918,
+    "route": "other",
+    "prior": {
+      "end": 201.4667,
+      "kills": 27,
+      "cause": 18
+    },
+    "fast": {
+      "end": 201.4667,
+      "kills": 27,
+      "cause": 18
+    },
+    "react": {
+      "end": 201.4667,
+      "kills": 27,
+      "cause": 18
+    }
+  },
+  {
+    "seed": 919,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.8667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.8667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.8667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 920,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 921,
+    "route": "diagonal",
+    "prior": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "fast": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "react": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 922,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.4,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.4,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.4,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 923,
+    "route": "horizontal",
+    "prior": {
+      "end": 201.9333,
+      "kills": 30,
+      "cause": 34
+    },
+    "fast": {
+      "end": 201.9333,
+      "kills": 30,
+      "cause": 34
+    },
+    "react": {
+      "end": 201.9333,
+      "kills": 30,
+      "cause": 34
+    }
+  },
+  {
+    "seed": 924,
+    "route": "other",
+    "prior": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "fast": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "react": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    }
+  },
+  {
+    "seed": 925,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.4333,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.4333,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.4333,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 926,
+    "route": "diagonal",
+    "prior": {
+      "end": 231.1667,
+      "kills": 38,
+      "cause": 39
+    },
+    "fast": {
+      "end": 231.1667,
+      "kills": 38,
+      "cause": 39
+    },
+    "react": {
+      "end": 231.1667,
+      "kills": 38,
+      "cause": 39
+    }
+  },
+  {
+    "seed": 927,
+    "route": "diagonal",
+    "prior": {
+      "end": 213.2667,
+      "kills": 36,
+      "cause": 38
+    },
+    "fast": {
+      "end": 213.2667,
+      "kills": 36,
+      "cause": 38
+    },
+    "react": {
+      "end": 213.2667,
+      "kills": 36,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 928,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.5667,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.5667,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.5667,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 929,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.7,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.7,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.7,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 930,
+    "route": "diagonal",
+    "prior": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "fast": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "react": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 931,
+    "route": "horizontal",
+    "prior": {
+      "end": 212.5,
+      "kills": 36,
+      "cause": 38
+    },
+    "fast": {
+      "end": 212.5,
+      "kills": 36,
+      "cause": 38
+    },
+    "react": {
+      "end": 212.5,
+      "kills": 36,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 932,
+    "route": "horizontal",
+    "prior": {
+      "end": 212.2333,
+      "kills": 36,
+      "cause": 38
+    },
+    "fast": {
+      "end": 212.2333,
+      "kills": 36,
+      "cause": 38
+    },
+    "react": {
+      "end": 212.2333,
+      "kills": 36,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 933,
+    "route": "other",
+    "prior": {
+      "end": 201.5,
+      "kills": 27,
+      "cause": 26
+    },
+    "fast": {
+      "end": 201.5,
+      "kills": 27,
+      "cause": 26
+    },
+    "react": {
+      "end": 201.5,
+      "kills": 27,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 934,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 935,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 359.6333,
+      "kills": 57,
+      "cause": "clear"
+    },
+    "fast": {
+      "end": 359.6333,
+      "kills": 57,
+      "cause": "clear"
+    },
+    "react": {
+      "end": 359.6333,
+      "kills": 57,
+      "cause": "clear"
+    }
+  },
+  {
+    "seed": 936,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 937,
+    "route": "other",
+    "prior": {
+      "end": 215.0,
+      "kills": 36,
+      "cause": 38
+    },
+    "fast": {
+      "end": 215.0,
+      "kills": 36,
+      "cause": 38
+    },
+    "react": {
+      "end": 215.0,
+      "kills": 36,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 938,
+    "route": "other",
+    "prior": {
+      "end": 212.3,
+      "kills": 37,
+      "cause": "enemy on stone tile"
+    },
+    "fast": {
+      "end": 212.3,
+      "kills": 37,
+      "cause": "enemy on stone tile"
+    },
+    "react": {
+      "end": 212.3,
+      "kills": 37,
+      "cause": "enemy on stone tile"
+    }
+  },
+  {
+    "seed": 939,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 314.9333,
+      "kills": 55,
+      "cause": 55
+    },
+    "fast": {
+      "end": 350.4667,
+      "kills": 57,
+      "cause": "clear"
+    },
+    "react": {
+      "end": 350.4667,
+      "kills": 57,
+      "cause": "clear"
+    }
+  },
+  {
+    "seed": 940,
+    "route": "other",
+    "prior": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "fast": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "react": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    }
+  },
+  {
+    "seed": 941,
+    "route": "horizontal",
+    "prior": {
+      "end": 201.7,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.7,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.7,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 942,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.2667,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.2667,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.2667,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 943,
+    "route": "diagonal",
+    "prior": {
+      "end": 202.1,
+      "kills": 31,
+      "cause": 38
+    },
+    "fast": {
+      "end": 202.1,
+      "kills": 31,
+      "cause": 38
+    },
+    "react": {
+      "end": 202.1,
+      "kills": 31,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 944,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 945,
+    "route": "other",
+    "prior": {
+      "end": 201.3333,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.3333,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.3333,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 946,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 947,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.3667,
+      "kills": 30,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.3667,
+      "kills": 30,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.3667,
+      "kills": 30,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 948,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 290.4333,
+      "kills": 49,
+      "cause": 49
+    },
+    "fast": {
+      "end": 291.6,
+      "kills": 49,
+      "cause": 50
+    },
+    "react": {
+      "end": 291.6,
+      "kills": 49,
+      "cause": 50
+    }
+  },
+  {
+    "seed": 949,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.7,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.7,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.7,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 950,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9333,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9333,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9333,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 951,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 282.3,
+      "kills": 45,
+      "cause": 45
+    },
+    "fast": {
+      "end": 291.4333,
+      "kills": 48,
+      "cause": 50
+    },
+    "react": {
+      "end": 291.4333,
+      "kills": 48,
+      "cause": 50
+    }
+  },
+  {
+    "seed": 952,
+    "route": "horizontal",
+    "prior": {
+      "end": 202.35,
+      "kills": 31,
+      "cause": 38
+    },
+    "fast": {
+      "end": 202.35,
+      "kills": 31,
+      "cause": 38
+    },
+    "react": {
+      "end": 202.35,
+      "kills": 31,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 953,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    },
+    "fast": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    },
+    "react": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 954,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 282.3,
+      "kills": 45,
+      "cause": 45
+    },
+    "fast": {
+      "end": 291.9667,
+      "kills": 50,
+      "cause": 26
+    },
+    "react": {
+      "end": 291.9667,
+      "kills": 50,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 955,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 297.2,
+      "kills": 53,
+      "cause": 26
+    },
+    "fast": {
+      "end": 280.9,
+      "kills": 46,
+      "cause": 26
+    },
+    "react": {
+      "end": 280.9,
+      "kills": 46,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 956,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.4333,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.4333,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.4333,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 957,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.5,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.5,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.5,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 958,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 285.7,
+      "kills": 48,
+      "cause": 26
+    },
+    "fast": {
+      "end": 280.8667,
+      "kills": 45,
+      "cause": 26
+    },
+    "react": {
+      "end": 280.8667,
+      "kills": 45,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 959,
+    "route": "diagonal",
+    "prior": {
+      "end": 202.4333,
+      "kills": 30,
+      "cause": 30
+    },
+    "fast": {
+      "end": 202.4333,
+      "kills": 30,
+      "cause": 30
+    },
+    "react": {
+      "end": 202.4333,
+      "kills": 30,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 960,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.5,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.5,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.5,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 961,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 285.7,
+      "kills": 46,
+      "cause": 26
+    },
+    "fast": {
+      "end": 283.5,
+      "kills": 46,
+      "cause": 26
+    },
+    "react": {
+      "end": 283.5,
+      "kills": 46,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 962,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.7,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.7,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.7,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 963,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.2333,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.2333,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.2333,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 964,
+    "route": "diagonal",
+    "prior": {
+      "end": 202.2333,
+      "kills": 30,
+      "cause": 30
+    },
+    "fast": {
+      "end": 202.2333,
+      "kills": 30,
+      "cause": 30
+    },
+    "react": {
+      "end": 202.2333,
+      "kills": 30,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 965,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.2667,
+      "kills": 29,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.2667,
+      "kills": 29,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.2667,
+      "kills": 29,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 966,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 284.4333,
+      "kills": 46,
+      "cause": 26
+    },
+    "fast": {
+      "end": 275.7,
+      "kills": 45,
+      "cause": 26
+    },
+    "react": {
+      "end": 275.7,
+      "kills": 45,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 967,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.8667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.8667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.8667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 968,
+    "route": "horizontal",
+    "prior": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 969,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 289.6667,
+      "kills": 48,
+      "cause": 45
+    },
+    "fast": {
+      "end": 282.7,
+      "kills": 47,
+      "cause": 49
+    },
+    "react": {
+      "end": 282.7,
+      "kills": 47,
+      "cause": 49
+    }
+  },
+  {
+    "seed": 970,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.4333,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.4333,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.4333,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 971,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 972,
+    "route": "horizontal",
+    "prior": {
+      "end": 211.7667,
+      "kills": 36,
+      "cause": 38
+    },
+    "fast": {
+      "end": 211.7667,
+      "kills": 36,
+      "cause": 38
+    },
+    "react": {
+      "end": 211.7667,
+      "kills": 36,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 973,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 974,
+    "route": "horizontal",
+    "prior": {
+      "end": 201.8667,
+      "kills": 30,
+      "cause": 34
+    },
+    "fast": {
+      "end": 201.8667,
+      "kills": 30,
+      "cause": 34
+    },
+    "react": {
+      "end": 201.8667,
+      "kills": 30,
+      "cause": 34
+    }
+  },
+  {
+    "seed": 975,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.5,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.5,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.5,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 976,
+    "route": "diagonal",
+    "prior": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "fast": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "react": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 977,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 293.4333,
+      "kills": 50,
+      "cause": 26
+    },
+    "fast": {
+      "end": 311.5,
+      "kills": 55,
+      "cause": "stone tile"
+    },
+    "react": {
+      "end": 311.5,
+      "kills": 55,
+      "cause": "stone tile"
+    }
+  },
+  {
+    "seed": 978,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.5,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.5,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.5,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 979,
+    "route": "other",
+    "prior": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "fast": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "react": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    }
+  },
+  {
+    "seed": 980,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 291.2333,
+      "kills": 49,
+      "cause": 50
+    },
+    "fast": {
+      "end": 358.3,
+      "kills": 57,
+      "cause": "clear"
+    },
+    "react": {
+      "end": 358.3,
+      "kills": 57,
+      "cause": "clear"
+    }
+  },
+  {
+    "seed": 981,
+    "route": "diagonal",
+    "prior": {
+      "end": 264.0667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 264.0667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 264.0667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 982,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 983,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 285.5,
+      "kills": 46,
+      "cause": 26
+    },
+    "fast": {
+      "end": 291.4333,
+      "kills": 49,
+      "cause": 50
+    },
+    "react": {
+      "end": 291.4333,
+      "kills": 49,
+      "cause": 50
+    }
+  },
+  {
+    "seed": 984,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 985,
+    "route": "horizontal",
+    "prior": {
+      "end": 202.4667,
+      "kills": 31,
+      "cause": 38
+    },
+    "fast": {
+      "end": 202.4667,
+      "kills": 31,
+      "cause": 38
+    },
+    "react": {
+      "end": 202.4667,
+      "kills": 31,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 986,
+    "route": "diagonal",
+    "prior": {
+      "end": 202.0333,
+      "kills": 31,
+      "cause": 38
+    },
+    "fast": {
+      "end": 202.0333,
+      "kills": 31,
+      "cause": 38
+    },
+    "react": {
+      "end": 202.0333,
+      "kills": 31,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 987,
+    "route": "other",
+    "prior": {
+      "end": 201.6667,
+      "kills": 29,
+      "cause": 26
+    },
+    "fast": {
+      "end": 201.6667,
+      "kills": 29,
+      "cause": 26
+    },
+    "react": {
+      "end": 201.6667,
+      "kills": 29,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 988,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.5667,
+      "kills": 28,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.5667,
+      "kills": 28,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.5667,
+      "kills": 28,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 989,
+    "route": "diagonal",
+    "prior": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "fast": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "react": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 990,
+    "route": "other",
+    "prior": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "fast": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "react": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    }
+  },
+  {
+    "seed": 991,
+    "route": "horizontal",
+    "hp": 1,
+    "prior": {
+      "end": 283.2333,
+      "kills": 47,
+      "cause": 49
+    },
+    "fast": {
+      "end": 294.3,
+      "kills": 51,
+      "cause": "occupied or duplicate"
+    },
+    "react": {
+      "end": 283.8333,
+      "kills": 48,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 992,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 993,
+    "route": "other",
+    "prior": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "fast": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "react": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    }
+  },
+  {
+    "seed": 994,
+    "route": "other",
+    "prior": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "fast": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "react": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    }
+  },
+  {
+    "seed": 995,
+    "route": "diagonal",
+    "prior": {
+      "end": 202.3,
+      "kills": 31,
+      "cause": 38
+    },
+    "fast": {
+      "end": 202.3,
+      "kills": 31,
+      "cause": 38
+    },
+    "react": {
+      "end": 202.3,
+      "kills": 31,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 996,
+    "route": "diagonal",
+    "prior": {
+      "end": 264.0333,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 264.0333,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 264.0333,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 997,
+    "route": "diagonal",
+    "prior": {
+      "end": 213.3333,
+      "kills": 36,
+      "cause": 38
+    },
+    "fast": {
+      "end": 213.3333,
+      "kills": 36,
+      "cause": 38
+    },
+    "react": {
+      "end": 213.3333,
+      "kills": 36,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 998,
+    "route": "diagonal",
+    "prior": {
+      "end": 264.0333,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 264.0333,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 264.0333,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 999,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9333,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9333,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9333,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1000,
+    "route": "horizontal",
+    "prior": {
+      "end": 211.9,
+      "kills": 36,
+      "cause": 38
+    },
+    "fast": {
+      "end": 211.9,
+      "kills": 36,
+      "cause": 38
+    },
+    "react": {
+      "end": 211.9,
+      "kills": 36,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1001,
+    "route": "diagonal",
+    "prior": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "fast": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "react": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1002,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.8667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.8667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.8667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1003,
+    "route": "other",
+    "prior": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "fast": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "react": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    }
+  },
+  {
+    "seed": 1004,
+    "route": "other",
+    "prior": {
+      "end": 201.5,
+      "kills": 30,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.5,
+      "kills": 30,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.5,
+      "kills": 30,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 1005,
+    "route": "other",
+    "prior": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "fast": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "react": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    }
+  },
+  {
+    "seed": 1006,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.4667,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.4667,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.4667,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1007,
+    "route": "horizontal",
+    "hp": 1,
+    "prior": {
+      "end": 282.2,
+      "kills": 48,
+      "cause": 26
+    },
+    "fast": {
+      "end": 275.7667,
+      "kills": 44,
+      "cause": 26
+    },
+    "react": {
+      "end": 282.2,
+      "kills": 48,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1008,
+    "route": "other",
+    "prior": {
+      "end": 202.3667,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 202.3667,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 202.3667,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1009,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1010,
+    "route": "diagonal",
+    "prior": {
+      "end": 213.3667,
+      "kills": 36,
+      "cause": 38
+    },
+    "fast": {
+      "end": 213.3667,
+      "kills": 36,
+      "cause": 38
+    },
+    "react": {
+      "end": 213.3667,
+      "kills": 36,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1011,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 291.2,
+      "kills": 46,
+      "cause": 45
+    },
+    "fast": {
+      "end": 282.9333,
+      "kills": 46,
+      "cause": 26
+    },
+    "react": {
+      "end": 282.9333,
+      "kills": 46,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1012,
+    "route": "diagonal",
+    "prior": {
+      "end": 249.3,
+      "kills": 40,
+      "cause": 37
+    },
+    "fast": {
+      "end": 249.3,
+      "kills": 40,
+      "cause": 37
+    },
+    "react": {
+      "end": 249.3,
+      "kills": 40,
+      "cause": 37
+    }
+  },
+  {
+    "seed": 1013,
+    "route": "diagonal",
+    "prior": {
+      "end": 202.0667,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 202.0667,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 202.0667,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1014,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.6,
+      "kills": 30,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 30,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 30,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 1015,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 1016,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 1017,
+    "route": "diagonal",
+    "prior": {
+      "end": 202.2667,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 202.2667,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 202.2667,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1018,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 284.6,
+      "kills": 47,
+      "cause": 26
+    },
+    "fast": {
+      "end": 283.7333,
+      "kills": 47,
+      "cause": 26
+    },
+    "react": {
+      "end": 283.7333,
+      "kills": 47,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1019,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.8667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.8667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.8667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1020,
+    "route": "horizontal",
+    "prior": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 1021,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 284.7667,
+      "kills": 47,
+      "cause": 26
+    },
+    "fast": {
+      "end": 291.5333,
+      "kills": 49,
+      "cause": 50
+    },
+    "react": {
+      "end": 291.5333,
+      "kills": 49,
+      "cause": 50
+    }
+  },
+  {
+    "seed": 1022,
+    "route": "horizontal",
+    "prior": {
+      "end": 202.0333,
+      "kills": 30,
+      "cause": 34
+    },
+    "fast": {
+      "end": 202.0333,
+      "kills": 30,
+      "cause": 34
+    },
+    "react": {
+      "end": 202.0333,
+      "kills": 30,
+      "cause": 34
+    }
+  },
+  {
+    "seed": 1023,
+    "route": "horizontal",
+    "hp": 1,
+    "prior": {
+      "end": 284.5667,
+      "kills": 46,
+      "cause": 26
+    },
+    "fast": {
+      "end": 285.6,
+      "kills": 47,
+      "cause": 26
+    },
+    "react": {
+      "end": 284.7,
+      "kills": 46,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1024,
+    "route": "horizontal",
+    "hp": 1,
+    "prior": {
+      "end": 290.4333,
+      "kills": 48,
+      "cause": 49
+    },
+    "fast": {
+      "end": 315.2667,
+      "kills": 55,
+      "cause": 55
+    },
+    "react": {
+      "end": 295.8,
+      "kills": 49,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1025,
+    "route": "other",
+    "prior": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 1026,
+    "route": "other",
+    "prior": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 1027,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 1028,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 290.6333,
+      "kills": 47,
+      "cause": 49
+    },
+    "fast": {
+      "end": 283.3333,
+      "kills": 48,
+      "cause": 26
+    },
+    "react": {
+      "end": 283.3333,
+      "kills": 48,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1029,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.7,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.7,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.7,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1030,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 289.6667,
+      "kills": 48,
+      "cause": 45
+    },
+    "fast": {
+      "end": 289.0,
+      "kills": 50,
+      "cause": 26
+    },
+    "react": {
+      "end": 289.0,
+      "kills": 50,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1031,
+    "route": "diagonal",
+    "prior": {
+      "end": 213.1,
+      "kills": 35,
+      "cause": 38
+    },
+    "fast": {
+      "end": 213.1,
+      "kills": 35,
+      "cause": 38
+    },
+    "react": {
+      "end": 213.1,
+      "kills": 35,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1032,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    },
+    "fast": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    },
+    "react": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1033,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 284.8667,
+      "kills": 45,
+      "cause": 26
+    },
+    "fast": {
+      "end": 291.3667,
+      "kills": 48,
+      "cause": 50
+    },
+    "react": {
+      "end": 291.3667,
+      "kills": 48,
+      "cause": 50
+    }
+  },
+  {
+    "seed": 1034,
+    "route": "other",
+    "prior": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 28,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 1035,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 1036,
+    "route": "horizontal",
+    "prior": {
+      "end": 231.1333,
+      "kills": 38,
+      "cause": 39
+    },
+    "fast": {
+      "end": 231.1333,
+      "kills": 38,
+      "cause": 39
+    },
+    "react": {
+      "end": 231.1333,
+      "kills": 38,
+      "cause": 39
+    }
+  },
+  {
+    "seed": 1037,
+    "route": "horizontal",
+    "hp": 1,
+    "prior": {
+      "end": 289.6667,
+      "kills": 50,
+      "cause": 45
+    },
+    "fast": {
+      "end": 320.2,
+      "kills": 55,
+      "cause": 55
+    },
+    "react": {
+      "end": 289.7667,
+      "kills": 50,
+      "cause": 45
+    }
+  },
+  {
+    "seed": 1038,
+    "route": "diagonal",
+    "prior": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "fast": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "react": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1039,
+    "route": "diagonal",
+    "prior": {
+      "end": 202.2258,
+      "kills": 31,
+      "cause": 38
+    },
+    "fast": {
+      "end": 202.2258,
+      "kills": 31,
+      "cause": 38
+    },
+    "react": {
+      "end": 202.2258,
+      "kills": 31,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1040,
+    "route": "diagonal",
+    "prior": {
+      "end": 254.1333,
+      "kills": 41,
+      "cause": 52
+    },
+    "fast": {
+      "end": 254.1333,
+      "kills": 41,
+      "cause": 52
+    },
+    "react": {
+      "end": 254.1333,
+      "kills": 41,
+      "cause": 52
+    }
+  },
+  {
+    "seed": 1041,
+    "route": "horizontal",
+    "prior": {
+      "end": 231.1333,
+      "kills": 38,
+      "cause": 39
+    },
+    "fast": {
+      "end": 231.1333,
+      "kills": 38,
+      "cause": 39
+    },
+    "react": {
+      "end": 231.1333,
+      "kills": 38,
+      "cause": 39
+    }
+  },
+  {
+    "seed": 1042,
+    "route": "diagonal",
+    "prior": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "fast": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "react": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1043,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    },
+    "fast": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    },
+    "react": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1044,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.4667,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.4667,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.4667,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1045,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.4333,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.4333,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.4333,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1046,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1047,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.6,
+      "kills": 29,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 1048,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 285.6,
+      "kills": 47,
+      "cause": 26
+    },
+    "fast": {
+      "end": 289.0667,
+      "kills": 47,
+      "cause": 45
+    },
+    "react": {
+      "end": 289.0667,
+      "kills": 47,
+      "cause": 45
+    }
+  },
+  {
+    "seed": 1049,
+    "route": "diagonal",
+    "prior": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "fast": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    },
+    "react": {
+      "end": 248.0333,
+      "kills": 39,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1050,
+    "route": "diagonal",
+    "prior": {
+      "end": 264.0667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 264.0667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 264.0667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1051,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1052,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.3,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.3,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.3,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1053,
+    "route": "horizontal",
+    "prior": {
+      "end": 201.5667,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.5667,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.5667,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1054,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 284.6,
+      "kills": 48,
+      "cause": 26
+    },
+    "fast": {
+      "end": 285.6333,
+      "kills": 48,
+      "cause": 26
+    },
+    "react": {
+      "end": 285.6333,
+      "kills": 48,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1055,
+    "route": "horizontal",
+    "prior": {
+      "end": 231.1333,
+      "kills": 38,
+      "cause": 39
+    },
+    "fast": {
+      "end": 231.1333,
+      "kills": 38,
+      "cause": 39
+    },
+    "react": {
+      "end": 231.1333,
+      "kills": 38,
+      "cause": 39
+    }
+  },
+  {
+    "seed": 1056,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 284.3667,
+      "kills": 45,
+      "cause": 26
+    },
+    "fast": {
+      "end": 284.4667,
+      "kills": 46,
+      "cause": 26
+    },
+    "react": {
+      "end": 284.4667,
+      "kills": 46,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1057,
+    "route": "other",
+    "prior": {
+      "end": 201.5333,
+      "kills": 27,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.5333,
+      "kills": 27,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.5333,
+      "kills": 27,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1058,
+    "route": "horizontal",
+    "prior": {
+      "end": 202.2,
+      "kills": 31,
+      "cause": 38
+    },
+    "fast": {
+      "end": 202.2,
+      "kills": 31,
+      "cause": 38
+    },
+    "react": {
+      "end": 202.2,
+      "kills": 31,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1059,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 282.7333,
+      "kills": 46,
+      "cause": 26
+    },
+    "fast": {
+      "end": 282.9333,
+      "kills": 49,
+      "cause": 26
+    },
+    "react": {
+      "end": 282.9333,
+      "kills": 49,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1060,
+    "route": "horizontal",
+    "hp": 1,
+    "prior": {
+      "end": 293.7333,
+      "kills": 50,
+      "cause": 26
+    },
+    "fast": {
+      "end": 311.5,
+      "kills": 55,
+      "cause": "stone tile"
+    },
+    "react": {
+      "end": 293.7333,
+      "kills": 50,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1061,
+    "route": "horizontal",
+    "prior": {
+      "end": 228.4,
+      "kills": 40,
+      "cause": 49
+    },
+    "fast": {
+      "end": 228.4,
+      "kills": 40,
+      "cause": 49
+    },
+    "react": {
+      "end": 228.4,
+      "kills": 40,
+      "cause": 49
+    }
+  },
+  {
+    "seed": 1062,
+    "route": "other",
+    "prior": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "fast": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "react": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    }
+  },
+  {
+    "seed": 1063,
+    "route": "diagonal",
+    "prior": {
+      "end": 264.0333,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 264.0333,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 264.0333,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1064,
+    "route": "diagonal",
+    "prior": {
+      "end": 254.1333,
+      "kills": 41,
+      "cause": 52
+    },
+    "fast": {
+      "end": 254.1333,
+      "kills": 41,
+      "cause": 52
+    },
+    "react": {
+      "end": 254.1333,
+      "kills": 41,
+      "cause": 52
+    }
+  },
+  {
+    "seed": 1065,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.2333,
+      "kills": 29,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.2333,
+      "kills": 29,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.2333,
+      "kills": 29,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 1066,
+    "route": "diagonal",
+    "prior": {
+      "end": 264.0333,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 264.0333,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 264.0333,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1067,
+    "route": "horizontal",
+    "hp": 2,
+    "prior": {
+      "end": 289.6667,
+      "kills": 47,
+      "cause": 45
+    },
+    "fast": {
+      "end": 284.9667,
+      "kills": 48,
+      "cause": 26
+    },
+    "react": {
+      "end": 284.9667,
+      "kills": 48,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1068,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.4,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.4,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.4,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1069,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.4333,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.4333,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.4333,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1070,
+    "route": "other",
+    "prior": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "fast": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "react": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    }
+  },
+  {
+    "seed": 1071,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.4333,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.4333,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.4333,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1072,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.5333,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.5333,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.5333,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1073,
+    "route": "horizontal",
+    "prior": {
+      "end": 228.4,
+      "kills": 40,
+      "cause": 49
+    },
+    "fast": {
+      "end": 228.4,
+      "kills": 40,
+      "cause": 49
+    },
+    "react": {
+      "end": 228.4,
+      "kills": 40,
+      "cause": 49
+    }
+  },
+  {
+    "seed": 1074,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.2333,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.2333,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.2333,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1075,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1076,
+    "route": "horizontal",
+    "prior": {
+      "end": 201.7333,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.7333,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.7333,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1077,
+    "route": "horizontal",
+    "hp": 1,
+    "prior": {
+      "end": 283.2333,
+      "kills": 47,
+      "cause": 26
+    },
+    "fast": {
+      "end": 281.4667,
+      "kills": 45,
+      "cause": 49
+    },
+    "react": {
+      "end": 283.6333,
+      "kills": 47,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1078,
+    "route": "other",
+    "prior": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    },
+    "fast": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    },
+    "react": {
+      "end": 201.3,
+      "kills": 28,
+      "cause": 26
+    }
+  },
+  {
+    "seed": 1079,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.3333,
+      "kills": 30,
+      "cause": 30
+    },
+    "fast": {
+      "end": 201.3333,
+      "kills": 30,
+      "cause": 30
+    },
+    "react": {
+      "end": 201.3333,
+      "kills": 30,
+      "cause": 30
+    }
+  },
+  {
+    "seed": 1080,
+    "route": "horizontal",
+    "prior": {
+      "end": 201.5333,
+      "kills": 29,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.5333,
+      "kills": 29,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.5333,
+      "kills": 29,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1081,
+    "route": "diagonal",
+    "prior": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "fast": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    },
+    "react": {
+      "end": 263.9667,
+      "kills": 42,
+      "cause": 19
+    }
+  },
+  {
+    "seed": 1082,
+    "route": "horizontal",
+    "hp": 1,
+    "prior": {
+      "end": 283.2333,
+      "kills": 47,
+      "cause": 49
+    },
+    "fast": {
+      "end": 281.3167,
+      "kills": 45,
+      "cause": 45
+    },
+    "react": {
+      "end": 288.6,
+      "kills": 49,
+      "cause": 45
+    }
+  },
+  {
+    "seed": 1083,
+    "route": "horizontal",
+    "hp": 1,
+    "prior": {
+      "end": 290.4,
+      "kills": 48,
+      "cause": 26
+    },
+    "fast": {
+      "end": 290.3667,
+      "kills": 49,
+      "cause": 49
+    },
+    "react": {
+      "end": 290.3667,
+      "kills": 48,
+      "cause": 45
+    }
+  },
+  {
+    "seed": 1084,
+    "route": "diagonal",
+    "prior": {
+      "end": 201.5333,
+      "kills": 30,
+      "cause": 38
+    },
+    "fast": {
+      "end": 201.5333,
+      "kills": 30,
+      "cause": 38
+    },
+    "react": {
+      "end": 201.5333,
+      "kills": 30,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1085,
+    "route": "diagonal",
+    "prior": {
+      "end": 215.2,
+      "kills": 36,
+      "cause": 38
+    },
+    "fast": {
+      "end": 215.2,
+      "kills": 36,
+      "cause": 38
+    },
+    "react": {
+      "end": 215.2,
+      "kills": 36,
+      "cause": 38
+    }
+  },
+  {
+    "seed": 1086,
+    "route": "other",
+    "prior": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "fast": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    },
+    "react": {
+      "end": 241.5333,
+      "kills": 39,
+      "cause": 37
+    }
+  },
+  {
+    "seed": 1087,
+    "route": "horizontal",
+    "prior": {
+      "end": 202.1,
+      "kills": 30,
+      "cause": 34
+    },
+    "fast": {
+      "end": 202.1,
+      "kills": 30,
+      "cause": 34
+    },
+    "react": {
+      "end": 202.1,
+      "kills": 30,
+      "cause": 34
+    }
+  }
+]

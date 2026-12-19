@@ -1,0 +1,61 @@
+{
+  "trial": "G3A04",
+  "battle": "G3A04",
+  "arguments": [
+    "--retry"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.877,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.964,
+      88.0
+    ],
+    [
+      "align99",
+      95.823,
+      99.7
+    ],
+    [
+      "flock",
+      109.532,
+      113.55
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "check_hand",
+  "game_s": 113.55,
+  "last_seen_kills": 15,
+  "kills_at_s": 113.55,
+  "first_error": {
+    "id": "wave2a",
+    "game_t": 113.55,
+    "error": "deploy/device did not take effect (cost=1, deploy_left=3)",
+    "cost": 1,
+    "deploy_left": 3,
+    "scene": "battle_paused"
+  },
+  "last_frame": 5882,
+  "screen": "fail_wave2a.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2047
+    ],
+    [
+      "mountain",
+      4990
+    ],
+    [
+      "wave2a",
+      5822
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

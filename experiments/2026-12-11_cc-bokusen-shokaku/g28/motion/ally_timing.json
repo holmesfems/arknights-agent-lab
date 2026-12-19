@@ -1,0 +1,201 @@
+{
+ "allies": {
+  "char_102_texas": {
+   "Attack_Loop": {
+    "event": 14.0,
+    "length": 30
+   }
+  },
+  "char_1042_phatm2": {
+   "Attack_1": {
+    "event": 15.0,
+    "length": 48.0
+   },
+   "Attack_2": {
+    "event": 15.0,
+    "length": 48.0
+   },
+   "Skill_1": {
+    "event": 15.0,
+    "length": 48.0
+   },
+   "Skill_2_Loop_1": {
+    "event": 27.0,
+    "length": 48.0
+   },
+   "Skill_2_Loop_2": {
+    "event": 27.0,
+    "length": 48.0
+   },
+   "Skill_3_Loop": {
+    "event": 0,
+    "length": 300
+   }
+  },
+  "char_1045_svash2": {
+   "Attack_C": {
+    "event": 16.0,
+    "length": 36.0
+   },
+   "Skill_1_A": {
+    "event": 14.0,
+    "length": 30
+   },
+   "Skill_2": {
+    "event": 12.0,
+    "length": 42.0
+   },
+   "Skill_3_Combat": {
+    "event": 15.0,
+    "length": 36.0
+   },
+   "Skill_3_Deploy": {
+    "event": 16.0,
+    "length": 36.0
+   }
+  },
+  "char_115_headbr": {
+   "Attack": {
+    "event": 15.0,
+    "length": 43.0
+   }
+  },
+  "char_2027_wang": {
+   "Attack_1_A": {
+    "event": 9.0,
+    "length": 25.0
+   },
+   "Attack_1_B": {
+    "event": 9.0,
+    "length": 25.0
+   },
+   "Attack_2_A": {
+    "event": 9.0,
+    "length": 25.0
+   },
+   "Attack_2_B": {
+    "event": 9.0,
+    "length": 25.0
+   },
+   "Skill_3_Attack_A": {
+    "event": 31.0,
+    "length": 66.0
+   },
+   "Skill_3_Attack_B": {
+    "event": 31.0,
+    "length": 66.0
+   }
+  },
+  "char_222_bpipe": {
+   "Attack_Loop": {
+    "event": 8.0,
+    "length": 25.0
+   },
+   "Start": {
+    "event": 5.0,
+    "length": 30
+   }
+  },
+  "char_248_mgllan": {
+   "Attack": {
+    "event": 19.0,
+    "length": 33.0
+   },
+   "Skill": {
+    "event": 15.0,
+    "length": 30
+   }
+  },
+  "char_249_mlyss": {
+   "Attack": {
+    "event": 12.0,
+    "length": 30
+   },
+   "Skill_1": {
+    "event": 12.0,
+    "length": 30
+   },
+   "Skill_2_Loop": {
+    "event": 11.0,
+    "length": 30
+   },
+   "Skill_3_loop": {
+    "event": 12.0,
+    "length": 30
+   }
+  },
+  "char_285_medic2": {
+   "Attack": {
+    "event": 11.0,
+    "length": 84.0
+   }
+  },
+  "char_358_lisa": {
+   "Attack": {
+    "event": 14.0,
+    "length": 43.0
+   },
+   "Skill2": {
+    "event": 24.0,
+    "length": 52.0
+   }
+  },
+  "char_4087_ines": {
+   "Attack": {
+    "event": 14.0,
+    "length": 30
+   },
+   "Combat": {
+    "event": 10.0,
+    "length": 30
+   },
+   "Skill_2_Attack": {
+    "event": 14.0,
+    "length": 30
+   },
+   "Skill_2_Combat": {
+    "event": 14.0,
+    "length": 30
+   },
+   "Start": {
+    "event": 6.0,
+    "length": 30
+   },
+   "Start_Skill": {
+    "event": 5.0,
+    "length": 30
+   }
+  },
+  "char_4204_mantra": {
+   "Attack": {
+    "event": 13.0,
+    "length": 48.0
+   },
+   "Skill_1": {
+    "event": 13.0,
+    "length": 48.0
+   },
+   "Skill_3_Loop": {
+    "event": 14.0,
+    "length": 48.0
+   }
+  },
+  "char_4228_closur": {
+   "Attack_Loop": {
+    "event": 12.0,
+    "length": 30
+   },
+   "Skill_2_Loop": {
+    "event": 12.0,
+    "length": 30
+   },
+   "Skill_3_Loop": {
+    "event": 4.0,
+    "length": 15.0
+   }
+  }
+ },
+ "hz": 30,
+ "source": "com.hypergryph.arknights",
+ "version": "26-12-04-09-48-45-58069949"
+}

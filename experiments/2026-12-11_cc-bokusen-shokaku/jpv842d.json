@@ -1,0 +1,40 @@
+{
+ "steps": [
+  {
+   "id": "eyja_dp",
+   "op": "until",
+   "cost": 14,
+   "timeout": 10.5
+  },
+  {
+   "id": "eyja_check",
+   "op": "shot",
+   "name": "eyja_check"
+  },
+  {
+   "id": "eyja",
+   "op": "deploy",
+   "card_x": 709,
+   "tx": 650,
+   "ty": 296,
+   "dir": "right"
+  },
+  {
+   "id": "eye_field",
+   "op": "shot",
+   "name": "eye_field"
+  },
+  {
+   "id": "eyja_s3",
+   "op": "skill",
+   "x": 555,
+   "y": 259,
+   "wait_ready_ms": 15600
+  },
+  {
+   "id": "eye_burst",
+   "op": "shot",
+   "name": "eye_burst"
+  }
+ ]
+}

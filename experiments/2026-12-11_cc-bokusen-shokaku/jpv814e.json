@@ -1,0 +1,115 @@
+{
+ "steps": [
+  {
+   "id": "bag_wait2",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 123.3,
+    "range": [
+     118,
+     123.17
+    ]
+   }
+  },
+  {
+   "id": "bag2",
+   "op": "deploy",
+   "card_x": 801,
+   "tx": 1031,
+   "ty": 221,
+   "dir": "right"
+  },
+  {
+   "id": "field_bag2",
+   "op": "shot",
+   "name": "field_bag2"
+  },
+  {
+   "id": "cat3_ready",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 124.1,
+    "range": [
+     123,
+     124.0
+    ]
+   }
+  },
+  {
+   "id": "cat3",
+   "op": "device",
+   "card_x": 191,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "bag3_ready",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 127.64,
+    "range": [
+     123.9,
+     127
+    ]
+   }
+  },
+  {
+   "id": "bag3",
+   "op": "skill",
+   "x": 939,
+   "y": 200
+  },
+  {
+   "id": "after_bag3",
+   "op": "shot",
+   "name": "after_bag3"
+  },
+  {
+   "id": "m2_ready",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 128.74,
+    "range": [
+     127.3,
+     128.65
+    ]
+   }
+  },
+  {
+   "id": "m2",
+   "op": "skill",
+   "x": 955,
+   "y": 362
+  },
+  {
+   "id": "wait_asc",
+   "op": "run",
+   "ms": 512
+  },
+  {
+   "id": "as2",
+   "op": "skill",
+   "x": 960,
+   "y": 265
+  },
+  {
+   "id": "aoe",
+   "op": "run",
+   "ms": 3330
+  },
+  {
+   "id": "after_jump",
+   "op": "shot",
+   "name": "after_jump"
+  }
+ ]
+}

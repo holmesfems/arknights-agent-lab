@@ -1,0 +1,674 @@
+[
+  {
+    "seed": 1184,
+    "end": 201.2666667,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1185,
+    "end": 294.3,
+    "kills": 51,
+    "outcome": "INVALID",
+    "cause": "occupied or duplicate"
+  },
+  {
+    "seed": 1186,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1187,
+    "end": 229.6,
+    "kills": 38,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1188,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1189,
+    "end": 282.3666667,
+    "kills": 47,
+    "outcome": "DEFEAT",
+    "cause": 49
+  },
+  {
+    "seed": 1190,
+    "end": 201.6,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1191,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1192,
+    "end": 202.4333333,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1193,
+    "end": 229.6,
+    "kills": 38,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1194,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1195,
+    "end": 212.5,
+    "kills": 36,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1196,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1197,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1198,
+    "end": 282.1666667,
+    "kills": 47,
+    "outcome": "DEFEAT",
+    "cause": 49
+  },
+  {
+    "seed": 1199,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1200,
+    "end": 201.5666667,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1201,
+    "end": 229.6,
+    "kills": 38,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1202,
+    "end": 201.6666667,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1203,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1204,
+    "end": 201.3,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 18
+  },
+  {
+    "seed": 1205,
+    "end": 201.6,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1206,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1207,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1208,
+    "end": 201.3666667,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1209,
+    "end": 212.3666667,
+    "kills": 36,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1210,
+    "end": 201.2333333,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1211,
+    "end": 285.9333333,
+    "kills": 48,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1212,
+    "end": 241.5333333,
+    "kills": 39,
+    "outcome": "DEFEAT",
+    "cause": 37
+  },
+  {
+    "seed": 1213,
+    "end": 201.5,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1214,
+    "end": 201.6,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1215,
+    "end": 211.6,
+    "kills": 36,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1216,
+    "end": 201.6,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1217,
+    "end": 282.3333333,
+    "kills": 47,
+    "outcome": "DEFEAT",
+    "cause": 49
+  },
+  {
+    "seed": 1218,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1219,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1220,
+    "end": 201.3,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1221,
+    "end": 201.6,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1222,
+    "end": 201.8,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 34
+  },
+  {
+    "seed": 1223,
+    "end": 201.7,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1224,
+    "end": 201.6,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1225,
+    "end": 213.2,
+    "kills": 36,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1226,
+    "end": 212.4,
+    "kills": 36,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1227,
+    "end": 202.0,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1228,
+    "end": 282.3333333,
+    "kills": 47,
+    "outcome": "DEFEAT",
+    "cause": 49
+  },
+  {
+    "seed": 1229,
+    "end": 201.6,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1230,
+    "end": 201.4,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1231,
+    "end": 213.6666667,
+    "kills": 35,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1232,
+    "end": 228.4,
+    "kills": 40,
+    "outcome": "DEFEAT",
+    "cause": 49
+  },
+  {
+    "seed": 1233,
+    "end": 202.5,
+    "kills": 31,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1234,
+    "end": 213.5333333,
+    "kills": 37,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1235,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1236,
+    "end": 201.6,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1237,
+    "end": 201.3,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1238,
+    "end": 201.5,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1239,
+    "end": 213.6333333,
+    "kills": 36,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1240,
+    "end": 241.5333333,
+    "kills": 39,
+    "outcome": "DEFEAT",
+    "cause": 37
+  },
+  {
+    "seed": 1241,
+    "end": 228.4,
+    "kills": 40,
+    "outcome": "DEFEAT",
+    "cause": 49
+  },
+  {
+    "seed": 1242,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1243,
+    "end": 231.1666667,
+    "kills": 38,
+    "outcome": "DEFEAT",
+    "cause": 39
+  },
+  {
+    "seed": 1244,
+    "end": 202.1,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 34
+  },
+  {
+    "seed": 1245,
+    "end": 282.0666667,
+    "kills": 47,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1246,
+    "end": 213.6333333,
+    "kills": 35,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1247,
+    "end": 282.4,
+    "kills": 47,
+    "outcome": "DEFEAT",
+    "cause": 45
+  },
+  {
+    "seed": 1248,
+    "end": 201.6,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1249,
+    "end": 201.6,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1250,
+    "end": 202.3,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1251,
+    "end": 282.3333333,
+    "kills": 46,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1252,
+    "end": 229.6,
+    "kills": 38,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1253,
+    "end": 201.8333333,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 34
+  },
+  {
+    "seed": 1254,
+    "end": 212.7666667,
+    "kills": 35,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1255,
+    "end": 201.5666667,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1256,
+    "end": 201.3,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1257,
+    "end": 201.4333333,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1258,
+    "end": 201.5,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1259,
+    "end": 282.3333333,
+    "kills": 48,
+    "outcome": "DEFEAT",
+    "cause": 49
+  },
+  {
+    "seed": 1260,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1261,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1262,
+    "end": 282.0666667,
+    "kills": 47,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1263,
+    "end": 229.6,
+    "kills": 38,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1264,
+    "end": 282.3333333,
+    "kills": 47,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1265,
+    "end": 201.4333333,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1266,
+    "end": 355.35,
+    "kills": 57,
+    "outcome": "VICTORY",
+    "cause": null
+  },
+  {
+    "seed": 1267,
+    "end": 201.3,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 26
+  },
+  {
+    "seed": 1268,
+    "end": 228.4,
+    "kills": 40,
+    "outcome": "DEFEAT",
+    "cause": 49
+  },
+  {
+    "seed": 1269,
+    "end": 292.4333333,
+    "kills": 50,
+    "outcome": "DEFEAT",
+    "cause": 50
+  },
+  {
+    "seed": 1270,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1271,
+    "end": 201.6,
+    "kills": 28,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1272,
+    "end": 201.6,
+    "kills": 29,
+    "outcome": "DEFEAT",
+    "cause": 30
+  },
+  {
+    "seed": 1273,
+    "end": 241.5333333,
+    "kills": 39,
+    "outcome": "DEFEAT",
+    "cause": 37
+  },
+  {
+    "seed": 1274,
+    "end": 201.4666667,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1275,
+    "end": 282.2,
+    "kills": 44,
+    "outcome": "DEFEAT",
+    "cause": 49
+  },
+  {
+    "seed": 1276,
+    "end": 229.6,
+    "kills": 38,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  },
+  {
+    "seed": 1277,
+    "end": 212.7666667,
+    "kills": 36,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1278,
+    "end": 201.2666667,
+    "kills": 30,
+    "outcome": "DEFEAT",
+    "cause": 38
+  },
+  {
+    "seed": 1279,
+    "end": 229.6,
+    "kills": 39,
+    "outcome": "INVALID",
+    "cause": "enemy on stone tile"
+  }
+]

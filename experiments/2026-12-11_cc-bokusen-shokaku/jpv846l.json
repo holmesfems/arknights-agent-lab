@@ -1,0 +1,75 @@
+{
+ "steps": [
+  {
+   "id": "closure2",
+   "op": "deploy",
+   "card_x": 1400,
+   "tx": 1040,
+   "ty": 352,
+   "dir": "right"
+  },
+  {
+   "id": "closure_pos",
+   "op": "shot",
+   "name": "closure_pos"
+  },
+  {
+   "id": "center2",
+   "op": "device",
+   "card_x": 62,
+   "tx": 1360,
+   "ty": 438,
+   "drag_ms": 800
+  },
+  {
+   "id": "center2_pos",
+   "op": "shot",
+   "name": "center2_pos"
+  },
+  {
+   "id": "closure_s2",
+   "op": "skill",
+   "x": 955,
+   "y": 358
+  },
+  {
+   "id": "coin_check",
+   "op": "run",
+   "ms": 355
+  },
+  {
+   "id": "after_center",
+   "op": "shot",
+   "name": "after_center"
+  },
+  {
+   "id": "last_money",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 188.48,
+    "range": [
+     186.36,
+     188.45
+    ]
+   }
+  },
+  {
+   "id": "coin2",
+   "op": "shot",
+   "name": "coin2"
+  },
+  {
+   "id": "closure_out2",
+   "op": "retreat",
+   "x": 954,
+   "y": 350
+  },
+  {
+   "id": "ines_hand",
+   "op": "shot",
+   "name": "ines_hand"
+  }
+ ]
+}

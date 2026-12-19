@@ -1,0 +1,48 @@
+{
+  "trial": "G3S03",
+  "battle": "G3S03",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "s040_align",
+      72.818,
+      105.8
+    ],
+    [
+      "s292_approach",
+      136.371,
+      143.85
+    ],
+    [
+      "s326_align",
+      145.629,
+      153.0
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "s644_deploy_suzuran",
+  "game_s": 278.84,
+  "last_seen_kills": 48,
+  "kills_at_s": 278.84,
+  "first_error": {
+    "id": "s672_wait",
+    "game_t": 278.84,
+    "error": "deploy_left expected 1, got 2",
+    "cost": 11,
+    "deploy_left": 2,
+    "scene": "battle_paused"
+  },
+  "last_frame": 12461,
+  "screen": "fail_s672_wait.jpg",
+  "estimated_frames": [
+    [
+      "s672_wait",
+      12401
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

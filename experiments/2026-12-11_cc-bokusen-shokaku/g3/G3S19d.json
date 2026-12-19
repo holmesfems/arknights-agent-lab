@@ -1,0 +1,33 @@
+{
+  "trial": "G3S19d",
+  "battle": "G3S19",
+  "arguments": [
+    "--from",
+    "watch"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": null,
+  "game_s": 9.0,
+  "last_seen_kills": null,
+  "kills_at_s": null,
+  "first_error": {
+    "id": "watch",
+    "game_t": 9.0,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 408,
+  "screen": "fail_watch.jpg",
+  "estimated_frames": [
+    [
+      "watch",
+      348
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

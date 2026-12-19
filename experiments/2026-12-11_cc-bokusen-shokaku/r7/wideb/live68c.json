@@ -1,0 +1,29 @@
+{
+  "name": "astra-seven-live",
+  "steps": [
+    {
+      "card_x": 929,
+      "dir": "none",
+      "expect_stone_cooldown": true,
+      "id": "coin_stone",
+      "op": "device",
+      "tx": 1218,
+      "ty": 207,
+      "shot": "slow_coin"
+    },
+    {
+      "id": "to160",
+      "op": "run",
+      "sync": {
+        "cycle": 4,
+        "range": [
+          150,
+          153
+        ],
+        "target": 159.5
+      },
+      "ms": 8400,
+      "shot": "check_exit"
+    }
+  ]
+}

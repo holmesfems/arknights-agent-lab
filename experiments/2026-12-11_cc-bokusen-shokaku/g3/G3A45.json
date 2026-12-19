@@ -1,0 +1,69 @@
+{
+  "trial": "G3A45",
+  "battle": "G3A45",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      58.425,
+      60.5
+    ],
+    [
+      "to_knife",
+      87.059,
+      89.4
+    ],
+    [
+      "to107",
+      97.946,
+      99.7
+    ],
+    [
+      "flock",
+      109.6,
+      113.75
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "to5",
+  "game_s": 130.15,
+  "last_seen_kills": 18,
+  "kills_at_s": 130.15,
+  "first_error": {
+    "id": "wave2e",
+    "game_t": 130.15,
+    "error": "deploy/device did not take effect (cost=-4, deploy_left=3)",
+    "cost": -4,
+    "deploy_left": 3,
+    "scene": "battle_paused"
+  },
+  "last_frame": 6712,
+  "screen": "fail_wave2e.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2011
+    ],
+    [
+      "mountain",
+      4971
+    ],
+    [
+      "ines4",
+      6146
+    ],
+    [
+      "release_middle",
+      6173
+    ],
+    [
+      "wave2e",
+      6652
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

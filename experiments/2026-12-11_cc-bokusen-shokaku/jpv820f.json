@@ -1,0 +1,34 @@
+{
+ "steps": [
+  {
+   "id": "ines_right2",
+   "op": "deploy",
+   "card_x": 71,
+   "tx": 1160,
+   "ty": 544,
+   "dir": "right"
+  },
+  {
+   "id": "ines_5",
+   "op": "skill",
+   "x": 1086,
+   "y": 547
+  },
+  {
+   "id": "ines_safe5",
+   "op": "shot",
+   "name": "ines_safe5"
+  },
+  {
+   "id": "eyja_credit",
+   "op": "until",
+   "cost": 14,
+   "timeout": 11
+  },
+  {
+   "id": "eyja_hand",
+   "op": "shot",
+   "name": "eyja_hand"
+  }
+ ]
+}

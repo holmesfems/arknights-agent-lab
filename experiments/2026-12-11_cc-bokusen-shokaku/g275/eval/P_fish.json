@@ -1,0 +1,1055 @@
+{
+ "sha": "655316885606ca3046fc6b6342caba270f52b9db7e3f57a1bfa905ce71ea43e8",
+ "data": {
+  "water8": {
+   "P": {
+    "leak": {
+     "t": 131.9,
+     "id": 76,
+     "name": "浪裏玄跳",
+     "hp": 64552.8,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "options": {},
+    "first": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "route": [],
+    "spawn": [
+     {
+      "t": 110.3,
+      "event": "spawn",
+      "id": 76,
+      "name": "浪裏玄跳",
+      "pos": [
+       5,
+       5
+      ],
+      "route": 20
+     }
+    ]
+   },
+   "small": {
+    "leak": {
+     "t": 154.1,
+     "id": 30,
+     "name": "浪裏玄跳",
+     "hp": 51600.1,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "options": {
+     "model": {
+      "dive_radius": 0.3
+     }
+    },
+    "first": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "route": [],
+    "spawn": [
+     {
+      "t": 134.0,
+      "event": "spawn",
+      "id": 30,
+      "name": "浪裏玄跳",
+      "pos": [
+       5,
+       5
+      ],
+      "route": 20
+     }
+    ]
+   },
+   "surface": {
+    "leak": {
+     "t": 129.7,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 64829.6,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "options": {
+     "stage": {
+      "swim_rule": "surface"
+     }
+    },
+    "first": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "route": [
+     {
+      "t": 118.5,
+      "op": "dive",
+      "id": 19,
+      "pos": [
+       3,
+       2
+      ]
+     },
+     {
+      "t": 122.5,
+      "op": "surface",
+      "id": 19,
+      "pos": [
+       3,
+       1
+      ],
+      "printed": false
+     }
+    ],
+    "spawn": [
+     {
+      "t": 102.0,
+      "event": "spawn",
+      "id": 19,
+      "name": "浪裏玄跳",
+      "pos": [
+       10,
+       0
+      ],
+      "route": 22
+     }
+    ]
+   },
+   "wait": {
+    "leak": {
+     "t": 131.9,
+     "id": 76,
+     "name": "浪裏玄跳",
+     "hp": 64552.8,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "options": {
+     "stage": {
+      "fish_contention": "wait"
+     }
+    },
+    "first": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "route": [],
+    "spawn": [
+     {
+      "t": 110.3,
+      "event": "spawn",
+      "id": 76,
+      "name": "浪裏玄跳",
+      "pos": [
+       5,
+       5
+      ],
+      "route": 20
+     }
+    ]
+   },
+   "adjacent": {
+    "leak": {
+     "t": 131.9,
+     "id": 76,
+     "name": "浪裏玄跳",
+     "hp": 64552.8,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "options": {
+     "stage": {
+      "adjacent_vacancy": true
+     }
+    },
+    "first": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "route": [],
+    "spawn": [
+     {
+      "t": 110.3,
+      "event": "spawn",
+      "id": 76,
+      "name": "浪裏玄跳",
+      "pos": [
+       5,
+       5
+      ],
+      "route": 20
+     }
+    ]
+   },
+   "C+ fish": {
+    "leak": {
+     "t": 149.8,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 54529.4,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "options": {
+     "model": {
+      "dive_radius": 0.3
+     },
+     "stage": {
+      "swim_rule": "surface",
+      "fish_contention": "wait",
+      "adjacent_vacancy": true
+     }
+    },
+    "first": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "route": [
+     {
+      "t": 116.8,
+      "op": "dive",
+      "id": 19,
+      "pos": [
+       4,
+       3
+      ]
+     },
+     {
+      "t": 120.8,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       4,
+       2
+      ]
+     },
+     {
+      "t": 124.8,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       3,
+       2
+      ]
+     },
+     {
+      "t": 128.8,
+      "op": "surface",
+      "id": 19,
+      "pos": [
+       3,
+       1
+      ],
+      "printed": false
+     }
+    ],
+    "spawn": [
+     {
+      "t": 102.0,
+      "event": "spawn",
+      "id": 19,
+      "name": "浪裏玄跳",
+      "pos": [
+       10,
+       0
+      ],
+      "route": 22
+     }
+    ]
+   },
+   "base": {
+    "leak": {
+     "t": 131.9,
+     "id": 76,
+     "name": "浪裏玄跳",
+     "hp": 64552.8,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "options": {
+     "model": {
+      "base_transfer": true
+     }
+    },
+    "first": [
+     {
+      "t": 122.33,
+      "reason": "no free clone",
+      "action": {
+       "t": 122.33,
+       "op": "device",
+       "pos": [
+        5,
+        2
+       ],
+       "value": "Copy",
+       "cost": 0,
+       "facing": "left"
+      }
+     }
+    ],
+    "route": [],
+    "spawn": [
+     {
+      "t": 110.3,
+      "event": "spawn",
+      "id": 76,
+      "name": "浪裏玄跳",
+      "pos": [
+       5,
+       5
+      ],
+      "route": 20
+     }
+    ]
+   }
+  },
+  "D02": {
+   "P": {
+    "leak": {
+     "t": 157.5,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 49141.5,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "options": {},
+    "first": [
+     {
+      "t": 141.32,
+      "reason": "insufficient DP (diagnostic overdraft)",
+      "action": {
+       "t": 141.32,
+       "op": "device",
+       "pos": [
+        3,
+        1
+       ],
+       "value": "Drone",
+       "cost": 3
+      }
+     }
+    ],
+    "route": [
+     {
+      "t": 116.5,
+      "op": "dive",
+      "id": 19,
+      "pos": [
+       4,
+       3
+      ]
+     },
+     {
+      "t": 120.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       4,
+       2
+      ]
+     },
+     {
+      "t": 124.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       3,
+       2
+      ]
+     },
+     {
+      "t": 128.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       3,
+       1
+      ]
+     },
+     {
+      "t": 132.5,
+      "op": "surface",
+      "id": 19,
+      "pos": [
+       3,
+       0
+      ],
+      "printed": false
+     }
+    ],
+    "spawn": [
+     {
+      "t": 102.0,
+      "event": "spawn",
+      "id": 19,
+      "name": "浪裏玄跳",
+      "pos": [
+       10,
+       0
+      ],
+      "route": 22
+     }
+    ]
+   },
+   "small": {
+    "leak": {
+     "t": 171.8,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 44591.2,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "options": {
+     "model": {
+      "dive_radius": 0.3
+     }
+    },
+    "first": [
+     {
+      "t": 119.66,
+      "reason": "missing 彷徨の檻@6,3",
+      "action": {
+       "t": 119.66,
+       "op": "device",
+       "pos": [
+        6,
+        3
+       ],
+       "value": "ReleaseCage",
+       "cost": 0
+      }
+     }
+    ],
+    "route": [
+     {
+      "t": 116.8,
+      "op": "dive",
+      "id": 19,
+      "pos": [
+       4,
+       3
+      ]
+     },
+     {
+      "t": 120.8,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       4,
+       2
+      ]
+     },
+     {
+      "t": 124.8,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       3,
+       2
+      ]
+     },
+     {
+      "t": 128.8,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       3,
+       1
+      ]
+     },
+     {
+      "t": 132.8,
+      "op": "surface",
+      "id": 19,
+      "pos": [
+       3,
+       0
+      ],
+      "printed": false
+     }
+    ],
+    "spawn": [
+     {
+      "t": 102.0,
+      "event": "spawn",
+      "id": 19,
+      "name": "浪裏玄跳",
+      "pos": [
+       10,
+       0
+      ],
+      "route": 22
+     }
+    ]
+   },
+   "surface": {
+    "leak": {
+     "t": 157.5,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 49141.5,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "options": {
+     "stage": {
+      "swim_rule": "surface"
+     }
+    },
+    "first": [
+     {
+      "t": 141.32,
+      "reason": "insufficient DP (diagnostic overdraft)",
+      "action": {
+       "t": 141.32,
+       "op": "device",
+       "pos": [
+        3,
+        1
+       ],
+       "value": "Drone",
+       "cost": 3
+      }
+     }
+    ],
+    "route": [
+     {
+      "t": 116.5,
+      "op": "dive",
+      "id": 19,
+      "pos": [
+       4,
+       3
+      ]
+     },
+     {
+      "t": 120.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       4,
+       2
+      ]
+     },
+     {
+      "t": 124.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       3,
+       2
+      ]
+     },
+     {
+      "t": 128.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       3,
+       1
+      ]
+     },
+     {
+      "t": 132.5,
+      "op": "surface",
+      "id": 19,
+      "pos": [
+       3,
+       0
+      ],
+      "printed": false
+     }
+    ],
+    "spawn": [
+     {
+      "t": 102.0,
+      "event": "spawn",
+      "id": 19,
+      "name": "浪裏玄跳",
+      "pos": [
+       10,
+       0
+      ],
+      "route": 22
+     }
+    ]
+   },
+   "wait": {
+    "leak": {
+     "t": 157.5,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 49141.5,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "options": {
+     "stage": {
+      "fish_contention": "wait"
+     }
+    },
+    "first": [
+     {
+      "t": 141.32,
+      "reason": "insufficient DP (diagnostic overdraft)",
+      "action": {
+       "t": 141.32,
+       "op": "device",
+       "pos": [
+        3,
+        1
+       ],
+       "value": "Drone",
+       "cost": 3
+      }
+     }
+    ],
+    "route": [
+     {
+      "t": 116.5,
+      "op": "dive",
+      "id": 19,
+      "pos": [
+       4,
+       3
+      ]
+     },
+     {
+      "t": 120.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       4,
+       2
+      ]
+     },
+     {
+      "t": 124.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       3,
+       2
+      ]
+     },
+     {
+      "t": 128.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       3,
+       1
+      ]
+     },
+     {
+      "t": 132.5,
+      "op": "surface",
+      "id": 19,
+      "pos": [
+       3,
+       0
+      ],
+      "printed": false
+     }
+    ],
+    "spawn": [
+     {
+      "t": 102.0,
+      "event": "spawn",
+      "id": 19,
+      "name": "浪裏玄跳",
+      "pos": [
+       10,
+       0
+      ],
+      "route": 22
+     }
+    ]
+   },
+   "adjacent": {
+    "leak": {
+     "t": 157.5,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 49141.5,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "options": {
+     "stage": {
+      "adjacent_vacancy": true
+     }
+    },
+    "first": [
+     {
+      "t": 141.32,
+      "reason": "insufficient DP (diagnostic overdraft)",
+      "action": {
+       "t": 141.32,
+       "op": "device",
+       "pos": [
+        3,
+        1
+       ],
+       "value": "Drone",
+       "cost": 3
+      }
+     }
+    ],
+    "route": [
+     {
+      "t": 116.5,
+      "op": "dive",
+      "id": 19,
+      "pos": [
+       4,
+       3
+      ]
+     },
+     {
+      "t": 120.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       4,
+       2
+      ]
+     },
+     {
+      "t": 124.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       3,
+       2
+      ]
+     },
+     {
+      "t": 128.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       3,
+       1
+      ]
+     },
+     {
+      "t": 132.5,
+      "op": "surface",
+      "id": 19,
+      "pos": [
+       3,
+       0
+      ],
+      "printed": false
+     }
+    ],
+    "spawn": [
+     {
+      "t": 102.0,
+      "event": "spawn",
+      "id": 19,
+      "name": "浪裏玄跳",
+      "pos": [
+       10,
+       0
+      ],
+      "route": 22
+     }
+    ]
+   },
+   "C+ fish": {
+    "leak": {
+     "t": 167.9,
+     "id": 30,
+     "name": "浪裏玄跳",
+     "hp": 67365.0,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "options": {
+     "model": {
+      "dive_radius": 0.3
+     },
+     "stage": {
+      "swim_rule": "surface",
+      "fish_contention": "wait",
+      "adjacent_vacancy": true
+     }
+    },
+    "first": [
+     {
+      "t": 119.66,
+      "reason": "missing 彷徨の檻@6,3",
+      "action": {
+       "t": 119.66,
+       "op": "device",
+       "pos": [
+        6,
+        3
+       ],
+       "value": "ReleaseCage",
+       "cost": 0
+      }
+     }
+    ],
+    "route": [
+     {
+      "t": 142.2,
+      "op": "dive",
+      "id": 30,
+      "pos": [
+       4,
+       3
+      ]
+     },
+     {
+      "t": 146.2,
+      "op": "surface",
+      "id": 30,
+      "pos": [
+       3,
+       3
+      ],
+      "printed": false
+     },
+     {
+      "t": 150.3,
+      "op": "dive",
+      "id": 30,
+      "pos": [
+       3,
+       1
+      ]
+     },
+     {
+      "t": 154.3,
+      "op": "surface",
+      "id": 30,
+      "pos": [
+       3,
+       0
+      ],
+      "printed": false
+     }
+    ],
+    "spawn": [
+     {
+      "t": 134.0,
+      "event": "spawn",
+      "id": 30,
+      "name": "浪裏玄跳",
+      "pos": [
+       5,
+       5
+      ],
+      "route": 20
+     }
+    ]
+   },
+   "base": {
+    "leak": {
+     "t": 157.5,
+     "id": 19,
+     "name": "浪裏玄跳",
+     "hp": 49141.5,
+     "pos": [
+      4,
+      -1
+     ]
+    },
+    "options": {
+     "model": {
+      "base_transfer": true
+     }
+    },
+    "first": [
+     {
+      "t": 141.32,
+      "reason": "insufficient DP (diagnostic overdraft)",
+      "action": {
+       "t": 141.32,
+       "op": "device",
+       "pos": [
+        3,
+        1
+       ],
+       "value": "Drone",
+       "cost": 3
+      }
+     }
+    ],
+    "route": [
+     {
+      "t": 116.5,
+      "op": "dive",
+      "id": 19,
+      "pos": [
+       4,
+       3
+      ]
+     },
+     {
+      "t": 120.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       4,
+       2
+      ]
+     },
+     {
+      "t": 124.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       3,
+       2
+      ]
+     },
+     {
+      "t": 128.5,
+      "op": "swim",
+      "id": 19,
+      "pos": [
+       3,
+       1
+      ]
+     },
+     {
+      "t": 132.5,
+      "op": "surface",
+      "id": 19,
+      "pos": [
+       3,
+       0
+      ],
+      "printed": false
+     }
+    ],
+    "spawn": [
+     {
+      "t": 102.0,
+      "event": "spawn",
+      "id": 19,
+      "name": "浪裏玄跳",
+      "pos": [
+       10,
+       0
+      ],
+      "route": 22
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "trial": "G3S06c",
+  "battle": "G3S06",
+  "arguments": [
+    "--from",
+    "s523_deploy_tragodia"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "s549_wait",
+  "game_s": 8.65,
+  "last_seen_kills": 44,
+  "kills_at_s": 8.65,
+  "first_error": {
+    "id": "s549_tragodia_s3",
+    "game_t": 8.65,
+    "error": "skill failed to activate at (745,270)",
+    "cost": 11,
+    "deploy_left": 2,
+    "scene": "battle_paused"
+  },
+  "last_frame": 890,
+  "screen": "fail_s549_tragodia_s3.jpg",
+  "estimated_frames": [
+    [
+      "s549_tragodia_s3",
+      830
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

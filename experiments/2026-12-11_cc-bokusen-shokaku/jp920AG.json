@@ -1,0 +1,1 @@
+{"steps":[{"id":"a0","op":"skill","x":1085,"y":550},{"id":"a1","op":"until","cost":0,"timeout":4},{"id":"a2","op":"shot","name":"hand"}]}

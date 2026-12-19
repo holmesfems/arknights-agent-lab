@@ -1,0 +1,78 @@
+{
+  "trial": "G3A07",
+  "battle": "G3A07",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.672,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.827,
+      88.0
+    ],
+    [
+      "align99",
+      95.823,
+      99.7
+    ],
+    [
+      "flock",
+      109.532,
+      113.55
+    ],
+    [
+      "before_print",
+      135.823,
+      139.1
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "closure3",
+  "game_s": 141.51,
+  "last_seen_kills": 21,
+  "kills_at_s": 141.51,
+  "first_error": {
+    "id": "to_pipe",
+    "game_t": 141.51,
+    "error": "unconfirmed gauge anchor (150.15 s)",
+    "cost": -3,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 7134,
+  "screen": "fail_to_pipe.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2010
+    ],
+    [
+      "mountain",
+      4937
+    ],
+    [
+      "ines4",
+      6089
+    ],
+    [
+      "retire_ines",
+      6502
+    ],
+    [
+      "after_stamp",
+      7047
+    ],
+    [
+      "to_pipe",
+      7074
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

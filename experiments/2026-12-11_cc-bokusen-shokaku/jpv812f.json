@@ -1,0 +1,44 @@
+{
+ "steps": [
+  {
+   "id": "flag_fund",
+   "op": "until",
+   "cost": 5,
+   "timeout": 1
+  },
+  {
+   "id": "myrtle",
+   "op": "deploy",
+   "card_x": 357,
+   "tx": 1140,
+   "ty": 450,
+   "dir": "right"
+  },
+  {
+   "id": "flag",
+   "op": "skill",
+   "x": 1075,
+   "y": 455
+  },
+  {
+   "id": "upper_check",
+   "op": "run",
+   "ms": 9250
+  },
+  {
+   "id": "check_fish",
+   "op": "shot",
+   "name": "check_fish"
+  },
+  {
+   "id": "risk",
+   "op": "run",
+   "ms": 8540
+  },
+  {
+   "id": "fish_exit",
+   "op": "shot",
+   "name": "fish_exit"
+  }
+ ]
+}

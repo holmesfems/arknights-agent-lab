@@ -1,0 +1,44 @@
+{
+  "trial": "G3A26",
+  "battle": "G3A26",
+  "arguments": [
+    "--retry",
+    "--to",
+    "wave2a"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.056,
+      59.0
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "mag_wait",
+  "game_s": 85.47,
+  "last_seen_kills": 8,
+  "kills_at_s": 85.47,
+  "first_error": {
+    "id": "mantra_dp",
+    "game_t": 85.47,
+    "error": "pause not confirmed",
+    "cost": 35,
+    "deploy_left": 4,
+    "scene": "battle_running"
+  },
+  "last_frame": 4703,
+  "screen": "fail_mantra_dp.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2057
+    ],
+    [
+      "mantra_dp",
+      4643
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

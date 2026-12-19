@@ -21,7 +21,7 @@ FISH = "enemy_10168_tjgly"
 HEAVY = "enemy_10166_tjgdlb"
 COURIER = "enemy_3012_tjgcb"
 # The live contract overrides the base map directly below the upper exit.
-NO_MANUAL_STONE = frozenset({(4, 0)})
+NO_MANUAL_STONE = frozenset({(4, 0),(5,1),(8,1),(9,1),(9,2),(5,3)})
 # In this opening the command center keeps its tile while respawning.
 CENTER_TILE = (2, 0)
 
@@ -145,6 +145,18 @@ class Board:
                       for i,row in enumerate(data["map"]) for j,index in enumerate(row)}
         self.glyphs = {p: t["blackboard"][0]["valueStr"] for p,t in self.tiles.items()
                        if t["tileKey"] == "tile_character"}
+        self._connect_glyphs()
+
+    @classmethod
+    def from_tiles(cls, tiles):
+        """Build geometry only, for compact offline snapshots."""
+        board = cls.__new__(cls)
+        board.tiles = tiles
+        board.glyphs = {p:t["glyph"] for p,t in tiles.items() if t.get("glyph")}
+        board._connect_glyphs()
+        return board
+
+    def _connect_glyphs(self):
         self.components = {}
         for p in self.glyphs:
             if p in self.components:
@@ -311,10 +323,14 @@ class Board:
             n = xy(cp["position"])
             distance += abs(p[0]-n[0])+abs(p[1]-n[1])
             p = n
+        return self.swim_window(event.t, p, xy(route["endPosition"]), distance,
+                                speed * self.level["options"]["moveMultiplier"],
+                                seconds_per_cell, occupied)
+
+    def swim_window(self, spawn, p, end, distance, velocity, seconds_per_cell, occupied):
         # The extra route first passes a pre-written soldier glyph.
         # Walk past unavailable entry cells, then follow the connected
         # empty glyph chain while it leads toward the exit.
-        end = xy(route["endPosition"])
         while p in occupied:
             p = self.route(p, end)[1]
             distance += 1
@@ -331,7 +347,7 @@ class Board:
             if cell not in self.glyphs or cell in occupied:
                 break
             chain.append(cell)
-        enter = event.t + (distance-.5)/(speed*self.level["options"]["moveMultiplier"])
+        enter = spawn + (distance-.5)/velocity
         return [(enter+i*seconds_per_cell, cell) for i,cell in enumerate(path[:len(chain)+1])]
 
     def fortune_race(self, event, placed, target=(3,1), *, occupied=((5,3),)):

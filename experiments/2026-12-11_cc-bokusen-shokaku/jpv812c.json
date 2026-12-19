@@ -1,0 +1,48 @@
+{
+ "steps": [
+  {
+   "id": "bag_wait2",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 123.3,
+    "range": [
+     120,
+     123.2
+    ]
+   }
+  },
+  {
+   "id": "bag2",
+   "op": "deploy",
+   "card_x": 801,
+   "tx": 1031,
+   "ty": 221,
+   "dir": "right"
+  },
+  {
+   "id": "field_bag2",
+   "op": "shot",
+   "name": "field_bag2"
+  },
+  {
+   "id": "inspect_flight",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 3,
+    "target": 125.05,
+    "range": [
+     122.4,
+     124.9
+    ]
+   }
+  },
+  {
+   "id": "bird3",
+   "op": "shot",
+   "name": "bird3"
+  }
+ ]
+}

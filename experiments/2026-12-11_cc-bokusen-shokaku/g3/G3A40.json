@@ -1,0 +1,56 @@
+{
+  "trial": "G3A40",
+  "battle": "G3A40",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.124,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.416,
+      87.14
+    ],
+    [
+      "to107",
+      98.357,
+      99.7
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "trago_again",
+  "game_s": 107.29,
+  "last_seen_kills": 14,
+  "kills_at_s": 107.29,
+  "first_error": {
+    "id": "to_horse",
+    "game_t": 107.29,
+    "error": "deploy_left expected 3, got 4",
+    "cost": 15,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 5713,
+  "screen": "fail_to_horse.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2017
+    ],
+    [
+      "mountain",
+      4900
+    ],
+    [
+      "to_horse",
+      5653
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

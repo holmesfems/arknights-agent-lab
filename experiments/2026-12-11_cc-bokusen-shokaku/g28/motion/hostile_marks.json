@@ -1,0 +1,61 @@
+{
+  "source": "R7 960x540 1x upper cage. Manual first visible lean to first impact star. See HOSTILE.md.",
+  "samples": [
+    {
+      "film": "G3A05",
+      "onset": 2693,
+      "contact": 2711,
+      "type": "抜山",
+      "action": "melee",
+      "calibration": true
+    },
+    {
+      "film": "G3A05",
+      "onset": 2881,
+      "contact": 2899,
+      "type": "抜山",
+      "action": "melee",
+      "calibration": true
+    },
+    {
+      "film": "G3A05",
+      "onset": 4752,
+      "contact": 4770,
+      "type": "抜山",
+      "action": "melee",
+      "calibration": true
+    },
+    {
+      "film": "G3A03",
+      "onset": 2691,
+      "contact": 2709,
+      "type": "抜山",
+      "action": "melee",
+      "calibration": false
+    },
+    {
+      "film": "G3A03",
+      "onset": 4756,
+      "contact": 4774,
+      "type": "抜山",
+      "action": "melee",
+      "calibration": false
+    },
+    {
+      "film": "G3A04",
+      "onset": 2698,
+      "contact": 2715,
+      "type": "抜山",
+      "action": "melee",
+      "calibration": false
+    },
+    {
+      "film": "G3A04",
+      "onset": 4771,
+      "contact": 4789,
+      "type": "抜山",
+      "action": "melee",
+      "calibration": false
+    }
+  ]
+}

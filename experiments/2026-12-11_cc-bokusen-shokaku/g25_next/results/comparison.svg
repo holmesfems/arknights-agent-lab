@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Yu Gothic, sans-serif"><rect width="1600" height="900" fill="#132239"/>
+<text x="70" y="85" font-size="48" fill="#f4f7fc">撃破数の予測誤差   ｜   870・追加検証</text>
+<text x="70" y="144" font-size="30" fill="#b6c9de">全観測点の平均絶対誤差（体）    短いほど良い</text>
+<text x="70" y="240" font-size="34" fill="#f4f7fc">開発   346点</text>
+<text x="70" y="307" font-size="28" fill="#f4f7fc">旧    0.419</text>
+<rect x="70" y="321" width="247.2572" height="26" rx="5" fill="#829ec8"/>
+<text x="70" y="412" font-size="28" fill="#f4f7fc">追試    0.188</text>
+<rect x="70" y="426" width="110.8374" height="26" rx="5" fill="#63e2c6"/>
+<text x="70" y="517" font-size="28" fill="#f4f7fc">中央値    0.328</text>
+<rect x="70" y="531" width="193.5377" height="26" rx="5" fill="#e5c88b"/>
+<text x="70" y="622" font-size="28" fill="#f4f7fc">近傍    0.506</text>
+<rect x="70" y="636" width="298.41020000000003" height="26" rx="5" fill="#bba5ef"/>
+<text x="580" y="240" font-size="34" fill="#f4f7fc">検証   499点</text>
+<text x="580" y="307" font-size="28" fill="#f4f7fc">旧    0.331</text>
+<rect x="580" y="321" width="195.0894" height="26" rx="5" fill="#829ec8"/>
+<text x="580" y="412" font-size="28" fill="#f4f7fc">追試    0.082</text>
+<rect x="580" y="426" width="48.474399999999996" height="26" rx="5" fill="#63e2c6"/>
+<text x="580" y="517" font-size="28" fill="#f4f7fc">中央値    0.092</text>
+<rect x="580" y="531" width="54.3862" height="26" rx="5" fill="#e5c88b"/>
+<text x="580" y="622" font-size="28" fill="#f4f7fc">近傍    0.114</text>
+<rect x="580" y="636" width="67.3957" height="26" rx="5" fill="#bba5ef"/>
+<text x="1090" y="240" font-size="34" fill="#f4f7fc">追加の未知群   360点</text>
+<text x="1090" y="307" font-size="28" fill="#f4f7fc">旧    0.375</text>
+<rect x="1090" y="321" width="221.25" height="26" rx="5" fill="#829ec8"/>
+<text x="1090" y="412" font-size="28" fill="#f4f7fc">追試    0.222</text>
+<rect x="1090" y="426" width="131.1098" height="26" rx="5" fill="#63e2c6"/>
+<text x="1090" y="517" font-size="28" fill="#f4f7fc">中央値    0.700</text>
+<rect x="1090" y="531" width="413.0" height="26" rx="5" fill="#e5c88b"/>
+<text x="1090" y="622" font-size="28" fill="#f4f7fc">近傍    0.389</text>
+<rect x="1090" y="636" width="229.4451" height="26" rx="5" fill="#bba5ef"/>
+<text x="70" y="774" font-size="30" fill="#f4f7fc">未知群は10試行中9試行が同系統。通常モードで入力列が成立したのは4試行。</text>
+<text x="70" y="832" font-size="30" fill="#e5c88b">操作不成立後を含む診断値。未知群の優劣を比較できるペアは0件。</text>
+</svg>

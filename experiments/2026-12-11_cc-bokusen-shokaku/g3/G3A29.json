@@ -1,0 +1,49 @@
+{
+  "trial": "G3A29",
+  "battle": "G3A29",
+  "arguments": [
+    "--start",
+    "--to",
+    "to107"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.193,
+      59.0
+    ],
+    [
+      "to_knife",
+      83.225,
+      84.94
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "harvest",
+  "game_s": 86.44,
+  "last_seen_kills": 8,
+  "kills_at_s": 86.44,
+  "first_error": {
+    "id": "mountain",
+    "game_t": 86.44,
+    "error": "deploy/device did not take effect (cost=-2, deploy_left=3)",
+    "cost": -2,
+    "deploy_left": 3,
+    "scene": "battle_paused"
+  },
+  "last_frame": 4860,
+  "screen": "fail_mountain.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      1992
+    ],
+    [
+      "mountain",
+      4800
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

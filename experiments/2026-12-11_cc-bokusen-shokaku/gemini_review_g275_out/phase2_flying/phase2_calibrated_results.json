@@ -1,0 +1,95 @@
+{
+  "altitude_scale_Mz": 1.1467,
+  "calibrated_velocities": {
+    "D02": {
+      "route8_top": {
+        "n": 91,
+        "d_end_tiles": 0.4444,
+        "true_v_tiles_per_s": 0.04826,
+        "ratio_to_0050": 0.9653,
+        "ratio_to_0065": 0.7425,
+        "r2": 0.9995,
+        "t0_est": 33.662
+      },
+      "route7_mid": {
+        "n": 101,
+        "d_end_tiles": 0.5075,
+        "true_v_tiles_per_s": 0.04885,
+        "ratio_to_0050": 0.977,
+        "ratio_to_0065": 0.7516,
+        "r2": 0.99914,
+        "t0_est": 32.519
+      },
+      "route9_bot": {
+        "n": 67,
+        "d_end_tiles": 0.3437,
+        "true_v_tiles_per_s": 0.05157,
+        "ratio_to_0050": 1.0313,
+        "ratio_to_0065": 0.7933,
+        "r2": 0.99933,
+        "t0_est": 36.176
+      }
+    },
+    "H01": {
+      "route8_top": {
+        "n": 79,
+        "d_end_tiles": 0.3796,
+        "true_v_tiles_per_s": 0.04812,
+        "ratio_to_0050": 0.9623,
+        "ratio_to_0065": 0.7402,
+        "r2": 0.99938,
+        "t0_est": 33.648
+      },
+      "route7_mid": {
+        "n": 89,
+        "d_end_tiles": 0.446,
+        "true_v_tiles_per_s": 0.04891,
+        "ratio_to_0050": 0.9782,
+        "ratio_to_0065": 0.7525,
+        "r2": 0.99879,
+        "t0_est": 32.525
+      },
+      "route9_bot": {
+        "n": 54,
+        "d_end_tiles": 0.2773,
+        "true_v_tiles_per_s": 0.05164,
+        "ratio_to_0050": 1.0327,
+        "ratio_to_0065": 0.7944,
+        "r2": 0.99899,
+        "t0_est": 36.177
+      }
+    }
+  },
+  "model_scores": [
+    {
+      "model": "M1: Single -50% (0.50*v0 = 0.325 tiles/s)",
+      "v": 0.325,
+      "rmse_tiles": 1.6557,
+      "max_err_tiles": 2.8293
+    },
+    {
+      "model": "M2: 2-Stone Mult (0.25*v0 = 0.1625 tiles/s)",
+      "v": 0.1625,
+      "rmse_tiles": 0.6806,
+      "max_err_tiles": 1.1609
+    },
+    {
+      "model": "M3: 3-Stone Mult (0.125*v0 = 0.0813 tiles/s)",
+      "v": 0.08125,
+      "rmse_tiles": 0.1931,
+      "max_err_tiles": 0.3331
+    },
+    {
+      "model": "M4: 10% Base Speed (0.10*v0 = 0.065 tiles/s)",
+      "v": 0.065,
+      "rmse_tiles": 0.0957,
+      "max_err_tiles": 0.1681
+    },
+    {
+      "model": "M5: Arknights Min MoveSpeed Floor 0.10*0.5 = 0.0500 tiles/s",
+      "v": 0.05,
+      "rmse_tiles": 0.007,
+      "max_err_tiles": 0.0157
+    }
+  ]
+}

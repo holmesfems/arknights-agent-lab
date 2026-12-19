@@ -1,0 +1,33 @@
+{
+  "trial": "G3S17b",
+  "battle": "G3S17",
+  "arguments": [
+    "--from",
+    "last_ascalon"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "last_ascalon",
+  "game_s": 9.11,
+  "last_seen_kills": 56,
+  "kills_at_s": 0.11,
+  "first_error": {
+    "id": "watch",
+    "game_t": 9.11,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 435,
+  "screen": "fail_watch.jpg",
+  "estimated_frames": [
+    [
+      "watch",
+      375
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

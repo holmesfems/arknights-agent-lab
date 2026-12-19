@@ -1,0 +1,43 @@
+{
+  "trial": "G3A19c",
+  "battle": "G3A19",
+  "arguments": [
+    "--from",
+    "to_lower"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to_lower",
+      152.613,
+      154.44
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "ines5",
+  "game_s": 160.01,
+  "last_seen_kills": 21,
+  "kills_at_s": 156.69,
+  "first_error": {
+    "id": "strike",
+    "game_t": 160.01,
+    "error": "battle failed or exited (scene=other, life=None)",
+    "cost": null,
+    "deploy_left": null,
+    "scene": "other"
+  },
+  "last_frame": 535,
+  "screen": "fail_strike.jpg",
+  "estimated_frames": [
+    [
+      "ines_return",
+      323
+    ],
+    [
+      "strike",
+      475
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

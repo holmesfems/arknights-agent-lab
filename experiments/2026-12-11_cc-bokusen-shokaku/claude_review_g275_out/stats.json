@@ -1,0 +1,482 @@
+{
+ "A_development": {
+  "trials": 5,
+  "points": 346,
+  "valid": 2,
+  "kill": 0.188,
+  "dp": 1.194,
+  "slots": 0.997,
+  "kill_ci": [
+   0.099,
+   0.296
+  ],
+  "late_points": 125,
+  "late_kill": 0.472,
+  "zero_err_share": 0.179,
+  "truncated": []
+ },
+ "A_holdout": {
+  "trials": 4,
+  "points": 231,
+  "valid": 1,
+  "kill": 0.229,
+  "dp": 1.377,
+  "slots": 0.996,
+  "kill_ci": [
+   0.068,
+   0.358
+  ],
+  "late_points": 56,
+  "late_kill": 0.893,
+  "zero_err_share": 0.225,
+  "truncated": []
+ },
+ "A_ice": {
+  "trials": 8,
+  "points": 510,
+  "valid": 4,
+  "kill": 0.192,
+  "dp": 0.806,
+  "slots": 0.998,
+  "kill_ci": [
+   0.167,
+   0.219
+  ],
+  "late_points": 166,
+  "late_kill": 0.47,
+  "zero_err_share": 0.157,
+  "truncated": []
+ },
+ "A_secondary": {
+  "trials": 10,
+  "points": 360,
+  "valid": 4,
+  "kill": 0.222,
+  "dp": 1.172,
+  "slots": 0.708,
+  "kill_ci": [
+   0.16,
+   0.275
+  ],
+  "late_points": 72,
+  "late_kill": 0.236,
+  "zero_err_share": 0.336,
+  "truncated": []
+ },
+ "A_validation": {
+  "trials": 11,
+  "points": 499,
+  "valid": 7,
+  "kill": 0.082,
+  "dp": 1.094,
+  "slots": 0.988,
+  "kill_ci": [
+   0.048,
+   0.111
+  ],
+  "late_points": 55,
+  "late_kill": 0.509,
+  "zero_err_share": 0.279,
+  "truncated": []
+ },
+ "B_development": {
+  "trials": 5,
+  "points": 346,
+  "valid": 0,
+  "kill": 4.465,
+  "dp": 9.465,
+  "slots": 0.321,
+  "kill_ci": [
+   3.058,
+   5.273
+  ],
+  "late_points": 125,
+  "late_kill": 11.08,
+  "zero_err_share": 0.179,
+  "truncated": []
+ },
+ "B_holdout": {
+  "trials": 4,
+  "points": 231,
+  "valid": 0,
+  "kill": 2.827,
+  "dp": 9.156,
+  "slots": 0.398,
+  "kill_ci": [
+   1.167,
+   4.204
+  ],
+  "late_points": 56,
+  "late_kill": 9.768,
+  "zero_err_share": 0.225,
+  "truncated": []
+ },
+ "B_ice": {
+  "trials": 8,
+  "points": 510,
+  "valid": 0,
+  "kill": 3.606,
+  "dp": 3.773,
+  "slots": 0.314,
+  "kill_ci": [
+   2.96,
+   4.213
+  ],
+  "late_points": 166,
+  "late_kill": 9.078,
+  "zero_err_share": 0.157,
+  "truncated": []
+ },
+ "B_secondary": {
+  "trials": 10,
+  "points": 360,
+  "valid": 3,
+  "kill": 2.308,
+  "dp": 3.106,
+  "slots": 0.375,
+  "kill_ci": [
+   1.151,
+   3.319
+  ],
+  "late_points": 72,
+  "late_kill": 8.264,
+  "zero_err_share": 0.336,
+  "truncated": []
+ },
+ "B_validation": {
+  "trials": 11,
+  "points": 499,
+  "valid": 1,
+  "kill": 1.559,
+  "dp": 8.164,
+  "slots": 0.471,
+  "kill_ci": [
+   0.698,
+   2.546
+  ],
+  "late_points": 55,
+  "late_kill": 9.309,
+  "zero_err_share": 0.279,
+  "truncated": []
+ },
+ "C_development": {
+  "trials": 5,
+  "points": 346,
+  "valid": 1,
+  "kill": 0.185,
+  "dp": 0.991,
+  "slots": 0.986,
+  "kill_ci": [
+   0.104,
+   0.234
+  ],
+  "late_points": 125,
+  "late_kill": 0.464,
+  "zero_err_share": 0.179,
+  "truncated": []
+ },
+ "C_holdout": {
+  "trials": 4,
+  "points": 231,
+  "valid": 1,
+  "kill": 0.087,
+  "dp": 1.208,
+  "slots": 0.996,
+  "kill_ci": [
+   0.034,
+   0.107
+  ],
+  "late_points": 56,
+  "late_kill": 0.304,
+  "zero_err_share": 0.225,
+  "truncated": []
+ },
+ "C_ice": {
+  "trials": 8,
+  "points": 510,
+  "valid": 1,
+  "kill": 0.265,
+  "dp": 0.763,
+  "slots": 0.996,
+  "kill_ci": [
+   0.237,
+   0.29
+  ],
+  "late_points": 166,
+  "late_kill": 0.693,
+  "zero_err_share": 0.157,
+  "truncated": []
+ },
+ "C_secondary": {
+  "trials": 10,
+  "points": 360,
+  "valid": 8,
+  "kill": 0.161,
+  "dp": 0.533,
+  "slots": 0.992,
+  "kill_ci": [
+   0.097,
+   0.213
+  ],
+  "late_points": 72,
+  "late_kill": 0.278,
+  "zero_err_share": 0.336,
+  "truncated": []
+ },
+ "C_validation": {
+  "trials": 11,
+  "points": 499,
+  "valid": 8,
+  "kill": 0.084,
+  "dp": 1.048,
+  "slots": 0.988,
+  "kill_ci": [
+   0.048,
+   0.116
+  ],
+  "late_points": 55,
+  "late_kill": 0.527,
+  "zero_err_share": 0.279,
+  "truncated": []
+ },
+ "F_development": {
+  "trials": 5,
+  "points": 346,
+  "valid": 1,
+  "kill": 0.277,
+  "dp": 1.321,
+  "slots": 0.951,
+  "kill_ci": [
+   0.104,
+   0.537
+  ],
+  "late_points": 125,
+  "late_kill": 0.72,
+  "zero_err_share": 0.179,
+  "truncated": []
+ },
+ "F_holdout": {
+  "trials": 4,
+  "points": 231,
+  "valid": 1,
+  "kill": 0.156,
+  "dp": 1.165,
+  "slots": 0.996,
+  "kill_ci": [
+   0.04,
+   0.259
+  ],
+  "late_points": 56,
+  "late_kill": 0.589,
+  "zero_err_share": 0.225,
+  "truncated": []
+ },
+ "F_ice": {
+  "trials": 8,
+  "points": 510,
+  "valid": 0,
+  "kill": 0.333,
+  "dp": 0.802,
+  "slots": 0.933,
+  "kill_ci": [
+   0.263,
+   0.422
+  ],
+  "late_points": 166,
+  "late_kill": 0.904,
+  "zero_err_share": 0.157,
+  "truncated": []
+ },
+ "F_secondary": {
+  "trials": 10,
+  "points": 360,
+  "valid": 3,
+  "kill": 0.356,
+  "dp": 1.472,
+  "slots": 0.756,
+  "kill_ci": [
+   0.194,
+   0.516
+  ],
+  "late_points": 72,
+  "late_kill": 0.903,
+  "zero_err_share": 0.336,
+  "truncated": []
+ },
+ "F_validation": {
+  "trials": 11,
+  "points": 499,
+  "valid": 8,
+  "kill": 0.082,
+  "dp": 1.038,
+  "slots": 0.984,
+  "kill_ci": [
+   0.05,
+   0.108
+  ],
+  "late_points": 55,
+  "late_kill": 0.527,
+  "zero_err_share": 0.279,
+  "truncated": []
+ },
+ "P_development": {
+  "trials": 5,
+  "points": 346,
+  "valid": 1,
+  "kill": 0.277,
+  "dp": 1.321,
+  "slots": 0.951,
+  "kill_ci": [
+   0.104,
+   0.537
+  ],
+  "late_points": 125,
+  "late_kill": 0.72,
+  "zero_err_share": 0.179,
+  "truncated": []
+ },
+ "P_holdout": {
+  "trials": 4,
+  "points": 231,
+  "valid": 1,
+  "kill": 0.156,
+  "dp": 1.165,
+  "slots": 0.996,
+  "kill_ci": [
+   0.04,
+   0.259
+  ],
+  "late_points": 56,
+  "late_kill": 0.589,
+  "zero_err_share": 0.225,
+  "truncated": []
+ },
+ "P_ice": {
+  "trials": 8,
+  "points": 510,
+  "valid": 0,
+  "kill": 0.341,
+  "dp": 0.81,
+  "slots": 0.933,
+  "kill_ci": [
+   0.264,
+   0.43
+  ],
+  "late_points": 166,
+  "late_kill": 0.928,
+  "zero_err_share": 0.157,
+  "truncated": []
+ },
+ "P_secondary": {
+  "trials": 10,
+  "points": 360,
+  "valid": 3,
+  "kill": 0.356,
+  "dp": 1.478,
+  "slots": 0.756,
+  "kill_ci": [
+   0.194,
+   0.516
+  ],
+  "late_points": 72,
+  "late_kill": 0.903,
+  "zero_err_share": 0.336,
+  "truncated": []
+ },
+ "P_validation": {
+  "trials": 11,
+  "points": 499,
+  "valid": 8,
+  "kill": 0.082,
+  "dp": 1.038,
+  "slots": 0.984,
+  "kill_ci": [
+   0.05,
+   0.108
+  ],
+  "late_points": 55,
+  "late_kill": 0.527,
+  "zero_err_share": 0.279,
+  "truncated": []
+ },
+ "Q_development": {
+  "trials": 5,
+  "points": 346,
+  "valid": 1,
+  "kill": 0.277,
+  "dp": 1.321,
+  "slots": 0.951,
+  "kill_ci": [
+   0.104,
+   0.537
+  ],
+  "late_points": 125,
+  "late_kill": 0.72,
+  "zero_err_share": 0.179,
+  "truncated": []
+ },
+ "Q_holdout": {
+  "trials": 4,
+  "points": 231,
+  "valid": 1,
+  "kill": 0.156,
+  "dp": 1.165,
+  "slots": 0.996,
+  "kill_ci": [
+   0.04,
+   0.259
+  ],
+  "late_points": 56,
+  "late_kill": 0.589,
+  "zero_err_share": 0.225,
+  "truncated": []
+ },
+ "Q_ice": {
+  "trials": 8,
+  "points": 510,
+  "valid": 0,
+  "kill": 0.331,
+  "dp": 0.802,
+  "slots": 0.933,
+  "kill_ci": [
+   0.262,
+   0.421
+  ],
+  "late_points": 166,
+  "late_kill": 0.898,
+  "zero_err_share": 0.157,
+  "truncated": []
+ },
+ "Q_secondary": {
+  "trials": 10,
+  "points": 360,
+  "valid": 3,
+  "kill": 0.356,
+  "dp": 1.472,
+  "slots": 0.756,
+  "kill_ci": [
+   0.194,
+   0.516
+  ],
+  "late_points": 72,
+  "late_kill": 0.903,
+  "zero_err_share": 0.336,
+  "truncated": []
+ },
+ "Q_validation": {
+  "trials": 11,
+  "points": 499,
+  "valid": 8,
+  "kill": 0.082,
+  "dp": 1.038,
+  "slots": 0.984,
+  "kill_ci": [
+   0.05,
+   0.108
+  ],
+  "late_points": 55,
+  "late_kill": 0.527,
+  "zero_err_share": 0.279,
+  "truncated": []
+ }
+}

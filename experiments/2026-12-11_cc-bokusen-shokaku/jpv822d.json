@@ -1,0 +1,59 @@
+{
+ "steps": [
+  {
+   "id": "texas_emergency",
+   "op": "deploy",
+   "card_x": 214,
+   "tx": 1031,
+   "ty": 222,
+   "dir": "right"
+  },
+  {
+   "id": "emergency",
+   "op": "shot",
+   "name": "emergency"
+  },
+  {
+   "id": "tx3_sp",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 197.89,
+    "range": [
+     194,
+     197.84
+    ]
+   }
+  },
+  {
+   "id": "stun_3",
+   "op": "skill",
+   "x": 941,
+   "y": 197
+  },
+  {
+   "id": "stun3",
+   "op": "shot",
+   "name": "stun3"
+  },
+  {
+   "id": "decision",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 5,
+    "target": 206.23,
+    "range": [
+     197,
+     206.1
+    ]
+   }
+  },
+  {
+   "id": "birds_new",
+   "op": "shot",
+   "name": "birds_new"
+  }
+ ]
+}

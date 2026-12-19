@@ -1,0 +1,11 @@
+{
+ "actor": "token_10030_mlyss_wtrman",
+ "hz": 30,
+ "start": 30,
+ "change": 20.0,
+ "event": 9.0,
+ "length": 24.0,
+ "projectile": "projectile_chr_mlyss_wtrman_logic",
+ "speed": 4.0,
+ "version": "26-11-20-07-13-06-54636737"
+}

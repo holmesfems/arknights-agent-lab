@@ -1,0 +1,9 @@
+{
+ "source": "hostile_marks.json",
+ "hz": 30,
+ "profiles": {
+  "抜山": {
+   "melee": 18
+  }
+ }
+}

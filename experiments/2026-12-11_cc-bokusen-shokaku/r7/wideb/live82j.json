@@ -1,0 +1,27 @@
+{
+  "name": "astra-seven-live",
+  "steps": [
+    {
+      "id": "to_trago3",
+      "op": "run",
+      "ms": 2530,
+      "sync": {
+        "cycle": 4,
+        "range": [
+          170.4,
+          171.9
+        ],
+        "target": 173.65
+      },
+      "shot": "frame_to_trago3"
+    },
+    {
+      "id": "trago3",
+      "op": "skill",
+      "x": 748,
+      "y": 249,
+      "wait_ready_ms": 10000,
+      "shot": "trace_trago3"
+    }
+  ]
+}

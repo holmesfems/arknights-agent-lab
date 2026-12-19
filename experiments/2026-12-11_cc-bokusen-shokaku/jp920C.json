@@ -1,0 +1,1 @@
+{"steps":[{"id":"a0","op":"device","card_x":60,"tx":750,"ty":294},{"id":"a1","op":"skill","x":540,"y":350},{"id":"a2","op":"run","ms":250},{"id":"a3","op":"shot","name":"hand"}]}

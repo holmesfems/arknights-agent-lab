@@ -1,0 +1,33 @@
+{
+  "trial": "G3S06b",
+  "battle": "G3S06",
+  "arguments": [
+    "--from",
+    "s508_kaltsit_s3"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "halt",
+  "last_ok": "s521_deploy_mantra",
+  "game_s": 2.24,
+  "last_seen_kills": 44,
+  "kills_at_s": 2.24,
+  "first_error": {
+    "id": "s523_deploy_tragodia",
+    "game_t": 2.24,
+    "error": "deploy_left expected 1, got 2",
+    "cost": 0,
+    "deploy_left": 2,
+    "scene": "battle_paused"
+  },
+  "last_frame": 596,
+  "screen": "fail_s523_deploy_tragodia.jpg",
+  "estimated_frames": [
+    [
+      "s523_deploy_tragodia",
+      536
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

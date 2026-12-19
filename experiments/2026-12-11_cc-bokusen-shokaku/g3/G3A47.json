@@ -1,0 +1,99 @@
+{
+  "trial": "G3A47",
+  "battle": "G3A47",
+  "arguments": [
+    "--start"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.124,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.416,
+      87.14
+    ],
+    [
+      "to107",
+      98.357,
+      99.7
+    ],
+    [
+      "flock",
+      109.668,
+      113.75
+    ],
+    [
+      "to_pipe",
+      144.396,
+      149.13
+    ],
+    [
+      "to_lower",
+      152.133,
+      154.44
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "recall",
+  "game_s": 156.79,
+  "last_seen_kills": 21,
+  "kills_at_s": 156.79,
+  "first_error": {
+    "id": "cashA",
+    "game_t": 156.79,
+    "error": "deploy/device did not take effect (cost=0, deploy_left=4)",
+    "cost": 0,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 8180,
+  "screen": "fail_cashA.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2026
+    ],
+    [
+      "mountain",
+      4914
+    ],
+    [
+      "ines4",
+      6282
+    ],
+    [
+      "release_middle",
+      6310
+    ],
+    [
+      "retire_ines",
+      6371
+    ],
+    [
+      "to_print",
+      7197
+    ],
+    [
+      "decoy",
+      7707
+    ],
+    [
+      "aim",
+      7760
+    ],
+    [
+      "retreat_decoy",
+      7834
+    ],
+    [
+      "cashA",
+      8120
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

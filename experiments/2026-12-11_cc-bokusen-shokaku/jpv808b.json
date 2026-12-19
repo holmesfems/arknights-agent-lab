@@ -1,0 +1,23 @@
+{
+ "steps": [
+  {
+   "id": "knife2_fix",
+   "op": "device",
+   "card_x": 1383,
+   "tx": 516,
+   "ty": 283,
+   "expect_cost_drop": true,
+   "drag_ms": 872
+  },
+  {
+   "id": "extract2",
+   "op": "run",
+   "ms": 1950
+  },
+  {
+   "id": "after_knife2",
+   "op": "shot",
+   "name": "after_knife2"
+  }
+ ]
+}

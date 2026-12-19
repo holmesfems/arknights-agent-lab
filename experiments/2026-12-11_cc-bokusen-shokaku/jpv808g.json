@@ -1,0 +1,22 @@
+{
+ "steps": [
+  {
+   "id": "cat2_fix",
+   "op": "device",
+   "card_x": 194,
+   "tx": 1140,
+   "ty": 450,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "slow2",
+   "op": "run",
+   "ms": 5760
+  },
+  {
+   "id": "second_lure",
+   "op": "shot",
+   "name": "second_lure"
+  }
+ ]
+}

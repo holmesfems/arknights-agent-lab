@@ -1,0 +1,33 @@
+{
+  "name": "astra-seven-live",
+  "steps": [
+    {
+      "card_x": 1085,
+      "dir": "none",
+      "expect_cost_drop": true,
+      "id": "gate_drone",
+      "op": "device",
+      "select_first": true,
+      "tx": 762,
+      "ty": 246,
+      "shot": "gate",
+      "expect": {
+        "deploy_left": 3
+      }
+    },
+    {
+      "id": "to_pipe",
+      "op": "run",
+      "sync": {
+        "cycle": 4,
+        "range": [
+          144,
+          149
+        ],
+        "target": 151.1
+      },
+      "ms": 5400,
+      "shot": "before_decoy"
+    }
+  ]
+}

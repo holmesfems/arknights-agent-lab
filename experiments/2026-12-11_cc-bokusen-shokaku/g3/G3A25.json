@@ -1,0 +1,54 @@
+{
+  "trial": "G3A25",
+  "battle": "G3A25",
+  "arguments": [
+    "--start",
+    "--to",
+    "hold_ines"
+  ],
+  "initial_clock": "battle",
+  "sync": [
+    [
+      "to59",
+      57.193,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.485,
+      87.14
+    ],
+    [
+      "to107",
+      98.425,
+      99.7
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "to_trago",
+  "game_s": 105.52,
+  "last_seen_kills": 12,
+  "kills_at_s": 105.52,
+  "first_error": {
+    "id": "trago_again",
+    "game_t": 105.52,
+    "error": "skill failed to activate at (748,249)",
+    "cost": 14,
+    "deploy_left": 3,
+    "scene": "battle_paused"
+  },
+  "last_frame": 5677,
+  "screen": "fail_trago_again.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2008
+    ],
+    [
+      "trago_again",
+      5617
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

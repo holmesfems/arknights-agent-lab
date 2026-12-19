@@ -1,0 +1,421 @@
+seed,value,dp,route,end,error,deaths,ines,flyers,bag,wall,asc,knife,wave
+108524,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108524,16,6,skip,101.37,insufficient DP,[],11,True,True,True,False,True,False
+108524,15,5,skip,101.37,insufficient DP,[],11,True,True,True,False,True,False
+108524,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108524,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108525,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108525,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108525,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108525,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108525,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108526,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108526,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108526,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108526,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108526,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108527,17,8,normal,141.39,insufficient DP,[],11,True,True,True,False,True,True
+108527,16,6,skip,141.39,insufficient DP,[],11,True,True,True,True,True,True
+108527,15,5,skip,141.39,insufficient DP,[],11,True,True,True,True,True,True
+108527,16,6,between,118.63,stone tile,[],5,True,True,True,False,True,False
+108527,14,4,before,118.63,stone tile,[],5,True,True,True,False,True,False
+108528,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108528,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108528,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108528,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108528,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108529,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108529,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108529,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108529,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108529,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108530,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,False,True,True
+108530,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108530,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108530,16,6,between,118.63,stone tile,[],5,True,True,True,False,True,False
+108530,14,4,before,118.63,stone tile,[],5,True,True,True,False,True,False
+108531,17,8,normal,105.54,insufficient DP,[],11,True,True,True,False,True,False
+108531,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108531,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108531,16,6,between,105.54,insufficient DP,[],5,True,True,True,False,True,False
+108531,14,4,before,105.54,insufficient DP,[],5,True,True,True,False,True,False
+108532,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108532,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108532,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108532,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108532,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108533,17,8,normal,118.63,stone tile,[],11,True,True,True,False,True,False
+108533,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108533,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108533,16,6,between,118.63,stone tile,[],5,True,True,True,False,True,False
+108533,14,4,before,118.63,stone tile,[],5,True,True,True,False,True,False
+108534,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108534,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108534,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108534,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108534,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108535,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108535,16,6,skip,141.39,insufficient DP,[],11,True,True,True,True,True,True
+108535,15,5,skip,141.39,insufficient DP,[],11,True,True,True,True,True,True
+108535,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108535,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108536,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108536,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108536,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108536,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108536,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108537,17,8,normal,141.39,insufficient DP,[],11,True,True,True,True,True,True
+108537,16,6,skip,142.89,,[],11,True,True,True,False,True,True
+108537,15,5,skip,118.63,stone tile,[],11,True,True,True,False,True,False
+108537,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108537,14,4,before,141.39,insufficient DP,[],5,True,True,True,True,True,True
+108538,17,8,normal,142.89,,[],11,True,True,True,False,True,True
+108538,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,False,True,True
+108538,15,5,skip,118.63,stone tile,[],11,True,True,True,False,True,False
+108538,16,6,between,142.89,,[],5,True,True,True,False,True,True
+108538,14,4,before,142.89,,[],5,True,True,True,False,True,True
+108539,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108539,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108539,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108539,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108539,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108540,17,8,normal,142.89,,[],11,True,True,True,False,True,True
+108540,16,6,skip,141.39,insufficient DP,[],11,True,True,True,True,True,True
+108540,15,5,skip,141.39,insufficient DP,[],11,True,True,True,True,True,True
+108540,16,6,between,142.89,,[],5,True,True,True,False,True,True
+108540,14,4,before,142.89,,[],5,True,True,True,False,True,True
+108541,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,False,True,True
+108541,16,6,skip,118.63,stone tile,[],11,True,True,True,False,True,False
+108541,15,5,skip,118.63,stone tile,[],11,True,True,True,False,True,False
+108541,16,6,between,101.37,glyph unavailable,[],5,True,True,True,False,True,False
+108541,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,False,True,True
+108542,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108542,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,False,True,True
+108542,15,5,skip,118.63,stone tile,[],11,True,True,True,False,True,False
+108542,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108542,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108543,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108543,16,6,skip,141.39,insufficient DP,[],11,True,True,True,True,True,True
+108543,15,5,skip,141.39,insufficient DP,[],11,True,True,True,True,True,True
+108543,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108543,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108544,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108544,16,6,skip,141.39,insufficient DP,[],11,True,True,True,True,True,True
+108544,15,5,skip,141.39,insufficient DP,[],11,True,True,True,True,True,True
+108544,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108544,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108545,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108545,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108545,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108545,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108545,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108546,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108546,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108546,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108546,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108546,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108547,17,8,normal,105.54,insufficient DP,[],11,True,True,True,False,True,False
+108547,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108547,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108547,16,6,between,105.54,insufficient DP,[],5,True,True,True,False,True,False
+108547,14,4,before,105.54,insufficient DP,[],5,True,True,True,False,True,False
+108548,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108548,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108548,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108548,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108548,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108549,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108549,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108549,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108549,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108549,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108550,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108550,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108550,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108550,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108550,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108551,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108551,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108551,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108551,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,False,True,True
+108551,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,False,True,True
+108552,17,8,normal,105.54,insufficient DP,[],11,True,True,True,False,True,False
+108552,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108552,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108552,16,6,between,105.54,insufficient DP,[],5,True,True,True,False,True,False
+108552,14,4,before,105.54,insufficient DP,[],5,True,True,True,False,True,False
+108553,17,8,normal,105.54,insufficient DP,[],11,True,True,True,False,True,False
+108553,16,6,skip,101.37,insufficient DP,[],11,True,True,True,False,True,False
+108553,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108553,16,6,between,105.54,insufficient DP,[],5,True,True,True,False,True,False
+108553,14,4,before,105.54,insufficient DP,[],5,True,True,True,False,True,False
+108554,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108554,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108554,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108554,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108554,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108555,17,8,normal,80.133,insufficient DP,['バグパイプ'],11,True,False,True,False,False,False
+108555,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108555,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108555,16,6,between,80.133,insufficient DP,['バグパイプ'],5,True,False,True,False,False,False
+108555,14,4,before,80.133,insufficient DP,['バグパイプ'],5,True,False,True,False,False,False
+108556,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108556,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108556,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108556,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108556,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108557,17,8,normal,80.133,insufficient DP,['バグパイプ'],11,True,False,True,False,False,False
+108557,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108557,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108557,16,6,between,80.133,insufficient DP,['バグパイプ'],5,True,False,True,False,False,False
+108557,14,4,before,80.133,insufficient DP,['バグパイプ'],5,True,False,True,False,False,False
+108558,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,False,True,True
+108558,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108558,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,False,True,True
+108558,16,6,between,118.63,stone tile,[],5,True,True,True,False,True,False
+108558,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,False,True,True
+108559,17,8,normal,80.133,insufficient DP,['バグパイプ'],11,True,False,True,False,False,False
+108559,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108559,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108559,16,6,between,80.133,insufficient DP,['バグパイプ'],5,True,False,True,False,False,False
+108559,14,4,before,80.133,insufficient DP,['バグパイプ'],5,True,False,True,False,False,False
+108560,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108560,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108560,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108560,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108560,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108561,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108561,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108561,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108561,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108561,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108562,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108562,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108562,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108562,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108562,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108563,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108563,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108563,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108563,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108563,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108564,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108564,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108564,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108564,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108564,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108565,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108565,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108565,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108565,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108565,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108566,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108566,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108566,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108566,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108566,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108567,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108567,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108567,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108567,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108567,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108568,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108568,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108568,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108568,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108568,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108569,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,False,True,True
+108569,16,6,skip,142.89,,[],11,True,True,True,False,True,True
+108569,15,5,skip,142.89,,[],11,True,True,True,False,True,True
+108569,16,6,between,101.37,glyph unavailable,[],5,True,True,True,False,True,False
+108569,14,4,before,142.89,,[],5,True,True,True,False,True,True
+108570,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108570,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108570,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108570,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108570,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108571,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108571,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108571,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108571,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108571,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108572,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108572,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108572,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108572,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108572,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108573,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108573,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108573,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108573,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108573,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108574,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108574,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108574,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108574,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108574,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108575,17,8,normal,105.54,insufficient DP,[],11,True,True,True,False,True,False
+108575,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108575,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108575,16,6,between,105.54,insufficient DP,[],5,True,True,True,False,True,False
+108575,14,4,before,105.54,insufficient DP,[],5,True,True,True,False,True,False
+108576,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108576,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108576,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108576,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108576,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108577,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108577,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108577,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108577,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108577,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108578,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108578,16,6,skip,101.37,insufficient DP,[],11,True,True,True,False,True,False
+108578,15,5,skip,101.37,insufficient DP,[],11,True,True,True,False,True,False
+108578,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108578,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108579,17,8,normal,142.89,,[],11,True,True,True,False,True,True
+108579,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108579,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108579,16,6,between,142.89,,[],5,True,True,True,False,True,True
+108579,14,4,before,142.89,,[],5,True,True,True,False,True,True
+108580,17,8,normal,101.37,insufficient DP,[],11,True,True,True,False,True,False
+108580,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108580,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108580,16,6,between,101.37,insufficient DP,[],5,True,True,True,False,True,False
+108580,14,4,before,101.37,insufficient DP,[],5,True,True,True,False,True,False
+108581,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108581,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108581,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108581,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108581,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108582,17,8,normal,101.37,insufficient DP,[],11,True,True,True,False,True,False
+108582,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108582,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108582,16,6,between,101.37,insufficient DP,[],5,True,True,True,False,True,False
+108582,14,4,before,101.37,insufficient DP,[],5,True,True,True,False,True,False
+108583,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108583,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108583,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108583,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108583,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108584,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108584,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108584,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108584,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108584,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108585,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108585,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108585,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108585,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108585,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108586,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108586,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108586,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108586,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108586,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108587,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108587,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108587,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108587,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108587,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108588,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108588,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108588,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108588,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108588,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108589,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108589,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108589,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108589,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108589,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108590,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108590,16,6,skip,142.89,,['アスカロン'],11,True,True,True,False,True,True
+108590,15,5,skip,118.63,stone tile,[],11,True,True,True,False,True,False
+108590,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108590,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108591,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108591,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108591,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108591,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108591,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108592,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108592,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108592,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108592,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108592,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108593,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108593,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108593,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108593,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108593,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108594,17,8,normal,141.39,insufficient DP,[],11,True,True,True,True,True,True
+108594,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108594,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108594,16,6,between,141.39,insufficient DP,[],5,True,True,True,True,True,True
+108594,14,4,before,141.39,insufficient DP,[],5,True,True,True,True,True,True
+108595,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108595,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108595,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108595,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108595,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108596,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108596,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108596,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108596,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108596,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108597,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108597,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108597,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108597,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108597,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108598,17,8,normal,141.39,insufficient DP,[],11,True,True,True,False,True,True
+108598,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108598,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108598,16,6,between,118.63,stone tile,[],5,True,True,True,False,True,False
+108598,14,4,before,118.63,stone tile,[],5,True,True,True,False,True,False
+108599,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108599,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108599,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108599,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108599,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108600,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108600,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108600,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108600,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108600,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108601,17,8,normal,80.133,insufficient DP,['バグパイプ'],11,True,False,True,False,False,False
+108601,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108601,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108601,16,6,between,80.133,insufficient DP,['バグパイプ'],5,True,False,True,False,False,False
+108601,14,4,before,80.133,insufficient DP,['バグパイプ'],5,True,False,True,False,False,False
+108602,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108602,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108602,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108602,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108602,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108603,17,8,normal,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108603,16,6,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108603,15,5,skip,98.67,insufficient DP,[],11,True,True,True,False,False,False
+108603,16,6,between,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108603,14,4,before,98.67,insufficient DP,[],5,True,True,True,False,False,False
+108604,17,8,normal,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108604,16,6,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108604,15,5,skip,98.67,insufficient DP,[],11,True,True,True,True,False,False
+108604,16,6,between,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108604,14,4,before,98.67,insufficient DP,[],5,True,True,True,True,False,False
+108605,17,8,normal,101.37,insufficient DP,[],11,True,True,True,False,True,False
+108605,16,6,skip,101.37,insufficient DP,[],11,True,True,True,False,True,False
+108605,15,5,skip,101.37,insufficient DP,[],11,True,True,True,False,True,False
+108605,16,6,between,101.37,insufficient DP,[],5,True,True,True,False,True,False
+108605,14,4,before,101.37,insufficient DP,[],5,True,True,True,False,True,False
+108606,17,8,normal,142.89,,[],11,True,True,True,False,True,True
+108606,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,False,True,True
+108606,15,5,skip,142.89,occupied or duplicate,[],11,True,True,True,False,True,True
+108606,16,6,between,142.89,,[],5,True,True,True,False,True,True
+108606,14,4,before,142.89,,[],5,True,True,True,False,True,True
+108607,17,8,normal,142.89,occupied or duplicate,[],11,True,True,True,True,True,True
+108607,16,6,skip,142.89,occupied or duplicate,[],11,True,True,True,False,True,True
+108607,15,5,skip,118.63,stone tile,[],11,True,True,True,False,True,False
+108607,16,6,between,142.89,occupied or duplicate,[],5,True,True,True,True,True,True
+108607,14,4,before,142.89,occupied or duplicate,[],5,True,True,True,True,True,True

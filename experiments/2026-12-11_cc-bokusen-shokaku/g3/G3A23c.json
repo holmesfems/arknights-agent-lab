@@ -1,0 +1,28 @@
+{
+  "trial": "G3A23c",
+  "battle": "G3A23",
+  "arguments": [
+    "--from",
+    "upper160",
+    "--to",
+    "cd164"
+  ],
+  "initial_clock": "relative",
+  "sync": [],
+  "result": "plan_end",
+  "last_ok": "cd164",
+  "game_s": 4.13,
+  "last_seen_kills": 21,
+  "kills_at_s": 4.13,
+  "first_error": null,
+  "last_frame": 371,
+  "screen": "end.jpg",
+  "estimated_frames": [
+    [
+      "upper160",
+      114
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

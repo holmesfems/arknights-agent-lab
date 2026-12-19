@@ -1,0 +1,1217 @@
+[
+  {
+    "team": "video",
+    "t": 34.03,
+    "delay": 0,
+    "tile": false,
+    "contact": 34.1666667,
+    "boom": 34.1666667,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.03,
+    "delay": 0,
+    "tile": true,
+    "contact": 34.1333333,
+    "boom": 34.1333333,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.03,
+    "delay": 3,
+    "tile": false,
+    "contact": 34.1666667,
+    "boom": 34.2666667,
+    "hits": [
+      5,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.03,
+    "delay": 3,
+    "tile": true,
+    "contact": 34.1333333,
+    "boom": 34.2333333,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.03,
+    "delay": 43,
+    "tile": false,
+    "contact": 34.1666667,
+    "boom": 35.6,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.03,
+    "delay": 43,
+    "tile": true,
+    "contact": 34.1333333,
+    "boom": 35.5666667,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.03,
+    "delay": 46,
+    "tile": false,
+    "contact": 34.1666667,
+    "boom": 35.7,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.03,
+    "delay": 46,
+    "tile": true,
+    "contact": 34.1333333,
+    "boom": 35.6666667,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.1,
+    "delay": 0,
+    "tile": false,
+    "contact": 34.3,
+    "boom": 34.3,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.1,
+    "delay": 0,
+    "tile": true,
+    "contact": 34.2,
+    "boom": 34.2,
+    "hits": [
+      3,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.1,
+    "delay": 3,
+    "tile": false,
+    "contact": 34.3,
+    "boom": 34.4,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.1,
+    "delay": 3,
+    "tile": true,
+    "contact": 34.2,
+    "boom": 34.3,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.1,
+    "delay": 43,
+    "tile": false,
+    "contact": 34.3,
+    "boom": 35.7333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.1,
+    "delay": 43,
+    "tile": true,
+    "contact": 34.2,
+    "boom": 35.6333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.1,
+    "delay": 46,
+    "tile": false,
+    "contact": 34.3,
+    "boom": 35.8333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.1,
+    "delay": 46,
+    "tile": true,
+    "contact": 34.2,
+    "boom": 35.7333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.17,
+    "delay": 0,
+    "tile": false,
+    "contact": 34.5,
+    "boom": 34.5,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.17,
+    "delay": 0,
+    "tile": true,
+    "contact": 34.3,
+    "boom": 34.3,
+    "hits": [
+      2,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.17,
+    "delay": 3,
+    "tile": false,
+    "contact": 34.5,
+    "boom": 34.6,
+    "hits": [
+      5,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.17,
+    "delay": 3,
+    "tile": true,
+    "contact": 34.3,
+    "boom": 34.4,
+    "hits": [
+      3,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.17,
+    "delay": 43,
+    "tile": false,
+    "contact": 34.5,
+    "boom": 35.9333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.17,
+    "delay": 43,
+    "tile": true,
+    "contact": 34.3,
+    "boom": 35.7333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.17,
+    "delay": 46,
+    "tile": false,
+    "contact": 34.5,
+    "boom": 36.0333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.17,
+    "delay": 46,
+    "tile": true,
+    "contact": 34.3,
+    "boom": 35.8333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.33,
+    "delay": 0,
+    "tile": false,
+    "contact": 34.7666667,
+    "boom": 34.7666667,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.33,
+    "delay": 0,
+    "tile": true,
+    "contact": 34.5666667,
+    "boom": 34.5666667,
+    "hits": [
+      2,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.33,
+    "delay": 3,
+    "tile": false,
+    "contact": 34.7666667,
+    "boom": 34.8666667,
+    "hits": [
+      5,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.33,
+    "delay": 3,
+    "tile": true,
+    "contact": 34.5666667,
+    "boom": 34.6666667,
+    "hits": [
+      3,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.33,
+    "delay": 43,
+    "tile": false,
+    "contact": 34.7666667,
+    "boom": 36.2,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.33,
+    "delay": 43,
+    "tile": true,
+    "contact": 34.5666667,
+    "boom": 36.0,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.33,
+    "delay": 46,
+    "tile": false,
+    "contact": 34.7666667,
+    "boom": 36.3,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 7,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.33,
+    "delay": 46,
+    "tile": true,
+    "contact": 34.5666667,
+    "boom": 36.1,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.6,
+    "delay": 0,
+    "tile": false,
+    "contact": 36.6666667,
+    "boom": 36.6666667,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 5,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.6,
+    "delay": 0,
+    "tile": true,
+    "contact": 36.2666667,
+    "boom": 36.2666667,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 5,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.6,
+    "delay": 3,
+    "tile": false,
+    "contact": 36.6666667,
+    "boom": 36.7666667,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 5,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.6,
+    "delay": 3,
+    "tile": true,
+    "contact": 36.2666667,
+    "boom": 36.3666667,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 5,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.6,
+    "delay": 43,
+    "tile": false,
+    "contact": 36.6666667,
+    "boom": 38.1,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 5,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.6,
+    "delay": 43,
+    "tile": true,
+    "contact": 36.2666667,
+    "boom": 37.7,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 5,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.6,
+    "delay": 46,
+    "tile": false,
+    "contact": 36.6666667,
+    "boom": 38.2,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 5,
+    "errors": []
+  },
+  {
+    "team": "video",
+    "t": 34.6,
+    "delay": 46,
+    "tile": true,
+    "contact": 36.2666667,
+    "boom": 37.8,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 5,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.03,
+    "delay": 0,
+    "tile": false,
+    "contact": 34.1666667,
+    "boom": 34.1666667,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.03,
+    "delay": 0,
+    "tile": true,
+    "contact": 34.1333333,
+    "boom": 34.1333333,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.03,
+    "delay": 3,
+    "tile": false,
+    "contact": 34.1666667,
+    "boom": 34.2666667,
+    "hits": [
+      5,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.03,
+    "delay": 3,
+    "tile": true,
+    "contact": 34.1333333,
+    "boom": 34.2333333,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.03,
+    "delay": 43,
+    "tile": false,
+    "contact": 34.1666667,
+    "boom": 35.6,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.03,
+    "delay": 43,
+    "tile": true,
+    "contact": 34.1333333,
+    "boom": 35.5666667,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.03,
+    "delay": 46,
+    "tile": false,
+    "contact": 34.1666667,
+    "boom": 35.7,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.03,
+    "delay": 46,
+    "tile": true,
+    "contact": 34.1333333,
+    "boom": 35.6666667,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.1,
+    "delay": 0,
+    "tile": false,
+    "contact": 34.3,
+    "boom": 34.3,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.1,
+    "delay": 0,
+    "tile": true,
+    "contact": 34.2,
+    "boom": 34.2,
+    "hits": [
+      3,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.1,
+    "delay": 3,
+    "tile": false,
+    "contact": 34.3,
+    "boom": 34.4,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.1,
+    "delay": 3,
+    "tile": true,
+    "contact": 34.2,
+    "boom": 34.3,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.1,
+    "delay": 43,
+    "tile": false,
+    "contact": 34.3,
+    "boom": 35.7333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.1,
+    "delay": 43,
+    "tile": true,
+    "contact": 34.2,
+    "boom": 35.6333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.1,
+    "delay": 46,
+    "tile": false,
+    "contact": 34.3,
+    "boom": 35.8333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": [
+      {
+        "t": 45.0,
+        "reason": "insufficient DP",
+        "action": {
+          "t": 45,
+          "name": "アスカロン",
+          "op": "deploy",
+          "pos": [
+            6,
+            1
+          ],
+          "facing": "up"
+        }
+      }
+    ]
+  },
+  {
+    "team": "jp",
+    "t": 34.1,
+    "delay": 46,
+    "tile": true,
+    "contact": 34.2,
+    "boom": 35.7333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.17,
+    "delay": 0,
+    "tile": false,
+    "contact": 34.5,
+    "boom": 34.5,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.17,
+    "delay": 0,
+    "tile": true,
+    "contact": 34.3,
+    "boom": 34.3,
+    "hits": [
+      2,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.17,
+    "delay": 3,
+    "tile": false,
+    "contact": 34.5,
+    "boom": 34.6,
+    "hits": [
+      5,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.17,
+    "delay": 3,
+    "tile": true,
+    "contact": 34.3,
+    "boom": 34.4,
+    "hits": [
+      3,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.17,
+    "delay": 43,
+    "tile": false,
+    "contact": 34.5,
+    "boom": 35.9333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.17,
+    "delay": 43,
+    "tile": true,
+    "contact": 34.3,
+    "boom": 35.7333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.17,
+    "delay": 46,
+    "tile": false,
+    "contact": 34.5,
+    "boom": 36.0333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.17,
+    "delay": 46,
+    "tile": true,
+    "contact": 34.3,
+    "boom": 35.8333333,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.33,
+    "delay": 0,
+    "tile": false,
+    "contact": 34.7666667,
+    "boom": 34.7666667,
+    "hits": [
+      4,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.33,
+    "delay": 0,
+    "tile": true,
+    "contact": 34.5666667,
+    "boom": 34.5666667,
+    "hits": [
+      2,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.33,
+    "delay": 3,
+    "tile": false,
+    "contact": 34.7666667,
+    "boom": 34.8666667,
+    "hits": [
+      5,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.33,
+    "delay": 3,
+    "tile": true,
+    "contact": 34.5666667,
+    "boom": 34.6666667,
+    "hits": [
+      3,
+      12,
+      12
+    ],
+    "k": 4,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.33,
+    "delay": 43,
+    "tile": false,
+    "contact": 34.7666667,
+    "boom": 36.2,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.33,
+    "delay": 43,
+    "tile": true,
+    "contact": 34.5666667,
+    "boom": 36.0,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.33,
+    "delay": 46,
+    "tile": false,
+    "contact": 34.7666667,
+    "boom": 36.3,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 7,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.33,
+    "delay": 46,
+    "tile": true,
+    "contact": 34.5666667,
+    "boom": 36.1,
+    "hits": [
+      12,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.6,
+    "delay": 0,
+    "tile": false,
+    "contact": 35.3,
+    "boom": 35.3,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 7,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.6,
+    "delay": 0,
+    "tile": true,
+    "contact": 35.1,
+    "boom": 35.1,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 5,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.6,
+    "delay": 3,
+    "tile": false,
+    "contact": 35.3,
+    "boom": 35.4,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.6,
+    "delay": 3,
+    "tile": true,
+    "contact": 35.1,
+    "boom": 35.2,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 5,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.6,
+    "delay": 43,
+    "tile": false,
+    "contact": 35.3,
+    "boom": 36.7333333,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.6,
+    "delay": 43,
+    "tile": true,
+    "contact": 35.1,
+    "boom": 36.5333333,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.6,
+    "delay": 46,
+    "tile": false,
+    "contact": 35.3,
+    "boom": 36.8333333,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  },
+  {
+    "team": "jp",
+    "t": 34.6,
+    "delay": 46,
+    "tile": true,
+    "contact": 35.1,
+    "boom": 36.6333333,
+    "hits": [
+      0,
+      12,
+      12
+    ],
+    "k": 6,
+    "errors": []
+  }
+]

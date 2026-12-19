@@ -1,0 +1,51 @@
+{
+  "trial": "G3A53b",
+  "battle": "G3A53",
+  "arguments": [
+    "--from",
+    "closure3"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to_pipe",
+      145.423,
+      149.13
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "after_decoy",
+  "game_s": 154.63,
+  "last_seen_kills": 21,
+  "kills_at_s": 154.63,
+  "first_error": {
+    "id": "cut2",
+    "game_t": 154.63,
+    "error": "deploy/device did not take effect (cost=12, deploy_left=4)",
+    "cost": 12,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 857,
+  "screen": "fail_cut2.jpg",
+  "estimated_frames": [
+    [
+      "decoy",
+      538
+    ],
+    [
+      "aim",
+      591
+    ],
+    [
+      "retreat_decoy",
+      666
+    ],
+    [
+      "cut2",
+      797
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

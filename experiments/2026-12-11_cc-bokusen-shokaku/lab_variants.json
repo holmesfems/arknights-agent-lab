@@ -1,0 +1,23 @@
+{
+  "open30": {
+    "base":"water8",
+    "remove_glyph":"Fortune",
+    "swims":[{"id":30,"occupied":[[5,3]]}]
+  },
+  "sealed30": {
+    "base":"water8",
+    "swims":[{"id":30,"occupied":[[5,3],[3,1]]}]
+  },
+  "held30": {
+    "base":"sealed30",
+    "controls":[{"id":30,"t":153.5,"end":156,"factor":0}]
+  },
+  "up": {
+    "base":"ice",
+    "deploy":{"name":"マントラ","facing":"up"}
+  },
+  "right": {
+    "base":"mid-run",
+    "deploy":{"name":"イネス","after":150,"facing":"right"}
+  }
+}

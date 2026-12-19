@@ -1,0 +1,1483 @@
+"""Offline event/tick combat model. See BATTLE.md for assumptions and schema."""
+
+import json
+import random
+from collections import Counter, defaultdict
+from math import ceil, dist, isfinite
+from pathlib import Path
+
+from battle_ops import OPS, cost, profile
+from battle_stage import Stage
+from lab_routes import CONTRACTS, DATA, RULES, TILES, adjusted, cell
+from lab_team import BANNED
+from seven_sim import Recovery
+from seven_stage import cells
+
+MODEL = json.loads(Path(__file__).with_suffix(".json").read_text(encoding="utf8"))
+
+CENTER, CLONE, CAGE = "指揮センター", "水影", "彷徨の檻"
+CLOSURE, INES, WANG = "クロージャ", "イネス", "ウァン"
+MAG, TRAG, MANTRA = "マゼラン", "トラゴーディア", "マントラ"
+ASH, MU, SUZU = "凛御シルバーアッシュ", "ミュルジス", "スズラン"
+PRICES = dict(
+    Stone=2,
+    Drone=3,
+    Knife=20,
+    Center=0,
+    Fortune=0,
+    Highland=0,
+    Copy=0,
+    ResetCenter=0,
+    ReleaseCage=0,
+    RemoveStone=0,
+    Clone=0,
+)
+DIRECTIONS = ("right", "down", "left", "up")
+
+
+def damage(atk, kind, defense=0, res=0, scale=1):
+    if kind == "physical":
+        return max(atk * 0.05, atk - defense) * scale
+    if kind == "arts":
+        return max(atk * 0.05, atk * (1 - res / 100)) * scale
+    if kind in ("true", "element"):
+        return atk * scale
+    raise ValueError("damage type")
+
+
+def require(test, reason):
+    if not test:
+        raise ValueError(reason)
+
+
+def position(p):
+    require(
+        len(p) == 2 and all(type(x) is int for x in p) and tuple(p) in TILES,
+        "invalid coordinate",
+    )
+    return tuple(p)
+
+
+def near(a, b, r=1):
+    return max(abs(a[0] - b[0]), abs(a[1] - b[1])) <= r
+
+
+class Battle:
+    def __init__(self, plan, diagnostic):
+        self.plan = plan
+        self.diagnostic = diagnostic
+        self.errors, self.log, self.frames = [], [], []
+        self.t = 0
+        self.contract = plan.get("contract", "five")
+        self.limit, self.dp = CONTRACTS[self.contract]
+        self.cfg = dict(MODEL, **plan.get("model", {}))
+        require(
+            self.cfg.keys() == MODEL.keys()
+            and all(isfinite(x) and x >= 0 for x in self.cfg.values()),
+            "model",
+        )
+        self.income = []
+        self.prices = {}
+        self.loadout_keys = plan.get("modules", {})
+        self.rec = Recovery(0, plan.get("phase", 0))
+        require(0 <= self.rec.phase < 800, "phase")
+        self.rng = random.Random(plan.get("seed", 0))
+        self.load = dict(plan.get("loadout", {}))
+        self.extra = plan.get("operators", {})
+        for a in plan.get("events", []):
+            if a["op"] in ("deploy", "skill"):
+                self.load.setdefault(
+                    a["name"],
+                    next(
+                        (
+                            s["slot"]
+                            for s in plan["events"]
+                            if s["op"] == "skill" and s["name"] == a["name"]
+                        ),
+                        0,
+                    ),
+                )
+        require(len(self.load) <= (7 if self.limit == 9 else 13), "squad limit")
+        require(
+            not self.extra.keys() & OPS.keys(), "cannot override built-in operators"
+        )
+        require(
+            not self.loadout_keys.keys() - self.load.keys(),
+            "module for unknown operator",
+        )
+        self.spec = {}
+        for n, s in self.load.items():
+            require(type(s) is int and s >= 0, "skill slot")
+            if n in self.extra:
+                data = self.extra[n]
+                require(
+                    isinstance(n, str) and n and not n.startswith(CAGE), "invalid name"
+                )
+                require(
+                    n not in (CENTER, CAGE, CLONE)
+                    and type(data["cost"]) is int
+                    and data["cost"] >= 0
+                    and data["defense"] >= 0
+                    and data["block"] >= 0
+                    and data["atk"] >= 0
+                    and data["type"] in ("physical", "arts", "true", "heal", "none")
+                    and data["tile"] in ("MELEE", "RANGED")
+                    and data["cd"] >= 0
+                    and data["interval"] > 0
+                    and data["hp"] > 0
+                    and s == data.get("slot", 0),
+                    "custom operator",
+                )
+                self.spec[n] = (data, {**data, **data.get("skill", {})})
+            else:
+                module = plan.get("modules", {}).get(n)
+                self.spec[n] = (
+                    profile(n, s, module=module),
+                    profile(n, s, True, module),
+                )
+        self.units, self.enemies = {}, {}
+        self.used, self.ready = Counter(), Counter()
+        self.stage = Stage(plan.get("stage", {}))
+        self.min_dp, self.min_slots = self.dp, self.limit
+        self.kills, self.life = 0, RULES["life"]
+        self.leaks, self.deaths, self.pending = [], [], []
+        self.stats = defaultdict(Counter)
+        self.credit = defaultdict(Counter)
+        self.serial = 0
+        self.center, self.back, self.shadow = None, None, set()
+        self.swapped = False
+        self.stones, self.stock, self.last_stone = {}, 0, -100
+        self.drones = {}
+        self.born = len(DATA["spawns"])
+
+    def record(self, event, **kw):
+        self.log.append(dict(t=self.t, event=event, **kw))
+
+    def error(self, reason, action):
+        self.errors.append(dict(t=self.t, reason=str(reason), action=action))
+
+    def slots(self):
+        return (
+            self.limit
+            - max(0, len(self.drones) - 1)
+            - sum(u["slot_cost"] for u in self.units.values())
+        )
+
+    def price(self, n):
+        if n in self.extra:
+            return int(self.extra[n]["cost"] * min(2, 1 + self.used[n] * 0.5))
+        if n in self.prices and not self.used[n]:
+            return self.prices[n]
+        price = cost(n, self.used[n], self.contract)
+        if (
+            self.contract == "five"
+            and not self.used[n]
+            and n in (MAG, MU)
+            and (self.used[MAG] or self.used[MU])
+        ):
+            price += 2
+        return price
+
+    def pay(self, price, a):
+        require(type(price) is int and price >= 0, "invalid price")
+        require(a.get("cost", price) == price, "cost mismatch: expected " + str(price))
+        left = self.dp - price
+        if left < (
+            self.spec[CLOSURE][0].get("floor", -3) if CLOSURE in self.load else 0
+        ):
+            if not self.diagnostic:
+                raise ValueError("insufficient DP")
+            self.error("insufficient DP (diagnostic overdraft)", a)
+        return min(0, left) + max(0, left - RULES["extra_dp_max"])
+
+    def create(self, n, pos, facing, base, price=0, token=False):
+        self.serial += 1
+        hp = base["hp"] * RULES["ally_hp_factor"]
+        initial = base.get("initial", 0)
+        if base.get("job") == "先鋒" and "バグパイプ" in self.load:
+            initial += 8
+        u = dict(
+            name=n,
+            pos=pos,
+            facing=facing,
+            hp=hp,
+            max_hp=hp,
+            base=base,
+            p=base,
+            sp=min(initial, base.get("need", 0)),
+            active=False,
+            end=0,
+            start=self.t,
+            next=self.t,
+            order=self.serial,
+            cost=price,
+            stun=0,
+            speed=0,
+            token=token,
+            slot_cost=int(not token and n != "Lancet-2"),
+            stolen=set(),
+            pulse=self.t + 3,
+        )
+        self.units[n] = u
+        self.refresh(u, base)
+        self.record("deploy", name=n, pos=pos, dp=self.dp)
+        return u
+
+    def refresh(self, u, p):
+        u["p"] = p
+        u["area"] = cells(p.get("grid", "◎"), u["pos"], u["facing"])
+        u["atk"] = p["atk"] * RULES["ally_atk_factor"]
+        if (
+            u["active"]
+            and self.cfg.get("additive", True)
+            and (u["name"] != MANTRA or self.cfg.get("mantra_additive", False))
+        ):
+            u["atk"] += (p["atk"] - u["base"]["atk"]) * (1 - RULES["ally_atk_factor"])
+
+    def remove(self, n, why):
+        u = self.units.pop(n)
+        if why == "death":
+            self.deaths.append(dict(t=self.t, name=n))
+        self.record(why, name=n, pos=u["pos"])
+        if n == CENTER and self.center:
+            self.back = self.t + 15
+        if u["token"]:
+            return
+        self.ready[n] = self.t + (
+            u["base"]["cd"]
+            * RULES["redeploy_factor"]
+            * (u["base"].get("first_cd_factor", 1) if self.used[n] == 1 else 1)
+        )
+        if n == INES:
+            self.shadow = cells(u["base"]["grid"], u["pos"], u["facing"])
+            for e in self.enemies.values():
+                e["weaken"] = e["aspd_loss"] = 0
+        if n == CLOSURE:
+            self.center = self.back = None
+        if n == TRAG:
+            for k in list(self.units):
+                if k.startswith(CAGE):
+                    self.remove(k, "expire")
+        if n == WANG:
+            self.stones.clear()
+        if n == MAG:
+            self.drones.clear()
+        for owner, child in [(CLOSURE, CENTER), (MU, CLONE)]:
+            if n == owner and child in self.units:
+                self.remove(child, "expire")
+
+    def reserved(self):
+        return (
+            {u["pos"] for u in self.units.values()}
+            | {self.center}
+            | self.drones.keys()
+            | self.stones.keys()
+        )
+
+    def action(self, a):
+        n, op = a.get("name"), a["op"]
+        allowed = {
+            "deploy": {"name", "facing", "pos", "cost"},
+            "retreat": {"name"},
+            "skill": {"name", "slot"},
+            "device": {"pos", "value", "cost", "facing"},
+        }
+        require(
+            op in allowed and not (a.keys() - {"t", "op"} - allowed[op]),
+            "invalid operation or fields",
+        )
+        if op == "device":
+            require(
+                a.get("cost", PRICES[a["value"]]) == PRICES[a["value"]],
+                "device cost mismatch",
+            )
+            self.device(a)
+            self.record("device", value=a["value"], pos=a["pos"], dp=self.dp)
+        elif op == "deploy":
+            pos = position(a["pos"])
+            b = self.spec[n][0]
+            require(
+                n not in self.units and pos not in self.reserved(),
+                "occupied or duplicate",
+            )
+            require(a["facing"] in DIRECTIONS, "facing")
+            require(
+                pos not in BANNED
+                and (
+                    "RANGED" if pos in self.stage.walls else TILES[pos]["buildableType"]
+                )
+                in ("ALL", b["tile"]),
+                "illegal tile",
+            )
+            require(self.ready[n] <= self.t + 1e-7, "redeploy cooldown")
+            require(self.slots() > 0 or n == "Lancet-2", "slots")
+            price = self.price(n)
+            self.dp = self.pay(price, a)
+            self.min_dp = min(self.dp, self.min_dp)
+            self.create(n, pos, a["facing"], b, price)
+            self.stats[n]["deployments"] += 1
+            self.used[n] += 1
+            if b.get("deploy_heal"):
+                for ally in self.units.values():
+                    if not ally["token"]:
+                        ally["hp"] = min(ally["max_hp"], ally["hp"] + b["deploy_heal"])
+            if n == WANG:
+                self.stock = 7
+            if b.get("job") == "重装":
+                self.units[n]["stun"] = self.t + 10
+            if self.center and near(self.center, pos):
+                refund = ceil(price * self.units[CLOSURE]["p"].get("refund", 0))
+                self.income.append((self.t + self.cfg["income_delay"], n, refund))
+        elif op == "retreat":
+            require(n in self.units and not self.units[n]["token"], "absent")
+            price = self.units[n]["cost"]
+            self.dp += price if n == "バグパイプ" else price // 2
+            self.remove(n, "retreat")
+        elif op == "skill":
+            require(
+                n in self.units and a["slot"] == self.load[n] and a["slot"] > 0,
+                "absent or wrong slot",
+            )
+            u = self.units[n]
+            b = u["base"]
+            require(
+                not b.get("auto")
+                and b["need"] > 0
+                and not u["active"]
+                and self.t >= u["stun"],
+                "locked or automatic",
+            )
+            if u["sp"] + 1e-6 < b["need"]:
+                if not self.diagnostic:
+                    raise ValueError("insufficient SP")
+                self.error("insufficient SP (diagnostic cast)", a)
+            self.cast(u)
+        else:
+            raise ValueError("unsupported operation")
+        self.dp = min(self.dp, 99)
+        self.min_dp = min(self.dp, self.min_dp)
+        self.min_slots = min(self.slots(), self.min_slots)
+
+    def cast(self, u):
+        n = u["name"]
+        p = self.spec[n][1]
+        self.record("skill", name=n, sp=round(u["sp"], 2))
+        self.stats[n]["casts"] += 1
+        u.update(
+            active=True,
+            sp=0,
+            next=self.t,
+            start=self.t,
+            end=self.t + max(0, p["duration"]),
+            paid=0,
+            triggers=0,
+        )
+        self.refresh(u, p)
+        if p.get("dp_cast"):
+            self.income.append((self.t + self.cfg["income_delay"], n, p["dp_cast"]))
+        if n == ASH and self.load[n] == 3:
+            if not self.swapped:
+                bench = [k for k in self.load if not self.used[k]]
+                if self.contract == "five" and "Lancet-2" not in self.load:
+                    bench.append("Lancet-2")
+                if len(bench) >= 2:
+                    lo, hi = min(bench, key=self.price), max(bench, key=self.price)
+                    self.prices[hi], self.prices[lo] = self.price(lo), self.price(hi)
+            self.swapped = True
+        if n == WANG:
+            self.stock = min(8, self.stock + 2)
+        elif p["duration"] < 0 and p.get("recovery") == "natural":
+            u["end"] = float("inf")
+        if p.get("cage"):
+            for e in self.targets(u):
+                if e["burst"] > 0:
+                    self.cage(cell(e["pos"]), u)
+        m = self.units.get(MANTRA)
+        if (
+            m
+            and m["active"]
+            and m["p"].get("chain")
+            and u["pos"] in m["area"]
+            and m["triggers"] < 3
+            and self.targets(m)
+        ):
+            m["triggers"] += 1
+            for e in self.targets(m):
+                self.paralyze(e, 2)
+
+    def center_spawn(self):
+        self.back = None
+        self.create(
+            CENTER,
+            self.center,
+            "up",
+            dict(hp=3275, defense=432, res=0, atk=0, block=2, type="none"),
+            token=True,
+        )
+
+    def device(self, a):
+        v = a["value"]
+        pos = position(a["pos"])
+        price = PRICES[v]
+        free = pos not in self.reserved()
+        new = (
+            self.dp
+            if v in ("ResetCenter", "ReleaseCage", "RemoveStone", "Clone", "Copy")
+            else self.pay(price, a)
+        )
+        if v in ("Clone", "Copy"):
+            require(a.get("facing") in DIRECTIONS, "facing")
+        if v == "Center":
+            require(
+                not self.center
+                and CLOSURE in self.units
+                and pos in self.units[CLOSURE]["area"]
+                and free
+                and pos not in BANNED
+                and TILES[pos]["buildableType"] == "MELEE",
+                "center tile",
+            )
+            self.center = pos
+            self.center_spawn()
+        elif v in ("ReleaseCage", "ResetCenter"):
+            n = self.cage_name(pos) if v == "ReleaseCage" else CENTER
+            require(n in self.units and self.units[n]["pos"] == pos, "missing " + n)
+            self.remove(n, "retreat")
+        elif v == "Stone":
+            require(
+                self.load.get(WANG) == 2
+                and WANG in self.units
+                and self.stock > 0
+                and self.t - self.last_stone >= 3.9999,
+                "stone unavailable",
+            )
+            require(
+                free and pos not in BANNED and TILES[pos]["buildableType"] != "NONE",
+                "stone tile",
+            )
+            occupied = {cell(e["pos"]) for e in self.visible()}
+            require(
+                not any(
+                    not e["air"]
+                    and dist(e["pos"], pos) <= self.cfg.get("stone_occupancy", 0.4)
+                    for e in self.visible()
+                ),
+                "enemy on stone tile",
+            )
+            self.last_stone = self.t
+            self.stock -= 1
+            self.stones[pos] = {}
+            x, y = pos
+            options = [
+                q
+                for q in [(x, y - 1), (x + 1, y), (x, y + 1), (x - 1, y)]
+                if q in TILES
+                and 0 <= q[0] <= 9
+                and q[1] >= 0
+                and q not in self.reserved()
+            ]
+
+            def priority(q):
+                if q in occupied:
+                    return 0
+                if q in BANNED or TILES[q]["buildableType"] == "NONE":
+                    return 1
+                return 2 if TILES[q]["heightType"] == "LOWLAND" else 3
+
+            if options:
+                self.stones[min(options, key=priority)] = {}
+            for q, axes in self.stones.items():
+                for axis in (0, 1):
+                    line = {q}
+                    for sign in (-1, 1):
+                        z = list(q)
+                        for _ in range(3):
+                            z[axis] += sign
+                            if tuple(z) not in self.stones:
+                                break
+                            line.add(tuple(z))
+                    if len(line) > 1:
+                        axes[axis] = max(axes.get(axis, 0), min(3, len(line)))
+        elif v == "RemoveStone":
+            require(pos in self.stones, "no stone")
+            del self.stones[pos]
+        elif v == "Drone":
+            require(
+                self.load.get(MAG) == 1
+                and MAG in self.units
+                and len(self.drones) < 3
+                and free
+                and pos not in BANNED
+                and (pos in self.stage.walls or TILES[pos]["buildableType"] != "NONE")
+                and (not self.drones or self.slots() > 0),
+                "drone unavailable",
+            )
+            self.drones[pos] = self.t
+        elif v == "Clone":
+            require(
+                MU in self.units
+                and CLONE not in self.units
+                and free
+                and pos not in BANNED
+                and pos in self.units[MU]["area"]
+                and TILES[pos]["buildableType"] != "NONE",
+                "clone tile or occupied",
+            )
+            self.create(
+                CLONE,
+                pos,
+                a["facing"],
+                dict(
+                    hp=2000,
+                    defense=257,
+                    res=0,
+                    atk=302,
+                    block=1,
+                    type="physical",
+                    interval=1.5,
+                    grid="◎",
+                    air=False,
+                ),
+                token=True,
+            )
+        elif v == "Copy":
+            require(
+                CLONE in self.units
+                and pos == self.units[CLONE]["pos"]
+                and not self.units[CLONE].get("copy"),
+                "no free clone",
+            )
+            u = self.units[CLONE]
+            p = profile(MAG, 1).copy()
+            p.update(atk=p["atk"] * 0.9, block=0)
+            u.update(copy=True, facing=a["facing"])
+            self.refresh(u, p)
+        else:
+            require(
+                (free or v == "Knife") and self.stage.device(pos, v, self.t),
+                "glyph unavailable",
+            )
+        self.dp = new
+
+    def spawn(self, i, key, route):
+        a = adjusted(key)
+        b, m, s = a["base"], a["local"], a["estimate"]
+        e = dict(
+            id=i,
+            name=a["name"],
+            t=self.t,
+            route=route,
+            hp=s["hp"],
+            max_hp=s["hp"],
+            atk=s["atk"],
+            defense=s["def"],
+            res=s["res"],
+            need=1 + m.get("block_extra", 0),
+            speed=b["attack_speed"],
+            interval=b["base_attack_time"],
+            life=b["life_point_reduce"],
+            radius=b["range_radius"],
+            coins=m.get("coins", 0),
+            next=self.t,
+            block=None,
+            bind=0,
+            stun=0,
+            slow=1,
+            slow_end=0,
+            nerve=0,
+            burst=0,
+            para=0,
+            mark=0,
+            aspd_loss=0,
+            weaken=0,
+            fragile=0,
+            remaining=100,
+            hidden=False,
+            air=False,
+            stolen=False,
+        )
+        self.stage.start(e)
+        self.enemies[i] = e
+        self.record(
+            "spawn",
+            id=i,
+            name=e["name"],
+            pos=e["pos"],
+            route=route if isinstance(route, int) else None,
+        )
+        mantra = self.units.get(MANTRA)
+        if mantra and isinstance(route, int):
+            starts = [DATA["routes"][x["route"]]["start"] for x in DATA["spawns"]]
+            x, y = mantra["pos"]
+            closest = min(starts, key=lambda p: abs(p[0] - x) + abs(p[1] - y))
+            if DATA["routes"][route]["start"] == closest:
+                e["para"] = 1
+
+    def effects(self, ops):
+        for a in ops:
+            op = a["op"]
+            if op == "spawn":
+                self.spawn(self.born, a["enemy"], a["route"])
+                self.born += 1
+            elif op == "dp":
+                self.dp += a["amount"]
+                self.record("income", amount=a["amount"])
+            elif op == "absorb":
+                self.enemies.pop(a["id"], None)
+            elif "id" in a:
+                e = self.enemies.get(a["id"])
+                if not e:
+                    continue
+                if op == "damage":
+                    self.hit("印字", e, a["amount"], "true")
+                elif op == "stun":
+                    e["stun"] = max(e["stun"], self.t + a["amount"])
+            elif u := self.units.get(a["name"]):
+                if op == "damage":
+                    self.wound("印字", u, a["amount"], "true")
+                elif op == "stun":
+                    u["stun"] = self.t + a["amount"]
+                elif op == "retreat":
+                    self.remove(a["name"], "forced")
+
+    def visible(self):
+        return [
+            e
+            for e in self.enemies.values()
+            if not e["hidden"] and e["pos"] is not None and e["life"]
+        ]
+
+    def in_range(self, e, u):
+        x, y = e["pos"]
+        r = self.cfg.get("reach", 0.2)
+        if e.get("range_key") != (x, y):
+            e["range_key"] = (x, y)
+            e["touch"] = {
+                cell(p)
+                for p in ((x, y), (x + r, y), (x - r, y), (x, y + r), (x, y - r))
+            }
+        return not u["area"].isdisjoint(e["touch"])
+
+    def targets(self, u):
+        return [e for e in self.visible() if cell(e["pos"]) in u["area"]]
+
+    def hit(self, n, e, atk, kind, ignore=0):
+        i = e["id"]
+        if i not in self.enemies:
+            return
+        mult = RULES.get(kind + "_taken", 1) * (
+            1 + e["fragile"] if kind in ("physical", "arts") else 1
+        )
+        if kind == "element" and e["burst"] > 0 and n in self.units:
+            mult *= self.units[n]["p"].get("burst_scale", 1)
+        amount = damage(atk, kind, e["defense"], max(0, e["res"] - ignore), mult)
+        effective = min(e["hp"], amount)
+        e["hp"] -= effective
+        self.stats[n]["effective"] += effective
+        self.stats[n]["overkill"] += amount - effective
+        self.credit[i][n] += effective
+        if n in self.units and self.units[n]["active"]:
+            self.stats[n]["skill_damage"] += effective
+        self.record("hit", source=n, target=i, amount=round(effective, 2), kind=kind)
+        if e["hp"] <= 0:
+            del self.enemies[i]
+            self.record("kill", source=n, id=i, name=e["name"], pos=e["pos"])
+            if i < len(DATA["spawns"]):
+                self.kills += 1
+            self.stats[n]["kills"] += 1
+            if n in self.units:
+                self.dp += self.units[n]["p"].get("dp_kill", 0)
+
+    def wound(self, i, u, atk, kind):
+        n = u["name"]
+        if self.units.get(n) is not u:
+            return
+        p = u["p"]
+        defense = p["defense"]
+        if self.center and near(self.center, u["pos"]):
+            defense *= self.units[CLOSURE]["p"].get("center_def", 1)
+        if n.startswith(CAGE) and i not in u["caught"]:
+            return
+        amount = (
+            1 if n.startswith(CAGE) else damage(atk, kind, defense, p.get("res", 0))
+        )
+        amount = min(amount, u["hp"])
+        u["hp"] -= amount
+        self.stats[n]["received"] += amount
+        self.record("hit", source=i, target=n, amount=round(amount, 2), kind=kind)
+        if p.get("recovery") == "defense" and not u["active"]:
+            u["sp"] = min(u["sp"] + 1, p["need"])
+        if u["hp"] <= 0:
+            self.remove(n, "death")
+
+    def paralyze(self, e, count):
+        m = self.units.get(MANTRA)
+        chain = m and m["p"].get("chain") and cell(e["pos"]) in m["area"]
+        limit = 2 if chain else 3
+        excess = max(0, e["para"] + count - limit)
+        e["para"] = min(limit, e["para"] + count)
+        if chain and excess:
+            e["jumps"] = e.get("jumps", 0) + excess
+            self.jump(e, m)
+
+    def jump(self, e, m):
+        if self.t < e.get("jump_at", 0) or not e.get("jumps"):
+            return
+        others = [
+            x for x in self.visible() if x is not e and dist(x["pos"], e["pos"]) <= 2
+        ]
+        if not others:
+            return
+        other = min(others, key=lambda x: dist(e["pos"], x["pos"]))
+        e["jumps"] -= 1
+        e["jump_at"] = self.t + m["p"]["chain_interval"]
+        for target in (e, other):
+            self.hit(MANTRA, target, m["atk"] * m["p"]["chain"], "element")
+
+    @staticmethod
+    def cage_name(pos):
+        return f"{CAGE}@{pos[0]},{pos[1]}"
+
+    def cage(self, pos, u):
+        name = self.cage_name(pos)
+        if (
+            pos not in TILES
+            or pos in self.stage.walls
+            or TILES[pos]["heightType"] != "LOWLAND"
+        ):
+            return
+        if name in self.units:
+            self.remove(name, "refresh")
+        existing = [k for k in self.units if k.startswith(CAGE)]
+        if self.cfg["cage_limit"] and len(existing) >= self.cfg["cage_limit"]:
+            self.remove(existing[0], "expire")
+        if pos in self.reserved():
+            return
+        caught = [
+            e
+            for e in self.visible()
+            if cell(e["pos"]) == pos
+            and e["name"] != "操戈"
+            and e["block"] in (None, name)
+        ]
+        if not caught:
+            return
+        c = self.create(
+            name,
+            pos,
+            "up",
+            dict(hp=6, defense=0, atk=0, block=99, type="none"),
+            token=True,
+        )
+        c.update(
+            expire=u["end"] + 30, caught={e["id"] for e in caught}, suppresses=False
+        )
+        for e in caught:
+            e["pos"] = tuple(
+                x + max(-0.14, min(0.14, y - x)) for x, y in zip(pos, e["pos"])
+            )
+
+    def nerve(self, e, value, u):
+        if e["id"] not in self.enemies or e["burst"] > 0 or e["hidden"]:
+            return
+        p = u["p"]
+        if e["name"] in ("抜山", "浪裏玄跳", "旺財"):
+            value *= p.get("element_elite", 1)
+        e["nerve"] += value
+        if p.get("element_tick") and not e["mark"]:
+            e["mark"] = self.t + 1
+            e["dot"] = u["atk"] * p["element_tick"]
+        if e["nerve"] >= 1000:
+            self.record("burst", id=e["id"], pos=e["pos"])
+            e.update(nerve=0, burst=10, mark=0)
+            pos = cell(e["pos"])
+            if p.get("cage"):
+                self.cage(pos, u)
+            self.hit(TRAG, e, 6000, "element")
+            if e["hp"] > 0:
+                self.paralyze(e, 3)
+
+    def stones_fire(self):
+        if WANG not in self.units or not self.stones:
+            return
+        w = self.units[WANG]
+        p = w["p"]
+        for q, axes in list(self.stones.items()):
+            if not axes or not any(
+                dist(q, e["pos"])
+                <= (0.85 if e["air"] else self.cfg.get("trap_radius", 0.5))
+                for e in self.visible()
+            ):
+                continue
+            del self.stones[q]
+            self.record("stone", pos=q)
+            for e in self.visible():
+                z = cell(e["pos"])
+                levels = [
+                    k
+                    for d, k in axes.items()
+                    if abs(q[1 - d] - e["pos"][1 - d])
+                    <= self.cfg.get("line_radius", 0.8)
+                    and abs(q[d] - z[d]) <= 3
+                ]
+                if levels:
+                    k = max(levels)
+                    self.hit(
+                        WANG,
+                        e,
+                        w["atk"]
+                        * p.get("stone_scale", 5.8)
+                        * (1 + k * p.get("stone_bonus", 0)),
+                        "arts",
+                        k * p.get("stone_ignore", 0),
+                    )
+                    e.setdefault("stone_slows", []).append(self.t + 6)
+
+    def attack(self, u):
+        p, n = u["p"], u["name"]
+        if p["type"] == "none" or self.t < u["stun"] or self.t + 1e-8 < u["next"]:
+            return
+        if p["type"] == "heal":
+            allies = [
+                v
+                for v in self.units.values()
+                if v["pos"] in u["area"] and v["hp"] < v["max_hp"] and not v["token"]
+            ]
+            if not allies:
+                return
+            v = min(allies, key=lambda v: v["hp"] / v["max_hp"])
+            v["hp"] = min(v["max_hp"], v["hp"] + u["atk"])
+            self.record("heal", source=n, target=v["name"])
+        else:
+            targets = [
+                e
+                for e in self.visible()
+                if (not e["air"] or p.get("air"))
+                and (
+                    e["block"] == n
+                    or self.in_range(e, u)
+                    or n == CLOSURE
+                    and u["active"]
+                    and self.reinforced(e)
+                )
+            ]
+            if not targets:
+                return
+            targets.sort(
+                key=lambda e: (
+                    e["block"] != n,
+                    n == TRAG and u["active"] and e["burst"] > 0,
+                    e["remaining"],
+                    e["id"],
+                )
+            )
+            picks = targets[: p.get("targets", 1)]
+            if p.get("splash"):
+                picks.extend(
+                    e
+                    for e in targets[len(picks) :]
+                    if dist(picks[0]["pos"], e["pos"]) <= p["splash"]
+                )
+            self.pending.append(
+                (
+                    self.t + p.get("delay", self.cfg.get("delay", 0.5)),
+                    u,
+                    p,
+                    u["atk"],
+                    picks,
+                )
+            )
+            self.dp += p.get("dp_hit", 0)
+            if p.get("recovery") == "attack" and not u["active"]:
+                u["sp"] = min(p["need"], u["sp"] + 1)
+        self.stats[n]["attacks"] += 1
+        speed = p.get("speed", 100)
+        if p.get("steal_speed"):
+            u["speed"] = min(p["steal_cap"], u["speed"] + p["steal_speed"])
+        start = u["next"] if self.t - u["next"] < 0.099999 else self.t
+        u["next"] = start + p["interval"] * speed / (speed + u["speed"])
+
+    def reinforced(self, e):
+        v = self.units.get(e["block"])
+        return v and self.center and near(self.center, v["pos"])
+
+    def land(self):
+        queue, self.pending = self.pending, []
+        for t, u, p, atk, targets in queue:
+            if self.t + 1e-8 < t:
+                self.pending.append((t, u, p, atk, targets))
+                continue
+            n = u["name"]
+            for e in targets:
+                i = e["id"]
+                if i not in self.enemies or e["hidden"]:
+                    continue
+                power = atk
+                if n == INES:
+                    power += p["steal"] * len(u["stolen"] & self.enemies.keys())
+                    if self.units.get(n) is u:
+                        if i not in u["stolen"]:
+                            u["stolen"].add(i)
+                            e.update(weaken=p["steal"], bind=self.t + p["bind"])
+                        if u["active"]:
+                            delta = min(
+                                p["steal_speed"], p["steal_cap"] - e["aspd_loss"]
+                            )
+                            e["aspd_loss"] += delta
+                elif n == CLOSURE and self.reinforced(e):
+                    power *= 1.5
+                elif n == CLONE and self.units.get(MU, {}).get("active"):
+                    e["bind"] = self.t + 1.5
+                    power *= 1.5
+                elif p.get("bind"):
+                    e["bind"] = max(e["bind"], self.t + p["bind"])
+                if p.get("slow_time"):
+                    _s = e.setdefault("slows", {}); _k = "sluggish" if abs(p["slow"] - 0.2) < 1e-9 else n; _s[_k] = (p["slow"], max(self.t + p["slow_time"], _s.get(_k, (0, 0))[1]))
+                if p.get("stun") and e["name"] != "抜山":
+                    e["stun"] = self.t + p["stun"]
+                if p.get("element"):
+                    for x in self.visible():
+                        if dist(x["pos"], e["pos"]) <= p["element_radius"]:
+                            self.nerve(
+                                x, power * p["element" if x is e else "element_near"], u
+                            )
+                for _ in range(p.get("hits", 1)):
+                    self.hit(n, e, power, p["type"])
+
+    def hostile(self, e):
+        if self.t < e["stun"] or e.get("stealing"):
+            e.pop("swing", None)
+            return
+        if "swing" not in e and self.t < e["next"]:
+            return
+        n = e["name"]
+        r = e["radius"]
+        if n == "旺財":
+            r = self.cfg.get("coin_radius", 3.75) if e["coins"] else 0
+        if e["stolen"]:
+            r += 1
+        targets = [
+            u
+            for u in self.units.values()
+            if u["name"] == e["block"]
+            or (
+                r > 0
+                and "caught" not in u
+                and not u["p"].get("stealth")
+                and dist(u["pos"], e["pos"]) <= r
+            )
+        ]
+        if not targets:
+            e.pop("swing", None)
+            return
+        targets.sort(
+            key=lambda u: (u["name"] == e["block"], u["p"].get("taunt", 0), u["order"]),
+            reverse=True,
+        )
+        tr = self.units.get(TRAG)
+        speed = (
+            e["speed"]
+            - e["aspd_loss"]
+            + (tr["p"]["burst_aspd"] if tr and e["burst"] > 0 else 0)
+        )
+        if "swing" not in e:
+            e["next"] = self.t + e["interval"] * 100 / max(20, speed)
+            e["stop"] = self.t + self.cfg.get("windup", 0.7)
+            e["swing"] = targets
+        if e["stop"] > self.t + 1e-8:
+            return
+        targets = [x for x in e.pop("swing") if x in targets]
+        if not targets:
+            return
+        if tr and self.in_range(e, tr) and not e["para"]:
+            self.nerve(e, tr["p"]["element_retaliate"], tr)
+            if e["hp"] <= 0:
+                return
+        if e["para"]:
+            m = self.units.get(MANTRA)
+            if not m or self.rng.random() >= m["p"]["retain"]:
+                e["para"] -= 1
+            self.record("cancel", id=e["id"])
+            if m:
+                self.hit(MANTRA, e, m["atk"] * m["p"]["paralyze"], "element")
+            return
+        atk = max(0, e["atk"] - e["weaken"]) * (2.5 if e["stolen"] else 1)
+        count = 1
+        if e["coins"]:
+            atk *= 2
+            e["coins"] -= 1
+            count = 2
+        for u in targets[:count]:
+            self.wound(e["id"], u, atk, "arts" if n == "挟潮・来" else "physical")
+
+    def advance(self, dt):
+        t = self.t
+        self.dp = min(99, self.rec.advance(self.dp, round(t * 100)))
+        while self.income and t + 1e-8 >= self.income[0][0]:
+            _, source, amount = self.income.pop(0)
+            self.dp = min(99, self.dp + amount)
+            if amount:
+                self.record("income", name=source, amount=amount)
+        if self.back and t >= self.back:
+            self.center_spawn()
+        for n, u in list(self.units.items()):
+            if t >= u.get("expire", float("inf")):
+                self.remove(n, "expire")
+                continue
+            p = u["p"]
+            elapsed = dt
+            if u["active"]:
+                if p.get("dp_total"):
+                    paid = min(
+                        p["dp_total"],
+                        int((t - u["start"] + 1e-7) * p["dp_total"] / p["duration"]),
+                    )
+                    self.dp += paid - u["paid"]
+                    u["paid"] = paid
+                if t + 1e-8 >= u["end"]:
+                    elapsed = max(0, t - u["end"])
+                    u.update(active=False, speed=0)
+                    self.refresh(u, u["base"])
+                    if n == MAG:
+                        self.drones.clear()
+                    if n == INES:
+                        for e in self.enemies.values():
+                            e["aspd_loss"] = 0
+                    self.record("end", name=n)
+            if not u["active"] and u["base"].get("recovery") == "natural":
+                p = u["base"]
+                rate = 1.4 if p.get("job") == "補助" and SUZU in self.units else 1
+                u["sp"] = min(p["need"], u["sp"] + elapsed * rate)
+                if p.get("auto") and u["sp"] >= p["need"] and t >= u["stun"]:
+                    self.cast(u)
+            elif (
+                not u["active"]
+                and p.get("auto")
+                and p.get("need")
+                and u["sp"] >= p["need"]
+                and t >= u["stun"]
+            ):
+                self.cast(u)
+            if u["p"].get("regen"):
+                for v in self.units.values():
+                    if not v["token"] and v["pos"] in u["area"]:
+                        v["hp"] = min(
+                            v["max_hp"], v["hp"] + u["atk"] * u["p"]["regen"] * dt
+                        )
+        tr = self.units.get(TRAG)
+        mag = self.units.get(MAG)
+        pulse = mag and self.load[MAG] == 1 and t >= mag["pulse"]
+        if pulse:
+            mag["pulse"] += 3
+        for i, e in list(self.enemies.items()):
+            if i not in self.enemies:
+                continue
+            z = cell(e["pos"])
+            m = self.units.get(MANTRA)
+            if (
+                e.get("jumps")
+                and m
+                and m["active"]
+                and z in m["area"]
+                and not e["hidden"]
+            ):
+                self.jump(e, m)
+                if i not in self.enemies:
+                    continue
+            rate = tr["p"]["burst_rate"] if tr and z in tr["area"] else 1
+            e["burst"] = max(0, e["burst"] - dt * rate)
+            if tr and e["mark"] and t >= e["mark"]:
+                e["mark"] += 1
+                self.nerve(e, e["dot"], tr)
+                if i not in self.enemies:
+                    continue
+            if (
+                pulse
+                and not e["hidden"]
+                and (z in mag["area"] or any(near(z, d) for d in self.drones))
+            ):
+                if mag["active"]:
+                    e["bind"] = max(e["bind"], t + 2.5)
+                else:
+                    _s = e.setdefault("slows", {}); _s["sluggish"] = (0.2, max(t + 1, _s.get("sluggish", (0, 0))[1]))
+            factor = 1
+            for _f, _end in e.get("slows", {}).values():
+                factor *= _f if t <= _end else 1
+            if e.get("stone_slows"):
+                e["stone_slows"] = [v for v in e["stone_slows"] if v > t]
+                factor *= 0.5 ** len(e["stone_slows"])
+                if len(e["stone_slows"]) >= 2:
+                    factor = (
+                        min(factor, self.cfg.get("paired_slow", 0.10))
+                        if e["air"]
+                        else factor
+                    )
+                factor = max(0.05 / e["_speed"], factor)
+            if z in self.shadow:
+                factor *= 0.7
+            e["fragile"] = 0
+            for n in (INES, SUZU, ASH):
+                u = self.units.get(n)
+                if u and z in u["area"]:
+                    factor *= u["p"]["aura"]
+                    if factor < 1 or n == ASH:
+                        e["fragile"] = max(e["fragile"], u["p"]["fragile"])
+            if e["block"] in self.units or t <= max(
+                e["stun"], e["bind"], e.get("stop", 0)
+            ):
+                factor = 0
+            if not e["life"]:
+                factor = 1
+            if self.stage.move(e, t, dt, factor):
+                del self.enemies[i]
+                if e["life"]:
+                    self.life = max(0, self.life - e["life"])
+                    entry = dict(
+                        t=t, id=i, name=e["name"], hp=round(e["hp"], 1), pos=e["pos"]
+                    )
+                    self.leaks.append(entry)
+                    self.record("leak", **{k: v for k, v in entry.items() if k != "t"})
+                self.effects(self.stage.exit(e))
+
+    def engagement(self):
+        self.effects(
+            self.stage.tick(self.t, self.enemies.values(), self.units.values())
+        )
+        self.stones_fire()
+        self.land()
+        free = {}
+        for n, u in list(self.units.items()):
+            if "caught" in u:
+                if not u["caught"] & self.enemies.keys():
+                    self.remove(n, "expire")
+                continue
+            if self.t < u["stun"] or (
+                TILES[u["pos"]]["heightType"] != "LOWLAND"
+                or u["pos"] in self.stage.walls
+            ):
+                continue
+            free[n] = u["p"]["block"]
+            if self.center and near(self.center, u["pos"]):
+                free[n] += self.units[CLOSURE]["p"].get("center_block", 0)
+        visible = self.visible()
+        for e in sorted(visible, key=lambda x: x["block"] is None):
+            old = e["block"]
+            e["block"] = None
+            cage = self.cage_name(cell(e["pos"]))
+            if e["id"] in self.units.get(cage, {}).get("caught", ()):
+                e["block"] = cage
+                if old != cage:
+                    self.record("block", id=e["id"], name=cage)
+                continue
+            if e["air"] or e["name"] == "操戈":
+                continue
+            for n in sorted(free, key=lambda n: (n != old, n != CAGE)):
+                need = e["need"]
+                if free[n] >= need and dist(
+                    e["pos"], self.units[n]["pos"]
+                ) <= self.cfg.get("block_radius", 0.69):
+                    e["block"] = n
+                    free[n] -= need
+                    if old != n:
+                        self.record("block", id=e["id"], name=n)
+                    break
+        for u in self.units.values():
+            self.attack(u)
+        for e in visible:
+            if e["hp"] > 0:
+                self.hostile(e)
+        self.dp = min(99, self.dp)
+
+    def frame(self, t):
+        def basic(v):
+            return dict(
+                hp=round(v["hp"], 2),
+                max_hp=v["max_hp"],
+                pos=[round(z, 3) for z in v["pos"]],
+            )
+
+        return dict(
+            t=t,
+            as_of=self.t,
+            kills=self.kills,
+            life=self.life,
+            dp=self.dp,
+            slots=self.slots(),
+            redeploy={
+                n: round(when - self.t, 3)
+                for n, when in self.ready.items()
+                if when > self.t
+            },
+            stone_stock=self.stock if WANG in self.units else 0,
+            units={
+                n: dict(
+                    **basic(u),
+                    active=u["active"],
+                    sp=round(u["sp"], 3),
+                    need=u["p"].get("need", 0),
+                    facing=u["facing"],
+                )
+                for n, u in self.units.items()
+            },
+            enemies={
+                str(i): dict(
+                    **basic(e),
+                    name=e["name"],
+                    hidden=e["hidden"],
+                    swimming=e["_swim"],
+                    block=e["block"],
+                    nerve=round(e["nerve"], 1),
+                    paralysis=e["para"],
+                )
+                for i, e in self.enemies.items()
+            },
+            stage=self.stage.state(),
+            drones=list(self.drones),
+            stones=sorted(self.stones),
+        )
+
+    def run(self, until, samples, hz):
+        actions = defaultdict(list)
+        last = 0
+        for a in self.plan.get("events", []):
+            t = a["t"]
+            require(
+                type(t) in (int, float) and isfinite(t) and t >= last, "event order"
+            )
+            actions[t].append(a)
+            last = t
+        spawns = defaultdict(list)
+        for i, s in enumerate(DATA["spawns"]):
+            spawns[s["t"]].append((i, s))
+        times = {round(i / hz, 7) for i in range(ceil(hz * until))} | {until}
+        times.update(t for t in actions.keys() | spawns.keys() if t <= until)
+        wanted = sorted(set(samples) | {until}, reverse=True)
+        require(wanted[-1] >= 0 and wanted[0] <= until, "sample bounds")
+        for t in sorted(times):
+            while wanted and wanted[-1] < t:
+                self.frames.append(self.frame(wanted.pop()))
+            dt = t - self.t
+            self.t = t
+            self.advance(dt)
+            for i, s in spawns.get(t, []):
+                self.spawn(i, s["enemy"], s["route"])
+            for a in actions.get(t, []):
+                try:
+                    self.action(a)
+                except (ValueError, KeyError, TypeError, IndexError) as err:
+                    self.error(err, a)
+                    if not self.diagnostic:
+                        break
+            if self.errors and not self.diagnostic:
+                break
+            self.engagement()
+            if wanted and t == wanted[-1]:
+                self.frames.append(self.frame(wanted.pop()))
+            if not self.life and not self.diagnostic:
+                break
+        if not self.frames or self.frames[-1]["t"] != self.t:
+            self.frames.append(self.frame(self.t))
+        complete = last <= self.t
+        valid = not self.errors and not self.diagnostic and complete
+        first = self.leaks[0] if self.leaks else None
+        metrics = dict(
+            kills=self.kills,
+            defense=first["t"] if first else self.t,
+            leaks=self.leaks,
+            deaths=self.deaths,
+            alive=list(self.units),
+            min_dp=self.min_dp,
+            min_slots=self.min_slots,
+            operators={
+                n: {k: round(v, 2) for k, v in c.items()} for n, c in self.stats.items()
+            },
+            credit={
+                i: {n: round(v, 2) for n, v in c.items()}
+                for i, c in self.credit.items()
+            },
+            cause=first,
+            life=self.life,
+        )
+        status = (
+            "invalid"
+            if self.errors
+            else "defeat"
+            if first
+            else "clear"
+            if self.kills == len(DATA["spawns"]) and not self.enemies
+            else "ongoing"
+        )
+        return dict(
+            valid=valid,
+            diagnostic=self.diagnostic,
+            complete=complete,
+            status=status,
+            errors=self.errors,
+            metrics=metrics if valid or self.diagnostic else None,
+            frames=self.frames,
+            log=self.log,
+            stage_events=self.stage.events,
+        )
+
+
+def simulate(plan, until=165, diagnostic=False, samples=(), hz=10):
+    """Run from zero. Invalid or incomplete strict trials have no metrics."""
+    try:
+        require(
+            isfinite(until) and 0 <= until <= 3600 and hz in (5, 10, 15, 30, 60),
+            "time or rate",
+        )
+        require(
+            isinstance(plan, dict) and isinstance(plan.get("events"), list),
+            "events array required",
+        )
+        require(
+            type(plan.get("seed", 0)) is int and type(plan.get("phase", 0)) is int,
+            "integer seed and phase required",
+        )
+        require(
+            not (
+                set(plan)
+                - {
+                    "events",
+                    "model",
+                    "seed",
+                    "loadout",
+                    "contract",
+                    "stage",
+                    "phase",
+                    "operators",
+                    "modules",
+                }
+            ),
+            "unknown plan field or observation input",
+        )
+        return Battle(plan, diagnostic).run(until, samples, hz)
+    except (
+        ValueError,
+        TypeError,
+        KeyError,
+        IndexError,
+        AttributeError,
+        ArithmeticError,
+    ) as err:
+        return dict(
+            valid=False,
+            diagnostic=diagnostic,
+            status="invalid",
+            complete=False,
+            errors=[dict(t=0, reason=str(err))],
+            metrics=None,
+            frames=[],
+            log=[],
+            stage_events=[],
+        )
+
+
+def brief(result):
+    """Small comparison record. Diagnostic metrics deliberately use a separate key."""
+    out = {k: result[k] for k in ("valid", "diagnostic", "status", "complete")}
+    out.update(
+        error_count=len(result["errors"]),
+        first_error=next(iter(result["errors"]), None),
+    )
+    if result["frames"]:
+        out["through"] = result["frames"][-1]["as_of"]
+    m = result["metrics"]
+    if m:
+        out["diagnosis" if result["diagnostic"] else "score"] = {
+            k: m[k]
+            for k in (
+                "kills",
+                "defense",
+                "life",
+                "cause",
+                "min_dp",
+                "min_slots",
+                "alive",
+            )
+        }
+    return out
+
+
+def load(label):
+    from pathlib import Path
+
+    from battle_history import LABELS, plan
+    from seven_stage import read
+
+    return plan(label) if label in LABELS else read(Path(label))
+
+
+def main():
+    import argparse
+    import json
+    from pathlib import Path
+    from time import perf_counter
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("plans", nargs="+")
+    parser.add_argument("--until", type=float, default=165)
+    parser.add_argument("--at", type=float, nargs="+", default=[])
+    parser.add_argument("--hz", type=int, default=10)
+    parser.add_argument("--full", action="store_true")
+    parser.add_argument("--diagnostic", action="store_true")
+    parser.add_argument("--viewer", type=Path)
+    parser.add_argument("--out", type=Path)
+    parser.add_argument("--repeat", type=int, default=1)
+    parser.add_argument("--edit", action="append", default=[], metavar="JSON")
+    args = parser.parse_args()
+    if not 0 <= args.until <= 3600:
+        parser.error("until must be 0..3600")
+    if args.viewer and len(args.plans) != 1:
+        parser.error("one plan per viewer")
+    if args.repeat < 1:
+        parser.error("positive repeat required")
+    out = {}
+    for label in args.plans:
+        try:
+            p = load(label)
+            for patch in args.edit:
+                edit = json.loads(patch)
+                if "index" in edit:
+                    index = edit.pop("index")
+                    p["events"][index].update(edit)
+                else:
+                    p.update(edit)
+            samples = set(args.at)
+            if args.viewer:
+                samples.update(i / 10 for i in range(int(10 * args.until) + 1))
+            start = perf_counter()
+            for _ in range(args.repeat):
+                r = simulate(p, args.until, args.diagnostic, samples, args.hz)
+            elapsed = perf_counter() - start
+            value = r if args.full else brief(r)
+            if args.at and not args.full:
+                value["frames"] = r["frames"]
+            if args.repeat > 1:
+                value["seconds_per_trial"] = round(elapsed / args.repeat, 5)
+            if args.viewer and r["frames"]:
+                from battle_view import write
+
+                write(r, args.viewer)
+            out[label] = value
+        except (KeyError, ValueError, IndexError, TypeError, OSError) as exc:
+            out[label] = dict(valid=False, error=str(exc))
+    payload = json.dumps(out, ensure_ascii=False, allow_nan=False, indent=2)
+    if args.out:
+        args.out.write_text(payload, encoding="utf8")
+    else:
+        print(payload)
+    return (
+        2
+        if any(
+            not v["valid"]
+            and not (v.get("diagnostic") and v.get("frames", v.get("diagnosis")))
+            for v in out.values()
+        )
+        else 0
+    )
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

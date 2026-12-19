@@ -1,0 +1,35 @@
+{
+ "steps": [
+  {
+   "id": "cat_t",
+   "op": "run",
+   "ms": 100,
+   "sync": {
+    "cycle": 1,
+    "target": 34.3,
+    "range": [
+     33,
+     34.24
+    ]
+   }
+  },
+  {
+   "id": "cat",
+   "op": "device",
+   "card_x": 69,
+   "tx": 1360,
+   "ty": 438,
+   "expect_cost_drop": true
+  },
+  {
+   "id": "cat_impact",
+   "op": "run",
+   "ms": 2580
+  },
+  {
+   "id": "cat_field",
+   "op": "shot",
+   "name": "cat_field"
+  }
+ ]
+}

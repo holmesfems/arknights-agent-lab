@@ -1,0 +1,102 @@
+{
+  "trial": "G3A12",
+  "battle": "G3A12",
+  "arguments": [
+    "--from",
+    "initial",
+    "--retry"
+  ],
+  "initial_clock": "relative",
+  "sync": [
+    [
+      "to59",
+      57.672,
+      59.0
+    ],
+    [
+      "to_knife",
+      85.964,
+      88.0
+    ],
+    [
+      "align99",
+      95.755,
+      99.7
+    ],
+    [
+      "flock",
+      109.532,
+      113.55
+    ],
+    [
+      "before_print",
+      135.755,
+      139.1
+    ],
+    [
+      "to_pipe",
+      142.959,
+      148.6
+    ],
+    [
+      "to_lower",
+      152.202,
+      154.44
+    ]
+  ],
+  "result": "halt",
+  "last_ok": "to_lower",
+  "game_s": 154.44,
+  "last_seen_kills": 21,
+  "kills_at_s": 154.44,
+  "first_error": {
+    "id": "lower154",
+    "game_t": 154.44,
+    "error": "deploy/device did not take effect (cost=19, deploy_left=4)",
+    "cost": 19,
+    "deploy_left": 4,
+    "scene": "battle_paused"
+  },
+  "last_frame": 7837,
+  "screen": "fail_lower154.jpg",
+  "estimated_frames": [
+    [
+      "stone3",
+      2047
+    ],
+    [
+      "mountain",
+      4970
+    ],
+    [
+      "ines4",
+      6126
+    ],
+    [
+      "retire_ines",
+      6292
+    ],
+    [
+      "after_stamp",
+      7043
+    ],
+    [
+      "decoy",
+      7506
+    ],
+    [
+      "aim",
+      7559
+    ],
+    [
+      "retreat_decoy",
+      7634
+    ],
+    [
+      "lower154",
+      7777
+    ]
+  ],
+  "first_prediction_delta": null,
+  "hypothesis": null
+}

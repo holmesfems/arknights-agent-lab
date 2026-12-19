@@ -1,0 +1,106 @@
+{
+  "operator": {
+    "id": "char_1045_svash2",
+    "name": "凛御シルバーアッシュ"
+  },
+  "conditions": {
+    "phase": 2,
+    "level": 90,
+    "max_level": 90,
+    "trust": 100,
+    "potential": 2
+  },
+  "stats": {
+    "base": {
+      "max_hp": 2218,
+      "atk": 618,
+      "def": 397,
+      "magic_resistance": 15,
+      "cost": 13,
+      "block_cnt": 2,
+      "attack_speed": 100,
+      "base_attack_time": 1.2,
+      "respawn_time": 70,
+      "hp_recovery_per_sec": 0,
+      "sp_recovery_per_sec": 1,
+      "move_speed": 1,
+      "taunt_level": 0,
+      "max_deploy_count": 1
+    },
+    "trust_bonus": {
+      "max_hp": 100,
+      "atk": 35,
+      "def": 40,
+      "magic_resistance": 0,
+      "cost": 0,
+      "block_cnt": 0,
+      "attack_speed": 0,
+      "base_attack_time": 0,
+      "respawn_time": 0,
+      "hp_recovery_per_sec": 0,
+      "sp_recovery_per_sec": 0,
+      "move_speed": 0,
+      "taunt_level": 0,
+      "max_deploy_count": 0
+    },
+    "potential_bonus": {
+      "max_hp": 0,
+      "atk": 0,
+      "def": 0,
+      "magic_resistance": 0,
+      "cost": -1,
+      "block_cnt": 0,
+      "attack_speed": 0,
+      "base_attack_time": 0,
+      "respawn_time": 0,
+      "hp_recovery_per_sec": 0,
+      "sp_recovery_per_sec": 0,
+      "move_speed": 0,
+      "taunt_level": 0,
+      "max_deploy_count": 0
+    },
+    "total": {
+      "max_hp": 2318,
+      "atk": 653,
+      "def": 437,
+      "magic_resistance": 15,
+      "cost": 12,
+      "block_cnt": 2,
+      "attack_speed": 100,
+      "base_attack_time": 1.2,
+      "respawn_time": 70,
+      "hp_recovery_per_sec": 0,
+      "sp_recovery_per_sec": 1,
+      "move_speed": 1,
+      "taunt_level": 0,
+      "max_deploy_count": 1
+    },
+    "attack_interval": 1.2,
+    "potentials": [
+      "潜在2: 配置コスト-1"
+    ]
+  },
+  "trait": "敵を2体までブロック\n配置待機エリアの味方ユニットを強化可能",
+  "talents": [
+    {
+      "index": 1,
+      "name": "オープンゲーム",
+      "description": "配置中、配置待機エリアに「風雪の眼」を追加し、配置待機エリアを配置コスト順に並び変える。「風雪の眼」の左側のオペレーター及び自身のストックSP+4、次の再配置時間-20%",
+      "blackboard": {
+        "respawn_time": 0.8,
+        "sp": 4
+      }
+    },
+    {
+      "index": 2,
+      "name": "雪境の先駆け",
+      "description": "配置中、味方【イェラグ】が凍結無効になり、防御力+60、1秒ごとにHPが最大値の1.5%回復。凛御シルバーアッシュの配置から15秒後、防御力上昇とHP回復の効果が2倍となる",
+      "blackboard": {
+        "def": 60,
+        "hp_recovery_per_sec_by_max_hp_ratio": 0.015,
+        "interval": 15
+      }
+    }
+  ],
+  "notes": []
+}
