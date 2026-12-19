@@ -6,6 +6,7 @@ from __future__ import annotations
 import json
 import sys
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 from typing import Sequence
 
@@ -18,7 +19,7 @@ if str(SCRIPTS_DIR) not in sys.path:
 
 import daily_recruit as drm
 from daily_farm import REF_H, REF_W, TEMPLATE_DIR, ScreenDetector
-from daily_recruit import REGIONS, SLOT_OFFSETS, TAG_BOXES, TAP, DailyRecruit, best_combo, parse_reply, query_combos, snap_tag
+from daily_recruit import REGIONS, SLOT_OFFSETS, TAG_BOXES, TAP, DailyRecruit, best_combo, parse_reply, query_options, snap_tag
 
 JP = REGIONS["jp"]
 
@@ -86,17 +87,12 @@ class TestHelpers(unittest.TestCase):
         self.assertEqual(snap_tag("遠距離", JP), "遠距離")
         self.assertIsNone(snap_tag("距離", JP))  # 近距離 / 遠距離 tie
 
-    def test_query_combos_jp_maps_names(self) -> None:
-        import recruit_api
-
-        sent = []
-        orig = recruit_api.query_tags
-        recruit_api.query_tags = lambda tags: sent.append(tags) or {"reply": "先鋒+支援 ->★5\nズィマー\n上級エリート ->★6\nエクシア\n"}
-        try:
-            r = query_combos(["先鋒タイプ", "支援", "上級エリート"], JP)
-        finally:
-            recruit_api.query_tags = orig
-        self.assertEqual(sent, [["先鋒", "支援", "上級エリート"]])
+    def test_query_options_jp_maps_names(self) -> None:
+        tags = ["先鋒タイプ", "支援", "上級エリート"]
+        reply = "先鋒+支援 ->★5\nズィマー\n上級エリート ->★6\nエクシア\n"
+        with patch("recruit_api.query_tags", return_value={"reply": reply}) as api:
+            r = query_options(tags, JP).combos
+        api.assert_called_once_with(tags, pickup_operators=["GALLUS²"])
         self.assertEqual(r, [(["先鋒タイプ", "支援"], [5]), (["上級エリート"], [6])])
 
     def test_parse_reply(self) -> None:
@@ -199,7 +195,11 @@ class FakeRecruit:
                 if x0 <= xy[0] <= x1 and y0 <= xy[1] <= y1:
                     self.sel[k] = not self.sel[k]
                     return
-            if near(xy, TAP["hour_down"]):
+            if near(xy, TAP["hour_up"]):
+                self.hour += 1
+            elif near(xy, TAP["minute_down"]):
+                self.minute = 50
+            elif near(xy, TAP["hour_down"]):
                 if self.ignore_hour_taps:
                     self.ignore_hour_taps -= 1
                     return
@@ -341,6 +341,41 @@ class TestFlow(unittest.TestCase):
 
 
 class TestFlowJP(unittest.TestCase):
+    def test_pickup_priority(self):
+        tags = ["術師タイプ", "遠距離", "ロボット", "弱化", "治療"]
+        reply = "遠距離 ->★1,2,3,4,5\nGALLUS²(他★1が3人)\n術師 ->★1,2,3,4,5\nGALLUS²\n"
+        for addition, expected in [
+            ("", (["術師タイプ"], None, "GALLUS²")),
+            ("ロボット ->★1\nLancet-2, GALLUS²\n術師+ロボット ->★1\nGALLUS²\n", (["術師タイプ", "ロボット"], None, "GALLUS²")),
+            ("弱化 ->★1,4,5\nGALLUS²\n", (["弱化"], 4, None)),
+            ("弱化 ->★1,4,5\nGALLUS²\n術師+治療 ->★5\n", (["術師タイプ", "治療"], 5, None)),
+        ]:
+            with patch("recruit_api.query_tags", return_value={"reply": reply + addition}):
+                self.assertEqual(drm.choose(query_options(tags, JP), JP), expected)
+
+    def test_pickup_disabled(self):
+        with patch.object(drm, "PU_OPERATORS", []), patch("recruit_api.query_tags", return_value={"reply": "ロボット ->★1\nGALLUS²\n"}):
+            self.assertIsNone(drm.choose(query_options(["ロボット"], JP), JP))
+
+    def test_pickup_time(self):
+        for minute in ("50", "00"):
+            g = FakeRecruit(["start", "running", "running", "running"],
+                            [["近距離", "COST回復", "医療タイプ", "遠距離", "治療"]], assets=JP_ASSETS)
+            runner = make(g, combos=None, region=JP)
+            runner.ocr.read = lambda images: ["03", minute] * 2
+            with patch("recruit_api.query_tags", return_value={"reply": "遠距離 ->★1,2,3,4,5\nGALLUS²(他★1が3人)\n"}):
+                res = runner.run()
+            self.assertEqual(g.refresh_left, 3)
+            self.assertEqual((g.hour, g.minute), (3, 50))
+            if minute == "50":
+                self.assertEqual(res.status, "ok", res.reason)
+                self.assertEqual(res.slots[0].duration, "03:50")
+                self.assertEqual(res.slots[0].pickup, "GALLUS²")
+                self.assertEqual(g.started, [{"slot": 1, "hour": 3, "tags": ["遠距離"]}])
+            else:
+                self.assertEqual(res.status, "needs_attention")
+                self.assertEqual(g.started, [])
+
     def test_hire_and_start(self) -> None:
         g = FakeRecruit(["hire", "running", "running", "running"],
                         [["近距離", "COST回復", "先鋒タイプ", "遠距離", "治療"]], assets=JP_ASSETS)

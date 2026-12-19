@@ -112,6 +112,39 @@ class TestEventHelpers(unittest.TestCase):
         evs = active_events(datetime(2026, 12, 8, tzinfo=timezone.utc))
         self.assertIn("星星不愿入睡", [e["name"] for e in evs])
 
+    def test_ur_registered(self) -> None:
+        evs = active_events(datetime(2026, 12, 18, 13, tzinfo=timezone.utc))
+        self.assertEqual([e["code"] for e in evs], ["UR"])  # DS has ended; only the 未许之地 rerun is active
+        self.assertEqual(list(evs[0]["stages"]), ["UR-6", "UR-7", "UR-8"])
+
+    def test_route_tap_retries_a_swallowed_tap(self) -> None:
+        from event_farm import EventStage
+        r = EventStage.__new__(EventStage)
+        r.log, r.poll_s = [], 1.0
+        t = [0.0]
+        r.clock = lambda: t[0]
+        r.sleep = lambda s: t.__setitem__(0, t[0] + s)
+        taps = []
+        r.tap = lambda key, xy=None: taps.append(t[0])
+        r.frame = lambda: None
+        # the first tap is swallowed: home stays until a second tap, then it is gone
+        r.route_tap({"tap": [1, 2], "expect": "hub"}, lambda _b: len(taps) < 2)
+        self.assertEqual(len(taps), 2)
+        self.assertIn("retry route_hub (1)", r.log)
+
+    def test_ur_templates_tell_stages_apart(self) -> None:
+        """Stage labels / titles of UR-6 and UR-8 look alike; the cuts must still separate them."""
+        import cv2
+        from event_farm import load_event
+        d = load_event("ur")["dir"]
+        for kind, limit in (("label", 0.9), ("title", 0.95)):
+            t = {st: cv2.imread(str(d / f"{kind}_{st}.png")) for st in ("UR-6", "UR-7", "UR-8")}
+            for a in t:
+                for b in t:
+                    if a != b:
+                        score = float(cv2.matchTemplate(t[a], t[b], cv2.TM_CCOEFF_NORMED).max())
+                        self.assertLess(score, limit, f"{kind} {a} vs {b}")
+
 
 if __name__ == "__main__":
     unittest.main()

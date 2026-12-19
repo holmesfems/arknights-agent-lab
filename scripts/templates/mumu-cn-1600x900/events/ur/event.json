@@ -1,0 +1,18 @@
+{
+ "name": "未许之地·复刻",
+ "code": "UR",
+ "battle_end": "2026-12-26T03:59:00+08:00",
+ "verified": "2026-12-18",
+ "route": [
+  {"tap": [1460, 170], "expect": "hub", "timeout": 25, "note": "home: top-right event banner (upper of two while 星星不愿入睡 still shows)"},
+  {"tap": [1420, 490], "expect": "map", "timeout": 20, "settle": 4, "drag": [1300, 650, 300, 650],
+   "note": "hub: 天空生活展会 (stage map). The map opens at UR-1..3; drag left until UR-6..8 show (one drag reaches the right end)"}
+ ],
+ "hub": {"template": "hub.png", "box": [1418, 866, 1586, 894], "note": "the battle end date 2026/12/26 03:59 in the bottom-right corner"},
+ "stages": {
+  "UR-6": {"drop": "聚酸酯组"},
+  "UR-7": {"drop": "炽合金"},
+  "UR-8": {"drop": "晶体元件"}
+ },
+ "notes": "Rerun of 未许之地. UR-8 is the last stage and drops 晶体元件 (UR-ST-3 after it is a story stage), so the farm stages are UR-6..8. 逃离哥伦比亚 is the EX side: not farmed."
+}
