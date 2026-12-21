@@ -13,7 +13,7 @@ import time
 from pathlib import Path
 from typing import Any
 
-ROOT = Path(r"G:/Videos/an39_risei2/riseiCalculator/git/arknights-agent-lab")
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import cv2
@@ -87,7 +87,7 @@ def card_cooling(frame, cx):
 
 
 PORTRAIT_DIR = ROOT / "tmp" / "cc" / "hand_own"
-PORTRAIT_MIN = 0.5
+PORTRAIT_MIN = 0.8   # own2108: Mantra card under a red badge scored 0.538 on the wrong card; below this keep the plan x
 _portraits: dict[str, Any] = {}
 
 
@@ -98,18 +98,24 @@ def find_portrait(frame, name):
     so a fixed card_x picks the wrong card once the squad changes (own Closure, 2026-12-19).
     The template is a badge-free strip (y 818-866) of the card face. Returns (x, score) or (None, score)."""
     if name not in _portraits:
-        p = PORTRAIT_DIR / f"{name}.png"
-        _portraits[name] = cv2.imread(str(p), cv2.IMREAD_GRAYSCALE) if p.exists() else None
-    tpl = _portraits[name]
-    if tpl is None:
+        # <name>.png plus any <name>_*.png: a unit's card art changes with the portrait setting
+        # (user 2026-12-20: the support Mantra showed another art today, old template scored 0.54).
+        paths = [PORTRAIT_DIR / f"{name}.png", *sorted(PORTRAIT_DIR.glob(f"{name}_*.png"))]
+        _portraits[name] = [t for t in (cv2.imread(str(p), cv2.IMREAD_GRAYSCALE) for p in paths if p.exists())
+                            if t is not None]
+    tpls = _portraits[name]
+    if not tpls:
         return None, 0.0
     if frame.shape[:2] != (900, 1600):
         frame = cv2.resize(frame, (1600, 900), interpolation=cv2.INTER_AREA)
     band = cv2.cvtColor(np.ascontiguousarray(frame[805:880, :, :3]), cv2.COLOR_RGB2GRAY)
-    res = cv2.matchTemplate(band, tpl, cv2.TM_CCOEFF_NORMED)
-    _, score, _, loc = cv2.minMaxLoc(res)
-    x = int(loc[0] + tpl.shape[1] // 2)
-    return (x if score >= PORTRAIT_MIN else None), round(float(score), 3)
+    best, x = -1.0, None
+    for tpl in tpls:
+        res = cv2.matchTemplate(band, tpl, cv2.TM_CCOEFF_NORMED)
+        _, score, _, loc = cv2.minMaxLoc(res)
+        if score > best:
+            best, x = score, int(loc[0] + tpl.shape[1] // 2)
+    return (x if best >= PORTRAIT_MIN else None), round(float(best), 3)
 
 
 def mountain_32_state(frame):
@@ -200,10 +206,11 @@ class Runner:
     def tap(self, x: float, y: float, hold: int = 18) -> None:
         self.be.click_rel(*self.rel(x, y), hold_ms=hold, force=True)
 
-    def drag(self, x0: float, y0: float, x1: float, y1: float, ms: int = 600) -> None:
+    def drag(self, x0: float, y0: float, x1: float, y1: float, ms: int = 600,
+             *, start_ms: int = 150, end_ms: int = 300) -> None:
         self.be.drag_rel(
             *self.rel(x0, y0), *self.rel(x1, y1),
-            duration_ms=ms, force=True, start_hold_ms=150, end_hold_ms=300,
+            duration_ms=ms, force=True, start_hold_ms=start_ms, end_hold_ms=end_ms,
         )
 
     def frame(self):
@@ -271,6 +278,10 @@ class Runner:
                 self.tap(800, 420)
                 self.game_t = 0.0
                 st = self.ensure_paused()
+                if st.get("scene") not in ("battle_running", "battle_paused"):
+                    # The daily reset may have sent us to the title screen.
+                    # Let s00 capture that screen instead of opening settings.
+                    return st
                 en = st.get("enemies")
                 if st.get("deploy_left") == 5 or (isinstance(en, list) and en and en[0] == 0):
                     return st
@@ -281,6 +292,8 @@ class Runner:
             # is loading. Wait for it; if the old battle is still there, do the normal retry.
             self.game_t = 0.0
             st = self.ensure_paused()
+            if st.get("scene") not in ("battle_running", "battle_paused"):
+                return st
             en = st.get("enemies")
             if st.get("deploy_left") == 5 or (isinstance(en, list) and en and en[0] == 0):
                 return st
@@ -293,6 +306,13 @@ class Runner:
         """Open the settings menu and press retry, without waiting for the new battle."""
         self.tap(*CLOSE_PANEL_XY)
         time.sleep(0.25)
+        # own2405: pressed with a unit panel still open (Ascalon selected after her S2 failed) and the
+        # battle ended in MISSION FAILED instead of a retry. Make sure the panel is gone first.
+        for _ in range(3):
+            if not self.panel_visible(self.frame()):
+                break
+            self.tap(*CLOSE_PANEL_XY)
+            time.sleep(0.35)
         self.tap(95, 65)
         time.sleep(0.8)
         self.tap(800, 420)
@@ -398,6 +418,15 @@ class Runner:
         return blue.mean(axis=1).max() > .15
 
     def wait_condition(self, step, condition, selected=False):
+        if condition and "enemies_gain" in condition:
+            # Kills counted from now (user 2026-12-19: the 238 s 飛賊 is counted, but the total at that
+            # moment varies with the other kills, so wait for "one more than now" instead of a number).
+            en0 = self.state().get("enemies")
+            if not (isinstance(en0, list) and len(en0) == 2 and isinstance(en0[0], int)):
+                return {"enemies": en0}, "kill count unreadable for enemies_gain"
+            gain = int(condition["enemies_gain"])
+            condition = {k: v for k, v in condition.items() if k != "enemies_gain"}
+            condition["enemies"] = en0[0] + gain
         if not condition or not condition.keys() <= {"cost", "enemies", "deploy_left", "timer", "bar", "skill_ready", "stone_ready"}:
             raise ValueError(f"invalid condition {condition}")
         if "timer" in condition and not {"le", "drop"} & condition["timer"].keys():
@@ -437,6 +466,15 @@ class Runner:
         fast_until = step.get("fast_until_bar")
         fast_on = False
         fast_start = fast_elapsed = 0.0
+        cut = step.get("early_dp_cut")
+        early_count = 0
+        # own58013: the first unpause after Kal'tsit was dropped. Only opt-in
+        # DP waits can repeat, and only if every sample stayed at rest.
+        initial_dp = st.get("cost")
+        held_pause = (step.get("retry_held_pause", False) and not selected
+                      and fast_until is None and set(condition) == {"cost"}
+                      and isinstance(initial_dp, int) and st.get("life") == 1)
+        held_samples = 0
         while time.monotonic()-start < timeout:
             elapsed = time.monotonic()-start
             if st.get("scene") not in ("battle_running", "battle_paused") or st.get("life") == 0:
@@ -445,6 +483,13 @@ class Runner:
             if selected and not self.panel_visible(frame):
                 reason = "lost selected unit"
                 break
+            if cut and running:
+                b, dp = st.get("bar"), st.get("cost")
+                low = (isinstance(b, float) and cut["from"] <= b <= cut["to"]
+                       and isinstance(dp, int) and 0 <= dp < cut["min_cost"])
+                early_count = early_count + 1 if low else 0
+                if early_count >= 2:
+                    break
             if elapsed >= minimum and self.matches(st, condition):
                 hits += 1
                 if hits >= stable:
@@ -466,6 +511,10 @@ class Runner:
             prev_timer = st.get("timer")
             st = self.add_timer(self.read_battle_state(frame, with_cards="timer" in condition),
                                 frame, condition)
+            if held_pause:
+                held_pause = (st.get("scene") == "battle_paused" and st.get("life") == 1
+                              and st.get("cost") == initial_dp)
+                held_samples += 1
             if fast_on and isinstance(st.get("bar"), float) and st["bar"] >= float(fast_until):
                 self.tap(*SPEED_XY)
                 fast_on = False
@@ -481,6 +530,13 @@ class Runner:
             if isinstance(prev_timer, float) and isinstance(st.get("timer"), float) and st["timer"] < prev_timer - 2:
                 st["timer"] = None
         elapsed = time.monotonic()-start if running else 0
+        if (held_pause and running and reason == "condition timeout" and held_samples >= 3
+                and elapsed >= .5 and not self.matches(st, condition)):
+            # Re-enter through the normal fresh paused-battle check. No game
+            # time elapsed in this wait, and a second dropped tap must stop.
+            st, reason = self.wait_condition({**step, "retry_held_pause": False}, condition)
+            self.wait_log["held_pause_retry"] = True
+            return st, reason
         if fast_on:
             fast_elapsed += time.monotonic() - fast_start
         if running:
@@ -498,8 +554,28 @@ class Runner:
                 self.game_t += elapsed * (.2 if selected else 2 if st.get("speed") == "2x" else 1)
         frame = self.frame()
         st = self.add_timer(self.state(frame), frame, condition)
+        # own49021: the tap at 136.25 s was lost. While the unit is selected
+        # time still runs at 0.2x. Check a second frame before trying once
+        # more, and never toggle the pause button on a stale result screen.
+        recovered = False
+        if (selected and running and reason is None and st.get("scene") == "battle_running"
+                and self.panel_visible(frame)):
+            frame = self.frame()
+            st = self.add_timer(self.state(frame), frame, condition)
+            if (st.get("scene") == "battle_running" and st.get("life") == 1
+                    and self.panel_visible(frame) and self.matches(st, condition)):
+                self.tap(*PAUSE_XY)
+                extra = time.monotonic() - start - elapsed
+                self.game_t += extra * SPEED_MULT["slow"]
+                elapsed += extra
+                time.sleep(.3)
+                frame = self.frame()
+                st = self.add_timer(self.state(frame), frame, condition)
+                recovered = st.get("scene") == "battle_paused"
         self.wait_log = {"waited": round(elapsed, 3), "condition": condition,
                          "observed": {k: st.get(k) for k in condition}}
+        if recovered:
+            self.wait_log["selected_pause_recovered"] = True
         if "timer" in condition:
             target = self.timer_target(condition["timer"])
             self.wait_log["timer_target"] = round(target, 2)
@@ -510,26 +586,65 @@ class Runner:
             reason = reason or "pause not confirmed"
         elif selected and not self.panel_visible(frame):
             reason = "lost selected unit after pause"
+        elif early_count >= 2:
+            # Two matching frames, then confirm at rest after restoring 1x.
+            # A late DP tick or an uncertain read falls back to the regular cut.
+            b, dp = st.get("bar"), st.get("cost")
+            if (isinstance(b, float) and cut["from"] <= b <= cut["to"] + .3
+                    and isinstance(dp, int) and 0 <= dp < cut["min_cost"]):
+                self.wait_log["early_dp"] = {"bar": b, "cost": dp}
+                reason = f"unlucky: {step['id']} early DP {dp} < {cut['min_cost']}"
+            else:
+                return self.wait_condition({**step, "early_dp_cut": None}, condition, selected)
         elif not self.matches(st, condition):
             # The paused frame can read the bar a little behind the running reading that met the target
             # (v2y01: 172.61 for ge 172.75). Within 0.3 s that is reading jitter, not a missed target.
             relaxed = dict(condition)
             if running and isinstance(condition.get("bar"), dict) and isinstance(st.get("bar"), float):
                 relaxed["bar"] = {**condition["bar"], "ge": float(condition["bar"]["ge"]) - 0.3}
+            pb = st.get("bar")
+            bc = condition.get("bar") if isinstance(condition.get("bar"), dict) else None
             if relaxed != condition and self.matches(st, relaxed):
                 self.wait_log["bar_jitter"] = True
+            elif (running and bc and (pb is None or (isinstance(pb, float)
+                    and pb > float(bc["ge"]) + float(bc.get("window", 6))))
+                    and self.matches(st, {k: v for k, v in condition.items() if k != "bar"})):
+                # own29025: the stop met ge 223.79 while running, then the paused frame read the
+                # nearly empty bar as 255.96. A paused reading far past the window is a misread; so is no
+                # reading at all (own29025d u08: Ascalon selected at 264.3, paused bar unreadable).
+                self.wait_log["bar_misread"] = pb
+            elif (running and bc and isinstance(pb, float) and pb < float(bc["ge"])
+                    and step.get("_early_retries", 0) < 2):
+                # own38039: the running read met ge 259.85 but the paused frame read 259.32: the running
+                # reading was ahead. Still before the target, so wait again instead of halting.
+                print(f"  [re-wait] {step.get('id')}: paused bar {pb} < {bc['ge']}, waiting again", flush=True)
+                step["_early_retries"] = step.get("_early_retries", 0) + 1
+                try:
+                    return self.wait_condition(step, condition, selected)
+                finally:
+                    step.pop("_early_retries", None)
             else:
                 reason = reason or "condition changed during pause"
         return st, reason
 
     def select_unit(self, x: int, y: int) -> dict[str, Any]:
+        # A tap on a unit while paused does not open its panel (tested 2026-12-20 on Closure, three
+        # spots), so unpause for a moment. No gap between unpause and the unit tap: that still selects
+        # (also a unit still dropping in right after its deploy) and keeps the 1x stretch to ~0.02 s.
+        # own27014: a unit panel was still open here, so the unit tap landed on that panel's retreat
+        # button (RETREAT_XY 755,285 sits right by a centred unit) and Closure was retreated instead of
+        # selected. Close any open panel before tapping the unit.
+        for _ in range(3):
+            if not self.panel_visible(self.frame()):
+                break
+            self.tap(*CLOSE_PANEL_XY)
+            time.sleep(0.3)
         self.tap(*PAUSE_XY)
-        time.sleep(0.03)
         self.tap(x, y)
         time.sleep(0.08)
         self.tap(*PAUSE_XY)
         time.sleep(0.3)
-        self.game_t += 0.11
+        self.game_t += 0.05
         return self.state()
 
     def do_deploy(self, step: dict[str, Any]) -> tuple[dict[str, Any], bool]:
@@ -570,11 +685,23 @@ class Runner:
             return before, False
 
         for attempt in range(2):
+            # Only shorten the paused opening gestures on the first attempt.
+            # Keep the long card drag at the left edge and the full retry path.
+            quick = (not attempt and step.get("quick_paused") and
+                     before.get("scene") == "battle_paused" and direction != "none")
             if select_first:
                 self.tap(cx, 820)
-                time.sleep(0.25)
-            self.drag(cx, 820, tx, ty, ms=drag_ms)
-            time.sleep(0.28)
+                # own34017c: the (3,0) stone at 238.5 missed twice; the tilted view may still be moving
+                # 0.25 s after the card tap. Steps can ask for a longer settle.
+                time.sleep(int(step.get("select_wait_ms", 250)) / 1000)
+            if quick and cx >= 100:
+                # The short gesture only applies to an explicitly opted-in first
+                # attempt. Preserve the configured full drag for the retry.
+                first_ms = int(step.get("quick_drag_ms", drag_ms))
+                self.drag(cx, 820, tx, ty, ms=first_ms, start_ms=105, end_ms=140)
+            else:
+                self.drag(cx, 820, tx, ty, ms=drag_ms)
+            time.sleep(0.19 if quick else 0.28)
             if direction != "none":
                 dx, dy = {
                     "left": (-230, 0),
@@ -582,8 +709,11 @@ class Runner:
                     "up": (0, -230),
                     "down": (0, 230),
                 }[direction]
-                self.drag(sx, sy, sx + dx, sy + dy, ms=250)
-                time.sleep(0.28)
+                if quick:
+                    self.drag(sx, sy, sx + dx, sy + dy, ms=160, start_ms=75, end_ms=90)
+                else:
+                    self.drag(sx, sy, sx + dx, sy + dy, ms=250)
+                time.sleep(0.22 if quick else 0.28)
             after = self.state()
             if step.get("expect_hand_drop"):
                 # Single-use terrain cards cost zero even when in debt.
@@ -791,6 +921,16 @@ class Runner:
             st, wait_error = self.wait_condition(step, step["when"], selected=True)
             if wait_error == "condition timeout" and step.get("on_timeout") == "unlucky":
                 wait_error = f"unlucky: {step.get('id')} condition timeout"
+            if wait_error == "condition timeout" and step.get("optional") and step.get("on_timeout") != "warn":
+                # An optional selected wait that ran out: close the unit panel so the next step starts
+                # from the plain paused view (s156c, Ethan S2 that was not ready in time).
+                if self.panel_visible(self.frame()):
+                    self.tap(*CLOSE_PANEL_XY)
+                    time.sleep(.3)
+            if wait_error == "condition timeout" and step.get("on_timeout") == "warn" and self.panel_visible(self.frame()):
+                # Act anyway at the time limit (the unit is still selected and the battle paused).
+                print(f"  [warn] {step.get('id')}: condition not met in time, acting anyway", flush=True)
+                wait_error = None
             if wait_error is None:
                 prefix, coords = ("skill", SKILL_XY) if op == "skill" else ("retreat", RETREAT_XY)
                 self.tap(int(step.get(prefix+"_x", coords[0])), int(step.get(prefix+"_y", coords[1])))
@@ -807,6 +947,15 @@ class Runner:
         elif op == "run":
             ms = int(step["ms"])
             speed = float(step.get("speed_mult", 1.0))
+            if "since_id" in step:
+                # A random DP wait may have used some of this segment already.
+                # Keep enough time for the device animation after a late pickup.
+                anchor = next((row for row in reversed(self.log_rows)
+                               if row["id"] == step["since_id"]), None)
+                if anchor is not None:
+                    passed = max(0, round((self.game_t - anchor["game_t"]) * 1000 / speed))
+                    ms = max(int(step.get("min_run_ms", 0)), ms - passed)
+                    self.wait_log = {"since_id": step["since_id"], "adjusted_ms": ms}
             if "sync" in step:
                 from gauge import read_fill
                 sync = step["sync"]
@@ -828,9 +977,37 @@ class Runner:
                     time.sleep(.35)
                     st = self.state()
                     wait_error = "pause delayed, replay timing no longer reliable"
+        elif op == "stone_budget":
+            # Pure observation. Do not advance the battle to fund an optional
+            # stone, especially just before selecting Ethan.
+            from flag_budget import estimate, progress_px
+            frame = self.frame()
+            cond = {key: step[key] for key in ("cost", "bar")}
+            st = self.add_timer(self.state(frame), frame, cond)
+            obs = {key: st.get(key) for key in cond}
+            px = progress_px(frame)
+            self.wait_log = {"condition": cond, "observed": obs, "dp_meter_px": px}
+            if st.get("scene") not in ("battle_running", "battle_paused") or st.get("life") == 0:
+                wait_error = "battle exited during stone check"
+            elif st.get("scene") != "battle_paused" or st.get("life") != 1 or not self.matches(st, cond):
+                wait_error = "skip stone: DP or timing outside window"
+            else:
+                budget = estimate(obs["cost"], obs["bar"], px, followup=step.get("reserve_at"))
+                self.wait_log["flag_budget"] = budget
+                if not budget or not budget["fits"]:
+                    wait_error = "skip stone: reserve DP for Saileach"
         elif op == "until":
             condition = {k: step[k] for k in ("cost", "enemies", "deploy_left", "timer", "bar", "stone_ready") if k in step}
-            st, wait_error = self.wait_condition(step, condition)
+            if "select" in step:
+                # Frame-precise wait (user 2026-12-19): select a unit so the game runs at 0.2x, wait there,
+                # then close the panel. Plain waits stop a median 4.5F late (p90 7.5F); selected ones 1-1.5F.
+                sx, sy = step["select"]
+                st, wait_error = self.wait_condition({**step, "x": sx, "y": sy}, condition, selected=True)
+                if self.panel_visible(self.frame()):
+                    self.tap(*CLOSE_PANEL_XY)
+                    time.sleep(.3)
+            else:
+                st, wait_error = self.wait_condition(step, condition)
             if wait_error == "condition timeout" and step.get("on_timeout") == "warn":
                 # Go on anyway (e.g. retreat even if the enemy was not killed), but say so.
                 wait_error = None
@@ -877,6 +1054,12 @@ class Runner:
             st = self.state()
         elif op == "shot":
             st = self.shot(step.get("name", step["id"]))
+        elif op == "hold":
+            # Stop here with the battle paused so the next operation can be set up by hand, then the
+            # run resumes with --from (user 2026-12-19: stone drop points must come from the tilted
+            # view seen while a card is dragged, not from the front view).
+            st = self.shot(step.get("name", step["id"]))
+            wait_error = f"hold: {step.get('reason', 'set up the next step by hand')}"
         else:
             raise ValueError(f"Unknown op: {op}")
 
@@ -921,7 +1104,9 @@ class Runner:
                 "state": {k: clean.get(k) for k in ("cost", "enemies", "life", "deploy_left", "scene")},
                 "shot": str(self.out_dir / f"{shot_name}.jpg"),
             })
-        if err:
+        if err and op == "stone_budget" and err.startswith("skip stone:"):
+            clean["error"] = err
+        elif err:
             shot_name = f"fail_{step['id']}"
             self.shot(shot_name)
             clean["error"] = err
@@ -969,6 +1154,24 @@ def archive_seven(plan, args, rows):
         json.dumps(entry, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def route_retry_error(step, result, error):
+    """Keep a mid-battle retry separate from a loss during the last action."""
+    if not error or not (step.get("fail_unlucky") or str(error).startswith("unlucky")):
+        return error
+    enemies = result.get("enemies")
+    if (isinstance(enemies, (list, tuple)) and len(enemies) == 2
+            and isinstance(enemies[0], int) and enemies[0] >= 56):
+        return f"possible clear at {step['id']}: {error}"
+    # A leak while Kal'tsit was selected left a black transition frame.
+    # v2loop2.sh re-enters from the contract menu on 'battle exited'.
+    if (result.get("scene") not in ("battle_paused", "battle_running")
+            or result.get("life") == 0 or "battle exited" in str(error)):
+        return f"battle exited at {step['id']} ({result.get('scene')}): {error}"
+    if str(error).startswith("unlucky"):
+        return error
+    return f"unlucky: {step['id']} {error}"
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("plan", type=Path)
@@ -1014,8 +1217,15 @@ def main() -> int:
                     break
                 continue
             res, err = runner.execute_step(step)
+            if err:
+                err = route_retry_error(step, res, err)
+                res["error"] = err
             print(json.dumps(res, ensure_ascii=False), flush=True)
-            if err and step.get("optional") and not str(err).startswith("unlucky"):
+            if not err and step.get("skip_on_success"):
+                # A confirmed early stone consumes its later fallback only.
+                skipped.update(str(x) for x in step["skip_on_success"])
+            if (err and step.get("optional")
+                    and not str(err).startswith(("unlucky", "battle exited", "possible clear"))):
                 # An optional step that cannot be done is dropped, with the steps that depend on it.
                 print(f"SKIP optional {sid}: {err}", file=sys.stderr, flush=True)
                 skipped.update(str(x) for x in step.get("skip_on_fail", []))

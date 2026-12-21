@@ -26,3 +26,6 @@ g28/detectors.py -text
 g28/r50/squad.py -text
 g28/r50/study.py -text
 g28/shoal.py -text
+
+# Trailing tabs represent empty fields in the battle logs.
+own*_timeline.tsv whitespace=-blank-at-eol

@@ -52,7 +52,7 @@ class TimingTests(unittest.TestCase):
 
     def test_seven_attempts(self):
         with TemporaryDirectory() as tmp:
-            args = SimpleNamespace(start=False, retry=True, from_id=None, to_id=None, out=Path(tmp))
+            args = SimpleNamespace(start=False, retry=True, loaded=False, from_id=None, to_id=None, out=Path(tmp))
             plan = dict(name="870-jp-seven-opening", steps=[dict(id="test",ms=100)])
             rows = [dict(id="test",enemies=[22,57])]
             archive_seven({},args,rows)
@@ -136,12 +136,12 @@ class TimingTests(unittest.TestCase):
                 r.state = Mock(return_value=state(6))
                 f = np.zeros((900, 1600, 3), dtype=np.uint8)
                 f[790:865, 893:983] = color
-                r.frame = Mock(side_effect=[np.zeros_like(f), f])
+                r.frame = Mock(side_effect=[np.zeros_like(f), f, f, f])
                 r.drag = Mock()
                 _, ok = r.do_deploy(dict(card_x=938, tx=752, ty=437,
                                          expect_deploy_drop=False, expect_stone_cooldown=True))
                 self.assertEqual(ok, expected)
-                r.drag.assert_called_once()
+                self.assertEqual(r.drag.call_count, 1 if expected else 2)
 
     def test_stone_already_cooling(self):
         r = Runner.__new__(Runner)

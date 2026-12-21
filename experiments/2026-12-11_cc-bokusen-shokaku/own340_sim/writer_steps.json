@@ -1,0 +1,56 @@
+[
+  {
+    "id": "s91_wait_stone15",
+    "op": "until",
+    "bar": {
+      "cycle": 3,
+      "ge": 131.7
+    },
+    "min_ms": 4100,
+    "timeout": 10,
+    "shot": "s91_wait_stone15"
+  },
+  {
+    "id": "s92_stone15",
+    "op": "device",
+    "card_x": 185,
+    "tx": 1423,
+    "ty": 410,
+    "expect_stone_cooldown": true,
+    "optional": true,
+    "shot": "s92_stone15"
+  },
+  {
+    "id": "s93_wait_mantra_s3",
+    "op": "until",
+    "bar": {
+      "cycle": 3,
+      "ge": 133.6
+    },
+    "timeout": 8
+  },
+  {
+    "id": "s94_mantra_s3",
+    "op": "skill",
+    "x": 999,
+    "y": 357,
+    "wait_ready_ms": 2500
+  },
+  {
+    "id": "s95_wait_asc_s2",
+    "op": "until",
+    "bar": {
+      "cycle": 3,
+      "ge": 134.3
+    },
+    "timeout": 6,
+    "shot": "s95_pre_asc"
+  },
+  {
+    "id": "s97_asc_s2",
+    "op": "skill",
+    "x": 996,
+    "y": 286,
+    "wait_ready_ms": 2500
+  }
+]

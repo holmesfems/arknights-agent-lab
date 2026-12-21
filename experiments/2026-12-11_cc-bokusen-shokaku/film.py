@@ -8,6 +8,7 @@ import sys
 import time
 
 import cv2
+from finish_watch import is_deep, record_finish
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -19,6 +20,8 @@ def main():
     parser.add_argument("plan", type=Path)
     parser.add_argument("--fps", type=int, default=30)
     parser.add_argument("--lead", type=float, default=2)
+    parser.add_argument("--record-finish", action="store_true",
+                        help="keep recording a potential clear through the manual handoff")
     args, rest = parser.parse_known_args()
     if not args.name.replace("-", "").isalnum():
         parser.error("use a unique alphanumeric run name")
@@ -30,6 +33,7 @@ def main():
     (out / "arguments.json").write_text(json.dumps(rest))
     stop = out / "stop"
     movie = out / "battle.mp4"
+    deep = False
     py = [sys.executable, "-X", "utf8"]
     with (out / "record.log").open("w", encoding="utf8") as log:
         t0 = time.perf_counter()
@@ -81,6 +85,7 @@ def main():
                             continue
                         if not isinstance(row, dict) or "id" not in row:
                             continue
+                        deep = deep or is_deep(row)
                         row["wall_s"] = round(time.perf_counter() - t0, 3)
                         print(
                             json.dumps(row, ensure_ascii=False), file=index, flush=True
@@ -93,7 +98,10 @@ def main():
                             row.get("error", ""),
                             flush=True,
                         )
-            time.sleep(2)
+            if args.record_finish and deep:
+                record_finish(out, rec, t0)
+            else:
+                time.sleep(2)
         finally:
             stop.touch()
             rec.wait(timeout=45)
