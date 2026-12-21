@@ -1,0 +1,2617 @@
+{
+ "name": "v2_full",
+ "steps": [
+  {
+   "id": "s00_start",
+   "op": "shot",
+   "name": "s00_start",
+   "expect": {
+    "deploy_left": 5
+   }
+  },
+  {
+   "id": "s01_closure",
+   "op": "deploy",
+   "quick_paused": true,
+   "card_x": 1375,
+   "tx": 645,
+   "ty": 300,
+   "dir": "right",
+   "card": "closure",
+   "quick_drag_ms": 340
+  },
+  {
+   "id": "s02_center",
+   "op": "device",
+   "card_x": 55,
+   "tx": 830,
+   "ty": 371
+  },
+  {
+   "id": "s03_closure_s2",
+   "op": "skill",
+   "x": 566,
+   "y": 272,
+   "wait_ready_ms": 2000
+  },
+  {
+   "id": "s04_dp_clos",
+   "op": "until",
+   "cost": 7,
+   "timeout": 4
+  },
+  {
+   "id": "s05_silverash",
+   "op": "deploy",
+   "quick_paused": true,
+   "card_x": 800,
+   "tx": 745,
+   "ty": 302,
+   "dir": "down",
+   "card": "sa",
+   "quick_drag_ms": 340
+  },
+  {
+   "id": "s06_ines1",
+   "op": "deploy",
+   "quick_paused": true,
+   "card_x": 67,
+   "tx": 1423,
+   "ty": 410,
+   "dir": "down",
+   "card": "ines"
+  },
+  {
+   "id": "s07_silverash_s3",
+   "op": "skill",
+   "x": 673,
+   "y": 286,
+   "wait_ready_ms": 2500
+  },
+  {
+   "id": "s08_dp_sa",
+   "op": "until",
+   "cost": 11,
+   "timeout": 4
+  },
+  {
+   "id": "s09_texas1",
+   "op": "deploy",
+   "quick_paused": true,
+   "card_x": 733,
+   "tx": 831,
+   "ty": 454,
+   "dir": "right",
+   "card": "texas",
+   "quick_drag_ms": 340
+  },
+  {
+   "id": "s10_texas1_s2",
+   "op": "skill",
+   "x": 775,
+   "y": 463,
+   "wait_ready_ms": 2000
+  },
+  {
+   "id": "s11_wait_kal",
+   "op": "until",
+   "cost": 13,
+   "deploy_left": 2,
+   "timeout": 5
+  },
+  {
+   "id": "s12_kaltsit1",
+   "op": "deploy",
+   "quick_paused": true,
+   "card_x": 1000,
+   "tx": 839,
+   "ty": 285,
+   "dir": "down",
+   "card": "kal",
+   "quick_drag_ms": 340
+  },
+  {
+   "id": "s13a_wait_clos_tick",
+   "op": "until",
+   "cost": 5,
+   "timeout": 1.5,
+   "retry_held_pause": true,
+   "note": "920 stones: own58013: unpause was dropped at 3.77 s. Repeat this wait only once when the battle never left a confirmed pause with life 1, always the same DP. Resume check succeeded on own58013b."
+  },
+  {
+   "id": "s15_saileach1",
+   "op": "deploy",
+   "quick_paused": true,
+   "card_x": 333,
+   "tx": 750,
+   "ty": 378,
+   "dir": "down",
+   "select_first": true,
+   "card": "sail",
+   "quick_drag_ms": 340
+  },
+  {
+   "id": "s13_texas1_ret",
+   "op": "retreat",
+   "x": 775,
+   "y": 463
+  },
+  {
+   "id": "s16_wait_chil",
+   "op": "until",
+   "cost": 3,
+   "timeout": 4
+  },
+  {
+   "id": "s17_chilchuck1",
+   "op": "deploy",
+   "quick_paused": true,
+   "card_x": 218,
+   "tx": 831,
+   "ty": 454,
+   "dir": "right",
+   "card": "chil",
+   "quick_drag_ms": 340
+  },
+  {
+   "id": "s17b_charge_flag",
+   "op": "run",
+   "ms": 800,
+   "note": "Charge at 1x for the first 0.73 s. In 228 filmed starts the remaining selected wait used at least 0.888 game s. Select and fire on READY as before. Codex 920: 214 measured openings still waited 0.66-1.04 s at 0.2x before S3. Advance another 70 ms at 1x, then select and confirm READY as before."
+  },
+  {
+   "id": "s18_saileach1_s3",
+   "op": "skill",
+   "x": 667,
+   "y": 371,
+   "wait_ready_ms": 4000,
+   "note": "User 2026-12-20: 667,371 sat on the bottom-right edge of Kal'tsit's tile; moved up-left to the tile centre 640,345."
+  },
+  {
+   "id": "s19_wait_knife1",
+   "op": "until",
+   "cost": 15,
+   "timeout": 5
+  },
+  {
+   "id": "s20_knife1",
+   "op": "device",
+   "card_x": 1382,
+   "tx": 428,
+   "ty": 565,
+   "expect_cost_drop": true,
+   "card": "knife",
+   "fail_unlucky": true,
+   "note": "own39013: the knife drag at 5.2 s did not take (DP 16, card 20 with the debt mark); retry the battle."
+  },
+  {
+   "id": "s21_wait_17",
+   "op": "until",
+   "note": "In 209 recorded openings, DP 7.35-8.10 s + 13 matched the 17.6 s reading. Confirm any low value twice and once more while paused.",
+   "bar": {
+    "cycle": 0,
+    "ge": 17.5
+   },
+   "timeout": 25,
+   "fast_until_bar": 16.3,
+   "early_dp_cut": {
+    "from": 7.35,
+    "to": 8.1,
+    "min_cost": 6
+   }
+  },
+  {
+   "id": "s21b_chil_cut",
+   "op": "until",
+   "cost": 19,
+   "timeout": 0.15,
+   "on_timeout": "unlucky",
+   "note": "Gemini 2026-12-19 (96 own-squad runs, tmp/cc/chil_gacha.csv): DP<=18 at 17.6 s passed 26 s in 0/54 runs"
+  },
+  {
+   "id": "s22_sail1_ret",
+   "op": "retreat",
+   "x": 667,
+   "y": 371,
+   "note": "User 2026-12-20: 667,371 sat on the bottom-right edge of Kal'tsit's tile; moved up-left to the tile centre 640,345."
+  },
+  {
+   "id": "s23_wait_trag_dp",
+   "op": "until",
+   "cost": 25,
+   "timeout": 2.0,
+   "on_timeout": "unlucky",
+   "note": "User 2026-12-19: Tragodia also goes down with a +8 first pickup; retry only if it cannot within 2 s"
+  },
+  {
+   "id": "s24_tragodia",
+   "op": "deploy",
+   "quick_paused": true,
+   "card_x": 1544,
+   "tx": 944,
+   "ty": 356,
+   "dir": "right",
+   "card": "trag",
+   "fail_unlucky": true,
+   "note": "User 2026-12-19 (own Closure squad): only a failed first Tragodia deploy is retried.",
+   "quick_drag_ms": 340
+  },
+  {
+   "id": "s25_wait_chil_dp",
+   "op": "until",
+   "cost": 14,
+   "timeout": 5
+  },
+  {
+   "id": "s25b_chil_cut",
+   "op": "until",
+   "cost": 17,
+   "timeout": 0.4,
+   "on_timeout": "unlucky",
+   "note": "User 2026-12-20: require 17 at 19 s. All 85 completed DP 16 attempts with the stone 1 fallback skipped the first stone and none passed the 60 s stamp. Codex lower: own54007: DP14 at 18.78, rose to DP22 during the last capture at 18.97 (0.184 s) but the 0.15 s check already expired. Give the final coin two more reads, retaining the user-approved DP 17 threshold."
+  },
+  {
+   "id": "s26_chil1_ret",
+   "op": "retreat",
+   "x": 775,
+   "y": 463
+  },
+  {
+   "id": "s27_wait_mtn_dp",
+   "op": "until",
+   "cost": 15,
+   "timeout": 4,
+   "note": "山字 right after Chilchuck retreats while DP is just enough (debt after it, so no contract surplus loss). own03 kept 27 DP to 25.4 s and lost 14 to the surplus rule."
+  },
+  {
+   "id": "s28_mountain",
+   "op": "device",
+   "card_x": 1544,
+   "tx": 750,
+   "ty": 378,
+   "expect_cost_drop": true,
+   "card": "mountain"
+  },
+  {
+   "id": "s29_kal1_s2",
+   "op": "skill",
+   "x": 781,
+   "y": 272,
+   "wait_ready_ms": 3000
+  },
+  {
+   "id": "s30_wait_wang",
+   "op": "until",
+   "bar": {
+    "cycle": 1,
+    "ge": 25.2
+   },
+   "cost": 6,
+   "timeout": 7,
+   "on_timeout": "unlucky",
+   "note": "own squad: Wang alone (11, floor -5); stone 1 waits for its own DP after",
+   "fast_until_bar": 24.0
+  },
+  {
+   "id": "s31_wang",
+   "op": "deploy",
+   "card_x": 218,
+   "tx": 640,
+   "ty": 379,
+   "dir": "right",
+   "card": "wang"
+  },
+  {
+   "id": "s31b_wait_stone1_dp",
+   "op": "until",
+   "cost": -3,
+   "timeout": 0.15,
+   "note": "Codex 2026-12-19 (OWN340_SIM.md, relaxed Chilchuck cut): DP >= -3 right after Wang -> stone 1 as before; otherwise skip only stone 1 (no waiting: own104 had an enemy on (9,4) at 26.75)",
+   "optional": true,
+   "skip_on_fail": [
+    "s32_stone1"
+   ]
+  },
+  {
+   "id": "s32_stone1",
+   "op": "device",
+   "card_x": 73,
+   "tx": 1405,
+   "ty": 520,
+   "select_first": true,
+   "expect_stone_cooldown": true
+  },
+  {
+   "id": "s33a_wait_kal_ret",
+   "op": "until",
+   "bar": {
+    "cycle": 1,
+    "ge": 29.2
+   },
+   "timeout": 10
+  },
+  {
+   "id": "s35_kal1_ret",
+   "op": "retreat",
+   "x": 781,
+   "y": 272
+  },
+  {
+   "id": "s36_wait_mantra_dp",
+   "op": "until",
+   "cost": 6,
+   "timeout": 6,
+   "note": "Mantra shows 11 after Silver Ash swap even at P6 (own02)"
+  },
+  {
+   "id": "s37_mantra1",
+   "op": "deploy",
+   "card_x": 467,
+   "tx": 1047,
+   "ty": 348,
+   "dir": "right",
+   "card": "mantra"
+  },
+  {
+   "id": "s33_wait_stone2",
+   "op": "until",
+   "enemies": 2,
+   "bar": {
+    "cycle": 1,
+    "ge": 29.65
+   },
+   "timeout": 12,
+   "stone_ready": {
+    "card_x": 80
+   },
+   "note": "own squad: stone 1 may be ~1 s late, so also wait for its cooldown"
+  },
+  {
+   "id": "s33b_wait_stone2_dp",
+   "op": "until",
+   "cost": -3,
+   "timeout": 2.0,
+   "on_timeout": "unlucky",
+   "note": "Codex 2026-12-19 (OWN340_SIM.md, relaxed Chilchuck cut): stone 2 must be affordable (DP16 rescue runs sat at exactly -3 in the sim)"
+  },
+  {
+   "id": "s34_stone2",
+   "op": "device",
+   "card_x": 73,
+   "tx": 1423,
+   "ty": 410,
+   "expect_stone_cooldown": true
+  },
+  {
+   "id": "s38_wait_clos_ret",
+   "op": "until",
+   "bar": {
+    "cycle": 1,
+    "ge": 30.9
+   },
+   "timeout": 6
+  },
+  {
+   "id": "s39_clos1_ret",
+   "op": "retreat",
+   "x": 566,
+   "y": 272
+  },
+  {
+   "id": "s40_wait_ines2",
+   "op": "until",
+   "bar": {
+    "cycle": 1,
+    "ge": 32.8
+   },
+   "cost": 10,
+   "timeout": 10
+  },
+  {
+   "id": "s41_ines2",
+   "op": "deploy",
+   "card_x": 200,
+   "tx": 1183,
+   "ty": 519,
+   "dir": "left",
+   "card": "ines"
+  },
+  {
+   "id": "s42_wait_trag_s3",
+   "op": "until",
+   "bar": {
+    "cycle": 1,
+    "ge": 34.6
+   },
+   "timeout": 6
+  },
+  {
+   "id": "s43_trag_s3",
+   "op": "skill",
+   "x": 889,
+   "y": 357,
+   "wait_ready_ms": 2000
+  },
+  {
+   "id": "s44_wait_stone3",
+   "op": "until",
+   "bar": {
+    "cycle": 1,
+    "ge": 36.4
+   },
+   "cost": 3,
+   "timeout": 6
+  },
+  {
+   "id": "s45_stone3",
+   "op": "device",
+   "card_x": 73,
+   "tx": 1423,
+   "ty": 410,
+   "expect_stone_cooldown": true
+  },
+  {
+   "id": "s46_wait_mantra_s3",
+   "op": "until",
+   "bar": {
+    "cycle": 1,
+    "ge": 38.8
+   },
+   "timeout": 6
+  },
+  {
+   "id": "s47_mantra_s3",
+   "op": "skill",
+   "x": 999,
+   "y": 357,
+   "wait_ready_ms": 2000
+  },
+  {
+   "id": "s48_ines2_ret",
+   "op": "retreat",
+   "x": 1126,
+   "y": 560
+  },
+  {
+   "id": "s49_wait_bag_dp",
+   "op": "until",
+   "cost": 6,
+   "timeout": 6
+  },
+  {
+   "id": "s50_bagpipe",
+   "op": "deploy",
+   "card_x": 333,
+   "tx": 1423,
+   "ty": 410,
+   "swipe_x": 1346,
+   "swipe_y": 463,
+   "dir": "up",
+   "card": "bag",
+   "fail_unlucky": true,
+   "note": "2026-12-20 own32007: both drags missed at 38.7 s (DP 8, card found at 322); second miss after own1824 (1 in ~90). Retry instead of stopping. User 2026-12-20: missed in own42005. 3/163 runs failed and 8 needed a 2nd drag, while the mid Texas on the same drop point (with select_first) failed 0/52: tap the card first and let the tilted view settle 0.6 s.",
+   "select_first": true,
+   "select_wait_ms": 600
+  },
+  {
+   "id": "s51_wait_stone4",
+   "op": "until",
+   "bar": {
+    "cycle": 1,
+    "ge": 40.7
+   },
+   "cost": -3,
+   "timeout": 8
+  },
+  {
+   "id": "s52_stone4",
+   "op": "device",
+   "card_x": 73,
+   "tx": 1258,
+   "ty": 332,
+   "expect_stone_cooldown": true
+  },
+  {
+   "id": "s53_wait_stone4_ret",
+   "op": "until",
+   "bar": {
+    "cycle": 1,
+    "ge": 42.5
+   },
+   "timeout": 6
+  },
+  {
+   "id": "s54_stone4_ret",
+   "op": "withdraw_token",
+   "x": 1221,
+   "y": 357
+  },
+  {
+   "id": "s55_wait_stone5",
+   "op": "until",
+   "bar": {
+    "cycle": 1,
+    "ge": 45.0
+   },
+   "cost": -3,
+   "timeout": 8
+  },
+  {
+   "id": "s56_stone5",
+   "op": "device",
+   "card_x": 73,
+   "tx": 1258,
+   "ty": 332,
+   "expect_stone_cooldown": true
+  },
+  {
+   "id": "s57_wait_stone6",
+   "op": "until",
+   "bar": {
+    "cycle": 1,
+    "ge": 49.1
+   },
+   "min_ms": 4100,
+   "cost": -3,
+   "timeout": 8
+  },
+  {
+   "id": "s58_stone6",
+   "op": "device",
+   "card_x": 73,
+   "tx": 495,
+   "ty": 265,
+   "expect_stone_cooldown": true
+  },
+  {
+   "id": "s59_wait_stone7",
+   "op": "until",
+   "bar": {
+    "cycle": 1,
+    "ge": 53.2
+   },
+   "min_ms": 4100,
+   "cost": -3,
+   "timeout": 8
+  },
+  {
+   "id": "s60_stone7",
+   "op": "device",
+   "card_x": 73,
+   "tx": 1125,
+   "ty": 285,
+   "select_first": true,
+   "expect_stone_cooldown": true
+  },
+  {
+   "id": "s61_wait_stone8",
+   "op": "until",
+   "bar": {
+    "cycle": 1,
+    "ge": 57.3
+   },
+   "min_ms": 4100,
+   "cost": -3,
+   "timeout": 8,
+   "expect": {
+    "deploy_left": 0,
+    "unlucky_deploy": true
+   }
+  },
+  {
+   "id": "s62_stone8",
+   "op": "device",
+   "card_x": 73,
+   "tx": 831,
+   "ty": 454,
+   "expect_stone_cooldown": true
+  },
+  {
+   "id": "s63_bagpipe_ret",
+   "op": "retreat",
+   "x": 1346,
+   "y": 463
+  },
+  {
+   "id": "s64_wait_sa_ret",
+   "op": "until",
+   "bar": {
+    "cycle": 1,
+    "ge": 59.45
+   },
+   "timeout": 6
+  },
+  {
+   "id": "s66_sa_ret",
+   "op": "retreat",
+   "x": 673,
+   "y": 286
+  },
+  {
+   "id": "s67_pass_stamp",
+   "op": "run",
+   "ms": 2700,
+   "expect": {
+    "mountain_32": true
+   },
+   "shot": "s67_stamp"
+  },
+  {
+   "id": "s68_wait_chil2",
+   "op": "until",
+   "bar": {
+    "cycle": 2,
+    "ge": 62.9
+   },
+   "timeout": 8
+  },
+  {
+   "id": "s69_chil2",
+   "op": "deploy",
+   "card_x": 467,
+   "tx": 1205,
+   "ty": 195,
+   "swipe_x": 1201,
+   "swipe_y": 205,
+   "dir": "left",
+   "select_first": true,
+   "card": "chil"
+  },
+  {
+   "id": "s70_wait_ascalon",
+   "op": "until",
+   "bar": {
+    "cycle": 2,
+    "ge": 71.79,
+    "window": 2.71
+   },
+   "cost": 15,
+   "timeout": 8.2,
+   "on_timeout": "unlucky",
+   "fast_until_bar": 70.3,
+   "note": "Codex 920: Require DP15 by 74.5. All 11 deployments at 75.69 or later missed Ethan S2, including 7 trials with the longer READY wait. Four had cages on (5,0). Keep the 72 to 73.78 s pickups. Codex lower: 900 own54006 trial: the previous DP14/15 starts at 71.79..72.00 made it to the 238s Kal retreat in 11/20 vs 5/29 at 71.59..71.72. Target a 71.93 pause, retain DP 15 and last valid 74.50."
+  },
+  {
+   "id": "s71_ascalon",
+   "op": "deploy",
+   "card_x": 1236,
+   "tx": 1020,
+   "ty": 285,
+   "swipe_x": 996,
+   "swipe_y": 286,
+   "dir": "down",
+   "select_first": true,
+   "card": "ascalon"
+  },
+  {
+   "id": "s72_wait_asc_s2",
+   "op": "until",
+   "bar": {
+    "cycle": 2,
+    "ge": 76.1
+   },
+   "timeout": 10
+  },
+  {
+   "id": "s73_asc_s2",
+   "op": "skill",
+   "x": 996,
+   "y": 286,
+   "wait_ready_ms": 5900,
+   "fail_unlucky": true,
+   "note": "Keep the READY margin for the 73 s pickup and retain the 136.25 Chilchuck retreat. See s70. Codex lower: Allow for the later deploy when selected at 0.2x. Cast as soon as ready after the existing 76.1s threshold."
+  },
+  {
+   "id": "s74a_wait_98",
+   "op": "until",
+   "bar": {
+    "cycle": 2,
+    "ge": 98.4
+   },
+   "timeout": 30,
+   "fast_until_bar": 97.2
+  },
+  {
+   "id": "s74b_wait_knife_dp",
+   "op": "until",
+   "cost": 15,
+   "timeout": 1.95,
+   "note": "Allow Chilchuck's extra DP at 99.8-99.95 on short runs. Continue immediately when DP is already sufficient.",
+   "on_timeout": "unlucky"
+  },
+  {
+   "id": "s75_knife2",
+   "op": "device",
+   "card_x": 1382,
+   "tx": 420,
+   "ty": 665,
+   "expect_cost_drop": true,
+   "card": "knife",
+   "drag_ms": 600,
+   "note": "Codex lower: own55004 missed both paused drags without spending DP. Restore the longer gesture for this knife only. Same target, timing and DP check."
+  },
+  {
+   "id": "s76_to_101",
+   "op": "run",
+   "ms": 2700,
+   "since_id": "s74a_wait_98",
+   "min_run_ms": 1300
+  },
+  {
+   "id": "s76b_stone_dp",
+   "op": "until",
+   "cost": -3,
+   "timeout": 0.55,
+   "on_timeout": "unlucky"
+  },
+  {
+   "id": "s77_stone9",
+   "op": "device",
+   "card_x": 218,
+   "tx": 1423,
+   "ty": 410,
+   "expect_stone_cooldown": true
+  },
+  {
+   "id": "s78_fortune",
+   "op": "device",
+   "card_x": 73,
+   "tx": 1015,
+   "ty": 215,
+   "select_first": true,
+   "expect_hand_drop": true
+  },
+  {
+   "id": "s79_wait_stone10",
+   "op": "until",
+   "bar": {
+    "cycle": 3,
+    "ge": 105.3
+   },
+   "min_ms": 4150,
+   "cost": -3,
+   "timeout": 10
+  },
+  {
+   "id": "s80_stone10",
+   "op": "device",
+   "card_x": 185,
+   "tx": 1270,
+   "ty": 425,
+   "expect_stone_cooldown": true
+  },
+  {
+   "id": "s81_wait_stone11",
+   "op": "until",
+   "bar": {
+    "cycle": 3,
+    "ge": 109.75
+   },
+   "min_ms": 4150,
+   "cost": -3,
+   "timeout": 10
+  },
+  {
+   "id": "s82_stone11",
+   "op": "device",
+   "card_x": 185,
+   "tx": 1405,
+   "ty": 520,
+   "select_first": true,
+   "expect_stone_cooldown": true
+  },
+  {
+   "id": "s83_wait_trag_s3",
+   "op": "until",
+   "bar": {
+    "cycle": 3,
+    "ge": 111.3
+   },
+   "timeout": 8
+  },
+  {
+   "id": "s84_trag_s3",
+   "op": "skill",
+   "x": 889,
+   "y": 357,
+   "wait_ready_ms": 2500
+  },
+  {
+   "id": "s85_wait_stone12",
+   "op": "until",
+   "bar": {
+    "cycle": 3,
+    "ge": 114.2
+   },
+   "cost": -3,
+   "timeout": 10,
+   "stone_ready": {
+    "card_x": 185
+   }
+  },
+  {
+   "id": "s86_stone12",
+   "op": "device",
+   "card_x": 185,
+   "tx": 495,
+   "ty": 430,
+   "select_first": true,
+   "expect_stone_cooldown": true
+  },
+  {
+   "id": "s87_wait_118",
+   "op": "until",
+   "bar": {
+    "cycle": 3,
+    "ge": 118.2
+   },
+   "min_ms": 4150,
+   "timeout": 10
+  },
+  {
+   "id": "s88_stone13",
+   "op": "device",
+   "card_x": 185,
+   "tx": 1125,
+   "ty": 285,
+   "select_first": true,
+   "expect_stone_cooldown": true,
+   "optional": true
+  },
+  {
+   "id": "s88b_stone13_alt",
+   "op": "device",
+   "card_x": 185,
+   "tx": 1133,
+   "ty": 368,
+   "select_first": true,
+   "expect_stone_cooldown": true,
+   "optional": true,
+   "shot": "s88b_stone13_alt"
+  },
+  {
+   "id": "s89_wait_stone14",
+   "op": "until",
+   "bar": {
+    "cycle": 3,
+    "ge": 125.6
+   },
+   "timeout": 12,
+   "shot": "s89_at_stone14",
+   "fast_until_bar": 124.4
+  },
+  {
+   "id": "s90_stone14",
+   "op": "device",
+   "card_x": 185,
+   "tx": 1423,
+   "ty": 410,
+   "expect_stone_cooldown": true,
+   "select_first": true,
+   "select_wait_ms": 600,
+   "drag_ms": 600,
+   "find_ready_stone": true,
+   "note": "920 stones: own59027: paused at 125.69 with DP8 and a green tile. Two short drags failed. Use the selected card and the settled tilted view as in stone 15."
+  },
+  {
+   "id": "s91_wait_stone15",
+   "op": "until",
+   "bar": {
+    "cycle": 3,
+    "ge": 129.4
+   },
+   "min_ms": 3300,
+   "timeout": 10,
+   "note": "User 2026-12-20: stone 15 only passed the 141 s 挟潮 when its wait stopped at bar 129.94 (9/21); 129.80 (0/4) and 129.87 (0/10) never passed. Approach normally, then a selected slow wait lands on 129.94. own26016: min_ms 4100 pushed the plain wait itself to 129.94 and the slow wait then read 130.0; min_ms cut to 3300 so the approach stops near 129.4 (stone 14 at ~125.8 + 4 s cooldown is still covered by the 129.92 slow wait)."
+  },
+  {
+   "id": "s91b_wait_stone15_slow",
+   "op": "until",
+   "bar": {
+    "cycle": 3,
+    "ge": 129.92
+   },
+   "select": [
+    999,
+    357
+   ],
+   "timeout": 5,
+   "note": "Frame-precise: Mantra selected (0.2x), stops ~1F late -> bar 129.94 like the passing runs."
+  },
+  {
+   "id": "s92_stone15",
+   "op": "device",
+   "card_x": 185,
+   "tx": 1423,
+   "ty": 410,
+   "expect_stone_cooldown": true,
+   "optional": true,
+   "shot": "s92_stone15",
+   "select_first": true,
+   "find_ready_stone": true
+  },
+  {
+   "id": "s92b_wait_stone15_alt",
+   "op": "until",
+   "bar": {
+    "cycle": 3,
+    "ge": 130.0
+   },
+   "timeout": 3
+  },
+  {
+   "id": "s92c_stone15_alt",
+   "op": "device",
+   "card_x": 185,
+   "tx": 1423,
+   "ty": 410,
+   "expect_stone_cooldown": true,
+   "optional": true,
+   "shot": "s92c_stone15_alt"
+  },
+  {
+   "id": "s93_wait_mantra_s3",
+   "op": "until",
+   "bar": {
+    "cycle": 3,
+    "ge": 133.6
+   },
+   "timeout": 8
+  },
+  {
+   "id": "s94_mantra_s3",
+   "op": "skill",
+   "x": 999,
+   "y": 357,
+   "wait_ready_ms": 2500
+  },
+  {
+   "id": "s95_wait_stone16",
+   "op": "until",
+   "bar": {
+    "cycle": 3,
+    "ge": 133.95
+   },
+   "timeout": 6,
+   "stone_ready": {
+    "card_x": 185
+   },
+   "note": "User 2026-12-20: with stone 15 at 129.94, stone 16 passed 5/7 when its wait stopped at 134.32 (134.39: 2/8, 134.45: 2/6). Approach normally (stone ready), then a selected slow wait lands on 134.32."
+  },
+  {
+   "id": "s95b_wait_stone16_slow",
+   "op": "until",
+   "bar": {
+    "cycle": 3,
+    "ge": 134.3
+   },
+   "select": [
+    999,
+    357
+   ],
+   "timeout": 4,
+   "note": "Frame-precise: Mantra selected (0.2x), stops ~1F late -> bar 134.32 like the passing runs."
+  },
+  {
+   "id": "s96_stone16",
+   "op": "device",
+   "card_x": 185,
+   "tx": 1423,
+   "ty": 410,
+   "expect_stone_cooldown": true,
+   "select_first": true,
+   "find_ready_stone": true
+  },
+  {
+   "id": "s97_asc_s2",
+   "op": "skill",
+   "x": 996,
+   "y": 286,
+   "wait_ready_ms": 2500
+  },
+  {
+   "id": "s98_wait_chil2_sel",
+   "op": "until",
+   "bar": {
+    "cycle": 3,
+    "ge": 135.4
+   },
+   "timeout": 6
+  },
+  {
+   "id": "s98b_close_popup",
+   "op": "tap",
+   "x": 1550,
+   "y": 222
+  },
+  {
+   "id": "s99_chil2_ret",
+   "op": "retreat",
+   "x": 1140,
+   "y": 210,
+   "when": {
+    "bar": {
+     "cycle": 3,
+     "ge": 136.25
+    }
+   },
+   "stable_frames": 1,
+   "shot": "s99_chil2_ret"
+  },
+  {
+   "id": "s100_close_popup",
+   "op": "tap",
+   "x": 1550,
+   "y": 222
+  },
+  {
+   "id": "s101_wait_ines3_dp",
+   "op": "until",
+   "cost": 8,
+   "timeout": 5,
+   "on_timeout": "unlucky",
+   "note": "Chilchuck's 2nd refund at 136.3 varies (+10/+13 in good runs, +6 in own1928, where DP never reached 8): retry."
+  },
+  {
+   "id": "s102_ines3",
+   "op": "deploy",
+   "card_x": 364,
+   "tx": 1205,
+   "ty": 195,
+   "swipe_x": 1201,
+   "swipe_y": 205,
+   "dir": "left",
+   "select_first": true,
+   "shot": "s102_ines3",
+   "card": "ines"
+  },
+  {
+   "id": "s103_ines3_ret",
+   "op": "retreat",
+   "x": 1140,
+   "y": 210,
+   "when": {
+    "bar": {
+     "cycle": 3,
+     "ge": 138.0
+    }
+   },
+   "stable_frames": 1,
+   "shot": "s103_ines3_ret"
+  },
+  {
+   "id": "s104_pass_140",
+   "op": "run",
+   "ms": 2250,
+   "shot": "s104_at_140"
+  },
+  {
+   "id": "s105_wait_tex2_dp",
+   "op": "until",
+   "cost": 11,
+   "timeout": 6,
+   "on_timeout": "unlucky",
+   "note": "920 stones: own57010 DP10 at 146 s, 22/57. After the existing 6s wait the writer is through and the required 141 s stone window has expired. Retry instead of halting."
+  },
+  {
+   "id": "s106_texas2",
+   "op": "deploy",
+   "card_x": 945,
+   "tx": 1423,
+   "ty": 410,
+   "swipe_x": 1346,
+   "swipe_y": 463,
+   "dir": "up",
+   "shot": "s106_texas2",
+   "card": "texas"
+  },
+  {
+   "id": "s108_wait_tex2_s2",
+   "op": "until",
+   "enemies": 23,
+   "timeout": 2.0,
+   "shot": "s108_writer_dead",
+   "note": "Wait for the 3rd 挟潮・来 to die (kill count 23) before Texas S2. Successes: v2ab01 141.18, v2ac03 141.39. If it does not die in 2 s it never does in time (v2aa02/ad01/ae02) -> RNG retry (user 2026-12-19).",
+   "on_timeout": "unlucky"
+  },
+  {
+   "id": "s106b_wait_stone17_dp",
+   "op": "until",
+   "cost": -3,
+   "timeout": 0.15,
+   "optional": true,
+   "skip_on_fail": [
+    "s107_stone17"
+   ]
+  },
+  {
+   "id": "s107_stone17",
+   "op": "device",
+   "card_x": 185,
+   "tx": 585,
+   "ty": 270,
+   "select_first": true,
+   "expect_stone_cooldown": true,
+   "shot": "s107_stone17",
+   "optional": true,
+   "find_ready_stone": true,
+   "note": "Moved after the 挟潮 kill: in v2aa02/v2ad01/v2y01 the stone at 140.3 went down and the 挟潮 survived; in v2ab01/v2ac03 it was skipped (DP) and the 挟潮 died by 141.4. User 2026-12-20: the stone right after the mid Texas (141.7 s) moves to (8,0) (was 585,270). 1300,200 is an estimate; hold s106h checks it. own34017: user picked the tile above the blue X tile (tilted 1220,232) -> 1228,172 placed (DP -2 -> -4). User 2026-12-20 (OK): back to 585,270. With both new top-row stones placed only 1/7 runs passed 238 s, vs 5/5 when one was missing."
+  },
+  {
+   "id": "s109_texas2_s2",
+   "op": "skill",
+   "x": 1346,
+   "y": 463,
+   "wait_ready_ms": 2500,
+   "shot": "s109_texas2_s2"
+  },
+  {
+   "id": "s109b_wait_tex2_dp",
+   "op": "run",
+   "ms": 1100,
+   "note": "Texas S2 +12 DP arrives late; v2aa02 lost it by retreating 0.4 s after S2."
+  },
+  {
+   "id": "s110_wait_142",
+   "op": "until",
+   "bar": {
+    "cycle": 4,
+    "ge": 142.6
+   },
+   "timeout": 6
+  },
+  {
+   "id": "s111_texas2_ret",
+   "op": "retreat",
+   "x": 1346,
+   "y": 463
+  },
+  {
+   "id": "s112_wait_ethan_dp",
+   "op": "until",
+   "cost": 12,
+   "timeout": 5,
+   "shot": "s112_at_142_6"
+  },
+  {
+   "id": "s113_ethan",
+   "op": "deploy",
+   "card_x": 1091,
+   "tx": 932,
+   "ty": 226,
+   "swipe_x": 888,
+   "swipe_y": 205,
+   "dir": "right",
+   "select_first": true,
+   "shot": "s113_ethan",
+   "card": "ethan",
+   "select_wait_ms": 600,
+   "drag_ms": 600,
+   "fail_unlucky": true,
+   "note": "Codex 920: own49050: tile (5,0) was covered by a cage at 142.6 and still unavailable at 144.3 despite full DP and a free slot. It opened by 151.65, too late to catch the fish. Use full gestures, then retry the battle if both drops fail."
+  },
+  {
+   "id": "s114_wait_stone18",
+   "op": "until",
+   "bar": {
+    "cycle": 4,
+    "ge": 144.3
+   },
+   "timeout": 8,
+   "shot": "s114_pre_stone18"
+  },
+  {
+   "id": "s114b_wait_stone18_ready",
+   "op": "until",
+   "stone_ready": {
+    "card_x": 185
+   },
+   "timeout": 2.3,
+   "on_timeout": "warn",
+   "note": "User 2026-12-20: Ethan deploy -> stone follow-up. Stone 18 failed 17/20 runs because the card was still cooling (own34005: 0.9 s left at 143.8, stone 17 ~139.7). Wait for the card, at most 1.5 s. Codex lower: own54003: late stone 17 left 3.81 s of the 4 s cooldown elapsed at the 1.5 s timeout. Allow up to 2.3 s for a ready card and keep the 157.35 s withdrawal gate."
+  },
+  {
+   "id": "s115_stone18",
+   "op": "device",
+   "card_x": 185,
+   "tx": 1015,
+   "ty": 225,
+   "select_first": true,
+   "expect_stone_cooldown": true,
+   "shot": "s115_seg4_end",
+   "find_ready_stone": true,
+   "optional": true
+  },
+  {
+   "id": "s116_wait_mantra_ret",
+   "op": "until",
+   "bar": {
+    "cycle": 4,
+    "ge": 157.35
+   },
+   "timeout": 16,
+   "shot": "s116_pre_mantra_ret",
+   "fast_until_bar": 156.15
+  },
+  {
+   "id": "s117_mantra_ret",
+   "op": "retreat",
+   "x": 999,
+   "y": 357,
+   "shot": "s117_mantra_ret"
+  },
+  {
+   "id": "s118_wait_ethan_s2",
+   "op": "until",
+   "bar": {
+    "cycle": 4,
+    "ge": 163.55
+   },
+   "timeout": 10,
+   "fast_until_bar": 162.35
+  },
+  {
+   "id": "s119_ethan_s2",
+   "op": "skill",
+   "x": 888,
+   "y": 205,
+   "wait_ready_ms": 2500,
+   "shot": "s119_ethan_s2"
+  },
+  {
+   "id": "s120_wait_171",
+   "op": "until",
+   "bar": {
+    "cycle": 4,
+    "ge": 170.85
+   },
+   "timeout": 10,
+   "shot": "s120_at_171",
+   "fast_until_bar": 169.65
+  },
+  {
+   "id": "s121_saileach2",
+   "op": "deploy",
+   "card_x": 656,
+   "tx": 831,
+   "ty": 454,
+   "dir": "right",
+   "select_first": true,
+   "shot": "s121_saileach2",
+   "card": "sail"
+  },
+  {
+   "id": "s122_stone19",
+   "op": "device",
+   "card_x": 219,
+   "tx": 1205,
+   "ty": 195,
+   "select_first": true,
+   "expect_stone_cooldown": true,
+   "shot": "s122_stone19",
+   "optional": true,
+   "skip_on_fail": [
+    "s123_wait_stone19_ret",
+    "s124_stone19_ret"
+   ],
+   "find_ready_stone": true
+  },
+  {
+   "id": "s123_wait_stone19_ret",
+   "op": "until",
+   "bar": {
+    "cycle": 4,
+    "ge": 172.75
+   },
+   "timeout": 6
+  },
+  {
+   "id": "s124_stone19_ret",
+   "op": "withdraw_token",
+   "x": 1140,
+   "y": 210,
+   "shot": "s124_stone19_ret"
+  },
+  {
+   "id": "s125_wait_stone20",
+   "op": "until",
+   "bar": {
+    "cycle": 4,
+    "ge": 174.95
+   },
+   "timeout": 6
+  },
+  {
+   "id": "s126_stone20",
+   "op": "device",
+   "card_x": 219,
+   "tx": 1205,
+   "ty": 195,
+   "select_first": true,
+   "expect_stone_cooldown": true,
+   "shot": "s126_stone20",
+   "optional": true,
+   "skip_on_fail": [
+    "s129_stone20_ret"
+   ],
+   "find_ready_stone": true
+  },
+  {
+   "id": "s127_sail2_skill",
+   "op": "skill",
+   "x": 775,
+   "y": 463,
+   "wait_ready_ms": 2500,
+   "shot": "s127_sail2_skill"
+  },
+  {
+   "id": "s128_wait_stone20_ret",
+   "op": "until",
+   "bar": {
+    "cycle": 4,
+    "ge": 177.35
+   },
+   "timeout": 6
+  },
+  {
+   "id": "s129_stone20_ret",
+   "op": "withdraw_token",
+   "x": 1140,
+   "y": 210,
+   "shot": "s129_stone20_ret"
+  },
+  {
+   "id": "s130_wait_179",
+   "op": "until",
+   "bar": {
+    "cycle": 4,
+    "ge": 179.4
+   },
+   "timeout": 6,
+   "shot": "s130_at_179"
+  },
+  {
+   "id": "s131_wait_sail_ret",
+   "op": "until",
+   "bar": {
+    "cycle": 4,
+    "ge": 179.55
+   },
+   "timeout": 6
+  },
+  {
+   "id": "s132_sail2_ret",
+   "op": "retreat",
+   "x": 775,
+   "y": 463,
+   "shot": "s132_sail2_ret"
+  },
+  {
+   "id": "s133_chil3",
+   "op": "deploy",
+   "card_x": 518,
+   "tx": 1205,
+   "ty": 195,
+   "swipe_x": 1201,
+   "swipe_y": 205,
+   "dir": "left",
+   "select_first": true,
+   "shot": "s133_chil3",
+   "card": "chil"
+  },
+  {
+   "id": "s133b_trag_s3_early",
+   "op": "skill",
+   "x": 889,
+   "y": 357,
+   "wait_ready_ms": 4000,
+   "shot": "s133b_trag_s3_early",
+   "note": "User 2026-12-19 (v2ab01 review): fish drifted far left by 181.7 s; try Tragodia S3 the moment it is ready (~181.5) instead of 190.1.",
+   "optional": true
+  },
+  {
+   "id": "s133c_past_drain",
+   "op": "run",
+   "ms": 2500,
+   "note": "v2ac03: at 181.8 the bar is draining (180-182) and read 189.53, so s134 passed at once and Chilchuck left at 181.9. Run past 182 first."
+  },
+  {
+   "id": "s134_wait_186",
+   "op": "until",
+   "bar": {
+    "cycle": 5,
+    "ge": 185.7
+   },
+   "timeout": 8,
+   "shot": "s134_at_186"
+  },
+  {
+   "id": "s135_chil3_ret",
+   "op": "retreat",
+   "x": 1140,
+   "y": 210,
+   "when": {
+    "bar": {
+     "cycle": 5,
+     "ge": 186.75
+    }
+   },
+   "stable_frames": 1,
+   "shot": "s135_chil3_ret"
+  },
+  {
+   "id": "s136_wait_clos_dp",
+   "op": "until",
+   "cost": 17,
+   "timeout": 1.5,
+   "on_timeout": "unlucky",
+   "note": "own1145 2026-12-19: Chilchuck's 186.9 s coin steal left DP 14 (usual 19) and Closure could not be paid within 4 s -> treat as RNG retry 2026-12-20 own31001: Chilchuck's 3rd pickup left DP 15, Closure went down 3.98 s late (190.0) and DP ran out at 199.4 (stone 21 + Ascalon S2 failed). Timeout 4 -> 1.5 s, so a late Closure is retried. own36010: Closure's card costs 22 and the debt floor is -5, so DP 16 cannot deploy her; wait for 17."
+  },
+  {
+   "id": "s137_closure2",
+   "op": "deploy",
+   "card_x": 1090,
+   "tx": 839,
+   "ty": 285,
+   "swipe_x": 781,
+   "swipe_y": 272,
+   "dir": "right",
+   "select_first": true,
+   "shot": "s137_closure2",
+   "card": "closure"
+  },
+  {
+   "id": "s138_hand_shot",
+   "op": "shot",
+   "name": "s138_hand"
+  },
+  {
+   "id": "s139_center2",
+   "op": "device",
+   "card_x": 76,
+   "tx": 1125,
+   "ty": 285,
+   "select_first": true,
+   "shot": "s139_center2"
+  },
+  {
+   "id": "s139c_stone_10",
+   "op": "device",
+   "card_x": 185,
+   "tx": 583,
+   "ty": 245,
+   "select_first": true,
+   "find_ready_stone": true,
+   "optional": true,
+   "shot": "s139c_stone_10",
+   "note": "User 2026-12-20 (own29025 review, STONE10): keep stones 22/23 top-right; add only these two row-0 stones. Stone on (1,0) right after Closure deploys (DP -1 -> -3). Last stone 174.34, next 200, so cooldown is fine. User 2026-12-20 (own33017): (1,0) not placeable at 186.8 -> use (3,1) instead; tilted 746,293 = (1,1) 561,310 + 2 row-1 column steps (92.7,-8.3). own33017: 746,293 did not take; user: a bit lower-right -> 780,325 placed (DP -2 -> -4). User 2026-12-20: swap -> at 186.8 (Closure) the stone goes on (3,0) (tilted 745,228, verified at 204.6 in own30011). expect_stone_cooldown added 2026-12-20: own34005's (3,0) drop silently did nothing (no deploy-slot change to check). User 2026-12-20: Texas stone (8,0), Closure stone (1,0), SilverAsh stone (3,0). -> (1,0), tilted 530,225 estimate (hold s139b checks it). own34017b: (1,0) is the green tile above (1,1) in the tilted view -> 583,245 placed (DP 0 -> -2); the yellow man stood on (2,0)/(3,0).",
+   "expect_stone_cooldown": true,
+   "select_wait_ms": 600,
+   "drag_ms": 600
+  },
+  {
+   "id": "s140_clos2_s2",
+   "op": "skill",
+   "x": 781,
+   "y": 272,
+   "wait_ready_ms": 2500,
+   "shot": "s140_clos2_s2"
+  },
+  {
+   "id": "s143_wait_clos_ret",
+   "op": "until",
+   "bar": {
+    "cycle": 5,
+    "ge": 190.85
+   },
+   "timeout": 6
+  },
+  {
+   "id": "s143b_wait_clos_dp",
+   "op": "until",
+   "cost": 15,
+   "timeout": 4.0,
+   "on_timeout": "warn",
+   "note": "User 2026-12-19 (final choice): keep Closure (S2 +1 DP / 2 s until ~217 s) until DP 17, at most ~4 s more, then retreat and deploy Kal'tsit. Her S2 (SP 35, init 28, ~7 s) is still ready for 208.4. DP 17 + refund 11 = 28 = Kal 17 + contract 10 + 1. 2026-12-20 own33017d: with the 186.8 (3,1) stone DP is 2 lower, so waiting for 17 ran the full 4 s (retreat 195.1, Kal'tsit late, leak at ~201). 17 -> 15 (refund still gives >=22 for Kal'tsit)."
+  },
+  {
+   "id": "s144_clos2_ret",
+   "op": "retreat",
+   "x": 781,
+   "y": 272,
+   "shot": "s144_clos2_ret"
+  },
+  {
+   "id": "s145_wait_kal_dp",
+   "op": "until",
+   "cost": 22,
+   "timeout": 8
+  },
+  {
+   "id": "s146_kaltsit2",
+   "op": "deploy",
+   "card_x": 1530,
+   "tx": 750,
+   "ty": 378,
+   "swipe_x": 667,
+   "swipe_y": 371,
+   "dir": "left",
+   "select_first": true,
+   "shot": "s146_kaltsit2",
+   "card": "kal"
+  },
+  {
+   "id": "s147_hand_shot",
+   "op": "shot",
+   "name": "s147_hand"
+  },
+  {
+   "id": "s148_wait_200",
+   "op": "until",
+   "bar": {
+    "cycle": 5,
+    "ge": 199.85
+   },
+   "timeout": 12,
+   "note": "User 2026-12-19 (own704 review #4): stone 21 + Ascalon S2 a little earlier, at ~200.0 (reference hand timers match live 383.4 s = bar ~200.0)",
+   "fast_until_bar": 198.65
+  },
+  {
+   "id": "s149_stone21",
+   "op": "device",
+   "card_x": 185,
+   "tx": 1405,
+   "ty": 520,
+   "select_first": true,
+   "expect_stone_cooldown": true,
+   "optional": true,
+   "shot": "s149_stone21",
+   "find_ready_stone": true
+  },
+  {
+   "id": "s150_asc_s2",
+   "op": "skill",
+   "x": 996,
+   "y": 286,
+   "wait_ready_ms": 2500,
+   "shot": "s150_asc_s2",
+   "fail_unlucky": true
+  },
+  {
+   "id": "s151_wait_204",
+   "op": "until",
+   "bar": {
+    "cycle": 5,
+    "ge": 204.45
+   },
+   "timeout": 6
+  },
+  {
+   "id": "s152_stone22",
+   "op": "device",
+   "card_x": 185,
+   "tx": 1387,
+   "ty": 409,
+   "select_first": true,
+   "expect_stone_cooldown": true,
+   "optional": true,
+   "find_ready_stone": true,
+   "shot": "s152_stone22",
+   "note": "Back to top-right 1387,409 (2026-12-20): idea B (row-0 stones at 204.6/209.7) was tried in own30011 -> stone 22 on (3,0), then an enemy leaked at ~210.4 right after resuming (right side left without its stones)."
+  },
+  {
+   "id": "s153_wait_208",
+   "op": "until",
+   "bar": {
+    "cycle": 5,
+    "ge": 208.05
+   },
+   "timeout": 12,
+   "note": "timeout 6 -> 12 after s151/s152 were dropped (own505 timed out at 206.97)"
+  },
+  {
+   "id": "s154_kal2_s2",
+   "op": "skill",
+   "x": 640,
+   "y": 345,
+   "wait_ready_ms": 3000,
+   "shot": "s154_kal2_s2",
+   "fail_unlucky": true,
+   "note": "own35004: selection at 667,371 failed at 207.9 (tap blocked); treated as an unlucky retry. User 2026-12-20: 667,371 sat on the bottom-right edge of Kal'tsit's tile; moved up-left to the tile centre 640,345."
+  },
+  {
+   "id": "s155_wait_209",
+   "op": "until",
+   "bar": {
+    "cycle": 5,
+    "ge": 209.65
+   },
+   "timeout": 6
+  },
+  {
+   "id": "s156_stone23",
+   "op": "device",
+   "card_x": 185,
+   "tx": 1387,
+   "ty": 409,
+   "select_first": true,
+   "expect_stone_cooldown": true,
+   "optional": true,
+   "shot": "s156_stone23",
+   "find_ready_stone": true,
+   "note": "Back to top-right 1387,409 (2026-12-20): idea B (row-0 stones at 204.6/209.7) was tried in own30011 -> stone 22 on (3,0), then an enemy leaked at ~210.4 right after resuming (right side left without its stones)."
+  },
+  {
+   "id": "s157_wait_229",
+   "op": "until",
+   "bar": {
+    "cycle": 6,
+    "ge": 222.8
+   },
+   "timeout": 16,
+   "note": "User 2026-12-19 (own1521 review #4-#6): the bird appears at (0,1) at live 6:02.207 = 225.16 s (video pause/unpause at 346.93/366.27 with bar 209.99/229.19). Stone on (1,1) 40F (1.33 s) earlier, so its talent stone pops on (0,1) and slows the next bird the moment it appears. Bar is near empty here: 2 stable frames.",
+   "stable_frames": 2,
+   "fast_until_bar": 221.6
+  },
+  {
+   "id": "s157b_wait_2238_slow",
+   "op": "until",
+   "bar": {
+    "cycle": 6,
+    "ge": 223.79
+   },
+   "select": [
+    667,
+    371
+   ],
+   "timeout": 15,
+   "note": "Frame-precise: select Kal'tsit (0.2x) and stop for the (1,1) stone. fk_search ウァン S2: placed -> talent stone explodes 42F later. Bird appears at (0,1) at 225.16 s, so place at 225.16-42/30=223.76; selected waits stop ~1.2F late, so target 223.72 (user 2026-12-19). User 2026-12-19 after own1704 (placed at bar 223.71): a few F early, move ~2F later -> 223.79."
+  },
+  {
+   "id": "s158_stone24",
+   "op": "device",
+   "card_x": 185,
+   "tx": 561,
+   "ty": 310,
+   "select_first": true,
+   "expect_stone_cooldown": true,
+   "optional": true,
+   "shot": "s158_stone24",
+   "find_ready_stone": true,
+   "note": "(1,1) in the tilted drag view (own1704 at 223.7 s: green tile right of the (0,1) spawn, left of Tragodia). Front-view mark was 438,251."
+  },
+  {
+   "id": "s158x_ethan_s2_225",
+   "op": "skill",
+   "x": 888,
+   "y": 205,
+   "when": {
+    "bar": {
+     "cycle": 6,
+     "ge": 224.97
+    }
+   },
+   "stable_frames": 1,
+   "timeout": 12,
+   "shot": "s158x_ethan_s2_225",
+   "note": "B plan (Codex FINISH47.md, user 2026-12-19). Ethan S2 at 225.0, right after the (1,1) stone (was 219 early)."
+  },
+  {
+   "id": "s158a_wait_cd",
+   "op": "until",
+   "bar": {
+    "cycle": 6,
+    "ge": 228.0
+   },
+   "timeout": 8,
+   "note": "User 2026-12-19 (own1521 review #4-#6): next stone as soon as the cooldown (4 s + 1F) ends."
+  },
+  {
+   "id": "s158b_stone24b",
+   "op": "device",
+   "card_x": 185,
+   "tx": 473,
+   "ty": 390,
+   "select_first": true,
+   "expect_stone_cooldown": true,
+   "optional": true,
+   "find_ready_stone": true,
+   "shot": "s158b_stone24b",
+   "note": "(0,2) in the tilted drag view (own1704: tile below the (0,1) spawn, with the orange marker). Front-view mark was 323,357."
+  },
+  {
+   "id": "s160_wait_238",
+   "op": "until",
+   "bar": {
+    "cycle": 6,
+    "ge": 237.95
+   },
+   "timeout": 12,
+   "fast_until_bar": 236.75
+  },
+  {
+   "id": "s161_kal2_ret",
+   "op": "retreat",
+   "x": 640,
+   "y": 345,
+   "shot": "s161_kal2_ret",
+   "when": {
+    "enemies_gain": 1
+   },
+   "stable_frames": 1,
+   "timeout": 12,
+   "on_timeout": "warn",
+   "note": "User 2026-12-19 (own1521): retreat Kal only after the 飛賊 in the top-left lane dies (reference cue 打掉飞贼撤天猫). It is counted, but the total varies with other kills, so wait with Kal selected (0.2x) for one more kill than now; after 12 s wall (~2.4 game s) retreat anyway. User 2026-12-20: 667,371 sat on the bottom-right edge of Kal'tsit's tile; moved up-left to the tile centre 640,345."
+  },
+  {
+   "id": "s162_hand_shot",
+   "op": "shot",
+   "name": "s162_hand"
+  },
+  {
+   "id": "t01_sa3",
+   "op": "deploy",
+   "card_x": 218,
+   "tx": 1205,
+   "ty": 195,
+   "swipe_x": 1201,
+   "swipe_y": 205,
+   "dir": "left",
+   "select_first": true,
+   "card": "sa",
+   "shot": "t01_sa3",
+   "note": "ref 238.1: SilverAsh (8,0) left right after Kal'tsit retreats"
+  },
+  {
+   "id": "t01b_stone_30",
+   "op": "device",
+   "card_x": 185,
+   "tx": 753,
+   "ty": 233,
+   "select_first": true,
+   "find_ready_stone": true,
+   "optional": true,
+   "shot": "t01b_stone_30",
+   "note": "User 2026-12-20 (own29025 review, STONE10): keep stones 22/23 top-right; add only these two row-0 stones. Stone on (3,0) right after SilverAsh deploys, before S3 (Codex STONE10: 238.64 (3,0) only = best, 2 wins). Tilted 745,228 = Ines's verified point. User 2026-12-20: swap -> at 238.5 (SilverAsh/Texas) the stone goes on (1,0). 530,225 is an estimate ((3,1) landed at 780,325, ~(+35,+97) below (3,0)); hold t01h checks it. expect_stone_cooldown added 2026-12-20: own34005's (3,0) drop silently did nothing (no deploy-slot change to check). User 2026-12-20: Texas stone (8,0), Closure stone (1,0), SilverAsh stone (3,0). -> (3,0) 745,228 (verified). User 2026-12-20 (own34017 compare, mark 47.1%,25.9% in the tilted view) -> 753,233; settle 0.6 s after the card tap.",
+   "expect_stone_cooldown": true,
+   "select_wait_ms": 600,
+   "drag_ms": 600
+  },
+  {
+   "id": "t02_sa3_s3",
+   "op": "skill",
+   "x": 1140,
+   "y": 210,
+   "wait_ready_ms": 3000,
+   "shot": "t02_sa3_s3"
+  },
+  {
+   "id": "t03_wait_246",
+   "op": "until",
+   "bar": {
+    "cycle": 6,
+    "ge": 245.9
+   },
+   "timeout": 12,
+   "note": "User 2026-12-19 (own340 review): retreat SilverAsh while the coins are in the air (own340: thrown ~246.42, hit ~246.58). until overshoots 0-0.18 s and the retreat op itself runs ~0.22 s. Codex 920: own48030: SilverAsh had already fallen before t04 (one slot free, CD 90.6). DP 8 did not reach 18 by the Texas deadline. Retry if the deployed squad has already lost a unit.",
+   "fast_until_bar": 244.7,
+   "expect": {
+    "deploy_left": 0,
+    "unlucky_deploy": true
+   }
+  },
+  {
+   "id": "t04_sa3_ret",
+   "op": "retreat",
+   "x": 1140,
+   "y": 210,
+   "shot": "t04_sa3_ret",
+   "note": "User 2026-12-19: precise moments are done with the unit selected (0.2x), then pause and act. coins thrown ~246.42, hit ~246.58 (own340)",
+   "when": {
+    "bar": {
+     "cycle": 6,
+     "ge": 246.42
+    }
+   },
+   "stable_frames": 1,
+   "timeout": 8
+  },
+  {
+   "id": "t05_wait_tex_dp",
+   "op": "until",
+   "cost": 18,
+   "timeout": 1.5,
+   "on_timeout": "unlucky",
+   "note": "Gemini 2026-12-19 (96 own-squad runs, tmp/cc/chil_gacha.csv): refund OK -> 21-24, missed -> 12-16 own36004: with the (3,0) stone and a late Kal'tsit retreat (239.7), DP was 17 after SilverAsh's retreat and stayed there for 1.0 s; wait up to 1.5 s."
+  },
+  {
+   "id": "t06_texas3",
+   "op": "deploy",
+   "card_x": 945,
+   "tx": 1205,
+   "ty": 195,
+   "swipe_x": 1201,
+   "swipe_y": 205,
+   "dir": "left",
+   "select_first": true,
+   "card": "texas",
+   "note": "User 2026-12-20: deploy Texas while paused, select her at once (0.2x) and press S2 paused at 247.78; then reselect at once (0.2x) and retreat paused the moment S2 +12 lands. Deploy runs paused; no shot after it so the selection follows at once."
+  },
+  {
+   "id": "t08_texas3_s2",
+   "op": "skill",
+   "x": 1140,
+   "y": 210,
+   "when": {
+    "bar": {
+     "cycle": 6,
+     "ge": 247.78
+    }
+   },
+   "stable_frames": 1,
+   "timeout": 10,
+   "note": "User 2026-12-20: deploy Texas while paused, select her at once (0.2x) and press S2 paused at 247.78; then reselect at once (0.2x) and retreat paused the moment S2 +12 lands. Selected straight after the deploy (~246.8): ~1 game s at 0.2x. Selecting a unit still dropping in works (tested 2026-12-20).",
+   "wait_ready_ms": 1500
+  },
+  {
+   "id": "t10_texas3_ret",
+   "op": "retreat",
+   "x": 1140,
+   "y": 210,
+   "shot": "t10_texas3_ret",
+   "when": {
+    "cost": 7
+   },
+   "stable_frames": 1,
+   "timeout": 8,
+   "on_timeout": "unlucky",
+   "note": "User 2026-12-20: deploy Texas while paused, select her at once (0.2x) and press S2 paused at 247.78; then reselect at once (0.2x) and retreat paused the moment S2 +12 lands. User 2026-12-19: reselect Texas right after S2 (0.2x) and retreat the moment S2's +12 DP lands (DP >=11). own1704: +12 landed and Texas was killed ~0.3 s later (~248.5, coin hit); own1521 retreated at 248.56 and lived. 2026-12-20 Codex OWN29025_SIM: with the (1,0)+(3,0) stones DP is 9 after the +12 and 20 after the refund, so 11/21 would never pass. Retreat at DP>=9 (pre-S2 DP is <=0, so 9 means the +12 landed). own43033: DP before S2 was -4, so +12 gave 8 and the DP-9 wait never came. DP before S2 is -5..0, so 7 means the +12 landed."
+  },
+  {
+   "id": "t10b_refund_cut",
+   "op": "until",
+   "cost": 18,
+   "timeout": 1.5,
+   "on_timeout": "unlucky",
+   "note": "Gemini 2026-12-19 (96 own-squad runs, tmp/cc/chil_gacha.csv): Texas refund +11 missing -> Mantra (needs 23) impossible, retry 2026-12-20 Codex OWN29025_SIM: with the (1,0)+(3,0) stones DP is 9 after the +12 and 20 after the refund, so 11/21 would never pass. Refund check 21 -> 20 (Ines needs 18). Refund +11 on 7..9 gives 18..20; Ines needs 18."
+  },
+  {
+   "id": "w01_wait_2492",
+   "op": "until",
+   "bar": {
+    "cycle": 6,
+    "ge": 249.17
+   },
+   "select": [
+    889,
+    357
+   ],
+   "timeout": 12,
+   "note": "Codex INES249_FINISH.md (user 2026-12-20: adopt with Ines at 249.2): Ines (3,0) right at 249.2. Selected (Tragodia) 0.2x wait for frame precision."
+  },
+  {
+   "id": "w03_ines5",
+   "op": "deploy",
+   "card_x": 364,
+   "tx": 745,
+   "ty": 228,
+   "dir": "right",
+   "select_first": true,
+   "card": "ines",
+   "shot": "w03_ines5",
+   "note": "Codex INES249_FINISH.md (user 2026-12-20: adopt with Ines at 249.2): Ines card costs 18 here; DP 22-24 -> 0, shadow pickup +6. tx/ty PLACEHOLDER. (3,0) tilted drop = 745,228 (own29025b at 249.18: green tile above the 山字 block, Ines card tilted view). User 2026-12-20: try Ines first; if she cannot go down, retreat the stone on that tile and deploy her again.",
+   "optional": true
+  },
+  {
+   "id": "w03c_ines_missing",
+   "op": "until",
+   "deploy_left": 1,
+   "timeout": 0.1,
+   "optional": true,
+   "skip_on_fail": [
+    "w03d_stone_ret",
+    "w03e_ines5_retry"
+   ],
+   "note": "Passes only if Ines did not go down (deploy slot still 1); otherwise the next two steps are skipped."
+  },
+  {
+   "id": "w03d_stone_ret",
+   "op": "retreat",
+   "x": 658,
+   "y": 200,
+   "optional": true,
+   "shot": "w03d_stone_ret",
+   "note": "Retreat the stone on (3,0) so Ines can deploy there."
+  },
+  {
+   "id": "w03e_ines5_retry",
+   "op": "deploy",
+   "card_x": 364,
+   "tx": 750,
+   "ty": 249,
+   "dir": "right",
+   "select_first": true,
+   "card": "ines",
+   "shot": "w03e_ines5_retry",
+   "note": "Codex INES249_FINISH.md (user 2026-12-20: adopt with Ines at 249.2): Ines card costs 18 here; DP 22-24 -> 0, shadow pickup +6. tx/ty PLACEHOLDER. (3,0) tilted drop = 745,228 (own29025b at 249.18: green tile above the 山字 block, Ines card tilted view). Codex 920: The tilted Ines view of own51198 showed the open tile at x705..790, y207..266. After a missed drag high, 750,249 with the original right swipe and 710 ms drag succeeded in own51198b. Allow the tilt to settle first.",
+   "swipe_x": 745,
+   "swipe_y": 228,
+   "select_wait_ms": 650,
+   "drag_ms": 710
+  },
+  {
+   "id": "t12_hand",
+   "op": "shot",
+   "name": "t12_hand"
+  },
+  {
+   "id": "w04_trag_s3",
+   "op": "skill",
+   "x": 889,
+   "y": 357,
+   "when": {
+    "skill_ready": true
+   },
+   "stable_frames": 1,
+   "timeout": 18,
+   "optional": true,
+   "shot": "w04_trag_s3",
+   "note": "Codex INES249_FINISH.md (user 2026-12-20: adopt with Ines at 249.2): Tragodia S3 at 252.3 while Ines is out (ready ~251.8). Timeout 18 s real = ~3.6 game s from ~249.3, so a missing S3 gives up by ~252.9, well before the 255.5 Ines retreat; u07 at 262 is the fallback. Codex TRAG289 (user OK 2026-12-20): fire as soon as ready (~251.67) instead of waiting for bar 252.27; 47 -> 61 wins in 180 sims."
+  },
+  {
+   "id": "w05_ines5_ret",
+   "op": "retreat",
+   "x": 658,
+   "y": 200,
+   "when": {
+    "bar": {
+     "cycle": 6,
+     "ge": 255.45
+    },
+    "cost": 14
+   },
+   "stable_frames": 1,
+   "timeout": 40,
+   "on_timeout": "unlucky",
+   "shot": "w05_ines5_ret",
+   "note": "Codex INES249_FINISH.md (user 2026-12-20: adopt with Ines at 249.2): retreat Ines at 255.5 once DP>=14 (7th hit ~255.47); refund +9 -> DP>=23 for Mantra. Not by 256.6 -> Mantra misses 261.8 -> retry. x/y PLACEHOLDER. (3,0) front select = 658,200 (own29025c: Ines ring above the 山字). User 2026-12-20 (own47039 reset at 255.7 with DP 13): if DP 14 never comes, retreat Ines anyway at the deadline (DP 13 -> 22) instead of retrying. User 2026-12-20 (correction): don't retreat Ines short; wait for her next hit to bring DP to 14 (timeout 24 -> 40 s wall at slow speed, about 3 s more game time), then retreat."
+  },
+  {
+   "id": "u01_wait_mantra_dp",
+   "op": "until",
+   "cost": 23,
+   "timeout": 6,
+   "on_timeout": "unlucky",
+   "note": "Codex INES249_FINISH.md (user 2026-12-20: adopt with Ines at 249.2): Mantra 255.6 needs DP 23 (cost 28, debt floor -5). SP+4 makes S3 ready 5 s after deploy (deadline 256.7). User 2026-12-20 (own47039 reset at 255.7 with DP 13): wait up to 6 s for natural regen to reach 23 (Mantra may land 0.5-1 s late)."
+  },
+  {
+   "id": "u02_mantra2",
+   "op": "deploy",
+   "card_x": 1236,
+   "tx": 839,
+   "ty": 285,
+   "swipe_x": 781,
+   "swipe_y": 272,
+   "dir": "right",
+   "select_first": true,
+   "card": "mantra",
+   "shot": "u02_mantra2",
+   "note": "Codex OWN340_SIM: reference 534/545 s shows Mantra at (4,1) facing right, not (6,2)"
+  },
+  {
+   "id": "u05_wait_260",
+   "op": "until",
+   "bar": {
+    "cycle": 6,
+    "ge": 259.4
+   },
+   "timeout": 14,
+   "fast_until_bar": 258.6,
+   "note": "User OK 2026-12-20: 259.85 -> 259.75 (the window before the drain was only ~0.15 s; own38039 missed it). The next run step goes 1.85 -> 1.95 s so Mantra S3 lands at the same time. Codex 920: Stop 0.6 s before the gauge drains and move the difference into the following run. Same nominal action time."
+  },
+  {
+   "id": "u05b_through_drain",
+   "op": "run",
+   "ms": 2300,
+   "note": "bar drains 260-262; Mantra S3 at ~261.8 Codex 920: Use 2300 ms from 259.4 for a nominal 261.70 s."
+  },
+  {
+   "id": "u06_mantra2_s3",
+   "op": "skill",
+   "x": 781,
+   "y": 272,
+   "wait_ready_ms": 6000,
+   "shot": "u06_mantra2_s3",
+   "note": "User 2026-12-19: Mantra S3 exactly as the reference (~261.8 s): the moment the 3 lower 挟潮 are in range, to paralyze them. User 2026-12-20 (own47039 reset at 255.7 with DP 13): if Mantra landed late, press S3 as soon as it is ready (wait up to 6 s)."
+  },
+  {
+   "id": "u07_trag_s3",
+   "op": "skill",
+   "x": 889,
+   "y": 357,
+   "shot": "u07_trag_s3",
+   "note": "User 2026-12-19: Tragodia S3 right away. Fallback only: fires if u02b gave up; otherwise S3 is already running and this times out (0.5 game s) and closes the panel.",
+   "when": {
+    "skill_ready": true
+   },
+   "stable_frames": 1,
+   "timeout": 2.5,
+   "optional": true
+  },
+  {
+   "id": "u08_asc_s2",
+   "op": "skill",
+   "x": 996,
+   "y": 286,
+   "shot": "u08_asc_s2",
+   "note": "Codex INES249_FINISH.md (user 2026-12-20: adopt with Ines at 249.2): Ascalon S2 264.3. Codex LATE264 (user OK 2026-12-20): 264.3 -> 268.9, after the 挟潮's 2nd attack round so the extra paralysis isn't wasted.",
+   "when": {
+    "bar": {
+     "cycle": 7,
+     "ge": 268.9
+    }
+   },
+   "stable_frames": 1,
+   "timeout": 40
+  },
+  {
+   "id": "u08a_wait_271",
+   "op": "until",
+   "bar": {
+    "cycle": 7,
+    "ge": 268.8,
+    "window": 2.44
+   },
+   "timeout": 3,
+   "optional": true,
+   "skip_on_fail": [
+    "u08b_stone_window",
+    "u08c_stone10",
+    "v02b_stone_window",
+    "v02c_stone20",
+    "p273_wait",
+    "p273_cost",
+    "p273_stone30",
+    "p277_wait",
+    "p277_cost",
+    "p277_stone20"
+   ],
+   "cost": -3,
+   "note": "920: Fire Ascalon first. While the first Wangcai is outside (1,0), spend 2 at -3 if possible. With -4 wait for the next tick or the 270.8 income. own57003: legal at 268.92, occupied at 271.11."
+  },
+  {
+   "id": "u08b_stone_window",
+   "op": "until",
+   "cost": -3,
+   "bar": {
+    "cycle": 7,
+    "ge": 268.8,
+    "window": 2.44
+   },
+   "timeout": 0.15,
+   "optional": true,
+   "skip_on_fail": [
+    "u08c_stone10",
+    "v02b_stone_window",
+    "v02c_stone20",
+    "p273_wait",
+    "p273_cost",
+    "p273_stone30",
+    "p277_wait",
+    "p277_cost",
+    "p277_stone20"
+   ],
+   "note": "920: Fire Ascalon first. While the first Wangcai is outside (1,0), spend 2 at -3 if possible. With -4 wait for the next tick or the 270.8 income. own57003: legal at 268.92, occupied at 271.11."
+  },
+  {
+   "id": "u08c_stone10",
+   "op": "device",
+   "card_x": 185,
+   "tx": 583,
+   "ty": 245,
+   "select_first": true,
+   "find_ready_stone": true,
+   "optional": true,
+   "shot": "u08c_stone10",
+   "note": "920: verified tilted (1,0) from own56011. If unavailable keep the middle stone alone.",
+   "expect_stone_cooldown": true,
+   "select_wait_ms": 600,
+   "drag_ms": 600,
+   "skip_on_fail": [
+    "v02b_stone_window",
+    "v02c_stone20",
+    "p273_wait",
+    "p273_cost",
+    "p273_stone30",
+    "p277_wait",
+    "p277_cost",
+    "p277_stone20"
+   ]
+  },
+  {
+   "id": "p273_wait",
+   "op": "until",
+   "bar": {
+    "cycle": 7,
+    "ge": 273.12,
+    "window": 0.63
+   },
+   "cost": -3,
+   "timeout": 5.0,
+   "optional": true,
+   "skip_on_fail": [
+    "p273_cost",
+    "p273_stone30",
+    "p277_wait",
+    "p277_cost",
+    "p277_stone20"
+   ]
+  },
+  {
+   "id": "p273_cost",
+   "op": "stone_budget",
+   "bar": {
+    "cycle": 7,
+    "ge": 272.98,
+    "window": 0.47
+   },
+   "cost": 1,
+   "optional": true,
+   "skip_on_fail": [
+    "p273_stone30",
+    "p277_wait",
+    "p277_cost",
+    "p277_stone20"
+   ],
+   "note": "920: Read paused DP and the white recovery bar. Leave enough for 15 DP by 309.58 with Wang refund and the possible 306.8 income. The skill still requires real DP and READY.",
+   "reserve_at": 277.5
+  },
+  {
+   "id": "p273_stone30",
+   "op": "device",
+   "card_x": 185,
+   "tx": 753,
+   "ty": 233,
+   "select_first": true,
+   "find_ready_stone": true,
+   "optional": true,
+   "shot": "p273_stone30",
+   "note": "920: Try early after the previous stone. Confirm readiness before deploying and cooldown after. Keep the original fallback on failure. Do not delay Ethan S2.",
+   "expect_stone_cooldown": true,
+   "select_wait_ms": 600,
+   "drag_ms": 600,
+   "skip_on_fail": [
+    "p277_wait",
+    "p277_cost",
+    "p277_stone20"
+   ],
+   "skip_on_success": [
+    "v00a_wait_275",
+    "v00b_stone_window",
+    "v00c_stone30"
+   ]
+  },
+  {
+   "id": "v00a_wait_275",
+   "op": "until",
+   "bar": {
+    "cycle": 7,
+    "ge": 275.31
+   },
+   "fast_until_bar": 274.1,
+   "timeout": 10,
+   "optional": true,
+   "skip_on_fail": [
+    "v00b_stone_window",
+    "v00c_stone30",
+    "v02b_stone_window",
+    "v02c_stone20"
+   ]
+  },
+  {
+   "id": "v00b_stone_window",
+   "op": "stone_budget",
+   "cost": 0,
+   "bar": {
+    "cycle": 7,
+    "ge": 274.9,
+    "window": 1.5
+   },
+   "optional": true,
+   "skip_on_fail": [
+    "v00c_stone30",
+    "v02b_stone_window",
+    "v02c_stone20"
+   ],
+   "note": "920: Read paused DP and the white recovery bar. Leave enough for 15 DP by 309.58 with Wang refund and the possible 306.8 income. The skill still requires real DP and READY."
+  },
+  {
+   "id": "v00c_stone30",
+   "op": "device",
+   "card_x": 185,
+   "tx": 753,
+   "ty": 233,
+   "select_first": true,
+   "find_ready_stone": true,
+   "optional": true,
+   "shot": "v00c_stone30",
+   "note": "900: optional (3,0) from the same verified tilted view as the 238.6 stone. In own54015 Wangcai stood here by 280.01, so try when it is still a tile away. No change to Ethan S2 or Wang retreat. Codex lower: Allow at least four seconds between stones. Keep the established (3,0) tile.",
+   "expect_stone_cooldown": true,
+   "select_wait_ms": 600,
+   "drag_ms": 600,
+   "skip_on_fail": [
+    "v02b_stone_window",
+    "v02c_stone20"
+   ]
+  },
+  {
+   "id": "p277_wait",
+   "op": "until",
+   "bar": {
+    "cycle": 7,
+    "ge": 277.38,
+    "window": 0.6
+   },
+   "cost": -3,
+   "timeout": 4.88,
+   "optional": true,
+   "skip_on_fail": [
+    "p277_cost",
+    "p277_stone20"
+   ]
+  },
+  {
+   "id": "p277_cost",
+   "op": "stone_budget",
+   "bar": {
+    "cycle": 7,
+    "ge": 277.22,
+    "window": 0.7
+   },
+   "cost": 0,
+   "optional": true,
+   "skip_on_fail": [
+    "p277_stone20"
+   ],
+   "note": "920: Read paused DP and the white recovery bar. Leave enough for 15 DP by 309.58 with Wang refund and the possible 306.8 income. The skill still requires real DP and READY."
+  },
+  {
+   "id": "p277_stone20",
+   "op": "device",
+   "card_x": 185,
+   "tx": 665,
+   "ty": 240,
+   "select_first": true,
+   "find_ready_stone": true,
+   "optional": true,
+   "shot": "p277_stone20",
+   "note": "920: Try early after the previous stone. Confirm readiness before deploying and cooldown after. Keep the original fallback on failure. Do not delay Ethan S2.",
+   "expect_stone_cooldown": true,
+   "select_wait_ms": 600,
+   "drag_ms": 600,
+   "skip_on_fail": [],
+   "skip_on_success": [
+    "v02b_stone_window",
+    "v02c_stone20"
+   ]
+  },
+  {
+   "id": "v01_wait_2788",
+   "op": "until",
+   "bar": {
+    "cycle": 7,
+    "ge": 278.8
+   },
+   "timeout": 30,
+   "fast_until_bar": 277.6
+  },
+  {
+   "id": "v02_ethan_s2",
+   "op": "skill",
+   "x": 888,
+   "y": 205,
+   "stable_frames": 1,
+   "timeout": 25,
+   "shot": "v02_ethan_s2",
+   "note": "User 2026-12-19: Ethan S2 the moment it is ready (Codex BAG47.md: 225 -> 280.0 -> 335.0). Select Ethan (0.2x) from ~278.8 and fire on READY (expected 280.0); gives up after ~5 game s.",
+   "when": {
+    "skill_ready": true
+   },
+   "optional": true,
+   "skip_on_fail": [
+    "v02b_stone_window",
+    "v02c_stone20"
+   ]
+  },
+  {
+   "id": "v02b_stone_window",
+   "op": "stone_budget",
+   "cost": 0,
+   "bar": {
+    "cycle": 7,
+    "ge": 279.55,
+    "window": 1.1
+   },
+   "optional": true,
+   "skip_on_fail": [
+    "v02c_stone20"
+   ],
+   "note": "920: Read paused DP and the white recovery bar. Leave enough for 15 DP by 309.58 with Wang refund and the possible 306.8 income. The skill still requires real DP and READY."
+  },
+  {
+   "id": "v02c_stone20",
+   "op": "device",
+   "card_x": 185,
+   "tx": 665,
+   "ty": 240,
+   "select_first": true,
+   "find_ready_stone": true,
+   "optional": true,
+   "shot": "v02c_stone20",
+   "note": "Only after Ethan and both previous stones. (2,0) tilted x625..705 y220..258 from own54015 selected card plus own55001 and own56001. 301 s DP 15 check stays in place.",
+   "expect_stone_cooldown": true,
+   "select_wait_ms": 600,
+   "drag_ms": 600,
+   "skip_on_fail": []
+  },
+  {
+   "id": "v03_wait_2914",
+   "op": "until",
+   "bar": {
+    "cycle": 7,
+    "ge": 291.4
+   },
+   "timeout": 15
+  },
+  {
+   "id": "v05_wang_ret",
+   "op": "retreat",
+   "x": 528,
+   "y": 322,
+   "shot": "v05_wang_ret",
+   "note": "Codex INES249_FINISH.md (user 2026-12-20: adopt with Ines at 249.2): Wang retreat 291.5. x/y PLACEHOLDER (set at w02). Wang front select = 528,322 (own29025c: ring left of the 山字, (2,2))."
+  },
+  {
+   "id": "v06_wait_2998",
+   "op": "until",
+   "bar": {
+    "cycle": 7,
+    "ge": 299.4
+   },
+   "timeout": 14,
+   "fast_until_bar": 298.6,
+   "note": "Codex 920: Stop 0.6 s before the gauge drains and move the difference into the following run. Same nominal action time."
+  },
+  {
+   "id": "v06a_through_drain",
+   "op": "run",
+   "ms": 1600,
+   "note": "bar drains 300-302; Ines at ~301.0 Codex 920: Use 1600 ms from 299.4 for a nominal 301.00 s."
+  },
+  {
+   "id": "x01_wait_sail_dp",
+   "op": "until",
+   "cost": 15,
+   "timeout": 16,
+   "note": "920 after three stones: DP15 may only arrive at 306.7 or 310.7, after Wang retreat and late income. Wait through 317s if required."
+  },
+  {
+   "id": "v07d_saileach3",
+   "op": "deploy",
+   "card_x": 656,
+   "tx": 745,
+   "ty": 228,
+   "dir": "right",
+   "select_first": true,
+   "card": "sail",
+   "shot": "v07d_saileach3",
+   "note": "Codex INES249_FINISH.md (user 2026-12-20: adopt with Ines at 249.2): Saileach (3,0) right at 301. tx/ty PLACEHOLDER. (3,0) tilted drop = 745,228 (own29025b at 249.18: green tile above the 山字 block, Ines card tilted view)."
+  },
+  {
+   "id": "x02_wait_3124",
+   "op": "until",
+   "bar": {
+    "cycle": 8,
+    "ge": 310.49,
+    "window": 8.7
+   },
+   "timeout": 30,
+   "fast_until_bar": 309.29,
+   "min_ms": 700,
+   "note": "920: Minimum 0.7s lets Saileach settle if deployed late. Ignore the fast reverse pass of the bar before 302s."
+  },
+  {
+   "id": "x03_sail3_s3",
+   "op": "skill",
+   "x": 658,
+   "y": 200,
+   "when": {
+    "skill_ready": true,
+    "bar": {
+     "cycle": 8,
+     "ge": 310.8,
+     "window": 8.7
+    }
+   },
+   "stable_frames": 1,
+   "timeout": 32,
+   "shot": "x03_sail3_s3",
+   "note": "920: press only once the gauge reaches 310.8 and S3 is ready. Late placement at 310.9 can mean S3 at 312.0. Keep 320.8 retreat."
+  },
+  {
+   "id": "x04_wait_3206",
+   "op": "until",
+   "bar": {
+    "cycle": 8,
+    "ge": 320.6
+   },
+   "timeout": 30,
+   "fast_until_bar": 319.4
+  },
+  {
+   "id": "x05_sail3_ret",
+   "op": "retreat",
+   "x": 658,
+   "y": 200,
+   "when": {
+    "bar": {
+     "cycle": 8,
+     "ge": 320.77
+    }
+   },
+   "stable_frames": 1,
+   "timeout": 8,
+   "shot": "x05_sail3_ret",
+   "note": "Codex INES249_FINISH.md (user 2026-12-20: adopt with Ines at 249.2): Saileach retreat 320.8 (DP 19 -> 29). (3,0) front select = 658,200 (own29025c: Ines ring above the 山字)."
+  },
+  {
+   "id": "x06_wait_3210",
+   "op": "until",
+   "bar": {
+    "cycle": 8,
+    "ge": 320.97
+   },
+   "select": [
+    889,
+    357
+   ],
+   "timeout": 6
+  },
+  {
+   "id": "x07_ines6",
+   "op": "deploy",
+   "card_x": 364,
+   "tx": 750,
+   "ty": 249,
+   "dir": "right",
+   "select_first": true,
+   "card": "ines",
+   "shot": "x07_ines6",
+   "note": "Codex INES249_FINISH.md (user 2026-12-20: adopt with Ines at 249.2): Ines back on (3,0) right at 321.0 (redeploy ready ~298.9; DP 29 -> 2). tx/ty PLACEHOLDER. (3,0) tilted drop = 745,228 (own29025b at 249.18: green tile above the 山字 block, Ines card tilted view). Codex 920: The tilted Ines view of own51198 showed the open tile at x705..790, y207..266. After a missed drag high, 750,249 with the original right swipe and 710 ms drag succeeded in own51198b. Allow the tilt to settle first.",
+   "swipe_x": 745,
+   "swipe_y": 228,
+   "select_wait_ms": 650,
+   "drag_ms": 710
+  },
+  {
+   "id": "v09_trag_s3",
+   "op": "skill",
+   "x": 889,
+   "y": 357,
+   "when": {
+    "skill_ready": true
+   },
+   "stable_frames": 1,
+   "timeout": 15,
+   "shot": "v09_trag_s3",
+   "note": "B plan (Codex FINISH47.md, user 2026-12-19). 322.3 Tragodia S3 (ready again after 252.2). Codex TRAG289: select right after Ines at 321.0 and fire as soon as ready (~321.67 when the first was 251.67) instead of bar 322.27.",
+   "on_timeout": "warn"
+  },
+  {
+   "id": "v10_asc_s2",
+   "op": "skill",
+   "x": 996,
+   "y": 286,
+   "wait_ready_ms": 0,
+   "shot": "v10_asc_s2",
+   "note": "B plan (Codex FINISH47.md, user 2026-12-19). 322.4 Ascalon S2 right after. Codex LATE264: fire as soon as ready (~323.9, 55 s after 268.9) instead of a fixed 322.4.",
+   "when": {
+    "skill_ready": true
+   },
+   "timeout": 18,
+   "on_timeout": "warn"
+  },
+  {
+   "id": "v10b_wait_3338",
+   "op": "until",
+   "bar": {
+    "cycle": 8,
+    "ge": 333.8
+   },
+   "timeout": 14,
+   "fast_until_bar": 332.6
+  },
+  {
+   "id": "v10c_ethan_s2",
+   "op": "skill",
+   "x": 888,
+   "y": 205,
+   "when": {
+    "skill_ready": true
+   },
+   "stable_frames": 1,
+   "timeout": 25,
+   "optional": true,
+   "shot": "v10c_ethan_s2",
+   "note": "User 2026-12-19: Ethan S2 the moment it is ready (Codex BAG47.md: 225 -> 280.0 -> 335.0). Fire on READY (expected 335.0); gives up after ~5 game s, before the 339.85 wait."
+  },
+  {
+   "id": "v11_wait_3398",
+   "op": "until",
+   "bar": {
+    "cycle": 8,
+    "ge": 339.4
+   },
+   "timeout": 25,
+   "fast_until_bar": 338.6,
+   "note": "Codex 920: Stop 0.6 s before the gauge drains and move the difference into the following run. Same nominal action time."
+  },
+  {
+   "id": "v12_through_drain",
+   "op": "run",
+   "ms": 2500,
+   "note": "bar drains 340-342; Mantra S3 at ~341.9 Codex 920: Use 2500 ms from 339.4 for a nominal 341.90 s."
+  },
+  {
+   "id": "v13_mantra_s3",
+   "op": "skill",
+   "x": 781,
+   "y": 272,
+   "wait_ready_ms": 2500,
+   "shot": "v13_mantra_s3",
+   "note": "B plan (Codex FINISH47.md, user 2026-12-19). 341.9 Mantra S3."
+  },
+  {
+   "id": "x08_ines6_ret",
+   "op": "retreat",
+   "x": 658,
+   "y": 200,
+   "selected_ms": 600,
+   "shot": "x08_ines6_ret",
+   "note": "Codex INES249_FINISH.md (user 2026-12-20: adopt with Ines at 249.2): Ines retreat ~342.1 right after Mantra S3 (DP 25 -> 34). 600 ms at 0.2x = 0.12 game s. (3,0) front select = 658,200 (own29025c: Ines ring above the 山字)."
+  },
+  {
+   "id": "x09_run_3429",
+   "op": "run",
+   "ms": 750
+  },
+  {
+   "id": "x10_bagpipe2",
+   "op": "deploy",
+   "card_x": 333,
+   "tx": 1125,
+   "ty": 285,
+   "dir": "up",
+   "select_first": true,
+   "card": "bag",
+   "shot": "x10_bagpipe2",
+   "note": "Bagpipe S2 (7,1) up. Green tile in the paused selected card view of own56011 (codex920/bag_tilted.png), same drop and direction as own53004 Ines. Her strong hit inflicts paralysis.",
+   "select_wait_ms": 650,
+   "drag_ms": 665,
+   "swipe_x": 1125,
+   "swipe_y": 250
+  },
+  {
+   "id": "v16_to_end",
+   "op": "run",
+   "ms": 17000,
+   "note": "Run on to the end (sim wins at 350.97-356.4 s)."
+  },
+  {
+   "id": "u09_shot",
+   "op": "shot",
+   "name": "u09_after262"
+  }
+ ],
+ "note": "Own Closure P0/X3 (cost 15, floor -5) + support Mantra P6 (cost 19). Built from v2_full_144 on 2026-12-19: cards found by portrait (tmp/cc/hand_own), cost waits +1 (floor), +2 before Closure, -1 before Mantra. 920 replay after 900 win. Three optional stones, wait for DP15 and flag readiness."
+}
