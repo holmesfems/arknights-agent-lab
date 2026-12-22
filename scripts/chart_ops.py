@@ -1,0 +1,262 @@
+"""Operation layer for battle charts: how to get to the moment a chart asks for (issue #20).
+
+chart.decide() says what to do next; run_chart() here moves the battle there, carries the action out
+through an `Ops` implementation (chart_device.DeviceOps or chart_sim.SimOps) and records the result.
+Nothing in this file is part of a chart.
+
+Ways to move on, fastest first. For a step with a precision, the fastest one whose stopping error
+still fits is used; until then the faster ones only cover the distance:
+  fast    2x, then pause          normal  1x, then pause
+  slow    0.2x with the unit or card selected, then pause
+  frame   selected, resume and pause at once, read the clock, repeat
+`lead` is the number of game frames that still pass after the stop is ordered, `jitter` how much that
+varies. The leads come from knowledge/ui-and-controls.md (11F / 5F / 2F for two quick taps); the
+jitters are assumptions until measured. Override them per device with "chart_timing" in the profile:
+  "chart_timing": {"normal": {"lead": 4, "jitter": 2}}
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass, replace
+from typing import Any, Callable, Mapping
+
+from chart import (
+    FAILED,
+    FPS,
+    INDETERMINATE,
+    MISSED,
+    OK,
+    Chart,
+    Decision,
+    Observation,
+    Progress,
+    decide,
+    judge_time,
+    settle,
+)
+
+SELECT_FRAMES = 4  # game frames that may pass while selecting a unit (resume, tap, pause)
+STUCK_LIMIT = 10  # advances in a row without the clock moving
+
+
+@dataclass(frozen=True)
+class Method:
+    name: str
+    lead: float
+    jitter: float
+    needs_selection: bool = False
+    pulse: bool = False  # pause right after resuming
+
+
+METHODS = (
+    Method("fast", 11, 6),
+    Method("normal", 5, 4),
+    Method("slow", 2, 1.5, needs_selection=True),
+    Method("frame", 1, 0.5, needs_selection=True, pulse=True),
+)
+EXACT = Method("exact", 0, 0)
+
+
+class OpFailed(Exception):
+    """The operation did not work, or could not be confirmed."""
+
+
+class WaitTimeout(Exception):
+    """The awaited situation did not come within the real-time limit."""
+
+
+class Ops:
+    """What run_chart needs. Every call starts and ends with the battle paused."""
+
+    exact = False  # True: can stop at any frame, no method needed (simulators)
+
+    def observe(self) -> Observation:
+        raise NotImplementedError
+
+    def advance(self, method: Method, stop_at: float | None, should_stop: Callable[[Observation], bool] | None,
+                timeout_s: float) -> Observation:
+        """Let the battle run until battle time `stop_at` or `should_stop(observation)`, then pause."""
+        raise NotImplementedError
+
+    def prepare(self, step: Mapping[str, Any], now: bool) -> Observation:
+        """Select the unit or card. `now`: the action follows at once, so the card must be ready."""
+        raise NotImplementedError
+
+    def is_prepared(self, step: Mapping[str, Any]) -> bool:
+        raise NotImplementedError
+
+    def commit(self, step: Mapping[str, Any]) -> None:
+        """Do the prepared action while paused; raise OpFailed unless its effect was seen."""
+        raise NotImplementedError
+
+    def release(self) -> None:
+        """Drop the selection, if any."""
+
+
+def methods_from_profile(profile: Mapping[str, Any] | None) -> tuple[Method, ...]:
+    over = (profile or {}).get("chart_timing", {})
+    unknown = {k for k in over if not k.startswith("_")} - {m.name for m in METHODS}
+    if unknown:
+        raise ValueError(f"chart_timing: unknown methods {sorted(unknown)}")
+    return tuple(replace(m, **over.get(m.name, {})) for m in METHODS)
+
+
+def choose_method(remaining: float, tolerance: float, clock_err: float = 0.0,
+                  methods: tuple[Method, ...] = METHODS) -> tuple[Method, float]:
+    """(method, frames to run before ordering the stop) for a target `remaining` frames away."""
+    for m, following in zip(methods, methods[1:]):
+        overshoot = max(0.0, m.lead - remaining)
+        if overshoot + m.jitter + clock_err <= tolerance:
+            return m, max(0.0, remaining - m.lead)
+        select = SELECT_FRAMES if following.needs_selection and not m.needs_selection else 0
+        run = remaining - (m.lead + m.jitter + clock_err + select + following.lead)
+        if run > 0:
+            return m, run
+    return methods[-1], 0.0
+
+
+def run_chart(chart: Chart, ops: Ops, methods: tuple[Method, ...] = METHODS, cruise: str = "normal",
+              timeout_s: float = 60.0) -> dict[str, Any]:
+    """Play the chart. Returns {"status": "done" | "stopped", "steps": [...], ...}.
+
+    `cruise` is the method for waits without a precision. `timeout_s` limits each wait in real time,
+    on top of the time the battle itself needs to reach the target.
+    """
+    by_name = {m.name: m for m in methods}
+    progress = Progress()
+    details: dict[str, dict[str, Any]] = {}
+    used: list[str] = []
+    stuck = 0
+    obs = ops.observe()
+
+    def finish(status: str, reason: str | None = None) -> dict[str, Any]:
+        steps = []
+        for r in progress.records:
+            row = {"id": r.id, "result": r.result, "time": None if r.time is None else round(r.time, 3)}
+            if r.reason:
+                row["reason"] = r.reason
+            steps.append({**row, **details.get(r.id, {})})
+        out: dict[str, Any] = {"status": status, "stage": chart.stage, "steps": steps, "last": _observed(obs)}
+        if reason:
+            out["reason"] = reason
+        return out
+
+    def close(d: Decision, result: str, at: Observation, reason: str | None = None, performed: bool = False) -> None:
+        nonlocal progress, used, stuck
+        assert d.step is not None
+        row: dict[str, Any] = {"op": d.step["op"], "performed": performed, "methods": used}
+        if "name" in d.step:
+            row["name"] = d.step["name"]
+        if d.target is not None:
+            row["target"] = round(d.target, 3)
+            if at.time is not None:
+                row["error_frames"] = round((at.time - d.target) * FPS, 2)
+                row["error_uncertainty_frames"] = round(at.time_err * FPS, 2)
+        if d.tolerance is not None:
+            row["tolerance_frames"] = d.tolerance
+        details[d.step["id"]] = row
+        progress = settle(chart, progress, result, at.time, reason)
+        used, stuck = [], 0
+
+    while True:
+        before = progress.index
+        d, progress = decide(chart, progress, obs)
+        if progress.index != before:
+            used, stuck = [], 0
+        if d.kind == "done":
+            return finish("done")
+        if d.kind == "stop":
+            return finish("stopped", d.reason)
+        assert d.step is not None
+        try:
+            if d.kind == "act":
+                if not ops.is_prepared(d.step):
+                    obs = ops.prepare(d.step, now=True)
+                result, obs, reason, performed = _act(d, ops, obs)
+                close(d, result, obs, reason, performed)
+                if result != OK:
+                    ops.release()
+                obs = ops.observe()
+                continue
+
+            if d.target is not None and obs.time is None:
+                close(d, FAILED if d.tolerance is None else INDETERMINATE, obs, "the battle clock cannot be read")
+                continue
+            if d.target is not None and d.tolerance is not None:
+                if judge_time(d.target, d.tolerance, obs) == "missed":
+                    close(d, MISSED, obs, f"still waiting for {', '.join(d.waiting_for)}")
+                    continue
+                remaining = (d.target - obs.time) * FPS  # type: ignore[operator]
+                method, run = (EXACT, max(1.0, remaining)) if ops.exact else choose_method(
+                    remaining, d.tolerance, obs.time_err * FPS, methods)
+                stop_at: float | None = obs.time + run / FPS  # type: ignore[operator]
+                should_stop = None
+                select: Mapping[str, Any] | None = d.step
+            else:
+                method = EXACT if ops.exact else by_name["slow" if d.probe else cruise]
+                stop_at = None
+                key = (d.step["id"], d.probe)
+                select = {"op": "skill", "name": d.probe} if d.probe else None
+                if d.probe == d.step.get("name"):
+                    select = d.step
+
+                def should_stop(o: Observation) -> bool:
+                    n, _ = decide(chart, progress, o)
+                    return n.kind != "wait" or n.step is None or (n.step["id"], n.probe) != key
+
+            if method.needs_selection:
+                assert select is not None
+                if not ops.is_prepared(select):
+                    ops.release()
+                    obs = ops.prepare(select, now=False)
+                    continue
+            else:
+                ops.release()
+            if not used or used[-1] != method.name:
+                used.append(method.name)
+            started = obs.time
+            need = max(0.0, (d.target or 0.0) - (obs.time or 0.0)) if d.target is not None else 0.0
+            obs = ops.advance(method, stop_at, should_stop, timeout_s + need * (6 if method.needs_selection else 1.5))
+            stuck = stuck + 1 if started is not None and obs.time == started else 0
+            if stuck >= STUCK_LIMIT:
+                raise OpFailed("the battle clock does not move")
+        except OpFailed as e:
+            obs = ops.observe()
+            close(d, FAILED, obs, str(e))
+            ops.release()
+        except WaitTimeout:
+            return finish("stopped", f"{d.step['id']}: timed out waiting for {', '.join(d.waiting_for)}")
+
+
+def _act(d: Decision, ops: Ops, obs: Observation) -> tuple[str, Observation, str | None, bool]:
+    """(result, moment of the action, reason, whether the input was sent)."""
+    assert d.step is not None
+    precise = d.target is not None and d.tolerance is not None
+    if precise:
+        reason = _miss_reason(judge_time(d.target, d.tolerance, obs), obs)  # type: ignore[arg-type]
+        if reason:
+            return reason[0], obs, reason[1] + "; not carried out", False
+    ops.commit(d.step)
+    after = ops.observe()
+    if obs.time is None or after.time is None:
+        return (INDETERMINATE, replace(obs, time=None), "the battle clock cannot be read after the action", True) if precise \
+            else (OK, obs, None, True)
+    moved = max(0.0, after.time - obs.time)  # normally 0: the action is done while paused
+    moment = replace(obs, time=obs.time + moved / 2, time_err=obs.time_err + moved / 2)
+    if precise:
+        reason = _miss_reason(judge_time(d.target, d.tolerance, moment), moment)  # type: ignore[arg-type]
+        if reason:
+            return reason[0], moment, reason[1], True
+    return OK, moment, None, True
+
+
+def _miss_reason(verdict: str, obs: Observation) -> tuple[str, str] | None:
+    if verdict == "hit":
+        return None
+    if verdict == "indeterminate":
+        return INDETERMINATE, f"the clock is only known within {obs.time_err * FPS:.1f}F"
+    return MISSED, "outside the allowed window"
+
+
+def _observed(obs: Observation) -> dict[str, Any]:
+    return {k: getattr(obs, k) for k in ("time", "dp", "killed", "life", "deploy_left", "in_battle")}

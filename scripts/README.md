@@ -13,7 +13,9 @@
 | `step_ctrl.py` | 原子ステップ＆バッチ操作（`step` / `pause-action` / `click-observe` / `drag-observe` / `wait-until` / `batch` / `preview-ui`）。複数操作＋前後コストバー差分・画面の数字（`state`）・必要なときだけのスクショを 1 コマンドで JSON 出力 |
 | `state_detect.py` | 戦闘画面を数字の JSON にする（場面・倍速・コスト・撃破数・耐久・残り配置数・待機欄の札）。テンプレート照合だけで 1 枚 5 ms 前後 |
 | `squad_roster.py` | 出撃欄の札が誰か（MuMu CN 1600×900）。編成画面で名前を OCR で読んで絵を切り抜き（`read` → `roster.json`）、戦闘中は札をその十数枚とだけテンプレート照合する（`cards`、`state_detect.py --roster`）。札 12 枚で 0.3 秒前後 |
-| `timeline.py` | ティック基準のタイムライン（配置・スキル・撤退）を再生し、計画からずれたら止まって状態を返す |
+| `timeline.py` | 攻略チャート（`chart/1`）または旧形式のタイムラインを再生し、計画からずれたら止まって状態を返す |
+| `chart.py` | 攻略チャートの書式と、戦況から次の行動を決める純粋な関数（端末・時計・待機なし） |
+| `chart_ops.py` / `chart_device.py` / `chart_sim.py` | チャートの操作層：要求精度に応じた進め方と記録 / 実機（座標変換・手札・時計・入力確認） / シミュレータ |
 | `ak_recorder.py` | OBS 不要の自前バックグラウンド録画（`nemu_ipc` / Win32 対応、2スレッド書き出し・`--duration` / `--stop-file` 制御・同時コストバー記録） |
 | `daily_farm.py` | デイリー周回の代行（MuMu CN 1600×900）。前回のステージへ移り、理性を OCR で読んで「代理指挥+」の回数を合わせ、理性が尽きるまで出撃する。`--dry-run` / `--max-runs` / `detect` |
 | `daily_base.py` | 基建のデイリーメンテ（MuMu CN 1600×900）。待办事项の受け取り・队列轮换・干员休整、赤金の残量でドローンの行き先を決めて全投入、線索をフレンドへ送って受け取り、基建から出る。`read-gold` / `--skip-*` |
@@ -123,6 +125,97 @@ python scripts/step_ctrl.py --profile knowledge/profiles/mumu-cn.json wait-until
 - **縮小**：大きい画像は `--scale`（プロファイルの `obs_scale`、既定 0.5）で縮めて保存する。返り値の `files` に保存したパスと大きさ
 
 ### タイムラインの再生（`timeline.py`）
+
+書式は 2 つあり、`check` / `play` が `format` を見て自動で見分ける。**新しく書くものは攻略チャート**にする。
+
+#### 攻略チャート（`"format": "chart/1"`）
+
+「どの戦況で、誰を、どのマスに、どう動かすか」だけを書く。画面座標・待機ミリ秒・端末の設定は書けない（`check` がはじく）。同じファイルを実機とシミュレータで使う。
+
+```json
+{
+  "format": "chart/1",
+  "stage": "DS-2",
+  "squad": {"サイラッハ": {"skill": 3}, "イネス": {"skill": 2}},
+  "steps": [
+    {"id": "ines", "op": "deploy", "name": "イネス", "pos": [3, 0], "facing": "down"},
+    {"id": "sail", "at": 24, "if": ["dp>=15"], "op": "deploy", "name": "サイラッハ", "pos": [4, 3], "facing": "right"},
+    {"id": "ines_s2", "when": ["ready(イネス)"], "op": "skill", "name": "イネス"},
+    {"id": "ines_out", "at": 249.2, "precision": "1F", "op": "retreat", "name": "イネス"}
+  ]
+}
+```
+
+- **上から順に**進む。きっかけは `at`（戦闘開始からの秒）か `after`（`["id", 秒]`：その操作から何秒後）と、`when`（全部成り立つまで待つ条件）
+- `if` はきっかけが来たときに 1 回だけ見る条件。外れたら**見送り**（`skipped`）。`else` で行き先を変えられる
+- `by` は待つ期限（戦闘の秒）。過ぎたら `on_late`。操作の失敗は `on_fail`。どちらも書かなければ止まる。行き先は `"next"` / `"stop"` / `{"goto": "id"}`（後ろへだけ）
+- 条件：`time` `dp` `killed` `life` `deploy_left` の比較、`ready(名前)` `field(名前)` `done(id)` `skipped(id)` `failed(id)`（頭に `!` で否定）。**読めなかった値は「不明」**で、成り立ったことにも外れたことにもせず待つ
+- `op`：`deploy`（召喚物・設置物も。向きが無いものは `facing` を省く）、`skill`、`retreat`、`wait`（待つだけ）。`pos` は `[列, 行]`、左上が `[0, 0]`
+- `precision` は `at` / `after` に対する許容誤差（`"1F"` = 前後 1 ゲームフレーム、1 秒 = 30F）。どう止めるかは操作層が選ぶ
+
+```powershell
+python scripts/timeline.py check chart.json
+python scripts/timeline.py --profile knowledge/profiles/mumu-cn.json play chart.json --board board.json --roster tmp/roster/roster.json --dry-run
+python scripts/timeline.py --profile knowledge/profiles/mumu-cn.json play chart.json --board board.json --roster tmp/roster/roster.json
+```
+
+実機だけが使うものは別ファイルに置く。
+
+- `--board`：そのステージのマスと画素の対応。何も選んでいない視点（`normal`）と札を選んだ傾いた視点（`tilted`）で、それぞれ 4 マス以上の足元の画素を書くと残りは射影で求める。高台などずれるマスは `exact` で直に指定する。チャートの名前と `roster.json` の名前が違うときは `names` に対応を書く
+
+  ```json
+  {"ref_size": [1600, 900],
+   "views": {"normal": {"tiles": [[0,0],[9,0],[9,5],[0,5]], "px": [[322,166],[1350,166],[1450,719],[206,719]]},
+             "tilted": {"tiles": [[0,0],[9,0],[9,5],[0,5]], "px": [[340,150],[1400,170],[1480,700],[230,690]], "exact": {"4,3": [750, 378]}}},
+   "names": {"サイラッハ": "琴柳"}, "tokens": ["碁石"]}
+  ```
+
+  （数字は書き方の見本。ステージごとに測る）
+- `--roster`：`squad_roster.py read` の `roster.json`。札は絵で見分けるので、並び順が変わってもよい
+- `--time`：途中から始めるときの戦闘の秒（±0.5 秒でよい。コストバーで合わせる）。`--cruise fast`：精度の指定が無い待ちも 2 倍速で進める
+
+**止め方の切り替え**（`chart_ops.py`）。許容誤差に収まるいちばん速い方法で止め、遠いうちは速い方法で近づく。
+
+| 方法 | 進み方 | 停止の遅れ ± ばらつき（既定） | 使う精度の目安 |
+|---|---|---|---|
+| `fast` | 2 倍速 → 一時停止 | 11F ± 6F | 30F・10F |
+| `normal` | 等速 → 一時停止 | 5F ± 4F | 指定なし（条件が成り立ったら止める）、時計が粗いときの 10F |
+| `slow` | 選択中のスロー → 一時停止 | 2F ± 1.5F | 3F |
+| `frame` | 選択中に再開してすぐ停止、時計を読む、をくり返す | 1F ± 0.5F | 1F |
+
+遅れは [ui-and-controls.md](../knowledge/ui-and-controls.md) の実測、**ばらつきは仮の値**。端末で測ったらプロファイルの `"chart_timing": {"normal": {"lead": 4, "jitter": 2}}` で直す。
+
+**結果**：`steps` に 1 操作ずつ、目標（`target`）・実行時刻の推定（`time`）・誤差（`error_frames`）・時計の不確かさ（`error_uncertainty_frames`）・使った方法（`methods`）が出る。
+
+| `result` | 意味 |
+|---|---|
+| `ok` | 画面の変化まで確かめた |
+| `skipped` / `late` | 戦術上の見送り / 期限までにきっかけが来なかった |
+| `failed` | 操作が効かなかった、または確かめられなかった |
+| `precision_missed` | 精度逸脱。押す前に分かったときは押さない（`performed: false`） |
+| `indeterminate` | 判定不能（時計が読めない・粗すぎる）。同じく押す前なら押さない |
+
+下の 3 つは成功として数えず、`on_fail` が無ければそこで止まる。遅れてもやりたい操作は、`on_fail: "next"` にして次に `"if": ["!done(id)"]` の `precision` なしの操作を置く。
+
+- **1F を使う前に較正が要る**：時計はバーの幅を 1F = 5.0 px で読む（MuMu の保存画面で満タンが 150 px。動いている戦闘ではまだ確かめていない）。既定では ±0.7F の不確かさを見込むので、`1F` は判定不能になりやすい。測ったらプロファイルに `"chart_clock": {"px_per_tick": 5.0, "frame_exact": true}` を足す。画面の配置が違う端末は `bar`（1600×900 での枠）も直す
+- 時計はコストバー（1 コスト = 1 秒）。**コスト回復の速さが変わる契約やステージ、コスト 99 では使えない**（時計を見失うと判定不能で止まる）
+- 配置済みユニットの選択は一瞬の再開が要るので、スキルと撤退は選んでから時計を読み直して押す。連続した配置は一時停止したまま行う
+- 途中で倒れたユニットは実機では検知しない（選べずに `failed` になる）
+
+**シミュレータ**：`chart_sim.SimOps` が同じ行動をイベント列に変える。例は [test_chart_sim.py](../experiments/2026-12-11_cc-bokusen-shokaku/test_chart_sim.py) と [opening.chart.json](../experiments/2026-12-11_cc-bokusen-shokaku/opening.chart.json)。
+
+**旧形式からの移し方**：旧形式もそのまま再生できるので、急いで直さなくてよい。画素からマスは決められないので自動変換は無い。
+
+| 旧 | 新 |
+|---|---|
+| `"tick": 900` | `"at": 30`（再生開始からのティック ÷ 30 + 開始時の戦闘の秒） |
+| `"at": "cost>=20"` | `"when": ["dp>=20"]` |
+| `"expect": ["killed>=10"]` | `"if": ["killed>=10"], "else": "stop"` |
+| `card`、`tile`、`dir` | `name`、`pos`、`facing`（画素は `--board` へ） |
+| `unit`、`skill` / `retreat` の座標 | `name`（ボタンの位置はプロファイルの `buttons`：`skill_btn` / `retreat_btn` / `close_panel`） |
+| `timeout_ms`、`click`、`pause_click`、`speed` | 無し（操作層の仕事） |
+
+#### 旧形式（画素座標）
 
 LLM はいつ・誰を・どこに・どの向き・スキルを JSON に書くだけ。実行はスクリプトがコストバー時計で行い、計画からずれた（条件が来ない、`expect` が合わない、札が置けない、戦闘が終わった）ところで止まって状態を返す。
 

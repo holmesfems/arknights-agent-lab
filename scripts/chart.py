@@ -1,0 +1,383 @@
+"""Battle chart: the tactics only, and the pure function that decides the next action (issue #20).
+
+A chart says in which situation who does what on which tile. It holds no pixels, no waiting in
+milliseconds and no device settings; those belong to the operation layer (chart_ops.py runs the loop,
+chart_device.py drives the game, chart_sim.py drives a simulator). This module must stay pure: no
+device, no wall clock, no sleeping. The same observations always give the same actions.
+
+  {
+    "format": "chart/1",
+    "stage": "CF-8",
+    "squad": {"Saileach": {"skill": 3}},
+    "steps": [
+      {"id": "sail", "when": ["dp>=15"], "op": "deploy", "name": "Saileach", "pos": [4, 3], "facing": "down"},
+      {"id": "sail_s3", "when": ["ready(Saileach)"], "op": "skill", "name": "Saileach"},
+      {"id": "sail_out", "at": 249.2, "precision": "1F", "op": "retreat", "name": "Saileach"}
+    ]
+  }
+
+Steps run in order; each one waits for its trigger:
+  at         battle time in seconds           after      ["step id", seconds] since that step was done
+  when       conditions that must all hold    by         give up waiting after this battle time
+  if         judged once, when the trigger fires; false = pass this step over (a tactical skip)
+  precision  "NF": act within N game frames (30 per second) of at/after
+Where to go (forward only): "next" | "stop" | {"goto": "step id"}
+  else (when `if` is false, default next), on_late (when `by` passed, default stop),
+  on_fail (the operation failed or missed its precision, default stop)
+ops: deploy (name, pos, optional facing; summons and devices too), skill and retreat (name; pos
+  only when several of that name are out), wait (only the trigger). pos is [column, row], counted from the top-left tile as [0, 0].
+conditions: time dp killed life deploy_left with >= <= == != > <, and ready(name) field(name)
+  done(step) skipped(step) failed(step), each with an optional leading "!".
+A condition on a value that could not be read is unknown: neither true nor false, so the step waits.
+"""
+
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass, field
+from typing import Any, Iterable, Mapping
+
+FORMAT = "chart/1"
+FPS = 30  # game frames per second of battle time
+FACINGS = ("right", "down", "left", "up")
+EPS = 1e-6
+
+OPS: dict[str, tuple[set[str], set[str]]] = {  # op -> (required, optional) fields
+    "deploy": ({"name", "pos"}, {"facing"}),
+    "skill": ({"name"}, {"pos"}),
+    "retreat": ({"name"}, {"pos"}),
+    "wait": (set(), set()),
+}
+COMMON = {"id", "op", "at", "after", "when", "if", "else", "by", "on_late", "on_fail", "precision", "note"}
+
+# Results of a step. Only OK counts as done; SKIPPED is a decision, the others are failures.
+OK, SKIPPED, LATE = "ok", "skipped", "late"
+FAILED, MISSED, INDETERMINATE = "failed", "precision_missed", "indeterminate"
+OPERATION_RESULTS = (OK, FAILED, MISSED, INDETERMINATE)
+
+NUM_RE = re.compile(r"^\s*(time|dp|killed|life|deploy_left)\s*(>=|<=|==|!=|>|<)\s*(-?\d+(?:\.\d+)?)\s*$")
+CALL_RE = re.compile(r"^\s*(!?)\s*(ready|field|done|skipped|failed)\(\s*([^()]+?)\s*\)\s*$")
+COMPARE = {
+    ">=": lambda a, b: a >= b - EPS,
+    "<=": lambda a, b: a <= b + EPS,
+    "==": lambda a, b: abs(a - b) <= EPS,
+    "!=": lambda a, b: abs(a - b) > EPS,
+    ">": lambda a, b: a > b + EPS,
+    "<": lambda a, b: a < b - EPS,
+}
+
+
+class ChartError(ValueError):
+    """The chart is not valid. `errors` lists every problem found."""
+
+    def __init__(self, errors: list[str]) -> None:
+        super().__init__("; ".join(errors))
+        self.errors = errors
+
+
+# ----------------------------------------------------------------------------- data
+
+
+@dataclass(frozen=True)
+class Observation:
+    """What is known about the battle at one moment. None = could not be read."""
+
+    time: float | None = None  # battle seconds
+    time_err: float = 0.0  # the true time is within time +- time_err
+    dp: int | None = None
+    killed: int | None = None
+    life: int | None = None
+    deploy_left: int | None = None
+    ready: Mapping[str, bool] = field(default_factory=dict)  # skill readiness, where known
+    field_units: frozenset[str] | None = None
+    in_battle: bool = True
+
+
+@dataclass(frozen=True)
+class Record:
+    id: str
+    result: str
+    time: float | None = None
+    reason: str | None = None
+
+
+@dataclass(frozen=True)
+class Progress:
+    index: int = 0
+    records: tuple[Record, ...] = ()
+    stopped: str | None = None
+
+    def result_of(self, step_id: str) -> Record | None:
+        return next((r for r in self.records if r.id == step_id), None)
+
+
+@dataclass(frozen=True)
+class Decision:
+    kind: str  # "act" | "wait" | "done" | "stop"
+    step: Mapping[str, Any] | None = None
+    reason: str | None = None
+    target: float | None = None  # battle second the step aims at
+    tolerance: int | None = None  # allowed error in game frames
+    waiting_for: tuple[str, ...] = ()  # conditions that do not hold (or are unknown) now
+    probe: str | None = None  # only the skill readiness of this unit is still missing
+
+
+@dataclass(frozen=True)
+class Chart:
+    stage: str | None
+    squad: Mapping[str, Any]
+    steps: tuple[Mapping[str, Any], ...]
+
+    def index_of(self, step_id: str) -> int:
+        return next(i for i, s in enumerate(self.steps) if s["id"] == step_id)
+
+
+# ----------------------------------------------------------------------------- reading a chart
+
+
+def is_chart(data: Any) -> bool:
+    return isinstance(data, dict) and str(data.get("format", "")).startswith("chart/")
+
+
+def parse_precision(text: Any) -> int:
+    m = re.fullmatch(r"([1-9]\d*)F", text) if isinstance(text, str) else None
+    if m is None:
+        raise ValueError(f'precision must look like "1F" or "10F", not {text!r}')
+    return int(m.group(1))
+
+
+def _is_num(v: Any) -> bool:
+    return isinstance(v, (int, float)) and not isinstance(v, bool) and 0 <= v < float("inf")
+
+
+def validate(data: dict[str, Any]) -> list[str]:
+    errs: list[str] = []
+    if data.get("format") != FORMAT:
+        errs.append(f"format must be {FORMAT!r}")
+    unknown = data.keys() - {"format", "stage", "squad", "steps", "note"}
+    if unknown:
+        errs.append(f"unknown chart fields {sorted(unknown)}")
+    if not isinstance(data.get("squad", {}), dict):
+        errs.append("squad must be an object")
+    steps = data.get("steps")
+    if not isinstance(steps, list) or not steps or not all(isinstance(s, dict) for s in steps):
+        return errs + ["steps must be a non-empty list of objects"]
+
+    order: dict[str, int] = {}
+    for i, s in enumerate(steps):
+        sid = s.get("id")
+        if not isinstance(sid, str) or not sid:
+            errs.append(f"step #{i}: needs an id")
+        elif sid in order:
+            errs.append(f"step #{i}: id {sid!r} is used twice")
+        else:
+            order[sid] = i
+
+    for i, s in enumerate(steps):
+        where = f"step #{i} ({s.get('id')})"
+        op = s.get("op")
+        if op not in OPS:
+            errs.append(f"{where}: op must be one of {sorted(OPS)}")
+            continue
+        required, optional = OPS[op]
+        if required - s.keys():
+            errs.append(f"{where}: {op} needs {sorted(required - s.keys())}")
+        extra = s.keys() - COMMON - required - optional
+        if extra:
+            errs.append(f"{where}: unknown fields {sorted(extra)} (pixels, delays and device settings do not belong in a chart)")
+        if "name" in s and not (isinstance(s["name"], str) and s["name"]):
+            errs.append(f"{where}: name must be text")
+        pos = s.get("pos")
+        if "pos" in s and not (isinstance(pos, list) and len(pos) == 2 and all(type(v) is int and v >= 0 for v in pos)):
+            errs.append(f"{where}: pos must be [column, row]")
+        if "facing" in s and s["facing"] not in FACINGS:
+            errs.append(f"{where}: facing must be one of {list(FACINGS)}")
+        if "at" in s and "after" in s:
+            errs.append(f"{where}: give at or after, not both")
+        for key in ("at", "by"):
+            if key in s and not _is_num(s[key]):
+                errs.append(f"{where}: {key} must be battle seconds")
+        if "after" in s:
+            a = s["after"]
+            if not (isinstance(a, list) and len(a) == 2 and _is_num(a[1])):
+                errs.append(f'{where}: after must be ["step id", seconds]')
+            elif order.get(a[0], len(steps)) >= i:
+                errs.append(f"{where}: after must name an earlier step, not {a[0]!r}")
+        if "precision" in s:
+            try:
+                parse_precision(s["precision"])
+            except ValueError as e:
+                errs.append(f"{where}: {e}")
+            if op == "wait":
+                errs.append(f"{where}: precision needs an operation")
+            if "at" not in s and "after" not in s:
+                errs.append(f"{where}: precision needs at or after")
+        for key in ("when", "if"):
+            conds = s.get(key, [])
+            if not isinstance(conds, list):
+                errs.append(f"{where}: {key} must be a list of conditions")
+                continue
+            for c in conds:
+                m = CALL_RE.match(c) if isinstance(c, str) else None
+                if m is None and not (isinstance(c, str) and NUM_RE.match(c)):
+                    errs.append(f"{where}: bad condition {c!r}")
+                elif m and m.group(2) in ("done", "skipped", "failed") and order.get(m.group(3), len(steps)) >= i:
+                    errs.append(f"{where}: {c!r} must name an earlier step")
+        if "else" in s and not s.get("if"):
+            errs.append(f"{where}: else needs if")
+        if "on_late" in s and "by" not in s:
+            errs.append(f"{where}: on_late needs by")
+        for key in ("else", "on_late", "on_fail"):
+            if key not in s:
+                continue
+            to = s[key]
+            if to in ("next", "stop"):
+                continue
+            if not (isinstance(to, dict) and to.keys() == {"goto"}):
+                errs.append(f'{where}: {key} must be "next", "stop" or {{"goto": "step id"}}')
+            elif not isinstance(to["goto"], str) or order.get(to["goto"], -1) <= i:
+                errs.append(f"{where}: {key} must go to a later step, not {to['goto']!r}")
+    return errs
+
+
+def load_chart(data: dict[str, Any]) -> Chart:
+    errs = validate(data)
+    if errs:
+        raise ChartError(errs)
+    return Chart(stage=data.get("stage"), squad=data.get("squad", {}), steps=tuple(data["steps"]))
+
+
+# ----------------------------------------------------------------------------- deciding
+
+
+def evaluate(cond: str, obs: Observation, progress: Progress) -> bool | None:
+    """True / False, or None when the value is not known."""
+    m = NUM_RE.match(cond)
+    if m:
+        key, op, value = m.group(1), m.group(2), float(m.group(3))
+        v = getattr(obs, key)
+        return None if v is None else COMPARE[op](float(v), value)
+    m = CALL_RE.match(cond)
+    if m is None:
+        raise ValueError(f"bad condition {cond!r}")
+    negate, kind, arg = m.groups()
+    known: bool | None
+    if kind == "ready":
+        known = obs.ready.get(arg)
+    elif kind == "field":
+        known = None if obs.field_units is None else arg in obs.field_units
+    else:
+        rec = progress.result_of(arg)
+        result = rec.result if rec else None
+        known = {
+            "done": result == OK,
+            "skipped": result in (SKIPPED, LATE),
+            "failed": result in (FAILED, MISSED, INDETERMINATE),
+        }[kind]
+    return known if known is None or not negate else not known
+
+
+def evaluate_all(conds: Iterable[str], obs: Observation, progress: Progress) -> bool | None:
+    vals = [evaluate(c, obs, progress) for c in conds]
+    return False if False in vals else None if None in vals else True
+
+
+def _leave(chart: Chart, progress: Progress, record: Record, to: Any) -> Progress:
+    index = chart.index_of(to["goto"]) if isinstance(to, dict) else progress.index + 1
+    stopped = f"{record.id}: {record.result}" + (f" ({record.reason})" if record.reason else "") if to == "stop" else None
+    return Progress(index=progress.index if stopped else index, records=progress.records + (record,), stopped=stopped)
+
+
+def _target(step: Mapping[str, Any], progress: Progress) -> tuple[float | None, str | None]:
+    """(battle second to act at, problem)."""
+    if "at" in step:
+        return float(step["at"]), None
+    if "after" in step:
+        ref, delay = step["after"]
+        rec = progress.result_of(ref)
+        if rec is None or rec.result != OK or rec.time is None:
+            return None, f"after: step {ref!r} was not done at a known time"
+        return rec.time + float(delay), None
+    return None, None
+
+
+def decide(chart: Chart, progress: Progress, obs: Observation) -> tuple[Decision, Progress]:
+    """The next thing to do. Call settle() with the result after an "act" decision.
+
+    Steps passed over on the way are recorded in the returned progress. Until settle() is called the
+    same action is returned again, so an action can never be lost or counted as done by itself.
+    """
+    while True:
+        if progress.stopped:
+            return Decision("stop", reason=progress.stopped), progress
+        if progress.index >= len(chart.steps):
+            return Decision("done"), progress
+        step = chart.steps[progress.index]
+        if not obs.in_battle:
+            return Decision("stop", step, reason=f"{step['id']}: the battle ended"), progress
+
+        target, problem = _target(step, progress)
+        if problem:
+            rec = Record(step["id"], FAILED, obs.time, problem)
+            progress = _leave(chart, progress, rec, step.get("on_fail", "stop"))
+            continue
+        tol = parse_precision(step["precision"]) if "precision" in step else None
+        if "by" in step and obs.time is not None and obs.time - obs.time_err > step["by"] + EPS:
+            rec = Record(step["id"], LATE, obs.time, f"not triggered by {step['by']} s")
+            progress = _leave(chart, progress, rec, step.get("on_late", "stop"))
+            continue
+
+        waiting: list[str] = []
+        due: bool | None = True
+        if target is not None:
+            # With a tolerance the window opens early, but only once the time is surely inside it.
+            opens = target if tol is None else target - tol / FPS + obs.time_err
+            due = None if obs.time is None else obs.time >= opens - EPS
+            if not due:
+                waiting.append(f"time>={target:g}")
+        when = {c: evaluate(c, obs, progress) for c in step.get("when", [])}
+        waiting += [c for c, v in when.items() if not v]
+        if due and not waiting:
+            chosen = evaluate_all(step.get("if", []), obs, progress)
+            if chosen is False:
+                progress = _leave(chart, progress, Record(step["id"], SKIPPED, obs.time, "if"), step.get("else", "next"))
+                continue
+            if chosen and step["op"] == "wait":
+                progress = _leave(chart, progress, Record(step["id"], OK, obs.time), "next")
+                continue
+            if chosen:
+                return Decision("act", step, target=target, tolerance=tol), progress
+            waiting = [c for c in step["if"] if evaluate(c, obs, progress) is None]
+        return Decision("wait", step, target=target, tolerance=tol, waiting_for=tuple(waiting),
+                        probe=_probe(waiting)), progress
+
+
+def _probe(waiting: list[str]) -> str | None:
+    calls = [CALL_RE.match(c) for c in waiting]
+    if calls and all(m and m.group(2) == "ready" for m in calls):
+        return calls[0].group(3)  # type: ignore[union-attr]
+    return None
+
+
+def settle(chart: Chart, progress: Progress, result: str, time: float | None = None, reason: str | None = None) -> Progress:
+    """Record how the action of the current step went. Only OK moves on by default."""
+    if result not in OPERATION_RESULTS:
+        raise ValueError(f"result must be one of {OPERATION_RESULTS}")
+    if progress.stopped or progress.index >= len(chart.steps):
+        raise ValueError("no action is pending")
+    step = chart.steps[progress.index]
+    to = "next" if result == OK else step.get("on_fail", "stop")
+    return _leave(chart, progress, Record(step["id"], result, time, reason), to)
+
+
+def judge_time(target: float, tolerance: int, obs: Observation) -> str:
+    """Is this moment inside the allowed window? "early" | "hit" | "missed" | "indeterminate"."""
+    if obs.time is None:
+        return "indeterminate"
+    tol = tolerance / FPS
+    lo, hi = obs.time - obs.time_err - target, obs.time + obs.time_err - target
+    if hi < -tol - EPS:
+        return "early"
+    if lo > tol + EPS:
+        return "missed"
+    return "hit" if lo >= -tol - EPS and hi <= tol + EPS else "indeterminate"

@@ -1,0 +1,15 @@
+{
+  "format": "chart/1",
+  "stage": "危機契約「澄墨」",
+  "note": "配置 → スキル → 撤退と DP の分岐の見本。battle_plans/A.json の序盤をもとにした（920 点の攻略そのものではない）。",
+  "squad": {"クロージャ": {"skill": 2}, "イネス": {"skill": 2}, "ウァン": {"skill": 2}},
+  "steps": [
+    {"id": "closure", "op": "deploy", "name": "クロージャ", "pos": [2, 3], "facing": "up"},
+    {"id": "center", "op": "deploy", "name": "指揮センター", "pos": [2, 0]},
+    {"id": "closure_s2", "when": ["ready(クロージャ)"], "op": "skill", "name": "クロージャ"},
+    {"id": "ines", "when": ["dp>=8"], "op": "deploy", "name": "イネス", "pos": [3, 0], "facing": "down"},
+    {"id": "ines_s2", "when": ["ready(イネス)"], "by": 20, "op": "skill", "name": "イネス"},
+    {"id": "wang", "at": 24, "if": ["dp>=20"], "op": "deploy", "name": "ウァン", "pos": [1, 1], "facing": "right"},
+    {"id": "ines_out", "at": 25.2, "precision": "1F", "op": "retreat", "name": "イネス"}
+  ]
+}
