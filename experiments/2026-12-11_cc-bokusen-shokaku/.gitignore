@@ -7,3 +7,4 @@
 human_rulings/**/viewer.html
 # 時計の数字のテンプレートは追跡する
 !timer_digits/*.png
+!spawn_marks_*.png

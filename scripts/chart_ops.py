@@ -187,10 +187,23 @@ def run_chart(chart: Chart, ops: Ops, methods: tuple[Method, ...] = METHODS, cru
                     close(d, MISSED, obs, f"still waiting for {', '.join(d.waiting_for)}")
                     continue
                 remaining = (d.target - obs.time) * FPS  # type: ignore[operator]
-                method, run = (EXACT, max(1.0, remaining)) if ops.exact else choose_method(
-                    remaining, d.tolerance, obs.time_err * FPS, methods)
-                stop_at: float | None = obs.time + run / FPS  # type: ignore[operator]
                 should_stop = None
+                if ops.exact:
+                    method, run = EXACT, max(1.0, remaining)
+                elif methods[-1].jitter + obs.time_err * FPS <= d.tolerance:
+                    method, run = choose_method(remaining, d.tolerance, obs.time_err * FPS, methods)
+                else:
+                    # The clock is too coarse. Every stop would make it worse, so run on without one: a mark or
+                    # the cost bar may set it right on the way.
+                    method = methods[0]
+                    run = remaining - d.tolerance - method.lead - method.jitter - obs.time_err * FPS
+                    if run <= 0:
+                        close(d, INDETERMINATE, obs, f"the clock is only known within {obs.time_err * FPS:.1f}F; not carried out")
+                        continue
+
+                    def should_stop(o: Observation, need: float = d.tolerance - methods[-1].jitter) -> bool:
+                        return o.time is not None and o.time_err * FPS <= need
+                stop_at: float | None = obs.time + run / FPS  # type: ignore[operator]
                 select: Mapping[str, Any] | None = d.step
             else:
                 method = EXACT if ops.exact else by_name["slow" if d.probe else cruise]
