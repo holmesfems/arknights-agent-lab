@@ -177,16 +177,25 @@ def classify_glyph(
 
 
 def read_digits(
-    frame: np.ndarray, box: list[int], t: Templates, color: str = "white", min_h: int = 12, max_dist: float = 0.2
+    frame: np.ndarray, box: list[int], t: Templates, color: str = "white", min_h: int = 12, max_dist: float = 0.2,
+    signed: bool = False,
 ) -> str | None:
-    """Read a run of digits (and '/') in a box. None if nothing readable or any glyph is unknown."""
+    """Read a run of digits (and '/') in a box. None if nothing readable or any glyph is unknown.
+
+    signed: also look for a minus sign, a flat glyph right before the first digit.
+    """
     x0, y0, x1, y1 = box
     sub = frame[y0:y1, x0:x1]
     mask = text_mask(sub, color)
     if mask is None:
         return None
-    glyphs = segment_glyphs(mask, x_offset=x0, min_h=min_h)
+    found = segment_glyphs(mask, x_offset=x0, min_h=2 if signed else min_h)
+    glyphs = [g for g in found if g.h >= min_h]
     chars: list[str] = []
+    if signed and glyphs:
+        first = glyphs[0]
+        if any(g.h <= 0.2 * first.h and g.w >= 0.4 * first.h and 0 <= first.x - (g.x + g.w) <= 0.4 * first.h for g in found):
+            chars.append("-")
     for g in glyphs:
         ch, _ = classify_glyph(g, t, max_dist)
         if ch is None:
@@ -199,7 +208,7 @@ def read_digits(
 
 
 def to_int(s: str | None) -> int | None:
-    return int(s) if s and s.isdigit() else None
+    return int(s) if s and s.removeprefix("-").isdigit() else None
 
 
 # ----------------------------------------------------------------------------- buttons
@@ -317,7 +326,7 @@ def detect_state(
             else None
         )
     if "cost" in want:
-        out["cost"] = to_int(read_digits(f, boxes["cost_digits"], t, min_h=24, max_dist=md))
+        out["cost"] = to_int(read_digits(f, boxes["cost_digits"], t, min_h=24, max_dist=md, signed=True))
         if cost_bar is not None:
             out["cost_phase"] = cost_bar.get("phase_est")
     if "enemies" in want:

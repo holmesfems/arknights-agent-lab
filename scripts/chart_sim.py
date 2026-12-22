@@ -15,7 +15,7 @@ from __future__ import annotations
 from math import floor
 from typing import Any, Callable, Mapping
 
-from chart import FPS, Chart, Observation
+from chart import FPS, Chart, Observation, Sighting, enemies
 from chart_ops import Method, OpFailed, Ops, WaitTimeout
 
 CHUNK_FRAMES = 10 * FPS
@@ -25,8 +25,14 @@ class SimOps(Ops):
     exact = True
 
     def __init__(self, simulate: Callable[..., dict[str, Any]], chart: Chart, plan: Mapping[str, Any] | None = None,
-                 devices: Mapping[str, Mapping[str, str]] | None = None, until: float = 600.0) -> None:
-        """`devices` names the simulator commands for things that are not operators."""
+                 devices: Mapping[str, Mapping[str, str]] | None = None, until: float = 600.0,
+                 appear: Mapping[str, float] | None = None) -> None:
+        """`devices` names the simulator commands for things that are not operators. `appear` gives the second at
+        which each enemy of the chart's after_enemy appears in the simulator."""
+        self.appear = dict(appear or {})
+        unknown = [n for n in enemies(chart) if n not in self.appear]
+        if unknown:
+            raise ValueError(f"appear: no time for {unknown}")
         self.simulate = simulate
         self.devices = devices or {}
         self.last_frame = round(until * FPS)
@@ -63,6 +69,7 @@ class SimOps(Ops):
             time=i / FPS, dp=floor(f["dp"]), killed=f["kills"], life=f["life"], deploy_left=f["slots"],
             ready={n: not u["active"] and u["sp"] >= u["need"] - 1e-6 for n, u in units.items() if u["need"] > 0},
             field_units=frozenset(units), in_battle=f["life"] > 0,
+            seen={n: Sighting(i / FPS - t) for n, t in self.appear.items() if i / FPS >= t - 1e-6},
         )
 
     def observe(self) -> Observation:

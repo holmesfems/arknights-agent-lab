@@ -267,7 +267,7 @@ class Player:
 def play_chart(data: dict[str, Any], args: argparse.Namespace) -> dict[str, Any]:
     from battle_clock import load_marks
     from chart import load_chart
-    from chart_device import Board, DeviceOps, rehearse, screen_reader
+    from chart_device import Board, DeviceOps, missing_marks, rehearse, screen_reader
     from chart_ops import methods_from_profile, run_chart
     from squad_roster import Roster
 
@@ -276,8 +276,12 @@ def play_chart(data: dict[str, Any], args: argparse.Namespace) -> dict[str, Any]
     board = Board(json.loads(Path(args.board).read_text(encoding="utf-8")))
     reader = screen_reader(cfg, Roster.load(args.roster))
     methods = methods_from_profile(cfg["profile"])
+    marks = load_marks(args.marks) if args.marks else None
+    unknown = missing_marks(chart, marks)
+    if unknown and not args.dry_run:
+        raise SystemExit(f"the chart waits for enemies that --marks does not name: {', '.join(unknown)}")
     with open_backend(cfg) as be:
-        ops = DeviceOps(be, cfg, board, reader, start_time=args.time, marks=load_marks(args.marks) if args.marks else None)
+        ops = DeviceOps(be, cfg, board, reader, start_time=args.time, marks=marks)
         if args.dry_run:
             return rehearse(chart, ops)
         return run_chart(chart, ops, methods, cruise=args.cruise, timeout_s=args.event_timeout_ms / 1000.0)

@@ -10,13 +10,16 @@ the profile (--profile, as for step_ctrl.py) and a board file with the tile cali
       "tilted": {"tiles": [...], "px": [...], "exact": {"4,3": [750, 378]}}
     },
     "names": {"Saileach": "琴柳"},
-    "tokens": ["stone"]
+    "tokens": ["stone"],
+    "recovery": 0.25,
+    "unit_recovery": {"ウルピスフォリア": 1.15}
   }
 
 normal = nothing selected (used to tap units), tilted = while a card is selected (used to place).
 Four or more tiles give the perspective; "exact" overrides single tiles, e.g. high ground, which the
 flat perspective puts too low. `names` maps chart names to the names in roster.json. `tokens` are
-summons and devices whose retreat does not free a deployment slot.
+summons and devices whose retreat does not free a deployment slot. `recovery` is the cost recovery of the
+stage or contract (1 = 1 per second, 0.25 = -75%), `unit_recovery` what units on the field multiply it by.
 """
 
 from __future__ import annotations
@@ -29,8 +32,8 @@ import numpy as np
 
 from ak_backend import GameBackend
 from ak_window import precise_sleep_ms
-from battle_clock import START_ERR, BarPhase, BattleClock, SpawnMarks, watchable
-from chart import Chart, Observation
+from battle_clock import START_ERR, BarClock, BattleClock, SpawnMarks, watchable
+from chart import Chart, Observation, Sighting, enemies
 from chart_ops import Method, OpFailed, Ops, WaitTimeout
 from state_detect import detect_state, hud_config, to_ref
 
@@ -46,11 +49,12 @@ PANEL_BUTTONS = {
 SKILL_LABEL_BOX = (970, 552, 1115, 600)  # the READY plate, in 1600x900
 SKILL_READY_MIN = 0.3
 # The cost bar itself, in 1600x900 pixels (x0, y0, x1, y1). cost_bar.py searches a wider box that also holds
-# a piece of the map, which can win over the bar. Full width 150 px = 30 frames, from saved MuMu frames;
-# not yet calibrated against a running battle, so the clock does not claim to know the exact frame.
-# Override with "chart_clock" in the profile; set "frame_exact": true once px_per_tick is measured, and
-# "use_bar": false when cost recovery is not 1 per second (contracts) or changes during the battle (Ulpianus).
-CHART_CLOCK = {"bar": [1449, 676, 1599, 681], "px_per_tick": 5.0, "frame_exact": False, "use_bar": True}
+# a piece of the map, which can win over the bar. Measured on 6 recordings of CC 920 (MuMu, 1600x900): a full
+# bar is 155.8 px; its first 4.8 px are hidden and its end is off the screen; below zero cost it runs at half speed.
+# Override with "chart_clock" in the profile. "use_bar": false when the recovery is unknown.
+CHART_CLOCK = {"bar": [1449, 676, 1600, 681], "px_per_tick": 5.194, "px0": -4.8, "negative": 0.5, "frame_exact": True,
+               "use_bar": True}
+UNIT_RECOVERY = {"ウルピスフォリア": 1.1}  # talent, from the game data; 1.15 with module Y stage 3
 RESUME_RETRY_S = 0.5  # still paused this long after the resume tap: the tap was lost
 
 
@@ -59,6 +63,10 @@ class Board:
         self.ref_w, self.ref_h = data["ref_size"]
         self.names: dict[str, str] = dict(data.get("names", {}))
         self.tokens = set(data.get("tokens", []))
+        self.recovery = float(data.get("recovery", 1.0))
+        self.unit_recovery: dict[str, float] = {**UNIT_RECOVERY, **data.get("unit_recovery", {})}
+        if self.recovery <= 0 or min(self.unit_recovery.values()) <= 0:
+            raise ValueError("board: recovery must be positive")
         self._h: dict[str, np.ndarray] = {}
         self._exact: dict[str, dict[tuple[int, int], tuple[float, float]]] = {}
         for view in ("normal", "tilted"):
@@ -90,7 +98,7 @@ def bar_width(frame: np.ndarray, box: Any) -> int | None:
     """Width of the cost bar's white part (RGB, 1600x900), also while the screen is dimmed."""
     x0, y0, x1, y1 = box
     row = frame[y0:y1, x0:x1, :3].min(axis=2).mean(axis=0)
-    peak = float(np.median(row[1:5]))
+    peak = float(row[:5].max())
     if peak < 110:  # empty bar: only the dark, even track
         return 0 if row.max() < 110 and row.max() - row.min() < 40 else None
     on = row > 0.6 * peak
@@ -142,7 +150,9 @@ class DeviceOps(Ops):
         self.be, self.cfg, self.board, self.reader = be, cfg, board, reader
         self.wall, self.sleep_ms = wall, sleep_ms
         clock = clock_config(cfg)
-        bar = BarPhase(clock["px_per_tick"], clock["frame_exact"]) if clock["use_bar"] else None
+        box = clock["bar"]
+        bar = BarClock(clock["px_per_tick"], clock["frame_exact"], recovery=board.recovery, negative=clock["negative"],
+                       px0=clock["px0"], px_max=box[2] - box[0]) if clock["use_bar"] else None
         # A start time given by hand is only good to half a second; the bar or a mark sets it right.
         self.clock = BattleClock(start_time, 0.5 if start_time else START_ERR, bar, marks)
         self.where: dict[str, list[int]] = dict(units or {})
@@ -156,6 +166,8 @@ class DeviceOps(Ops):
         now = self.wall()
         st = self.reader(frame, hand)
         marks = self.clock.marks
+        if self.clock.bar:
+            self.clock.bar.set_scale(float(np.prod([f for n, f in self.board.unit_recovery.items() if n in self.where])))
         self.clock.update(now, st, marks.energies(frame) if marks and watchable(st) else None)
         return st
 
@@ -176,6 +188,8 @@ class DeviceOps(Ops):
             time=t, time_err=err, dp=st.get("cost"), killed=(st.get("enemies") or [None])[0], life=st.get("life"),
             deploy_left=st.get("deploy_left"), ready=ready, field_units=frozenset(self.where),
             in_battle=st.get("scene") in ("battle_running", "battle_paused"),
+            seen={k: Sighting(missed=True) if s is None else Sighting(*s) for k, s in self.clock.seen().items()},
+            done={k: Sighting(*s) for k, s in self.clock.since().items()},
         )
 
     def _settled(self, hand: bool = False) -> dict[str, Any]:
@@ -360,6 +374,7 @@ class DeviceOps(Ops):
             if self.where.get(name) == self._tile_of(step):
                 self.where.pop(name, None)
         self.selected = None
+        self.clock.note(step["id"])
 
     @staticmethod
     def _confirm(what: str, signs: list[bool | None]) -> None:
@@ -380,12 +395,18 @@ def _closed(st: dict[str, Any]) -> bool | None:
     return True if st.get("speed") in ("1x", "2x") else None
 
 
+def missing_marks(chart: Chart, marks: SpawnMarks | None) -> list[str]:
+    """Enemies the chart waits for that the marks file does not know."""
+    return [n for n in enemies(chart) if marks is None or n not in marks.names]
+
+
 def rehearse(chart: Chart, ops: DeviceOps) -> dict[str, Any]:
     """Read one frame and resolve every tile and the visible cards; never touches the game."""
     problems: list[str] = []
     st = ops._settled(hand=True)
     if st.get("scene") != "battle_paused":
         problems.append(f"the battle must be paused (scene={st.get('scene')})")
+    problems += [f"no mark named {n} (--marks)" for n in missing_marks(chart, ops.clock.marks)]
     tiles = {}
     for s in chart.steps:
         if "pos" in s:

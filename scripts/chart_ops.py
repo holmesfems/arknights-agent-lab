@@ -33,10 +33,12 @@ from chart import (
     decide,
     judge_time,
     settle,
+    timing,
 )
 
 SELECT_FRAMES = 4  # game frames that may pass while selecting a unit (resume, tap, pause)
 STUCK_LIMIT = 10  # advances in a row without the clock moving
+BLIND_LIMIT = 12
 
 
 @dataclass(frozen=True)
@@ -127,6 +129,7 @@ def run_chart(chart: Chart, ops: Ops, methods: tuple[Method, ...] = METHODS, cru
     details: dict[str, dict[str, Any]] = {}
     used: list[str] = []
     stuck = 0
+    blind = 0  # small steps taken because the clock could not be read well enough at this frame
     obs = ops.observe()
 
     def finish(status: str, reason: str | None = None) -> dict[str, Any]:
@@ -142,27 +145,30 @@ def run_chart(chart: Chart, ops: Ops, methods: tuple[Method, ...] = METHODS, cru
         return out
 
     def close(d: Decision, result: str, at: Observation, reason: str | None = None, performed: bool = False) -> None:
-        nonlocal progress, used, stuck
+        nonlocal progress, used, stuck, blind
         assert d.step is not None
         row: dict[str, Any] = {"op": d.step["op"], "performed": performed, "methods": used}
         if "name" in d.step:
             row["name"] = d.step["name"]
+        if timing(d.step, at) is not at:
+            row["since"] = d.step.get("after_enemy", d.step.get("after"))[0]  # target counts from there
         if d.target is not None:
             row["target"] = round(d.target, 3)
-            if at.time is not None:
-                row["error_frames"] = round((at.time - d.target) * FPS, 2)
-                row["error_uncertainty_frames"] = round(at.time_err * FPS, 2)
+            clock = timing(d.step, at)
+            if clock.time is not None:
+                row["error_frames"] = round((clock.time - d.target) * FPS, 2)
+                row["error_uncertainty_frames"] = round(clock.time_err * FPS, 2)
         if d.tolerance is not None:
             row["tolerance_frames"] = d.tolerance
         details[d.step["id"]] = row
         progress = settle(chart, progress, result, at.time, reason)
-        used, stuck = [], 0
+        used, stuck, blind = [], 0, 0
 
     while True:
         before = progress.index
         d, progress = decide(chart, progress, obs)
         if progress.index != before:
-            used, stuck = [], 0
+            used, stuck, blind = [], 0, 0
         if d.kind == "done":
             return finish("done")
         if d.kind == "stop":
@@ -179,31 +185,39 @@ def run_chart(chart: Chart, ops: Ops, methods: tuple[Method, ...] = METHODS, cru
                 obs = ops.observe()
                 continue
 
-            if d.target is not None and obs.time is None:
+            step, now = d.step, timing(d.step, obs)
+            if d.target is not None and now.time is None:
                 close(d, FAILED if d.tolerance is None else INDETERMINATE, obs, "the battle clock cannot be read")
                 continue
             if d.target is not None and d.tolerance is not None:
-                if judge_time(d.target, d.tolerance, obs) == "missed":
+                if judge_time(d.target, d.tolerance, now) == "missed":
                     close(d, MISSED, obs, f"still waiting for {', '.join(d.waiting_for)}")
                     continue
-                remaining = (d.target - obs.time) * FPS  # type: ignore[operator]
+                remaining = (d.target - now.time) * FPS  # type: ignore[operator]
                 should_stop = None
                 if ops.exact:
                     method, run = EXACT, max(1.0, remaining)
-                elif methods[-1].jitter + obs.time_err * FPS <= d.tolerance:
-                    method, run = choose_method(remaining, d.tolerance, obs.time_err * FPS, methods)
+                elif methods[-1].jitter + now.time_err * FPS <= d.tolerance:
+                    method, run = choose_method(remaining, d.tolerance, now.time_err * FPS, methods)
                 else:
                     # The clock is too coarse. Every stop would make it worse, so run on without one: a mark or
                     # the cost bar may set it right on the way.
                     method = methods[0]
-                    run = remaining - d.tolerance - method.lead - method.jitter - obs.time_err * FPS
-                    if run <= 0:
-                        close(d, INDETERMINATE, obs, f"the clock is only known within {obs.time_err * FPS:.1f}F; not carried out")
+                    run = remaining - d.tolerance - method.lead - method.jitter - now.time_err * FPS
+                    if run <= 0 and blind < BLIND_LIMIT:
+                        # Some frames of the bar cannot be told apart; the next ones may be readable.
+                        blind += 1
+                        method, run = methods[-1], 1.0
+                    elif run <= 0:
+                        close(d, INDETERMINATE, obs, f"the clock is only known within {now.time_err * FPS:.1f}F; not carried out")
                         continue
 
                     def should_stop(o: Observation, need: float = d.tolerance - methods[-1].jitter) -> bool:
+                        o = timing(step, o)
                         return o.time is not None and o.time_err * FPS <= need
-                stop_at: float | None = obs.time + run / FPS  # type: ignore[operator]
+                stop_at: float | None = now.time + run / FPS  # type: ignore[operator]
+                if now is not obs:  # the operation layer only knows the battle time
+                    should_stop, stop_at = _until(step, stop_at, should_stop), None
                 select: Mapping[str, Any] | None = d.step
             else:
                 method = EXACT if ops.exact else by_name["slow" if d.probe else cruise]
@@ -215,6 +229,13 @@ def run_chart(chart: Chart, ops: Ops, methods: tuple[Method, ...] = METHODS, cru
 
                 def should_stop(o: Observation) -> bool:
                     n, _ = decide(chart, progress, o)
+                    if n.kind == "wait" and n.step is step and n.target is not None and n.tolerance is not None and not ops.exact:
+                        # The enemy has just appeared: run on, a stop would only blur the moment.
+                        t = timing(step, o)
+                        if methods[-1].jitter + t.time_err * FPS > n.tolerance:
+                            return True
+                        m, run = choose_method((n.target - t.time) * FPS, n.tolerance, t.time_err * FPS, methods)  # type: ignore[operator]
+                        return m.needs_selection or run <= 0
                     return n.kind != "wait" or n.step is None or (n.step["id"], n.probe) != key
 
             if method.needs_selection:
@@ -228,7 +249,7 @@ def run_chart(chart: Chart, ops: Ops, methods: tuple[Method, ...] = METHODS, cru
             if not used or used[-1] != method.name:
                 used.append(method.name)
             started = obs.time
-            need = max(0.0, (d.target or 0.0) - (obs.time or 0.0)) if d.target is not None else 0.0
+            need = max(0.0, (d.target or 0.0) - (now.time or 0.0)) if d.target is not None else 0.0
             obs = ops.advance(method, stop_at, should_stop, timeout_s + need * (6 if method.needs_selection else 1.5))
             stuck = stuck + 1 if started is not None and obs.time == started else 0
             if stuck >= STUCK_LIMIT:
@@ -241,23 +262,40 @@ def run_chart(chart: Chart, ops: Ops, methods: tuple[Method, ...] = METHODS, cru
             return finish("stopped", f"{d.step['id']}: timed out waiting for {', '.join(d.waiting_for)}")
 
 
+def _until(step: Mapping[str, Any], stop_at: float, also: Callable[[Observation], bool] | None) -> Callable[[Observation], bool]:
+    def stop(o: Observation) -> bool:
+        t = timing(step, o).time
+        return t is None or t >= stop_at - 1e-6 or (also is not None and also(o))
+
+    return stop
+
+
+def _shift(obs: Observation, moved: float) -> Observation:
+    """The middle of a moment that lasted `moved` seconds from obs on."""
+    half = moved / 2
+    return replace(obs, time=None if obs.time is None else obs.time + half, time_err=obs.time_err + half,
+                   seen={k: s if s.missed else replace(s, ago=s.ago + half, err=s.err + half) for k, s in obs.seen.items()},
+                   done={k: replace(s, ago=s.ago + half, err=s.err + half) for k, s in obs.done.items()})
+
+
 def _act(d: Decision, ops: Ops, obs: Observation) -> tuple[str, Observation, str | None, bool]:
     """(result, moment of the action, reason, whether the input was sent)."""
     assert d.step is not None
     precise = d.target is not None and d.tolerance is not None
     if precise:
-        reason = _miss_reason(judge_time(d.target, d.tolerance, obs), obs)  # type: ignore[arg-type]
+        reason = _miss_reason(judge_time(d.target, d.tolerance, timing(d.step, obs)), timing(d.step, obs))  # type: ignore[arg-type]
         if reason:
             return reason[0], obs, reason[1] + "; not carried out", False
     ops.commit(d.step)
     after = ops.observe()
-    if obs.time is None or after.time is None:
+    began, ended = timing(d.step, obs).time, timing(d.step, after).time
+    if began is None or ended is None:
         return (INDETERMINATE, replace(obs, time=None), "the battle clock cannot be read after the action", True) if precise \
             else (OK, obs, None, True)
-    moved = max(0.0, after.time - obs.time)  # normally 0: the action is done while paused
-    moment = replace(obs, time=obs.time + moved / 2, time_err=obs.time_err + moved / 2)
+    moved = max(0.0, ended - began)  # normally 0: the action is done while paused
+    moment = _shift(obs, moved)
     if precise:
-        reason = _miss_reason(judge_time(d.target, d.tolerance, moment), moment)  # type: ignore[arg-type]
+        reason = _miss_reason(judge_time(d.target, d.tolerance, timing(d.step, moment)), timing(d.step, moment))  # type: ignore[arg-type]
         if reason:
             return reason[0], moment, reason[1], True
     return OK, moment, None, True
