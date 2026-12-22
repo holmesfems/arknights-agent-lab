@@ -17,6 +17,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from cv_files import read_image
 from ak_backend import GameBackend, crop_relative
 from ak_mumu import decode_rgba_framebuffer
 from ak_recorder import record_loop
@@ -611,7 +612,7 @@ class CostSignTest(unittest.TestCase):
         from ak_window import load_profile
 
         hud = sd.hud_config(load_profile(str(SCRIPTS_DIR.parent / "knowledge" / "profiles" / "mumu-cn.json")))
-        strip = cv2.cvtColor(cv2.imread(str(TESTDATA / "cost_signs.png")), cv2.COLOR_BGR2RGB)  # real cost boxes, stacked
+        strip = cv2.cvtColor(read_image(TESTDATA / "cost_signs.png"), cv2.COLOR_BGR2RGB)  # real cost boxes, stacked
         h, w = strip.shape[0] // 6, strip.shape[1]
         t = sd.load_templates(hud["template_dir"])
         got = [sd.to_int(sd.read_digits(strip, [0, i * h, w, (i + 1) * h], t, min_h=24, signed=True)) for i in range(6)]

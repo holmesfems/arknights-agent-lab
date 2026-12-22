@@ -29,6 +29,8 @@ from typing import Any, Iterator, Mapping, Sequence
 import cv2
 import numpy as np
 
+from cv_files import read_image
+
 FPS = 30
 RATES = {"1x": 1.0, "2x": 2.0, "slow": 0.2}
 START_ERR = 0.1
@@ -335,7 +337,7 @@ class SpawnMarks:
         self.background: dict[str, np.ndarray] = dict(backgrounds or {})
         for k, v in data["boxes"].items():
             if k not in self.background:
-                img = cv2.imread(str(Path(folder) / v["background"]), cv2.IMREAD_GRAYSCALE)
+                img = read_image(Path(folder) / v["background"], cv2.IMREAD_GRAYSCALE)
                 if img is None:
                     raise ValueError(f"marks: cannot read the background of {k}")
                 self.background[k] = img

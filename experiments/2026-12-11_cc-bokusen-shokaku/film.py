@@ -12,6 +12,8 @@ from finish_watch import is_deep, record_finish
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from cv_files import write_image
 
 
 def main():
@@ -117,7 +119,7 @@ def main():
     cap.release()
     if rec.returncode or not ok:
         raise RuntimeError("check record.log")
-    cv2.imwrite(str(out / "end.jpg"), cv2.resize(last, (800, 450)))
+    write_image(out / "end.jpg", cv2.resize(last, (800, 450)))
     print("recorded", n, "frames", movie)
     return player.returncode
 

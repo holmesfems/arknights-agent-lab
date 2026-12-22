@@ -3,7 +3,11 @@
 import json
 from pathlib import Path
 import shutil
+import sys
 import time
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+from cv_files import read_image, write_image
 
 
 def is_deep(row):
@@ -31,7 +35,7 @@ def load_templates(cc):
             file = cc / folder / (name + ".png")
             if not file.is_file():
                 continue
-            image = cv2.imread(str(file))
+            image = read_image(file)
             if image is None or image.shape[:2] != (900, 1600):
                 continue
             regions = []
@@ -89,7 +93,7 @@ def record_finish(out: Path, recorder, recording_start, *, profile: Path | None 
         nonlocal last
         last = cv2.cvtColor(runner.frame(), cv2.COLOR_RGB2BGR)
         if not (out / "handoff.png").exists():
-            cv2.imwrite(str(out / "handoff.png"), last)
+            write_image(out / "handoff.png", last)
         return result_scene(last, templates)
 
     def must_stop():
@@ -105,7 +109,7 @@ def record_finish(out: Path, recorder, recording_start, *, profile: Path | None 
     try:
         scene, reason = wait_for_result(sample, must_stop)
         if last is not None:
-            cv2.imwrite(str(out / "end_screen.png"), last)
+            write_image(out / "end_screen.png", last)
         info = dict(scene=scene, reason=reason, extra_seconds=round(time.perf_counter() - start, 3))
         (out / "finish.json").write_text(json.dumps(info) + "\n", encoding="utf8")
         print(f"FINISH {out.name}: {reason} {scene or ''}", flush=True)

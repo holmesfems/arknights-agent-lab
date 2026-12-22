@@ -23,13 +23,13 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-import cv2
 import numpy as np
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from cv_files import read_image
 from daily_base import ScreenRunner, find_all  # noqa: E402
 from daily_farm import TEMPLATE_DIR, NeedsAttention, ScreenDetector, WinOcr, load_cfg  # noqa: E402
 
@@ -67,7 +67,7 @@ class DailyShop(ScreenRunner):
         super().__init__(be, ocr, detector, save_dir, **kw)
         meta = json.loads((template_dir / "templates.json").read_text(encoding="utf-8"))
         self.sold_box = meta["search"]["shop_sold"]
-        self.sold_tpl = cv2.imread(str(template_dir / "shop_sold.png"))
+        self.sold_tpl = read_image(template_dir / "shop_sold.png")
         self.result = ShopResult()
 
     def sold_out(self, bgr: np.ndarray, k: int) -> bool:

@@ -43,6 +43,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from cv_files import read_image, write_image
 from daily_farm import (  # noqa: E402
     REF_H,
     REF_W,
@@ -265,7 +266,7 @@ class ScreenRunner:
             return
         self.save_dir.mkdir(parents=True, exist_ok=True)
         p = self.save_dir / f"{len(self.result.screenshots):02d}_{name}.png"
-        cv2.imwrite(str(p), bgr)
+        write_image(p, bgr)
         self.result.screenshots.append(str(p))
 
     def seen(self, bgr: np.ndarray, name: str) -> bool:
@@ -312,8 +313,8 @@ class DailyBase(ScreenRunner):
     def __init__(self, be: Any, ocr: Ocr, detector: ScreenDetector, save_dir: Path | None = None,
                  template_dir: Path = TEMPLATE_DIR, **kw: Any) -> None:
         super().__init__(be, ocr, detector, save_dir, **kw)
-        self.bar = {p.stem: cv2.imread(str(p)) for p in sorted((template_dir / "base_bar").glob("*.png"))}
-        self.tiles = {n: cv2.imread(str(template_dir / f"{n}.png")) for n in ("tile_trade", "tile_factory", "tile_reception")}
+        self.bar = {p.stem: read_image(p) for p in sorted((template_dir / "base_bar").glob("*.png"))}
+        self.tiles = {n: read_image(template_dir / f"{n}.png") for n in ("tile_trade", "tile_factory", "tile_reception")}
         self.result = BaseResult()
 
     def read(self, key: str, bgr: np.ndarray, parse: Callable[[str], Any], offset: tuple[int, int] = (0, 0)) -> Any:

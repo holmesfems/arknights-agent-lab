@@ -4,11 +4,11 @@ import tempfile
 import unittest
 from unittest.mock import Mock, patch
 
-import cv2
 import numpy as np
 
 import finish_watch as finish
 import reenter
+from cv_files import write_image
 
 
 class FinishTests(unittest.TestCase):
@@ -46,12 +46,12 @@ class FinishTests(unittest.TestCase):
             d = cc / "clear920"
             d.mkdir()
             frame = np.zeros((900, 1600, 3), np.uint8)
-            cv2.imwrite(str(d / "result.png"), frame)
+            write_image(d / "result.png", frame)
             self.assertFalse(finish.load_templates(cc))
             rng = np.random.default_rng(920)
             for x, y, x1, y1 in finish._REGIONS["new_record"]:
                 frame[y:y1, x:x1] = rng.integers(0, 256, size=(y1-y, x1-x, 3), dtype=np.uint8)
-            cv2.imwrite(str(d / "new_record.png"), frame)
+            write_image(d / "new_record.png", frame)
             refs = finish.load_templates(cc)
             self.assertEqual(finish.result_scene(frame, refs), "new_record")
             frame[y:y1, x:x1] = 0
@@ -71,7 +71,7 @@ class FinishTests(unittest.TestCase):
             with patch.object(reenter.play, "Runner", return_value=runner) as connect, \
                  patch.object(reenter.sys, "argv", ["reenter.py", str(d), "--profile", str(profile)]), \
                  patch.object(reenter, "score", return_value=0), \
-                 patch.object(reenter, "TPL", d), patch("reenter.cv2.imread"):
+                 patch.object(reenter, "TPL", d), patch("reenter.read_image"):
                 self.assertEqual(reenter.main(), 1)
                 connect.assert_called_once_with(profile.resolve(), d)
             runner.tap.assert_not_called()

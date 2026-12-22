@@ -20,6 +20,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import cv2
 import numpy as np
 from ak_backend import open_backend
+from cv_files import read_image, write_image
 import state_detect
 import card_timer
 import gauge
@@ -102,9 +103,7 @@ def find_portrait(frame, name):
         # <name>.png plus any <name>_*.png: a unit's card art changes with the portrait setting
         # (user 2026-12-20: the support Mantra showed another art today, old template scored 0.54).
         paths = [PORTRAIT_DIR / f"{name}.png", *sorted(PORTRAIT_DIR.glob(f"{name}_*.png"))]
-        _portraits[name] = [t for t in (cv2.imdecode(np.fromfile(p, np.uint8), cv2.IMREAD_GRAYSCALE)
-                                      for p in paths if p.is_file() and p.stat().st_size)
-                            if t is not None]
+        _portraits[name] = [img for p in paths if (img := read_image(p, cv2.IMREAD_GRAYSCALE)) is not None]
     tpls = _portraits[name]
     if not tpls:
         return None, 0.0
@@ -243,8 +242,8 @@ class Runner:
         if f is None:
             f = self.frame()
         g = cv2.resize(f, None, fx=scale, fy=scale)
-        cv2.imwrite(
-            str(self.out_dir / f"{name}.jpg"),
+        write_image(
+            self.out_dir / f"{name}.jpg",
             cv2.cvtColor(g, cv2.COLOR_RGB2BGR),
             [cv2.IMWRITE_JPEG_QUALITY, 85],
         )
@@ -1146,7 +1145,7 @@ def archive_seven(plan, args, rows):
         if not key.startswith("trace_") or not key.isidentifier():
             continue
         path = args.out / f"{key}.jpg"
-        frame = cv2.imread(str(path)) if path.exists() else None
+        frame = read_image(path) if path.exists() else None
         if frame is None or frame.shape[:2] != (450, 800):
             continue
         crop = frame[:285, 245:580].copy()
@@ -1155,7 +1154,7 @@ def archive_seven(plan, args, rows):
         panels.append(crop)
     if panels:
         entry["trace"] = f"{stamp}.jpg"
-        cv2.imwrite(str(folder / entry["trace"]), cv2.hconcat(panels))
+        write_image(folder / entry["trace"], cv2.hconcat(panels))
     (folder / f"{stamp}.json").write_text(
         json.dumps(entry, ensure_ascii=False, indent=2), encoding="utf-8")
 

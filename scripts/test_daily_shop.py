@@ -15,11 +15,12 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from cv_files import read_image
 from daily_farm import REF_H, REF_W, TEMPLATE_DIR, ScreenDetector
 from daily_shop import CELL_DX, CELL_DY, CELL_X, CELL_Y, TAP, DailyShop
 
 DET = ScreenDetector()
-SOLD = cv2.imread(str(TEMPLATE_DIR / "shop_sold.png"))
+SOLD = read_image(TEMPLATE_DIR / "shop_sold.png")
 SOLD_BOX = json.loads((TEMPLATE_DIR / "templates.json").read_text(encoding="utf-8"))["search"]["shop_sold"]
 
 

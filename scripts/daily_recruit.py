@@ -44,6 +44,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from cv_files import read_image
 from daily_base import ScreenRunner, find_all  # noqa: E402
 from daily_farm import REF_H, REF_W, TEMPLATE_DIR, NeedsAttention, ScreenDetector, WinOcr, load_cfg, ocr_crop  # noqa: E402
 
@@ -234,9 +235,9 @@ class DailyRecruit(ScreenRunner):
         template_dir = template_dir or region.template_dir
         meta = json.loads((template_dir / "templates.json").read_text(encoding="utf-8"))
         self.rel = meta["search"]
-        self.rel_tpl = {n: cv2.imread(str(template_dir / f"{n}.png")) for n in ("slot_hire", "slot_start", "slot_running")}
+        self.rel_tpl = {n: read_image(template_dir / f"{n}.png") for n in ("slot_hire", "slot_start", "slot_running")}
         idx = json.loads((template_dir / "recruit_tags" / "index.json").read_text(encoding="utf-8"))
-        self.tag_tpl = [(lab, cv2.imread(str(template_dir / "recruit_tags" / f))) for f, lab in idx.items()]
+        self.tag_tpl = [(lab, read_image(template_dir / "recruit_tags" / f)) for f, lab in idx.items()]
         self.result = RecruitResult()
 
     # -- reading

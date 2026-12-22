@@ -12,6 +12,7 @@ import cv2
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import play
+from cv_files import read_image, write_image
 
 ROOT = HERE.parents[1]
 TPL = ROOT / "tmp/cc/reenter"
@@ -43,13 +44,13 @@ def main() -> int:
     parser.add_argument("evidence", type=Path, nargs="?")
     parser.add_argument("--profile", type=Path, default=play.DEFAULT_PROFILE, help="MuMu profile JSON (1600x900)")
     args = parser.parse_args()
-    contracts = [cv2.imread(str(p)) for p in (TPL / "contract.png", TPL / "contract900.png") if p.is_file()]
-    support = [cv2.imread(str(p)) for p in TPL.glob("squad_support*.png")]
+    contracts = [read_image(p) for p in (TPL / "contract.png", TPL / "contract900.png") if p.is_file()]
+    support = [read_image(p) for p in TPL.glob("squad_support*.png")]
     if not contracts or not support or any(img is None for img in contracts + support):
         print(f"reenter: missing or unreadable contract or squad_support templates in {TPL}, no input")
         return 1
-    entry = cv2.imread(str(TPL / "mantra_max_entry.png"))
-    potential = cv2.imread(str(TPL / "mantra_max_pot.png"))
+    entry = read_image(TPL / "mantra_max_entry.png")
+    potential = read_image(TPL / "mantra_max_pot.png")
     if entry is None or potential is None:
         print(f"reenter: missing or unreadable Mantra templates in {TPL}, no input")
         return 1
@@ -66,11 +67,11 @@ def main() -> int:
             f = r.frame()
             if evidence:
                 # Save the transitions before advancing through a possible clear.
-                cv2.imwrite(str(evidence / f"result_{frame_number:02d}.png"), cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
+                write_image(evidence / f"result_{frame_number:02d}.png", cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
                 frame_number += 1
             s = max(score(f, tpl, 720, 910, 820, 1110) for tpl in contracts)
             if s >= 0.85:
-                cv2.imwrite(str(TPL / "last_contract.png"), cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
+                write_image(TPL / "last_contract.png", cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
                 break
             # A 56-kill run can still be paused at the last deployment check.
             # Never dismiss a unit or touch the board while looking for results.
@@ -97,7 +98,7 @@ def main() -> int:
         f = r.frame()
         xy = locate_mantra(f, entry, potential)
         if xy is None:
-            cv2.imwrite(str(TPL / "check_list.png"), cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
+            write_image(TPL / "check_list.png", cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
             print("reenter: verified Mantra missing, check support list")
             return 1
         for xy, w in ((xy, 2.5), ((1120, 750), 4.0)):
@@ -106,7 +107,7 @@ def main() -> int:
         f = r.frame()
         s = max(score(f, tpl, 90, 500, 1260, 1500) for tpl in support)
         if evidence:
-            cv2.imwrite(str(evidence / "return_squad.png"), cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
+            write_image(evidence / "return_squad.png", cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
         print(f"reenter: squad support score {s:.3f}")
         return 0 if s >= 0.85 else 1
     finally:

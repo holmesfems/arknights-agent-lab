@@ -17,13 +17,14 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from cv_files import read_image
 import squad_roster as sr
 
 DATA = SCRIPTS_DIR / "testdata" / "squad_roster"
-PREBATTLE = cv2.imread(str(DATA / "squad_prebattle.jpg"))
-HOME = cv2.imread(str(DATA / "squad.jpg"))
-PAUSED = cv2.imread(str(DATA / "battle_paused.jpg"))  # cost 11: only the first two cards ready
-BRIGHT = cv2.imread(str(DATA / "battle_bright.jpg"))
+PREBATTLE = read_image(DATA / "squad_prebattle.jpg")
+HOME = read_image(DATA / "squad.jpg")
+PAUSED = read_image(DATA / "battle_paused.jpg")  # cost 11: only the first two cards ready
+BRIGHT = read_image(DATA / "battle_bright.jpg")
 
 # Squad order (top row, then bottom row) and deploy-bar order (left to right).
 SQUAD = ["凛御银灰", "新约能天使", "蕾缪安", "维什戴尔", "斩业星熊", "怒潮凛冬",

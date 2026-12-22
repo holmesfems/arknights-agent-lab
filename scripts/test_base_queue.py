@@ -15,11 +15,12 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from cv_files import read_image
 import base_queue as bq
 
 DATA = SCRIPTS_DIR / "testdata" / "base_queue"
-PICKER = cv2.imread(str(DATA / "picker.jpg"))  # 制造站2 queue 1: 米格鲁・阿兰娜・石英 selected
-EDITOR = cv2.imread(str(DATA / "editor.jpg"))  # 制造站4, queue 1 not on duty yet
+PICKER = read_image(DATA / "picker.jpg")  # 制造站2 queue 1: 米格鲁・阿兰娜・石英 selected
+EDITOR = read_image(DATA / "editor.jpg")  # 制造站4, queue 1 not on duty yet
 TABLE = bq.load_class_table()
 
 
