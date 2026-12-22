@@ -48,8 +48,11 @@ PANEL_BUTTONS = {
     "retreat_btn": [755 / 1600, 285 / 900],
     "close_panel": [1550 / 1600, 250 / 900],
 }
-SKILL_LABEL_BOX = (970, 552, 1115, 600)  # the READY plate, in 1600x900
-SKILL_READY_MIN = 0.3
+# The lime READY plate under the skill button, in 1600x900. Its place depends on the stage's camera (centre
+# (1042, 576) in CC 920, (1099, 609) in BD-1), so it is searched for and the button is found from it.
+READY_AREA = (900, 490, 1280, 690)
+READY_SIZE = ((110, 210), (30, 75))  # width and height
+READY_TO_BUTTON = (-8, -93)
 # The cost bar itself, in 1600x900 pixels (x0, y0, x1, y1). cost_bar.py searches a wider box that also holds
 # a piece of the map, which can win over the bar. Measured on 6 recordings of CC 920 (MuMu, 1600x900): a full
 # bar is 155.8 px; its first 4.8 px are hidden and its end is off the screen; below zero cost it runs at half speed.
@@ -125,11 +128,19 @@ def panel_state(frame: np.ndarray) -> dict[str, Any]:
     """Is a unit panel open, and does its skill button say READY? (RGB, 1600x900)"""
     strip = frame[407:422, :60].astype(np.int16)  # the blue HP line starts at the screen edge
     blue = (strip[..., 2] > 140) & (strip[..., 2] - strip[..., 0] > 90)
-    x0, y0, x1, y1 = SKILL_LABEL_BOX
+    x0, y0, x1, y1 = READY_AREA
     lab = frame[y0:y1, x0:x1].astype(np.int16)
     r, g, b = lab[..., 0], lab[..., 1], lab[..., 2]
     lime = (g > 170) & (r > 100) & (b < 120) & (g >= r)
-    return {"panel_open": bool(blue.mean(axis=1).max() > 0.9), "skill_ready": bool(lime.mean() >= SKILL_READY_MIN)}
+    # The word READY is dark: closing the gaps makes the plate one piece.
+    piece = cv2.morphologyEx(lime.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8))
+    _, _, stats, centres = cv2.connectedComponentsWithStats(piece)
+    (w0, w1), (h0, h1) = READY_SIZE
+    plates = [c for (_, _, w, h, area), c in zip(stats[1:], centres[1:]) if w0 <= w <= w1 and h0 <= h <= h1 and area > 0.6 * w * h]
+    button = None
+    if len(plates) == 1:
+        button = [(x0 + float(plates[0][0]) + READY_TO_BUTTON[0]) / 1600, (y0 + float(plates[0][1]) + READY_TO_BUTTON[1]) / 900]
+    return {"panel_open": bool(blue.mean(axis=1).max() > 0.9), "skill_ready": button is not None, "skill_btn": button}
 
 
 def clock_config(cfg: dict[str, Any]) -> dict[str, Any]:
@@ -263,7 +274,7 @@ class DeviceOps(Ops):
         if not method.needs_selection:
             self._set_speed("2x" if method.name == "fast" else "1x")
         if method.pulse:
-            return self._observation(self._pulse())
+            return self._observation(self._pulse(method.step))
         self._toggle_pause()
         start = resumed = self.wall()
         while True:
@@ -290,10 +301,13 @@ class DeviceOps(Ops):
         self._pause()
         return self.observe()
 
-    def _pulse(self) -> dict[str, Any]:
-        """Resume and pause at once, with something selected (0.2x)."""
+    def _pulse(self, step: float) -> dict[str, Any]:
+        """Resume and pause again `step` game frames later, with something selected (0.2x)."""
         begin, before = self.wall(), self.clock.run.raw
         self._toggle_pause()
+        rest = step / (FPS * 0.2) - (self.wall() - begin)  # from tap to tap
+        if rest > 0:
+            self.sleep_ms(rest * 1000)
         between = self.wall() - begin
         self._toggle_pause()
         self._watch(120.0)
@@ -426,7 +440,7 @@ class DeviceOps(Ops):
         elif step["op"] == "skill":
             if not before.get("skill_ready"):
                 raise OpFailed(f"the skill of {name} is not ready")
-            self._tap(self.buttons["skill_btn"])  # pressed while paused it fires when the battle resumes
+            self._tap(before.get("skill_btn") or self.buttons["skill_btn"])  # pressed while paused it fires when the battle resumes
             self.sleep_ms(300.0)
             self._confirm("skill", [_closed(self._settled())])
         else:

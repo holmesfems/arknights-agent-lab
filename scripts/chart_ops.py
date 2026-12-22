@@ -8,12 +8,13 @@ Ways to move on, fastest first. For a step with a precision, the fastest one who
 still fits is used; until then the faster ones only cover the distance:
   fast    2x, then pause          normal  1x, then pause
   slow    0.2x with the unit or card selected, then pause
-  frame   selected, resume and pause at once, read the clock, repeat (about 0.1F per step)
+  frame   selected, resume and pause again after `step` game frames, read the clock, repeat. Below 1F per step
+          no frame can be skipped.
 For after_match the last way is used with the picture instead of the clock: stop shortly before `around`, then
 step on and compare every paused screen with the templates of the scene. The action follows in the same pause.
 `lead` is the number of game frames that still pass after the stop is ordered, `jitter` how much that
 varies. The leads come from knowledge/ui-and-controls.md (11F / 5F / 2F for two quick taps), those
-of `frame` from 205 steps in a live battle; the other jitters are assumptions until measured. Override them per device with "chart_timing" in the profile:
+of `frame` from a live battle (120 steps of 0.5-0.9F: none went 2F); the other jitters are assumptions until measured. Override them per device with "chart_timing" in the profile:
   "chart_timing": {"normal": {"lead": 4, "jitter": 2}}
 """
 
@@ -40,11 +41,12 @@ from chart import (
 
 SELECT_FRAMES = 4  # game frames that may pass while selecting a unit (resume, tap, pause)
 STUCK_LIMIT = 10  # advances in a row without the clock moving
-BLIND_LIMIT = 40
+BLIND_LIMIT = 12
 WATCH_EARLY = 4  # game frames before `around`, on top of the clock error, at which to start looking for a scene
 WATCH_LATE = 10  # and after it at which to give up
-STEPS_PER_FRAME = 12  # small steps a game frame takes at most
-LOST_STEPS = 40  # small steps without recognising a scene that was recognised before
+STEPS_PER_FRAME = 2  # small steps a game frame takes at most
+RECORD_STEP = 0.2  # game frames per step when recording a scene: several pictures of every frame
+LOST_STEPS = 6  # small steps without recognising a scene that was recognised before
 
 
 @dataclass(frozen=True)
@@ -53,14 +55,15 @@ class Method:
     lead: float
     jitter: float
     needs_selection: bool = False
-    pulse: bool = False  # pause right after resuming
+    pulse: bool = False  # one small step at a time
+    step: float = 0.0  # its length in game frames; keep it below 1
 
 
 METHODS = (
     Method("fast", 11, 6),
     Method("normal", 5, 4),
     Method("slow", 2, 1.5, needs_selection=True),
-    Method("frame", 0.2, 0.2, needs_selection=True, pulse=True),
+    Method("frame", 0.8, 0.2, needs_selection=True, pulse=True, step=0.8),
 )
 EXACT = Method("exact", 0, 0)
 
@@ -217,7 +220,7 @@ def run_chart(chart: Chart, ops: Ops, methods: tuple[Method, ...] = METHODS, cru
                 ops.release()
                 ops.prepare(step, now=False)
             if recording:
-                ops.record(step, frame, record)
+                ops.record(step, replace(frame, step=RECORD_STEP), record)
                 return True
             used.append("picture")
             watch.update(steps=0, limit=round((max(0.0, remaining) + err + WATCH_LATE) * STEPS_PER_FRAME), unseen=0, found=0)

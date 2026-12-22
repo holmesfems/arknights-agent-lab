@@ -2,7 +2,7 @@
 
 Enemies walk and animate the same way in every battle, and their picture changes once per game frame. So a paused
 screen can be compared with templates of the same moment, one per game frame. The templates come from a battle in
-which the moment was passed in tiny steps (resume and pause at once with a unit or card selected, about 0.1 game
+which the moment was passed in tiny steps (resume and pause at once with a unit or card selected, about 0.2 game
 frame each). They only fit the same view: paused, with the same unit (or any card) selected, 1600x900.
 
 1. write the step with "after_match": ["corner", 0] and "around": 23.5 in the chart (see chart.py)
@@ -13,7 +13,7 @@ frame each). They only fit the same view: paused, with the same unit (or any car
 
 The area is found by itself (or give --box x0,y0,x1,y1). Around the moment it must change at every game frame, and the frames must
 differ clearly more from each other than two looks at the same frame do; otherwise no scene is written.
-A screen counts as recognised only when exactly one template is within `limit`.
+A screen counts as recognised only when exactly one template is within its limit.
 """
 
 from __future__ import annotations
@@ -52,10 +52,14 @@ def _crop(img: np.ndarray, box: Sequence[int]) -> np.ndarray:
 
 
 class Scene:
-    def __init__(self, box: Sequence[int], first: int, limit: float, templates: np.ndarray, select: dict[str, Any] | None = None) -> None:
-        """`first`: game frame of templates[0], counted from the moment the scene stands for."""
-        self.box, self.first, self.limit, self.select = [int(v) for v in box], first, limit, dict(select or {})
+    def __init__(self, box: Sequence[int], first: int, limits: Sequence[float], templates: np.ndarray, select: dict[str, Any] | None = None) -> None:
+        """`first`: game frame of templates[0], counted from the moment the scene stands for. `limits`: the
+        largest difference to each template that still counts as that frame."""
+        self.box, self.first, self.select = [int(v) for v in box], first, dict(select or {})
+        self.limits = np.asarray(limits, np.float64)
         self.templates = templates.astype(np.float32)
+        if self.limits.shape != (len(self.templates),):
+            raise SceneError("a scene needs one limit per template")
 
     @property
     def last(self) -> int:
@@ -64,7 +68,7 @@ class Scene:
     def match(self, img: np.ndarray) -> int | None:
         """Game frame relative to the scene's moment, or None when it is not clearly one of the templates."""
         score = np.abs(self.templates - _crop(img, self.box)).mean(axis=(1, 2))
-        near = np.flatnonzero(score <= self.limit)
+        near = np.flatnonzero(score <= self.limits)
         return self.first + int(near[0]) if len(near) == 1 else None
 
 
@@ -95,7 +99,7 @@ def load_scenes(path: str | Path) -> Scenes:
         x0, y0, x1, y1 = s["box"]
         if img is None or img.shape[1] != x1 - x0 or img.shape[0] % (y1 - y0):
             raise SceneError(f"{name}: {s['image']} does not fit the box")
-        out[name] = Scene(s["box"], s["first"], s["limit"], img.reshape(-1, y1 - y0, x1 - x0), s.get("select"))
+        out[name] = Scene(s["box"], s["first"], s["limits"], img.reshape(-1, y1 - y0, x1 - x0), s.get("select"))
     return Scenes(out)
 
 
@@ -107,7 +111,7 @@ def save_scene(path: str | Path, name: str, scene: Scene) -> None:
     ok, png = cv2.imencode(".png", np.rint(scene.templates).astype(np.uint8).reshape(-1, x1 - x0))
     path.parent.mkdir(parents=True, exist_ok=True)
     (path.parent / image).write_bytes(png.tobytes())
-    data["scenes"][name] = {"box": scene.box, "first": scene.first, "limit": round(scene.limit, 3), "select": scene.select, "image": image}
+    data["scenes"][name] = {"box": scene.box, "first": scene.first, "limits": [round(float(v), 3) for v in scene.limits], "select": scene.select, "image": image}
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
@@ -156,20 +160,19 @@ def split_frames(crops: np.ndarray, zero: int) -> list[list[np.ndarray]]:
     return list(out.values())
 
 
-def measure(crops: np.ndarray, groups: list[np.ndarray], zero: int) -> tuple[list[np.ndarray], np.ndarray, float, float] | None:
-    """(groups, templates, largest difference within a frame, smallest difference to any other pause).
+def measure(crops: np.ndarray, groups: list[np.ndarray], zero: int) -> tuple[list[np.ndarray], np.ndarray, np.ndarray, np.ndarray] | None:
+    """(groups, templates, and per template: largest difference within its frame, smallest to any other pause).
 
     Frames at the ends that look like pauses outside the stretch are left out."""
     means = np.rint(np.stack([crops[g].mean(axis=0) for g in groups]))
     diff = np.stack([np.abs(crops - m).mean(axis=(1, 2)) for m in means])  # template x pause
     lo, hi = 0, len(groups)
     while hi - lo >= MIN_FRAMES and zero in range(groups[lo][0], groups[hi - 1][-1] + 1):
-        same = np.array([diff[i, groups[i]].max() for i in range(lo, hi)])
+        same = np.array([max(float(diff[i, groups[i]].max()), MIN_SAME) for i in range(lo, hi)])
         other = np.array([np.delete(diff[i], groups[i]).min() for i in range(lo, hi)])
-        noise = max(float(same.max()), MIN_SAME)
-        if other.min() >= MIN_RATIO * noise:
-            return groups[lo:hi], means[lo:hi], noise, float(other.min())
-        worst = int(np.argmin(other / np.maximum(same, MIN_SAME)))
+        worst = int(np.argmin(other / same))
+        if other[worst] >= MIN_RATIO * same[worst]:
+            return groups[lo:hi], means[lo:hi], same, other
         if worst < (hi - lo) / 2:
             lo += worst + 1
         else:
@@ -235,17 +238,17 @@ def build(frames: np.ndarray, meta: dict[str, Any], checks: Sequence[np.ndarray]
             groups, templates, same, other = found
             before = next(i for i, g in enumerate(groups) if zero in g)
             # Long and clear; it needs frames before the moment to see it coming.
-            score = min(other / same, 5.0) * min(len(groups), 12) * min(before, 3)
+            score = min(float((other / same).min()), 5.0) * min(len(groups), 12) * min(before, 3)
             if score <= (best[0] if best else 0):
                 continue
-            scene = Scene(b, -before, (same * other) ** 0.5, templates, meta.get("select"))
+            scene = Scene(b, -before, np.sqrt(same * other), templates, meta.get("select"))
             results = [check_run(scene, c) for c in checks]
             if not all(r["ok"] for r in results):
                 failed_checks += 1
                 continue
             best = score, scene, {
-                "box": list(b), "zero": zero, "first": scene.first, "last": scene.last, "same": round(same, 2),
-                "other": round(other, 2), "limit": round(scene.limit, 2), "checks": results, "pauses": [int(g[0]) for g in groups]}
+                "box": list(b), "zero": zero, "first": scene.first, "last": scene.last, 
+                "same": [round(float(v), 2) for v in same], "other": [round(float(v), 2) for v in other], "checks": results, "pauses": [int(g[0]) for g in groups]}
     if best is None:
         raise SceneError(f"{failed_checks} areas were clear but did not fit the other recording" if failed_checks
                          else f"no area shows every game frame clearly around pause {zero}")
