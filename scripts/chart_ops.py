@@ -8,10 +8,12 @@ Ways to move on, fastest first. For a step with a precision, the fastest one who
 still fits is used; until then the faster ones only cover the distance:
   fast    2x, then pause          normal  1x, then pause
   slow    0.2x with the unit or card selected, then pause
-  frame   selected, resume and pause at once, read the clock, repeat
+  frame   selected, resume and pause at once, read the clock, repeat (about 0.1F per step)
+For after_match the last way is used with the picture instead of the clock: stop shortly before `around`, then
+step on and compare every paused screen with the templates of the scene. The action follows in the same pause.
 `lead` is the number of game frames that still pass after the stop is ordered, `jitter` how much that
-varies. The leads come from knowledge/ui-and-controls.md (11F / 5F / 2F for two quick taps); the
-jitters are assumptions until measured. Override them per device with "chart_timing" in the profile:
+varies. The leads come from knowledge/ui-and-controls.md (11F / 5F / 2F for two quick taps), those
+of `frame` from 205 steps in a live battle; the other jitters are assumptions until measured. Override them per device with "chart_timing" in the profile:
   "chart_timing": {"normal": {"lead": 4, "jitter": 2}}
 """
 
@@ -38,7 +40,11 @@ from chart import (
 
 SELECT_FRAMES = 4  # game frames that may pass while selecting a unit (resume, tap, pause)
 STUCK_LIMIT = 10  # advances in a row without the clock moving
-BLIND_LIMIT = 12
+BLIND_LIMIT = 40
+WATCH_EARLY = 4  # game frames before `around`, on top of the clock error, at which to start looking for a scene
+WATCH_LATE = 10  # and after it at which to give up
+STEPS_PER_FRAME = 12  # small steps a game frame takes at most
+LOST_STEPS = 40  # small steps without recognising a scene that was recognised before
 
 
 @dataclass(frozen=True)
@@ -54,7 +60,7 @@ METHODS = (
     Method("fast", 11, 6),
     Method("normal", 5, 4),
     Method("slow", 2, 1.5, needs_selection=True),
-    Method("frame", 1, 0.5, needs_selection=True, pulse=True),
+    Method("frame", 0.2, 0.2, needs_selection=True, pulse=True),
 )
 EXACT = Method("exact", 0, 0)
 
@@ -82,6 +88,18 @@ class Ops:
 
     def prepare(self, step: Mapping[str, Any], now: bool) -> Observation:
         """Select the unit or card. `now`: the action follows at once, so the card must be ready."""
+        raise NotImplementedError
+
+    def look(self, step: Mapping[str, Any]) -> Observation:
+        """observe() with the step prepared, plus `matched`: the scene of the step, if the picture shows it."""
+        raise NotImplementedError
+
+    def knows(self, step: Mapping[str, Any]) -> bool:
+        """Are there templates for the scene of the step?"""
+        raise NotImplementedError
+
+    def record(self, step: Mapping[str, Any], method: Method, steps: int) -> None:
+        """Save the picture after each of so many small steps, to make a scene from."""
         raise NotImplementedError
 
     def is_prepared(self, step: Mapping[str, Any]) -> bool:
@@ -118,11 +136,12 @@ def choose_method(remaining: float, tolerance: float, clock_err: float = 0.0,
 
 
 def run_chart(chart: Chart, ops: Ops, methods: tuple[Method, ...] = METHODS, cruise: str = "normal",
-              timeout_s: float = 60.0) -> dict[str, Any]:
+              timeout_s: float = 60.0, record: int = 0) -> dict[str, Any]:
     """Play the chart. Returns {"status": "done" | "stopped", "steps": [...], ...}.
 
     `cruise` is the method for waits without a precision. `timeout_s` limits each wait in real time,
-    on top of the time the battle itself needs to reach the target.
+    on top of the time the battle itself needs to reach the target. `record`: at the first after_match step
+    whose scene is unknown, save the pictures of so many small steps (Ops.record) and stop there.
     """
     by_name = {m.name: m for m in methods}
     progress = Progress()
@@ -130,6 +149,7 @@ def run_chart(chart: Chart, ops: Ops, methods: tuple[Method, ...] = METHODS, cru
     used: list[str] = []
     stuck = 0
     blind = 0  # small steps taken because the clock could not be read well enough at this frame
+    watch: dict[str, int] = {}  # looking for a scene: small steps taken, limit, steps since it was last recognised
     obs = ops.observe()
 
     def finish(status: str, reason: str | None = None) -> dict[str, Any]:
@@ -151,7 +171,7 @@ def run_chart(chart: Chart, ops: Ops, methods: tuple[Method, ...] = METHODS, cru
         if "name" in d.step:
             row["name"] = d.step["name"]
         if timing(d.step, at) is not at:
-            row["since"] = d.step.get("after_enemy", d.step.get("after"))[0]  # target counts from there
+            row["since"] = next(d.step[k] for k in ("after_enemy", "after_match", "after") if k in d.step)[0]  # target counts from there
         if d.target is not None:
             row["target"] = round(d.target, 3)
             clock = timing(d.step, at)
@@ -163,12 +183,62 @@ def run_chart(chart: Chart, ops: Ops, methods: tuple[Method, ...] = METHODS, cru
         details[d.step["id"]] = row
         progress = settle(chart, progress, result, at.time, reason)
         used, stuck, blind = [], 0, 0
+        watch.clear()
+
+    def approach(d: Decision) -> bool:
+        """One move towards the scene of the step. True: it was recorded, the run is over."""
+        nonlocal obs
+        step = d.step
+        assert step is not None
+        name, frame = step["after_match"][0], methods[-1]
+        seen = obs.matched.get(name)
+        if seen is not None and d.target is not None and (seen.ago - d.target) * FPS > (d.tolerance or 0) + 1e-3:
+            close(d, MISSED, obs, f"still waiting for {', '.join(d.waiting_for)}")
+            return False
+        recording = record > 0 and not ops.knows(step)
+        if not watch:
+            if obs.time is None:
+                close(d, INDETERMINATE, obs, "the battle clock cannot be read")
+                return False
+            err = obs.time_err * FPS
+            remaining = (step["around"] - obs.time) * FPS
+            if remaining < -err - WATCH_LATE:
+                close(d, MISSED, obs, f"already {-remaining:.0f}F past `around`")
+                return False
+            for m in methods:
+                run = remaining - err - WATCH_EARLY * (3 if recording else 1) - SELECT_FRAMES - m.lead - m.jitter
+                if not m.needs_selection and run > 0:
+                    ops.release()
+                    if not used or used[-1] != m.name:
+                        used.append(m.name)
+                    obs = ops.advance(m, obs.time + run / FPS, None, timeout_s + remaining / FPS * 1.5)
+                    return False
+            if not ops.is_prepared(step):
+                ops.release()
+                ops.prepare(step, now=False)
+            if recording:
+                ops.record(step, frame, record)
+                return True
+            used.append("picture")
+            watch.update(steps=0, limit=round((max(0.0, remaining) + err + WATCH_LATE) * STEPS_PER_FRAME), unseen=0, found=0)
+        else:
+            ops.advance(frame, None, None, timeout_s)
+            watch["steps"] += 1
+        obs = ops.look(step)
+        if name in obs.matched:
+            watch.update(unseen=0, found=1)
+            return False
+        watch["unseen"] += 1
+        if watch["unseen"] > LOST_STEPS if watch["found"] else watch["steps"] >= watch["limit"]:
+            close(d, INDETERMINATE, obs, f"the scene {name} was " + ("lost" if watch["found"] else "not recognised") + "; not carried out")
+        return False
 
     while True:
         before = progress.index
         d, progress = decide(chart, progress, obs)
         if progress.index != before:
             used, stuck, blind = [], 0, 0
+            watch.clear()
         if d.kind == "done":
             return finish("done")
         if d.kind == "stop":
@@ -185,6 +255,10 @@ def run_chart(chart: Chart, ops: Ops, methods: tuple[Method, ...] = METHODS, cru
                 obs = ops.observe()
                 continue
 
+            if "after_match" in d.step and not ops.exact:
+                if approach(d):
+                    return finish("stopped", f"{d.step['id']}: the scene was recorded")
+                continue
             step, now = d.step, timing(d.step, obs)
             if d.target is not None and now.time is None:
                 close(d, FAILED if d.tolerance is None else INDETERMINATE, obs, "the battle clock cannot be read")
@@ -275,6 +349,7 @@ def _shift(obs: Observation, moved: float) -> Observation:
     half = moved / 2
     return replace(obs, time=None if obs.time is None else obs.time + half, time_err=obs.time_err + half,
                    seen={k: s if s.missed else replace(s, ago=s.ago + half, err=s.err + half) for k, s in obs.seen.items()},
+                   matched={k: replace(s, ago=s.ago + half, err=s.err + half) for k, s in obs.matched.items()} if moved * FPS > 0.5 else obs.matched,
                    done={k: replace(s, ago=s.ago + half, err=s.err + half) for k, s in obs.done.items()})
 
 
@@ -288,7 +363,8 @@ def _act(d: Decision, ops: Ops, obs: Observation) -> tuple[str, Observation, str
             return reason[0], obs, reason[1] + "; not carried out", False
     ops.commit(d.step)
     after = ops.observe()
-    began, ended = timing(d.step, obs).time, timing(d.step, after).time
+    # The picture is only comparable while the unit is selected; after the action the battle clock must do.
+    began, ended = (obs.time, after.time) if "after_match" in d.step else (timing(d.step, obs).time, timing(d.step, after).time)
     if began is None or ended is None:
         return (INDETERMINATE, replace(obs, time=None), "the battle clock cannot be read after the action", True) if precise \
             else (OK, obs, None, True)
