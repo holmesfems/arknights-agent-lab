@@ -25,6 +25,7 @@ stage or contract (1 = 1 per second, 0.25 = -75%), `unit_recovery` what units on
 from __future__ import annotations
 
 import time
+from dataclasses import replace
 from typing import Any, Callable, Mapping
 
 import cv2
@@ -33,8 +34,9 @@ import numpy as np
 from ak_backend import GameBackend
 from ak_window import precise_sleep_ms
 from battle_clock import START_ERR, BarClock, BattleClock, SpawnMarks, watchable
-from chart import Chart, Observation, Sighting, enemies
+from chart import FPS, Chart, Observation, Sighting, enemies, parse_delay, scenes as scenes_of
 from chart_ops import Method, OpFailed, Ops, WaitTimeout
+from scene_match import Scenes, grey, save_run
 from state_detect import detect_state, hud_config, to_ref
 
 SWIPE = 230.0  # facing swipe, in ref pixels
@@ -55,6 +57,7 @@ SKILL_READY_MIN = 0.3
 CHART_CLOCK = {"bar": [1449, 676, 1600, 681], "px_per_tick": 5.194, "px0": -4.8, "negative": 0.5, "frame_exact": True,
                "use_bar": True}
 UNIT_RECOVERY = {"ウルピスフォリア": 1.1}  # talent, from the game data; 1.15 with module Y stage 3
+VIEW_SETTLE_MS = 600.0  # the camera still moves this long after a selection
 RESUME_RETRY_S = 0.5  # still paused this long after the resume tap: the tap was lost
 
 
@@ -145,8 +148,13 @@ def screen_reader(cfg: dict[str, Any], roster: Any) -> Callable[[np.ndarray, boo
 class DeviceOps(Ops):
     def __init__(self, be: GameBackend, cfg: dict[str, Any], board: Board, reader: Callable[[Any, bool], dict[str, Any]],
                  start_time: float = 0.0, units: Mapping[str, list[int]] | None = None, marks: SpawnMarks | None = None,
+                 scenes: Scenes | None = None, record_to: str | None = None,
                  wall: Callable[[], float] = time.perf_counter, sleep_ms: Callable[[float], None] = precise_sleep_ms) -> None:
-        """`units`: tiles of units already deployed when the chart starts."""
+        """`units`: tiles of units already deployed when the chart starts. `record_to`: folder for record()."""
+        self.scenes, self.record_to = scenes or Scenes(), record_to
+        self.frame: np.ndarray | None = None  # the last capture
+        self.fresh = False  # selected, and the camera may still move
+        self.last_match: tuple[int, int] | None = None  # (game frame of the scene, small steps since)
         self.be, self.cfg, self.board, self.reader = be, cfg, board, reader
         self.wall, self.sleep_ms = wall, sleep_ms
         clock = clock_config(cfg)
@@ -164,6 +172,7 @@ class DeviceOps(Ops):
     def _read(self, hand: bool = False) -> dict[str, Any]:
         frame = self.be.capture_full()
         now = self.wall()
+        self.frame = frame
         st = self.reader(frame, hand)
         marks = self.clock.marks
         if self.clock.bar:
@@ -277,10 +286,52 @@ class DeviceOps(Ops):
         between = self.wall() - begin
         self._toggle_pause()
         self._watch(120.0)
+        if self.last_match:
+            self.last_match = self.last_match[0], self.last_match[1] + 1
         if self.clock.run.raw == before:  # over before the first look
             self.clock.run.add_unseen(between * 0.2, 0.02)
         st = self._settled()
         return self._pause() if st.get("scene") == "battle_running" else st
+
+    # -- the picture
+    def look(self, step: Mapping[str, Any]) -> Observation:
+        if self.fresh:
+            self.sleep_ms(VIEW_SETTLE_MS)
+            self.fresh = False
+        st = self._settled()
+        if st.get("scene") == "battle_running":
+            raise RuntimeError("the battle must be paused")
+        name = step["after_match"][0]
+        n = self.scenes.match(name, self.frame)  # type: ignore[arg-type]
+        if n is not None and self.last_match is not None:
+            before, steps = self.last_match
+            if not 0 <= n - before <= max(1, steps):  # time does not run back or jump: a look-alike
+                n = None
+        obs = self._observation(st)
+        if n is None:
+            return obs
+        self.last_match = n, 0
+        return replace(obs, matched={name: Sighting(n / FPS)})
+
+    def knows(self, step: Mapping[str, Any]) -> bool:
+        return step["after_match"][0] in self.scenes.names
+
+    def record(self, step: Mapping[str, Any], method: Method, steps: int) -> None:
+        if self.record_to is None:
+            raise ValueError("record_to is not set")
+        self.sleep_ms(VIEW_SETTLE_MS)
+        greys, times = [], []
+        for i in range(steps + 1):
+            if i:
+                self.advance(method, None, None, 0.0)
+            obs = self._observation(self._settled())
+            if not obs.in_battle:
+                break
+            greys.append(grey(self.frame))  # type: ignore[arg-type]
+            times.append(obs.time)
+        save_run(self.record_to, greys, {"scene": step["after_match"][0], "around": step["around"], "times": times,
+                                         "select": selection(step)})
+        self.release()
 
     # -- selecting
     def _tile_of(self, step: Mapping[str, Any]) -> list[int]:
@@ -330,6 +381,7 @@ class DeviceOps(Ops):
             self._pause()
             self.sleep_ms(200.0)
         self.selected = key
+        self.fresh, self.last_match = True, None
         st = self._settled()
         # The speed icon is often unreadable while something is selected; 1x / 2x means nothing is.
         if st.get("speed") in ("1x", "2x") and not st.get("panel_open"):
@@ -400,6 +452,26 @@ def missing_marks(chart: Chart, marks: SpawnMarks | None) -> list[str]:
     return [n for n in enemies(chart) if marks is None or n not in marks.names]
 
 
+def selection(step: Mapping[str, Any]) -> dict[str, Any]:
+    """What decides the camera of a prepared step: any card, or one unit."""
+    return {"card": True} if step["op"] == "deploy" else {"unit": step["name"]}
+
+
+def scene_problems(chart: Chart, scenes: Scenes | None) -> list[str]:
+    """after_match steps that the scenes file cannot serve."""
+    out = [f"no scene named {n} (--scenes)" for n in scenes_of(chart) if scenes is None or n not in scenes.names]
+    for s in chart.steps:
+        if "after_match" not in s or scenes is None or s["after_match"][0] not in scenes.names:
+            continue
+        name, delay = s["after_match"]
+        frame, (first, last) = parse_delay(delay) * FPS, scenes.span(name)
+        if abs(frame - round(frame)) > 1e-3 or not first <= round(frame) <= last:
+            out.append(f"{s['id']}: the scene {name} shows the frames {first}..{last}, not {frame:g}")
+        if scenes.select(name) not in ({}, selection(s)):
+            out.append(f"{s['id']}: the scene {name} was recorded with another selection ({scenes.select(name)})")
+    return out
+
+
 def rehearse(chart: Chart, ops: DeviceOps) -> dict[str, Any]:
     """Read one frame and resolve every tile and the visible cards; never touches the game."""
     problems: list[str] = []
@@ -407,6 +479,7 @@ def rehearse(chart: Chart, ops: DeviceOps) -> dict[str, Any]:
     if st.get("scene") != "battle_paused":
         problems.append(f"the battle must be paused (scene={st.get('scene')})")
     problems += [f"no mark named {n} (--marks)" for n in missing_marks(chart, ops.clock.marks)]
+    problems += scene_problems(chart, ops.scenes)
     tiles = {}
     for s in chart.steps:
         if "pos" in s:

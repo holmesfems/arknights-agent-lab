@@ -267,8 +267,9 @@ class Player:
 def play_chart(data: dict[str, Any], args: argparse.Namespace) -> dict[str, Any]:
     from battle_clock import load_marks
     from chart import load_chart
-    from chart_device import Board, DeviceOps, missing_marks, rehearse, screen_reader
+    from chart_device import Board, DeviceOps, missing_marks, rehearse, scene_problems, screen_reader
     from chart_ops import methods_from_profile, run_chart
+    from scene_match import load_scenes
     from squad_roster import Roster
 
     chart = load_chart(data)
@@ -280,11 +281,16 @@ def play_chart(data: dict[str, Any], args: argparse.Namespace) -> dict[str, Any]
     unknown = missing_marks(chart, marks)
     if unknown and not args.dry_run:
         raise SystemExit(f"the chart waits for enemies that --marks does not name: {', '.join(unknown)}")
+    scenes = load_scenes(args.scenes) if args.scenes else None
+    problems = [] if args.dry_run or args.record_scene else scene_problems(chart, scenes)
+    if problems:
+        raise SystemExit("; ".join(problems))
     with open_backend(cfg) as be:
-        ops = DeviceOps(be, cfg, board, reader, start_time=args.time, marks=marks)
+        ops = DeviceOps(be, cfg, board, reader, start_time=args.time, marks=marks, scenes=scenes, record_to=args.record_scene)
         if args.dry_run:
             return rehearse(chart, ops)
-        return run_chart(chart, ops, methods, cruise=args.cruise, timeout_s=args.event_timeout_ms / 1000.0)
+        return run_chart(chart, ops, methods, cruise=args.cruise, timeout_s=args.event_timeout_ms / 1000.0,
+                         record=args.record_steps if args.record_scene else 0)
 
 
 def main() -> int:
@@ -301,6 +307,10 @@ def main() -> int:
     p_play.add_argument("--board", help="Chart only: tile calibration of the stage (see chart_device.py)")
     p_play.add_argument("--roster", help="Chart only: roster.json from squad_roster.py read")
     p_play.add_argument("--marks", help="Chart only: known enemy appearances that set the clock right (battle_clock.py learn)")
+    p_play.add_argument("--scenes", help="Chart only: templates for after_match (scene_match.py build)")
+    p_play.add_argument("--record-scene", metavar="DIR",
+                        help="Chart only: play up to the first after_match step whose scene is not in --scenes, record its moment in small steps and stop")
+    p_play.add_argument("--record-steps", type=int, default=260, help="Small steps to record, about 10 per game frame (default 260)")
     p_play.add_argument("--time", type=float, default=0.0,
                         help="Chart only: battle seconds already passed, to within half a second (default 0)")
     p_play.add_argument("--cruise", choices=["normal", "fast"], default="normal",

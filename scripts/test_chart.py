@@ -18,9 +18,10 @@ from ak_backend import GameBackend
 from battle_clock import BarClock, BattleClock, SpawnMarks, appearances, common_marks
 from chart import (FAILED, INDETERMINATE, MISSED, OK, SKIPPED, ChartError, Observation, Progress, Sighting, decide, judge_time,
                    load_chart, settle, validate)
-from chart_device import Board, DeviceOps, missing_marks, rehearse, screen_reader
+from chart_device import Board, DeviceOps, missing_marks, rehearse, scene_problems, screen_reader
 from chart_ops import METHODS, Method, choose_method, methods_from_profile, run_chart
 from chart_sim import SimOps
+from scene_match import Scene, Scenes, build, check_run, load_run, load_scenes, save_run, save_scene, split_frames
 from step_ctrl import DEFAULT_BUTTONS
 
 SAMPLE = Path(__file__).resolve().parent / "testdata" / "sample.chart.json"
@@ -710,6 +711,167 @@ class TestRun(unittest.TestCase):
         sim = SimOps(fake_simulate, c)
         res = run_chart(c, sim)
         self.assertEqual((res["steps"][0]["result"], sim.plan["events"]), (FAILED, []))
+
+
+class FakeScenes(Scenes):
+    """Knows the game's frame; `zero` is the frame of the moment, templates cover first..last."""
+
+    def __init__(self, game: FakeGame, zero: int, first: int = -12, last: int = 3, select: Any = None) -> None:
+        super().__init__({"s": Scene([0, 0, 2, 2], first, 1.0, np.zeros((last - first + 1, 2, 2)), select)})
+        self.game, self.zero = game, zero
+        self.blind: Any = lambda n: False
+        self.lie: dict[int, int] = {}
+
+    def match(self, name: str, frame_rgb: np.ndarray) -> int | None:
+        n = self.game.frame - self.zero
+        assert not self.game.running and self.game.selected
+        lo, hi = self.span(name)
+        return None if not lo <= n <= hi or self.blind(n) else self.lie.get(n, n)
+
+
+class TestScene(unittest.TestCase):
+    A = {"id": "a", "after_match": ["s", 0], "around": 10, "op": "deploy", "name": "A", "pos": [1, 1], "facing": "right"}
+
+    def play(self, *steps: dict[str, Any], zero: int = 300, tap_ms: float = 20.0, setup: Any = None, **kw: Any) -> tuple[FakeGame, dict[str, Any]]:
+        game = FakeGame(start_dp=20, tap_ms=tap_ms)
+        sc = FakeScenes(game, zero, **kw)
+        if setup:
+            setup(game, sc)
+        return game, run_chart(chart_of(*(steps or (self.A,))), device(game, scenes=sc))
+
+    def test_acts_on_the_very_frame(self) -> None:
+        for zero in (290, 300, 304):  # `around` is only roughly right
+            for step, off in ((self.A, 0), ({**self.A, "after_match": ["s", "3F"]}, 3)):
+                game, res = self.play(step, zero=zero)
+                self.assertEqual((res["status"], game.done[0][3]), ("done", zero + off), res)
+                self.assertEqual(res["steps"][0]["error_frames"], 0)
+                self.assertTrue(all(game.paused_inputs))
+
+    def test_does_not_need_the_bar(self) -> None:
+        def hide(game: FakeGame, _: Any) -> None:
+            game.hide_bar = True
+
+        game, res = self.play(setup=hide)
+        self.assertEqual((res["status"], game.done[0][3]), ("done", 300), res)
+
+    def test_retreat_and_skill_with_the_unit_selected(self) -> None:
+        for op, at in (("retreat", 300), ("skill", 500)):
+            game, res = self.play({"id": "d", "op": "deploy", "name": "A", "pos": [1, 1], "facing": "right"},
+                                  {"id": "x", "after_match": ["s", 0], "around": at / 30, "op": op, "name": "A"}, zero=at)
+            self.assertEqual((res["status"], game.done[-1][0], game.done[-1][3]), ("done", op, at), res)
+
+    def test_unknown_picture_is_not_acted_on(self) -> None:
+        for zero, reason in ((400, "not recognised"), (300, "lost")):
+            def blind(_: FakeGame, sc: FakeScenes, zero: int = zero) -> None:
+                sc.blind = lambda n: zero == 300 and n >= -3
+
+            game, res = self.play(zero=zero, setup=blind)
+            self.assertEqual((game.done, res["steps"][0]["result"]), ([], INDETERMINATE), res)
+            self.assertIn(reason, res["steps"][0]["reason"])
+
+    def test_target_hidden_for_a_frame(self) -> None:
+        def blind(_: FakeGame, sc: FakeScenes) -> None:
+            sc.blind = lambda n: n == 0
+
+        game, res = self.play(setup=blind)
+        self.assertEqual((game.done, res["steps"][0]["result"]), ([], MISSED), res)
+        game, res = self.play({**self.A, "precision": "1F"}, setup=blind)
+        self.assertEqual((res["status"], game.done[0][3]), ("done", 301), res)
+
+    def test_look_alike_is_ignored(self) -> None:
+        def lie(_: FakeGame, sc: FakeScenes) -> None:
+            sc.lie = {-9: 0}
+
+        game, res = self.play(setup=lie)
+        self.assertEqual((res["status"], game.done[0][3]), ("done", 300), res)
+
+    def test_condition_that_never_holds(self) -> None:
+        game, res = self.play({**self.A, "when": ["dp>=90"]})
+        self.assertEqual((game.done, res["steps"][0]["result"]), ([], MISSED), res)
+
+    def test_too_late(self) -> None:
+        game, res = self.play({"id": "w", "at": 12, "op": "wait"}, self.A)
+        self.assertEqual((game.done, res["steps"][-1]["result"]), ([], MISSED), res)
+
+    def test_simulator(self) -> None:
+        chart = chart_of({**self.A, "after_match": ["s", "2F"]})
+        ops = SimOps(lambda *a, **k: fake_simulate(*a, **k, start_dp=20), chart, matches={"s": 5.0})
+        self.assertEqual(run_chart(chart, ops)["status"], "done")
+        self.assertAlmostEqual(ops.plan["events"][0]["t"], 5 + 2 / 30, places=5)
+        with self.assertRaises(ValueError):
+            SimOps(fake_simulate, chart)
+
+    def test_validation(self) -> None:
+        def errs(**kw: Any) -> list[str]:
+            return validate({"format": "chart/1", "steps": [{**self.A, **kw}]})
+
+        self.assertEqual(errs(), [])
+        self.assertEqual(errs(precision="2F"), [])
+        self.assertTrue(errs(at=3) and errs(around="x") and errs(after_match=["s", -1]))
+        no_around = {k: v for k, v in self.A.items() if k != "around"}
+        self.assertTrue(validate({"format": "chart/1", "steps": [no_around]}))
+        self.assertTrue(validate({"format": "chart/1", "steps": [{"id": "w", "op": "wait", "after_match": ["s", 0], "around": 3}]}))
+
+    def test_problems_before_the_start(self) -> None:
+        sc = FakeScenes(FakeGame(), 0, select={"unit": "B"})
+        self.assertIn("no scene", scene_problems(chart_of(self.A), None)[0])
+        self.assertIn("another selection", scene_problems(chart_of(self.A), sc)[0])
+        self.assertIn("-12..3", scene_problems(chart_of({**self.A, "after_match": ["s", "9F"]}), sc)[0])
+
+    def test_recording(self) -> None:
+        import tempfile
+
+        game = FakeGame(start_dp=20, tap_ms=20.0)
+        with tempfile.TemporaryDirectory() as d:
+            res = run_chart(chart_of(self.A), device(game, record_to=d), record=260)
+            greys, meta = load_run(d)
+        self.assertEqual((res["status"], game.done, len(greys), len(meta["times"])), ("stopped", [], 261, 261))
+        self.assertEqual(meta["select"], {"card": True})
+        self.assertTrue(meta["times"][0] < 10 < meta["times"][-1] and not game.running)
+
+    @staticmethod
+    def film(first: float, steps: int, seed: int, walk: float = 1.5, skip: int | None = None) -> np.ndarray:
+        """A walking blob in small steps: the picture changes once per game frame, with a little noise."""
+        noise, back = np.random.default_rng(seed), np.random.default_rng(1).integers(30, 60, (900, 1600)).astype(np.float32)
+        yy, xx = np.mgrid[0:200, 0:800]  # the rest of the picture stands still
+        out = []
+        for i in range(steps):
+            n = int(first + i * 0.1 + 1e-6)
+            n += skip is not None and n >= skip
+            blob = 150 * np.exp(-(((xx - 200 - walk * 4 * n) / 25) ** 2 + ((yy - 100) / 25) ** 2))
+            img = back.copy()
+            img[200:400, 100:900] += blob + noise.normal(0, 0.4, blob.shape)
+            out.append(np.clip(img, 0, 255).astype(np.uint8))
+        return np.stack(out)
+
+    def test_templates_from_two_battles(self) -> None:
+        import tempfile
+
+        one, two = self.film(3, 90, 2), self.film(4.5, 60, 3)
+        meta = {"times": [i / 300 for i in range(90)], "around": 0.105, "select": {"card": True}}
+        scene, report = build(one, meta, [two])
+        self.assertEqual((report["zero"], scene.first, scene.last), (32, -3, 5), report)
+        self.assertEqual(check_run(scene, two)["frames"], 7)
+        self.assertEqual([scene.match(f) for f in two], [int(4.5 + i * 0.1 + 1e-6) - 6 for i in range(60)])
+        self.assertIsNone(scene.match(self.film(14, 1, 4)[0]))
+        with tempfile.TemporaryDirectory() as d:
+            save_scene(Path(d) / "x.json", "s", scene)
+            back = load_scenes(Path(d) / "x.json")
+            rgb = np.repeat(two[0][..., None], 3, axis=2)
+            self.assertEqual((back.span("s"), back.select("s"), back.match("s", rgb)), ((-3, 5), {"card": True}, -2))
+
+    def test_unusable_recordings(self) -> None:
+        box = np.s_[:, 200:400, 200:600]
+        self.assertEqual(split_frames(self.film(0, 60, 2, walk=0.0)[box].astype(np.float32), 30), [])  # nothing moves
+        doubled = self.film(0, 100, 2)[box].astype(np.float32)
+        doubled[70:80] = doubled[65]  # a frame that looks like the one before
+        for groups in split_frames(doubled, 30):
+            self.assertLessEqual(groups[-1][-1], 59)
+        self.assertEqual(split_frames(doubled, 65), [])
+        stops = np.concatenate([self.film(0, 60, 2), np.repeat(self.film(6, 1, 3), 40, axis=0)])
+        scene, _ = build(stops, {"times": [i / 300 for i in range(100)], "around": 0.1})
+        self.assertLessEqual(scene.last, 2)  # not the picture of standing still
+        self.assertIsNone(scene.match(stops[-1]))
 
 
 class TestScreen(unittest.TestCase):

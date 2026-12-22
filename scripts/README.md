@@ -12,6 +12,7 @@
 | `cost_bar.py` | 戦闘中コストバーのリアルタイム計測・`--sample` による `px_per_tick` 自動較正・`--calib` 可視化・プロファイル保存 |
 | `step_ctrl.py` | 原子ステップ＆バッチ操作（`step` / `pause-action` / `click-observe` / `drag-observe` / `wait-until` / `batch` / `preview-ui`）。複数操作＋前後コストバー差分・画面の数字（`state`）・必要なときだけのスクショを 1 コマンドで JSON 出力 |
 | `state_detect.py` | 戦闘画面を数字の JSON にする（場面・倍速・コスト・撃破数・耐久・残り配置数・待機欄の札）。テンプレート照合だけで 1 枚 5 ms 前後 |
+| `scene_match.py` | 停止中の画面の一部を 1F ごとのテンプレートと比べて、戦闘の何 F 目かを決める（チャートの `after_match`）。テンプレート作りも（下の「場面の一致」） |
 | `squad_roster.py` | 出撃欄の札が誰か（MuMu CN 1600×900）。編成画面で名前を OCR で読んで絵を切り抜き（`read` → `roster.json`）、戦闘中は札をその十数枚とだけテンプレート照合する（`cards`、`state_detect.py --roster`）。札 12 枚で 0.3 秒前後 |
 | `timeline.py` | 攻略チャート（`chart/1`）または旧形式のタイムラインを再生し、計画からずれたら止まって状態を返す |
 | `chart.py` | 攻略チャートの書式と、戦況から次の行動を決める純粋な関数（端末・時計・待機なし） |
@@ -147,12 +148,12 @@ python scripts/step_ctrl.py --profile knowledge/profiles/mumu-cn.json wait-until
 }
 ```
 
-- **上から順に**進む。きっかけは `at`（戦闘開始からの秒）か `after`（`["id", 秒]`：その操作から何秒後）か `after_enemy`（`["目印の名前", "42F"]`：その敵が出てから何秒・何フレーム後）と、`when`（全部成り立つまで待つ条件）
+- **上から順に**進む。きっかけは `at`（戦闘開始からの秒）か `after`（`["id", 秒]`：その操作から何秒後）か `after_enemy`（`["目印の名前", "42F"]`：その敵が出てから何秒・何フレーム後）か `after_match`（画面の絵が決めた場面になったとき。下の「場面の一致」）と、`when`（全部成り立つまで待つ条件）
 - `if` はきっかけが来たときに 1 回だけ見る条件。外れたら**見送り**（`skipped`）。`else` で行き先を変えられる
 - `by` は待つ期限（戦闘の秒）。過ぎたら `on_late`。操作の失敗は `on_fail`。どちらも書かなければ止まる。行き先は `"next"` / `"stop"` / `{"goto": "id"}`（後ろへだけ）
 - 条件：`time` `dp` `killed` `life` `deploy_left` の比較、`ready(名前)` `field(名前)` `done(id)` `skipped(id)` `failed(id)`（頭に `!` で否定）。**読めなかった値は「不明」**で、成り立ったことにも外れたことにもせず待つ
 - `op`：`deploy`（召喚物・設置物も。向きが無いものは `facing` を省く）、`skill`、`retreat`、`wait`（待つだけ）。`pos` は `[列, 行]`、左上が `[0, 0]`
-- `precision` は `at` / `after` / `after_enemy` に対する許容誤差（`"1F"` = 前後 1 ゲームフレーム、1 秒 = 30F）。どう止めるかは操作層が選ぶ
+- `precision` は `at` / `after` / `after_enemy` / `after_match` に対する許容誤差（`"1F"` = 前後 1 ゲームフレーム、1 秒 = 30F）。どう止めるかは操作層が選ぶ
 
 ```powershell
 python scripts/timeline.py check chart.json
@@ -182,9 +183,9 @@ python scripts/timeline.py --profile knowledge/profiles/mumu-cn.json play chart.
 | `fast` | 2 倍速 → 一時停止 | 11F ± 6F | 30F・10F |
 | `normal` | 等速 → 一時停止 | 5F ± 4F | 指定なし（条件が成り立ったら止める）、時計が粗いときの 10F |
 | `slow` | 選択中のスロー → 一時停止 | 2F ± 1.5F | 3F |
-| `frame` | 選択中に再開してすぐ停止、時計を読む、をくり返す | 1F ± 0.5F | 1F |
+| `frame` | 選択中に再開してすぐ停止、時計を読む、をくり返す | 0.2F ± 0.2F（実測は 1 歩 約 0.1F） | 1F |
 
-遅れは [ui-and-controls.md](../knowledge/ui-and-controls.md) の実測、**ばらつきは仮の値**。端末で測ったらプロファイルの `"chart_timing": {"normal": {"lead": 4, "jitter": 2}}` で直す。
+遅れは [ui-and-controls.md](../knowledge/ui-and-controls.md) の実測、**ばらつきは仮の値**（`frame` だけは実機の 205 歩で測った）。端末で測ったらプロファイルの `"chart_timing": {"normal": {"lead": 4, "jitter": 2}}` で直す。
 
 **結果**：`steps` に 1 操作ずつ、目標（`target`）・実行時刻の推定（`time`）・誤差（`error_frames`）・時計の不確かさ（`error_uncertainty_frames`）・使った方法（`methods`）が出る。
 
@@ -198,9 +199,35 @@ python scripts/timeline.py --profile knowledge/profiles/mumu-cn.json play chart.
 
 下の 3 つは成功として数えず、`on_fail` が無ければそこで止まる。遅れてもやりたい操作は、`on_fail: "next"` にして次に `"if": ["!done(id)"]` の `precision` なしの操作を置く。
 
-- **バーの較正**：1F = 5.194 px、最初の 4.8 px は隠れている（CC 920 の録画 6 本から。MuMu 1600×900）。画面の配置が違う端末は、プロファイルの `chart_clock`（`bar`・`px_per_tick`・`px0`）を直す。較正していない端末では `"frame_exact": false` を足す。**通常の速さの戦闘と実機の再生では、まだ確かめていない**
+- **バーの較正**：1F = 5.194 px、最初の 4.8 px は隠れている（CC 920 の録画 6 本から。MuMu 1600×900）。画面の配置が違う端末は、プロファイルの `chart_clock`（`bar`・`px_per_tick`・`px0`）を直す。較正していない端末では `"frame_exact": false` を足す。通常の速さの戦闘でも、実機（BD-1 の演習）で同じ幅だった
 - 配置済みユニットの選択は一瞬の再開が要るので、スキルと撤退は選んでから時計を読み直して押す。連続した配置は一時停止したまま行う
 - 途中で倒れたユニットは実機では検知しない（選べずに `failed` になる）
+
+**場面の一致**（`after_match`、`scene_match.py`）。1F ちょうどで操作したいときに使う。敵の歩きやモーションは 1F ごとに変わるので、停止中の画面を 1F ごとのテンプレートと比べれば、時計に頼らず何 F 目かが分かる。
+
+```json
+{"id": "in", "after_match": ["dog", 0], "around": 12.2, "op": "deploy", "name": "銀灰", "pos": [5, 1], "facing": "right"}
+```
+
+- `around`（戦闘の秒、必須）の少し手前まで普通に進み、操作するユニットか札を選んで、コマ送りしながら 1 歩ごとに絵を比べる。一致したら**その停止のまま**操作するので、止める遅れが入らない。1F に約 2 秒かかる
+- `["dog", "2F"]` は場面の 2F 後。テンプレートのある範囲だけ書ける。`precision` を省くと「ちょうどその F」、`"1F"` なら 1F 遅れまで許す
+- 見つからない・途中で見失った・似た絵と区別できないときは `indeterminate`、目標を過ぎたら `precision_missed`。どちらも操作しない
+
+テンプレートは、チャートに上の操作を書いてから、同じ場面を 2 回の戦闘で記録して作る（理性を使わない演習でよい）。
+
+```powershell
+python scripts/timeline.py --profile P.json play chart.json --board board.json --roster roster.json --record-scene tmp/dog1
+python scripts/timeline.py --profile P.json play chart.json --board board.json --roster roster.json --record-scene tmp/dog2
+python scripts/scene_match.py build --name dog --run tmp/dog1 --check tmp/dog2 --out scenes.json
+python scripts/timeline.py --profile P.json play chart.json --board board.json --roster roster.json --scenes scenes.json
+```
+
+- 区域は自動で選ぶ（`--box` で指定もできる）。1F ごとの違いがはっきりしない、または 2 回目の記録と合わないときは作らずに止まる
+- `build` は 1F ずつ並べた `dog_sheet.png` も書く。0F にしたいコマが違えば、そこに書かれた番号を `--zero` に渡して作り直す
+- 場面が 2 つ以上あるときは、できた分を `--scenes` に渡して `--record-scene` を付けると、次のまだ無い場面を記録する
+- **使えない場面**：敵が立ち止まっている間、戦闘ごとに動きが変わる敵、初登場の説明の小窓が重なる所。視点は選ぶ相手で変わるので、札どうし・同じユニットどうしでだけ使い回せる
+- 実機で確かめたのは BD-1 の演習の配置 6 回と撤退 3 回（全部、狙った F。コストバーの時計とも一致）。**スキルが何 F 目に効くか、味方の攻撃エフェクトや敵が重なる場面は、まだ確かめていない**
+- シミュレータでは絵の代わりに `SimOps(..., matches={"dog": 秒})` で場面の時刻を渡す
 
 **時計**（`battle_clock.py`）。3 つを組み合わせる。
 
