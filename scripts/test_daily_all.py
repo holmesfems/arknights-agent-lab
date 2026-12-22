@@ -17,6 +17,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from cv_files import read_image
 import daily_all
 from daily_all import STEPS, DailyAll
 from daily_farm import REF_H, REF_W, ScreenDetector
@@ -138,7 +139,7 @@ class TestEventHelpers(unittest.TestCase):
         from event_farm import load_event
         d = load_event("ur")["dir"]
         for kind, limit in (("label", 0.9), ("title", 0.95)):
-            t = {st: cv2.imread(str(d / f"{kind}_{st}.png")) for st in ("UR-6", "UR-7", "UR-8")}
+            t = {st: read_image(d / f"{kind}_{st}.png") for st in ("UR-6", "UR-7", "UR-8")}
             for a in t:
                 for b in t:
                     if a != b:

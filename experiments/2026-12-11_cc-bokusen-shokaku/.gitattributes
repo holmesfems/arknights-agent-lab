@@ -29,3 +29,4 @@ g28/shoal.py -text
 
 # Trailing tabs represent empty fields in the battle logs.
 own*_timeline.tsv whitespace=-blank-at-eol
+v2loop2.sh text eol=lf

@@ -27,6 +27,13 @@
 
 ## ファイルの読み方
 
+初めての方は [導入ガイド](../../docs/getting-started.md) から進めてください。新しい攻略には [chart/1 の序盤例](opening.chart.json) を使えます。当時の 870 / 920 の実行プランは専用形式です。
+
+- [手札テンプレートの作成・照合](HAND_TEMPLATES.md)で、自分の画像から 920 用の手札を準備できます。未検出時に固定座標を使う箇所があるので、手札順の違いを先に確認してください。
+- `play.py`、`film.py`、`reenter.py` は `--profile PATH` で端末を指定できます。省略時は従来通り `knowledge/profiles/mumu-cn.json` を使用。`film.py` は録画・操作・終了監視に同じ設定を渡します。これらのスクリプトは入力を伴います。
+- `v2loop2.sh` は Git Bash 用です。末尾に `--profile PATH` を指定できます。設定のパスは呼び出し元基準、プランはこの実験ディレクトリ基準です。
+- 自動再入場には `tmp/cc/reenter/` に契約判定用の `contract.png` または `contract900.png`、`squad_support*.png`、`mantra_max_entry.png`、`mantra_max_pot.png` が必要です。終了監視は `tmp/cc/clear920/` または `clear900/` 内の `new_record.png`、`objectives.png`、`result.png`、`contract.png` のうち存在するものを使います。これらの画像は同梱していません。
+
 [実機操作](play.py)がプランの各ステップを処理し、[録画](film.py)と[試行ループ](v2loop2.sh)が記録を残す。[終盤の判定](finish_watch.py)はクリアの可能性がある回を通常のリトライから切り分ける。[シミュレータと比較データ](own340_sim/)および各検証メモには、採用しなかった案や旧条件の結果も含む。最終条件は上の JSON、実際の分岐は対応する時刻表を参照。
 
 プランは勝利時の設定を保存したもの。実機操作には MuMu の画面・座標や手札認識用の画像などが必要。録画、端末固有の素材、検証メモ中の `tmp/cc/` 以下の作業ファイルは同梱していない。旧版の v2 系テストには別途 `live155` などのモデルが必要で、同名モジュールの混在を避けるためテストファイルごとにプロセスを分ける。

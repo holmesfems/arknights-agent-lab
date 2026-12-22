@@ -15,13 +15,14 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from cv_files import read_image
 import daily_base as dbm
 from daily_base import TAP, DailyBase, drone_target, find_all, parse_count, parse_fraction, parse_numerator
 from daily_farm import ScreenDetector
 
 DET = ScreenDetector()
-BAR_TPL = {p.stem: cv2.imread(str(p)) for p in sorted((dbm.TEMPLATE_DIR / "base_bar").glob("*.png"))}
-TILE_TPL = {n: cv2.imread(str(dbm.TEMPLATE_DIR / f"{n}.png")) for n in ("tile_trade", "tile_factory", "tile_reception")}
+BAR_TPL = {p.stem: read_image(p) for p in sorted((dbm.TEMPLATE_DIR / "base_bar").glob("*.png"))}
+TILE_TPL = {n: read_image(dbm.TEMPLATE_DIR / f"{n}.png") for n in ("tile_trade", "tile_factory", "tile_reception")}
 TILE_POS = {"tile_trade": [(207, 384)], "tile_factory": [(397, 384), (208, 573), (397, 573)], "tile_reception": [(1241, 288)]}
 DRONE_BUTTON = (734, 617)
 

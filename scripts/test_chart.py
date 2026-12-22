@@ -14,6 +14,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from cv_files import read_image
 from ak_backend import GameBackend
 from battle_clock import BarClock, BattleClock, SpawnMarks, appearances, common_marks
 from chart import (FAILED, INDETERMINATE, MISSED, OK, SKIPPED, ChartError, Observation, Progress, Sighting, decide, judge_time,
@@ -718,7 +719,7 @@ class TestScreen(unittest.TestCase):
         read = screen_reader(cfg, None)
         # d4: dimmed, waiting for the facing. n36: bright map beside the bar, blue tiles where the panel would be.
         for name, width, panel in (("d4", 138, True), ("m10", 83, False), ("n36", 97, False), ("r20", 134, False)):
-            bgr = cv2.imread(str(SAMPLE.parent / "state" / f"{name}.jpg"))
+            bgr = read_image(SAMPLE.parent / "state" / f"{name}.jpg")
             for size in ((1600, 900), (1280, 720)):
                 st = read(cv2.resize(bgr, size, interpolation=cv2.INTER_AREA)[:, :, ::-1].copy(), False)
                 self.assertAlmostEqual(st["bar_width"], width, delta=2, msg=(name, size))

@@ -17,7 +17,7 @@ import cv2
 
 ROOT = Path(__file__).resolve().parents[1]
 CC = ROOT / "tmp/cc"
-DEFAULT = Path("F:/home/downloads/39810040170-1-192.mp4")
+DEFAULT = ROOT / "tmp/reference.mp4"
 CATEGORIES = ["操作・配置", "コスト・SP", "誘導・起爆", "敵の経路", "攻撃・状態異常", "撃破・漏れ", "その他"]
 
 
@@ -138,7 +138,8 @@ def serve(paths, out, launch, port):
             (69.4, "アスカロン配置"), (72.95, "財を右隣へ"), (83.9, "猫② 配置"),
             (96.7, "右の兵を抜く"), (104.7, "ケルシー S2"), (109.8, "イネス S2"),
             (121.6, "バグパイプ再配置"), (129.2, "猫③ 配置"), (141.2, "マントラ S3")]
-    left = [[ref.nearest(t), label] for t, label in cues] if ref.path.name == DEFAULT.name else []
+    # These annotations only match the original recording, not a user's reference.mp4.
+    left = [[ref.nearest(t), label] for t, label in cues] if ref.path.name == "39810040170-1-192.mp4" else []
     meta = dict(movies=[m.info for m in movies], cues=[left, movies[1].events()],
                 folder=str(folder), categories=CATEGORIES)
     # Read-only comparison bookmarks are separate from the reviewer's own notes.
@@ -248,4 +249,8 @@ if __name__ == "__main__":
                         key=lambda p: p.stat().st_mtime_ns, default=None)
     if not recording:
         parser.error("比較する実機録画を指定してください")
+    if not recording.is_file():
+        parser.error(f"実機録画が見つかりません {recording}")
+    if not args.reference.is_file():
+        parser.error(f"参考動画が見つかりません {args.reference}。第2引数に動画を指定するか、tmp/reference.mp4 に置いてください")
     serve([args.reference, recording], args.out, not args.no_browser, args.port)

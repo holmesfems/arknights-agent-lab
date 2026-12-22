@@ -34,6 +34,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from cv_files import read_image
 from daily_base import ScreenRunner, find_all  # noqa: E402
 from daily_farm import REF_H, REF_W, TEMPLATE_DIR, NeedsAttention, ScreenDetector, WinOcr, load_cfg, ocr_crop, vote  # noqa: E402
 
@@ -89,9 +90,9 @@ class EventStage(ScreenRunner):
         super().__init__(be, ocr, detector, save_dir, **kw)
         self.ev = event
         d: Path = event["dir"]
-        self.hub = cv2.imread(str(d / event["hub"]["template"]))
-        self.labels = {st: cv2.imread(str(d / f"label_{st}.png")) for st in event["stages"]}
-        self.titles = {st: cv2.imread(str(d / f"title_{st}.png")) for st in event["stages"]}
+        self.hub = read_image(d / event["hub"]["template"])
+        self.labels = {st: read_image(d / f"label_{st}.png") for st in event["stages"]}
+        self.titles = {st: read_image(d / f"title_{st}.png") for st in event["stages"]}
         self.result = EventResult(event=event["name"])
 
     # -- reading

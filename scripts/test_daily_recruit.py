@@ -17,6 +17,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from cv_files import read_image
 import daily_recruit as drm
 from daily_farm import REF_H, REF_W, TEMPLATE_DIR, ScreenDetector
 from daily_recruit import REGIONS, SLOT_OFFSETS, TAG_BOXES, TAP, DailyRecruit, best_combo, parse_reply, query_options, snap_tag
@@ -29,9 +30,9 @@ class Assets:
 
     def __init__(self, template_dir: Path, top_tag: str) -> None:
         self.det = ScreenDetector(template_dir)
-        self.rel = {n: cv2.imread(str(template_dir / f"{n}.png")) for n in ("slot_hire", "slot_start", "slot_running")}
+        self.rel = {n: read_image(template_dir / f"{n}.png") for n in ("slot_hire", "slot_start", "slot_running")}
         idx = json.loads((template_dir / "recruit_tags" / "index.json").read_text(encoding="utf-8"))
-        self.tag_img = {lab: cv2.imread(str(template_dir / "recruit_tags" / f)) for f, lab in idx.items()}
+        self.tag_img = {lab: read_image(template_dir / "recruit_tags" / f) for f, lab in idx.items()}
         self.tag_img[top_tag] = np.random.default_rng(6).integers(0, 255, (42, 160, 3), dtype=np.uint8)  # not in the library
         self.top_tag = top_tag
         self.rel_box = json.loads((template_dir / "templates.json").read_text(encoding="utf-8"))["search"]

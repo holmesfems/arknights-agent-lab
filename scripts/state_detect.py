@@ -362,7 +362,7 @@ def main() -> None:
 
     prof: dict[str, Any] = {}
     if args.profile:
-        prof = json.loads(Path(args.profile).read_text(encoding="utf-8"))
+        prof = json.loads(Path(args.profile).read_text(encoding="utf-8-sig"))
 
     results: dict[str, Any] = {}
     roster = None

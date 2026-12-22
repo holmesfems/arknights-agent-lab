@@ -5,12 +5,14 @@ Mantra (locate the verified portrait, potential and S3) -> confirm (1120,750).
 Checks the contract screen and the squad support slot against templates in tmp/cc/reenter/.
 Exit 0 when the squad screen shows the expected support, 1 otherwise (then stop and look by hand).
 """
+import argparse
 import sys, time
 from pathlib import Path
 import cv2
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import play
+from cv_files import read_image, write_image
 
 ROOT = HERE.parents[1]
 TPL = ROOT / "tmp/cc/reenter"
@@ -38,16 +40,26 @@ def locate_mantra(f, entry, potential):
 
 
 def main() -> int:
-    contracts = [cv2.imread(str(TPL / "contract.png"))]
-    if (TPL / "contract900.png").is_file():
-        contracts.append(cv2.imread(str(TPL / "contract900.png")))
-    support = [cv2.imread(str(p)) for p in TPL.glob("squad_support*.png")]
-    evidence = Path(sys.argv[1]) if len(sys.argv) > 1 else None
+    parser = argparse.ArgumentParser()
+    parser.add_argument("evidence", type=Path, nargs="?")
+    parser.add_argument("--profile", type=Path, default=play.DEFAULT_PROFILE, help="MuMu profile JSON (1600x900)")
+    args = parser.parse_args()
+    contracts = [read_image(p) for p in (TPL / "contract.png", TPL / "contract900.png") if p.is_file()]
+    support = [read_image(p) for p in TPL.glob("squad_support*.png")]
+    if not contracts or not support or any(img is None for img in contracts + support):
+        print(f"reenter: missing or unreadable contract or squad_support templates in {TPL}, no input")
+        return 1
+    entry = read_image(TPL / "mantra_max_entry.png")
+    potential = read_image(TPL / "mantra_max_pot.png")
+    if entry is None or potential is None:
+        print(f"reenter: missing or unreadable Mantra templates in {TPL}, no input")
+        return 1
+    evidence = args.evidence
     guarded_finish = evidence and (evidence / "finish.json").is_file()
     if guarded_finish:
         from finish_watch import load_templates, result_scene
         templates = load_templates(TPL.parent)
-    r = play.Runner(ROOT / "knowledge/profiles/mumu-cn.json", evidence or TPL)
+    r = play.Runner(args.profile.resolve(), evidence or TPL)
     try:
         t0 = time.time()
         frame_number = 0
@@ -55,11 +67,11 @@ def main() -> int:
             f = r.frame()
             if evidence:
                 # Save the transitions before advancing through a possible clear.
-                cv2.imwrite(str(evidence / f"result_{frame_number:02d}.png"), cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
+                write_image(evidence / f"result_{frame_number:02d}.png", cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
                 frame_number += 1
             s = max(score(f, tpl, 720, 910, 820, 1110) for tpl in contracts)
             if s >= 0.85:
-                cv2.imwrite(str(TPL / "last_contract.png"), cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
+                write_image(TPL / "last_contract.png", cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
                 break
             # A 56-kill run can still be paused at the last deployment check.
             # Never dismiss a unit or touch the board while looking for results.
@@ -83,23 +95,19 @@ def main() -> int:
         for xy, w in (((1430, 850), 3.0), ((1380, 260), 3.0)):
             r.tap(*xy)
             time.sleep(w)
-        if (TPL / "mantra_max_entry.png").exists():
-            f = r.frame()
-            xy = locate_mantra(f, cv2.imread(str(TPL / "mantra_max_entry.png")),
-                              cv2.imread(str(TPL / "mantra_max_pot.png")))
-            if xy is None:
-                cv2.imwrite(str(TPL / "check_list.png"), cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
-                print("reenter: verified Mantra missing, check support list")
-                return 1
-        else:
-            xy = (626, 560)  # Original 2026-12-20 list, before the new templates.
+        f = r.frame()
+        xy = locate_mantra(f, entry, potential)
+        if xy is None:
+            write_image(TPL / "check_list.png", cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
+            print("reenter: verified Mantra missing, check support list")
+            return 1
         for xy, w in ((xy, 2.5), ((1120, 750), 4.0)):
             r.tap(*xy)
             time.sleep(w)
         f = r.frame()
         s = max(score(f, tpl, 90, 500, 1260, 1500) for tpl in support)
         if evidence:
-            cv2.imwrite(str(evidence / "return_squad.png"), cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
+            write_image(evidence / "return_squad.png", cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
         print(f"reenter: squad support score {s:.3f}")
         return 0 if s >= 0.85 else 1
     finally:

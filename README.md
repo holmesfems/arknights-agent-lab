@@ -4,9 +4,33 @@
 
 **[危機契約「澄墨」920 点の攻略記録](experiments/2026-12-11_cc-bokusen-shokaku/README.md)** — 低潜 13 人編成での 507 戦の一覧、900 点・920 点の実行プランと操作時刻表。
 
+## 初めて使う方へ
+
+**[AI と攻略を始める手順](docs/getting-started.md)** に、初回診断、参考動画の書き起こし、日本版 MuMu の設定、編成・マス位置の照合、最初の 1 戦までをまとめました。動画、ゲーム本体、AI クライアントは各自で用意します。最初の動作確認はこのリポジトリの素材だけでできます。
+
+Windows の PowerShell で、Git と 64 bit 版 Python 3.10 以降を用意して実行します。すでにクローンした方はリポジトリ直下で 3 行目から始めてください。
+
+```powershell
+git clone https://github.com/holmesfems/arknights-agent-lab.git
+cd arknights-agent-lab
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r scripts/requirements.txt
+.\.venv\Scripts\python.exe scripts/doctor.py
+```
+
+「サンプル 5 ステップ」「一時停止中 / DP 30 / 撃破 0/65」が出れば、端末に接続せずに動作確認できています。次はこのフォルダを開いた AI に次の文を渡してください。
+
+> AGENTS.md と docs/getting-started.md を読んで、まず同梱チャートの検証とオフラインシミュレーションを実行してください。次に私の参考動画、目標、編成の違いを確認して、冒頭 3 手のチャートを作ってください。実機にはまだ接続しないでください。
+
+| やりたいこと | 最初に開くもの |
+| --- | --- |
+| 新しい攻略を書く | [チャートの見本](scripts/testdata/sample.chart.json) と [書式・条件分岐](scripts/README.md#タイムラインの再生timelinepy) |
+| 2 本の動画を手動で同期して比べる | [戦闘比較室](docs/compare-runs.md) |
+| 当時のチャートを調べる | [マゼラン軸 870 の実機記録](experiments/2026-12-11_cc-bokusen-shokaku/r7/wideb/LIVE.md) と [920 の攻略記録](experiments/2026-12-11_cc-bokusen-shokaku/README.md) |
+
 ## 基本コンセプト
 
-アークナイツのリアルタイム操作における LLM の推論遅延を、ゲーム内仕様の **「キャラ選択スロー＋一時停止連打による擬似フレーム送り」** でターン制化し、さらに **コストバー（1 コスト＝30 ゲームティック）を絶対時計** として扱うことで、操作知見の蓄積・1F 単位のタイミング調整・自律攻略の試行・キャラ仕様の逆引き検証までをエージェントと共に行う。
+参考動画から操作の意図を読み取り、チャートを作り、録画やシミュレーションと照合しながら改善します。実機ではキャラ選択中のスローと一時停止を使ってタイミングを調整します。コストバーからの時刻推定には契約や味方による回復速度の変化を考慮します。1F の指定は目標であり、実機での成立精度は別途検証が必要です。
 
 ## 4つの研究テーマ
 
@@ -36,7 +60,7 @@ arknights-agent-lab/
 ├── knowledge/                     # 操作知見・ギミック定石・キャラ仕様・環境プロファイル
 │   ├── README.md
 │   ├── ui-and-controls.md         # クライアント比較（MuMu nemu_ipc / GPG / 公式PC版）・操作仕様
-│   ├── profiles/                  # 環境ごとの較正プロファイル（template.json, mumu-cn.json）
+│   ├── profiles/                  # 環境ごとの較正プロファイル（template.json, mumu-jp.json, mumu-cn.json）
 │   ├── mechanics/timing-and-clock.md
 │   ├── operators/_template.md
 │   └── stages/                    # ステージ知見（_template.md, cf-8.md）
@@ -75,11 +99,11 @@ arknights-agent-lab/
     └── test_daily_shop.py         # daily_shop.py のオフラインテスト（売り切れ・信用不足で止まる・信用以外の値段で止まる）
 ```
 
-## クイックスタート
+## オフラインテスト
 
 ```powershell
-pip install -r scripts/requirements.txt
-python -m unittest discover -s scripts -p "test_*.py" -v
+.\.venv\Scripts\python.exe -m unittest discover -s scripts -p "test_*.py" -v
+.\.venv\Scripts\python.exe experiments/2026-12-11_cc-bokusen-shokaku/test_chart_sim.py
 ```
 
 各スクリプトの較正手順・使い方は [scripts/README.md](scripts/README.md) を参照。

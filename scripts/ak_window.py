@@ -430,7 +430,7 @@ def load_profile(path: str | Path | None) -> dict[str, Any]:
     p = Path(path)
     if not p.exists():
         raise FileNotFoundError(f"Profile not found: {p}")
-    return json.loads(p.read_text(encoding="utf-8"))
+    return json.loads(p.read_text(encoding="utf-8-sig"))
 
 
 def save_profile(path: str | Path, data: dict[str, Any]) -> Path:

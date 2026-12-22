@@ -4,9 +4,12 @@ the battle's deploy bar paused with most cards dimmed (cost short) and with all 
 
 from __future__ import annotations
 
+import json
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 import cv2
 
@@ -14,13 +17,14 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from cv_files import read_image
 import squad_roster as sr
 
 DATA = SCRIPTS_DIR / "testdata" / "squad_roster"
-PREBATTLE = cv2.imread(str(DATA / "squad_prebattle.jpg"))
-HOME = cv2.imread(str(DATA / "squad.jpg"))
-PAUSED = cv2.imread(str(DATA / "battle_paused.jpg"))  # cost 11: only the first two cards ready
-BRIGHT = cv2.imread(str(DATA / "battle_bright.jpg"))
+PREBATTLE = read_image(DATA / "squad_prebattle.jpg")
+HOME = read_image(DATA / "squad.jpg")
+PAUSED = read_image(DATA / "battle_paused.jpg")  # cost 11: only the first two cards ready
+BRIGHT = read_image(DATA / "battle_bright.jpg")
 
 # Squad order (top row, then bottom row) and deploy-bar order (left to right).
 SQUAD = ["凛御银灰", "新约能天使", "蕾缪安", "维什戴尔", "斩业星熊", "怒潮凛冬",
@@ -50,6 +54,48 @@ class SquadCards(unittest.TestCase):
     def test_name_images(self) -> None:
         cards = sr.find_squad_cards(PREBATTLE)
         self.assertEqual(len(sr.name_images(PREBATTLE, cards[0])), 1 + len(sr.PREFIXES))
+
+
+class ManualNames(unittest.TestCase):
+    def test_read_without_ocr(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            names = Path(temp) / "names.json"
+            out = Path(temp) / "手札"
+            names.write_text('{"7":"イネス","0":"マゼラン"}', encoding="utf-8-sig")
+            args = ["squad_roster.py", "read", "--image", str(DATA / "squad_prebattle.jpg"),
+                    "--names", str(names), "--out", str(out)]
+            with patch.object(sys, "argv", args), patch.object(sr, "capture_rgb") as capture, \
+                    patch.object(sr, "WinOcr") as ocr, patch("builtins.print"):
+                sr.main()
+            capture.assert_not_called()
+            ocr.assert_not_called()
+            roster = out / "roster.json"
+            cards = json.loads(roster.read_text(encoding="utf-8"))["cards"]
+            self.assertEqual([(c["slot"], c["row"]) for c in cards], [(0, 0), (7, 1)])
+            self.assertEqual([name for name, _ in sr.Roster.load(roster).arts], ["マゼラン", "イネス"])
+
+    def test_live_capture_lower_layout(self) -> None:
+        # The CC layout lacks the squad tabs at the bottom.
+        shifted = cv2.copyMakeBorder(PREBATTLE[:-29], 29, 0, 0, 0, cv2.BORDER_REPLICATE)
+        with patch.object(sr, "capture_rgb", return_value=cv2.cvtColor(shifted, cv2.COLOR_BGR2RGB)) as capture:
+            bgr = sr.load_image(None, "jp.json")
+        capture.assert_called_once_with("jp.json")
+        names = {0: "A", 5: "B", 7: "C", 12: "D"}
+        cards = sr.manual_roster(bgr, names)
+        self.assertEqual([c["slot"] for c in cards], list(names))
+        self.assertEqual([c["art_box"][1] for c in cards], [162, 162, 523, 523])
+
+    def test_reject_bad_slot_maps(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "names.json"
+            for bad in ('{}', '[]', '{"13":"A"}', '{"0":5}', '{"0":" "}', '{"1":"A","1":"B"}'):
+                path.write_text(bad, encoding="utf-8")
+                with self.subTest(bad=bad), self.assertRaises(ValueError):
+                    sr.load_names(path)
+
+    def test_mismatched_layout(self) -> None:
+        with self.assertRaisesRegex(ValueError, "pre-battle"):
+            sr.manual_roster(HOME, {0: "A", 1: "B"})
 
 
 class SnapName(unittest.TestCase):

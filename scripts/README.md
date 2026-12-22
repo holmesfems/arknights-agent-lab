@@ -37,6 +37,13 @@
 | `test_core.py` | 実機なしでコストバー検出・ティック換算・動画解析・フレームバッファ変換・画面の数字・wait-until・タイムラインを検証する単体テスト（代表スクショは `testdata/state/`） |
 | `templates/mumu-cn-1600x900/hud/` | `state_detect.py` の照合用：一時停止ボタン（▶ / ‖）・倍速（1X / 2X / >>>）・札のコストアイコン・HUD の数字（`digits/`） |
 
+## 初回診断と日本版の準備
+
+[導入ガイド](../docs/getting-started.md) の順に進める。以下のコマンド例の `python` は依存を入れた仮想環境の Python を指す。
+
+- `doctor.py` は同梱チャート・画像で診断。`--video` は動画の先頭を確認。`--init-jp` は `tmp/mumu-jp.local.json` を作成する。`--profile` は設定と DLL の存在を検査し、`--capture 保存先.png` を付けたときだけ実機の画面を取得する。
+- `board_preview.py` は保存済みの通常時と札選択時の画像に、`chart/1` の配置マスを重ねる。実機への入力は行わない。
+
 ## トークンを減らす道具
 
 考え方と運用ルールは [knowledge/agent-operation.md](../knowledge/agent-operation.md)。
@@ -66,6 +73,15 @@ python scripts/state_detect.py --profile knowledge/profiles/mumu-cn.json live
 ### 札が誰か（`squad_roster.py`）
 
 戦闘の前に編成画面（编队、または开始行动のあとの出撃前の画面）で一度だけ名簿を作り、戦闘中はその名簿と照合する。
+
+日本版では出撃直前の画像と `--names tmp/names.json` を使って中国語 OCR を省ける。例は `{"0":"マゼラン","6":"マントラ","7":"イネス"}`。上段左から 0〜5、サポート枠 6、下段左から 7〜12。空き枠は省略し、後続の番号は詰めない。
+
+```powershell
+python scripts/squad_roster.py read --image tmp/squad.png --names tmp/names.json --out tmp/roster
+python scripts/squad_roster.py cards --image tmp/normal.png --roster tmp/roster/roster.json
+```
+
+中国語 OCR を利用する場合は次の例を参照。
 
 ```powershell
 # 編成画面を開いた状態で（保存したスクショなら --image）

@@ -63,6 +63,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
+from cv_files import write_image
 from daily_farm import REF_H, REF_W, Ocr, WinOcr, load_cfg, to_ref_bgr  # noqa: E402
 
 CLASS_TABLE_PATH = SCRIPTS_DIR / "data" / "cn_operator_class.json"
@@ -336,7 +337,7 @@ class LineOcr(WinOcr):
     def read_lines(self, image: np.ndarray) -> list[tuple[int, int, str]]:
         with tempfile.TemporaryDirectory() as td:
             path = Path(td) / "sheet.png"
-            cv2.imwrite(str(path), image)
+            write_image(path, image)
             proc = subprocess.run(
                 ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(self.script), "-Lines"]
                 + (["-Lang", self.lang] if self.lang else []),
@@ -560,7 +561,7 @@ class QueueEditor:
             return None
         self.save_dir.mkdir(parents=True, exist_ok=True)
         path = self.save_dir / f"{name}.png"
-        cv2.imwrite(str(path), self.p.grab() if bgr is None else bgr)
+        write_image(path, self.p.grab() if bgr is None else bgr)
         return str(path)
 
     def room_no(self, bgr: np.ndarray | None = None) -> int | None:

@@ -36,6 +36,8 @@ from typing import Any, Callable, Protocol, Sequence
 import cv2
 import numpy as np
 
+from cv_files import read_image, write_image
+
 SCRIPTS_DIR = Path(__file__).resolve().parent
 REF_W, REF_H = 1600, 900
 TEMPLATE_DIR = SCRIPTS_DIR / "templates" / "mumu-cn-1600x900"
@@ -191,7 +193,7 @@ class ScreenDetector:
         # Optional wider search areas for UI that moves (e.g. the base's bell drops below an
         # EMERGENCY banner). Default: the box plus MATCH_MARGIN.
         self.search_area: dict[str, list[int]] = meta.get("search_area", {})
-        self.templates = {n: cv2.imread(str(template_dir / f"{n}.png")) for n in self.boxes}
+        self.templates = {n: read_image(template_dir / f"{n}.png") for n in self.boxes}
         self.threshold = threshold
 
     def _match(self, bgr: np.ndarray, name: str) -> tuple[float, tuple[int, int] | None]:
@@ -294,7 +296,7 @@ class WinOcr:
             paths = []
             for i, img in enumerate(images):
                 p = Path(td) / f"ocr_{i}.png"
-                cv2.imwrite(str(p), img)
+                write_image(p, img)
                 paths.append(str(p.resolve()))
             proc = subprocess.run(
                 ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(self.script)]
@@ -379,7 +381,7 @@ class DailyFarm:
             return
         self.save_dir.mkdir(parents=True, exist_ok=True)
         p = self.save_dir / f"{len(self.result.screenshots):02d}_{name}.png"
-        cv2.imwrite(str(p), bgr)
+        write_image(p, bgr)
         self.result.screenshots.append(str(p))
 
     def wait_for(self, wanted: set[str], timeout_s: float) -> tuple[str, np.ndarray]:
@@ -613,7 +615,7 @@ def load_cfg(profile: str | None) -> dict[str, Any]:
 def cmd_detect(args: argparse.Namespace) -> int:
     det = ScreenDetector()
     if args.image:
-        bgr = cv2.imread(args.image)
+        bgr = read_image(args.image)
         bgr = cv2.resize(bgr, (REF_W, REF_H)) if bgr.shape[:2] != (REF_H, REF_W) else bgr
     else:
         from ak_backend import open_backend
