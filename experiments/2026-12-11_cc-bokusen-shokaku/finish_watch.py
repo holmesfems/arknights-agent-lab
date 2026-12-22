@@ -71,7 +71,7 @@ def wait_for_result(sample, must_stop, *, clock=time.monotonic, sleep=time.sleep
         sleep(.25)
 
 
-def record_finish(out: Path, recorder, recording_start):
+def record_finish(out: Path, recorder, recording_start, *, profile: Path | None = None):
     import cv2
     import play
 
@@ -82,7 +82,7 @@ def record_finish(out: Path, recorder, recording_start):
     deadline = min(start + 900, recording_start + 1795)
     print(f"FINISH {out.name}: recording continues, waiting for the result (no input)", flush=True)
     templates = load_templates(cc)
-    runner = play.Runner(cc.parents[1] / "knowledge/profiles/mumu-cn.json", out)
+    runner = play.Runner(profile or play.DEFAULT_PROFILE, out)
     last = None
 
     def sample():

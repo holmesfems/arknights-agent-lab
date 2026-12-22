@@ -5,6 +5,7 @@ Mantra (locate the verified portrait, potential and S3) -> confirm (1120,750).
 Checks the contract screen and the squad support slot against templates in tmp/cc/reenter/.
 Exit 0 when the squad screen shows the expected support, 1 otherwise (then stop and look by hand).
 """
+import argparse
 import sys, time
 from pathlib import Path
 import cv2
@@ -38,16 +39,26 @@ def locate_mantra(f, entry, potential):
 
 
 def main() -> int:
-    contracts = [cv2.imread(str(TPL / "contract.png"))]
-    if (TPL / "contract900.png").is_file():
-        contracts.append(cv2.imread(str(TPL / "contract900.png")))
+    parser = argparse.ArgumentParser()
+    parser.add_argument("evidence", type=Path, nargs="?")
+    parser.add_argument("--profile", type=Path, default=play.DEFAULT_PROFILE, help="MuMu profile JSON (1600x900)")
+    args = parser.parse_args()
+    contracts = [cv2.imread(str(p)) for p in (TPL / "contract.png", TPL / "contract900.png") if p.is_file()]
     support = [cv2.imread(str(p)) for p in TPL.glob("squad_support*.png")]
-    evidence = Path(sys.argv[1]) if len(sys.argv) > 1 else None
+    if not contracts or not support or any(img is None for img in contracts + support):
+        print(f"reenter: missing or unreadable contract or squad_support templates in {TPL}, no input")
+        return 1
+    entry = cv2.imread(str(TPL / "mantra_max_entry.png"))
+    potential = cv2.imread(str(TPL / "mantra_max_pot.png"))
+    if entry is None or potential is None:
+        print(f"reenter: missing or unreadable Mantra templates in {TPL}, no input")
+        return 1
+    evidence = args.evidence
     guarded_finish = evidence and (evidence / "finish.json").is_file()
     if guarded_finish:
         from finish_watch import load_templates, result_scene
         templates = load_templates(TPL.parent)
-    r = play.Runner(ROOT / "knowledge/profiles/mumu-cn.json", evidence or TPL)
+    r = play.Runner(args.profile.resolve(), evidence or TPL)
     try:
         t0 = time.time()
         frame_number = 0
@@ -83,16 +94,12 @@ def main() -> int:
         for xy, w in (((1430, 850), 3.0), ((1380, 260), 3.0)):
             r.tap(*xy)
             time.sleep(w)
-        if (TPL / "mantra_max_entry.png").exists():
-            f = r.frame()
-            xy = locate_mantra(f, cv2.imread(str(TPL / "mantra_max_entry.png")),
-                              cv2.imread(str(TPL / "mantra_max_pot.png")))
-            if xy is None:
-                cv2.imwrite(str(TPL / "check_list.png"), cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
-                print("reenter: verified Mantra missing, check support list")
-                return 1
-        else:
-            xy = (626, 560)  # Original 2026-12-20 list, before the new templates.
+        f = r.frame()
+        xy = locate_mantra(f, entry, potential)
+        if xy is None:
+            cv2.imwrite(str(TPL / "check_list.png"), cv2.cvtColor(f, cv2.COLOR_RGB2BGR))
+            print("reenter: verified Mantra missing, check support list")
+            return 1
         for xy, w in ((xy, 2.5), ((1120, 750), 4.0)):
             r.tap(*xy)
             time.sleep(w)

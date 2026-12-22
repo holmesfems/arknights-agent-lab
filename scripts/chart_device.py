@@ -61,6 +61,9 @@ RESUME_RETRY_S = 0.5  # still paused this long after the resume tap: the tap was
 class Board:
     def __init__(self, data: Mapping[str, Any]) -> None:
         self.ref_w, self.ref_h = data["ref_size"]
+        size = (self.ref_w, self.ref_h)
+        if not all(type(n) is int and n > 0 for n in size):
+            raise ValueError("ref_size must be [width, height] in pixels")
         self.names: dict[str, str] = dict(data.get("names", {}))
         self.tokens = set(data.get("tokens", []))
         self.recovery = float(data.get("recovery", 1.0))
@@ -72,10 +75,18 @@ class Board:
         for view in ("normal", "tilted"):
             v = data["views"][view]
             tiles, px = np.array(v["tiles"], np.float64), np.array(v["px"], np.float64)
-            if len(tiles) < 4 or tiles.shape != px.shape:
-                raise ValueError(f"board view {view}: needs the pixels of at least 4 tiles")
+            # Reject the unfinished onboarding template before connecting to a device.
+            if (data.get("calibrated") is False or v.get("calibrated") is False
+                    or px.ndim != 2 or px.shape[1] != 2 or len(px) < 4
+                    or not ((px >= 0) & (px < size)).all()
+                    or len(np.unique(px, axis=0)) != len(px)
+                    or np.linalg.matrix_rank(px - px[0]) < 2):
+                raise ValueError(f"{view}: fill px with at least four non-collinear points inside ref_size")
+            if (tiles.shape != px.shape or not np.isfinite(tiles).all() or (tiles < 0).any()
+                    or len(np.unique(tiles, axis=0)) != len(tiles)):
+                raise ValueError(f"{view}: give a unique tile for each point")
             h, _ = cv2.findHomography(tiles, px)
-            if h is None:
+            if h is None or not np.isfinite(h).all() or np.linalg.matrix_rank(h) < 3:
                 raise ValueError(f"board view {view}: the tiles must not lie on one line")
             self._h[view] = h
             self._exact[view] = {tuple(int(n) for n in k.split(",")): tuple(p) for k, p in v.get("exact", {}).items()}  # type: ignore[misc]
@@ -89,7 +100,7 @@ class Board:
             x, y, w = self._h[view] @ np.array([c, r, 1.0])
             x, y = x / w, y / w
         rx, ry = float(x) / self.ref_w, float(y) / self.ref_h
-        if not (0 <= rx <= 1 and 0 <= ry <= 1):
+        if not (0 <= rx < 1 and 0 <= ry < 1):
             raise OpFailed(f"tile {list(pos)} is off the screen in the {view} view")
         return rx, ry
 

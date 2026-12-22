@@ -5,6 +5,7 @@ operator's name and the same portrait art that the deploy cards use, so the rost
 all a battle needs: a deploy card is matched only against the dozen squad cards, not every operator.
 
   python scripts/squad_roster.py read [--image squad.png] [--out tmp/roster]   # squad screen -> roster.json + art
+  python scripts/squad_roster.py read --names names.json [--image squad.png]  # pre-battle slots, no OCR
   python scripts/squad_roster.py cards --roster tmp/roster/roster.json [--image battle.png]  # deploy cards -> names
 
 A deploy card is the top ~57% of the portrait at about 0.78x and a squad card shows it about
@@ -46,31 +47,33 @@ NAME_MIN_SIMILARITY = 0.5  # below this the slot is left out (empty support slot
 class SquadCard:
     row: int
     left: int
+    y_offset: int = 0
 
     @property
     def art_box(self) -> tuple[int, int, int, int]:
-        top = SQUAD_ROW_TOP[self.row]
+        top = SQUAD_ROW_TOP[self.row] + self.y_offset
         return (max(0, self.left - 2), top + SQUAD_ART_ROWS[0], self.left + SQUAD_CARD_W + 5, top + SQUAD_ART_ROWS[1])
 
 
-def find_squad_cards(bgr: np.ndarray) -> list[SquadCard]:
+def find_squad_cards(bgr: np.ndarray, y_offset: int = 0) -> list[SquadCard]:
     """Cards on the squad screen, top row then bottom row, left to right."""
     gray = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY).astype(np.int32)
     cards: list[SquadCard] = []
     for row, y in enumerate(SQUAD_PROBE_Y):
+        y += y_offset
         dark = gray[y - 2:y + 3].mean(0) < 70
         xs = np.where(dark)[0]
         if not len(xs):
             continue
         for run in np.split(xs, np.where(np.diff(xs) > 3)[0] + 1):
             if SQUAD_MARK_RUN[0] <= len(run) <= SQUAD_MARK_RUN[1] and run[0] + SQUAD_CARD_W <= bgr.shape[1]:
-                cards.append(SquadCard(row, int(run[0])))
+                cards.append(SquadCard(row, int(run[0]), y_offset))
     return cards
 
 
 def name_images(bgr: np.ndarray, card: SquadCard) -> list[np.ndarray]:
     """OCR inputs for a card's name (white on dark, right-aligned): tight dark-on-white, and with a prefix word."""
-    y0, y1 = SQUAD_NAME_ROWS[card.row]
+    y0, y1 = (y + card.y_offset for y in SQUAD_NAME_ROWS[card.row])
     # Long names start left of the art, so take the whole bar; keep only white (not the yellow arrows).
     crop = bgr[y0:y1, card.left + 3:card.left + SQUAD_CARD_W - 2].astype(np.int32)
     g = crop.mean(2).astype(np.uint8)
@@ -136,6 +139,47 @@ def build_roster(bgr: np.ndarray, ocr: Ocr, pool: Sequence[str]) -> list[dict[st
     return roster
 
 
+def load_names(path: Path) -> dict[int, str]:
+    """Zero-based pre-battle slots. Omit empty slots, including an unused support."""
+    def unique(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise ValueError(f"duplicate slot {key}")
+            result[key] = value
+        return result
+
+    raw = json.loads(path.read_text(encoding="utf-8-sig"), object_pairs_hook=unique)
+    if not isinstance(raw, dict) or not raw:
+        raise ValueError('expected a JSON object, e.g. {"0":"イネス","6":"マントラ"}')
+    names = {}
+    for slot, name in raw.items():
+        if slot not in {str(i) for i in range(13)} or not isinstance(name, str) or not name.strip():
+            raise ValueError(f"invalid slot {slot!r}: use 0..12 and non-empty names, omit empty slots")
+        names[int(slot)] = name.strip()
+    return names
+
+
+def manual_roster(bgr: np.ndarray, names: dict[int, str]) -> list[dict[str, Any]]:
+    """Only the pre-battle layout. Anchor each slot by position so an empty slot cannot shift later names."""
+    candidates = []
+    for offset in (0, 29):  # the CC screen without squad tabs sits 29 px lower at 1600x900
+        found = {}
+        for card in find_squad_cards(bgr, offset):
+            column = round((card.left - 131) / 193.5)
+            if 0 <= column <= 6 - card.row and abs(card.left - (131 + column * 193.5)) <= 10:
+                found[7 * card.row + column] = card
+        if names.keys() <= found.keys():
+            candidates.append(found)
+    if len(candidates) != 1:
+        raise ValueError("cannot locate all named slots unambiguously on the pre-battle screen. "
+                         "Check the image and slot numbers (top 0..5, support 6, bottom 7..12)")
+    cards = candidates[0]
+    return [{"slot": slot, "row": cards[slot].row, "left": cards[slot].left, "name": name,
+             "similarity": None, "reads": [], "art_box": list(cards[slot].art_box)}
+            for slot, name in sorted(names.items())]
+
+
 # ----------------------------------------------------------------------------- deploy cards
 
 DEPLOY_CARD_W = 133
@@ -165,7 +209,8 @@ class Roster:
     def load(cls, path: str | Path) -> "Roster":
         path = Path(path)
         data = json.loads(path.read_text(encoding="utf-8"))
-        return cls.from_images([(c["name"], cv2.imread(str(path.parent / c["art"]))) for c in data["cards"]])
+        return cls.from_images([(c["name"], cv2.imdecode(np.fromfile(path.parent / c["art"], np.uint8),
+                                                       cv2.IMREAD_COLOR)) for c in data["cards"]])
 
 
 def deploy_band(bgr: np.ndarray, icon_x: int) -> np.ndarray:
@@ -246,21 +291,33 @@ def main() -> None:
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("read", help="read the squad screen into a roster")
     r.add_argument("--image", help="a saved squad screen instead of the game now")
+    r.add_argument("--names", type=Path, help="skip OCR with a JSON map of pre-battle slots to names "
+                   "(top 0..5, support 6, bottom 7..12, left to right). Omit empty slots.")
     r.add_argument("--out", default="tmp/roster")
     c = sub.add_parser("cards", help="name the deploy cards of a battle screen")
     c.add_argument("--roster", default="tmp/roster/roster.json")
     c.add_argument("--image", help="a saved battle screen instead of the game now")
     args = ap.parse_args()
 
+    try:
+        names = load_names(args.names) if args.cmd == "read" and args.names else None
+    except (OSError, ValueError) as exc:
+        ap.error(f"--names: {exc}")
     bgr = load_image(args.image, args.profile)
     if args.cmd == "read":
-        roster = build_roster(bgr, WinOcr(lang="zh-Hans-CN"), list(load_class_table()))
+        if names is None:
+            roster = build_roster(bgr, WinOcr(lang="zh-Hans-CN"), list(load_class_table()))
+        else:
+            try:
+                roster = manual_roster(bgr, names)
+            except ValueError as exc:
+                ap.error(f"--names: {exc}")
         out = Path(args.out)
         out.mkdir(parents=True, exist_ok=True)
         for c in roster:
             x0, y0, x1, y1 = c["art_box"]
             c["art"] = f"art_{c['slot']:02d}.png"
-            cv2.imwrite(str(out / c["art"]), bgr[y0:y1, x0:x1])
+            cv2.imencode(".png", bgr[y0:y1, x0:x1])[1].tofile(out / c["art"])
         (out / "roster.json").write_text(json.dumps({"cards": roster}, ensure_ascii=False, indent=1), encoding="utf-8")
         print(json.dumps({"roster": str(out / "roster.json"), "names": [c["name"] for c in roster]}, ensure_ascii=False))
     else:

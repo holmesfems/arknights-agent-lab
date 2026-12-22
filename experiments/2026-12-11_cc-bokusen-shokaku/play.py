@@ -1,7 +1,7 @@
 """Deterministic game-time replay runner for CC Bokusen-shokaku (MuMu 1600x900).
 
 Usage:
-  python experiments/2026-12-11_cc-bokusen-shokaku/play.py run.yaml [--start|--retry] [--from ID] [--to ID]
+  python experiments/2026-12-11_cc-bokusen-shokaku/play.py plan.json [--profile PATH] [--start|--retry] [--from ID] [--to ID]
 """
 from __future__ import annotations
 
@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_PROFILE = ROOT / "knowledge/profiles/mumu-cn.json"
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import cv2
@@ -101,7 +102,8 @@ def find_portrait(frame, name):
         # <name>.png plus any <name>_*.png: a unit's card art changes with the portrait setting
         # (user 2026-12-20: the support Mantra showed another art today, old template scored 0.54).
         paths = [PORTRAIT_DIR / f"{name}.png", *sorted(PORTRAIT_DIR.glob(f"{name}_*.png"))]
-        _portraits[name] = [t for t in (cv2.imread(str(p), cv2.IMREAD_GRAYSCALE) for p in paths if p.exists())
+        _portraits[name] = [t for t in (cv2.imdecode(np.fromfile(p, np.uint8), cv2.IMREAD_GRAYSCALE)
+                                      for p in paths if p.is_file() and p.stat().st_size)
                             if t is not None]
     tpls = _portraits[name]
     if not tpls:
@@ -188,9 +190,13 @@ class Runner:
     clock_offset = 0.0
 
     def __init__(self, profile_path: Path, out_dir: Path):
-        self.cfg = json.loads(profile_path.read_text(encoding="utf-8"))
+        self.cfg = json.loads(profile_path.read_text(encoding="utf-8-sig"))
         self.be = open_backend(self.cfg)
         self.W, self.H = self.be.get_size()
+        # Both the plan and the hardcoded button/recognition boxes use native pixels.
+        if (self.W, self.H) != (1600, 900):
+            self.be.close()
+            raise ValueError(f"CC replay requires a 1600x900 display, got {self.W}x{self.H}")
         self.out_dir = out_dir
         self.out_dir.mkdir(parents=True, exist_ok=True)
         self.game_t = 0.0
@@ -1175,6 +1181,7 @@ def route_retry_error(step, result, error):
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("plan", type=Path)
+    ap.add_argument("--profile", type=Path, default=DEFAULT_PROFILE, help="MuMu profile JSON (1600x900)")
     ap.add_argument("--start", action="store_true", help="Click Operation Start and pause at t=0")
     ap.add_argument("--retry", action="store_true", help="In-battle retry and pause at t=0")
     ap.add_argument("--loaded", action="store_true", help="Retry was already pressed: wait for the new battle and pause at t=0")
@@ -1186,7 +1193,7 @@ def main() -> int:
 
     plan = load_plan(args.plan)
     steps: list[dict[str, Any]] = plan["steps"]
-    runner = Runner(ROOT / "knowledge/profiles/mumu-cn.json", args.out)
+    runner = Runner(args.profile.resolve(), args.out)
     clock = plan.get("clock")
     if clock:
         runner.clock = {k: clock[k] for k in ("card", "card_x") if k in clock} or {"card": 0}

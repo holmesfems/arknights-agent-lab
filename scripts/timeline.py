@@ -273,7 +273,7 @@ def play_chart(data: dict[str, Any], args: argparse.Namespace) -> dict[str, Any]
 
     chart = load_chart(data)
     cfg = resolve_config(argparse.Namespace(profile=args.profile))
-    board = Board(json.loads(Path(args.board).read_text(encoding="utf-8")))
+    board = Board(json.loads(Path(args.board).read_text(encoding="utf-8-sig")))
     reader = screen_reader(cfg, Roster.load(args.roster))
     methods = methods_from_profile(cfg["profile"])
     marks = load_marks(args.marks) if args.marks else None
@@ -307,7 +307,7 @@ def main() -> int:
                         help="Chart only: speed of waits without a precision")
     args = ap.parse_args()
 
-    tl = json.loads(Path(args.timeline).read_text(encoding="utf-8"))
+    tl = json.loads(Path(args.timeline).read_text(encoding="utf-8-sig"))
     new = is_chart(tl)
     errs = validate_chart(tl) if new else validate(tl)
     if args.cmd == "check" or errs:

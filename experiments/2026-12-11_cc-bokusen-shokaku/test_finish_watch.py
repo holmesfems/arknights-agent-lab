@@ -62,16 +62,26 @@ class FinishTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             d = Path(folder)
             (d / "finish.json").write_text('{"reason":"confirmed"}')
+            (d / "contract.png").touch()
+            (d / "squad_support.png").touch()
+            profile = Path("my profile.json")
             runner = Mock()
             runner.frame.return_value = np.zeros((900, 1600, 3), np.uint8)
             runner.state.return_value = dict(scene="other")
-            with patch.object(reenter.play, "Runner", return_value=runner), \
-                 patch.object(reenter.sys, "argv", ["reenter.py", str(d)]), \
+            with patch.object(reenter.play, "Runner", return_value=runner) as connect, \
+                 patch.object(reenter.sys, "argv", ["reenter.py", str(d), "--profile", str(profile)]), \
                  patch.object(reenter, "score", return_value=0), \
                  patch.object(reenter, "TPL", d), patch("reenter.cv2.imread"):
                 self.assertEqual(reenter.main(), 1)
+                connect.assert_called_once_with(profile.resolve(), d)
             runner.tap.assert_not_called()
             runner.close.assert_called_once()
+
+    def test_missing_templates_prevent_reentry(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(reenter.play, "Runner") as connect, \
+                patch.object(reenter.sys, "argv", ["reenter.py"]), patch.object(reenter, "TPL", Path(folder)):
+            self.assertEqual(reenter.main(), 1)
+            connect.assert_not_called()
 
 
 if __name__ == "__main__":

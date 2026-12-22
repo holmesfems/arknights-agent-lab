@@ -18,11 +18,16 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("name")
     parser.add_argument("plan", type=Path)
+    parser.add_argument("--profile", type=Path, default=ROOT / "knowledge/profiles/mumu-cn.json",
+                        help="MuMu profile JSON for recording, replay and finish detection")
     parser.add_argument("--fps", type=int, default=30)
     parser.add_argument("--lead", type=float, default=2)
     parser.add_argument("--record-finish", action="store_true",
                         help="keep recording a potential clear through the manual handoff")
     args, rest = parser.parse_known_args()
+    profile = args.profile.resolve()
+    if not profile.is_file():
+        parser.error(f"profile not found: {profile}")
     if not args.name.replace("-", "").isalnum():
         parser.error("use a unique alphanumeric run name")
     plan = args.plan.read_bytes()
@@ -43,7 +48,7 @@ def main():
                 ROOT / "scripts/ak_recorder.py",
                 "record",
                 "--profile",
-                ROOT / "knowledge/profiles/mumu-cn.json",
+                profile,
                 "--out",
                 movie,
                 "--fps",
@@ -71,7 +76,7 @@ def main():
                 (out / "index.jsonl").open("w", encoding="utf8") as index,
             ):
                 with subprocess.Popen(
-                    [*py, HERE / "play.py", out / "plan.json", "--out", out, *rest],
+                    [*py, HERE / "play.py", out / "plan.json", "--out", out, "--profile", profile, *rest],
                     stdout=subprocess.PIPE,
                     stderr=subprocess.STDOUT,
                     encoding="utf8",
@@ -99,7 +104,7 @@ def main():
                             flush=True,
                         )
             if args.record_finish and deep:
-                record_finish(out, rec, t0)
+                record_finish(out, rec, t0, profile=profile)
             else:
                 time.sleep(2)
         finally:
