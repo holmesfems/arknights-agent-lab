@@ -91,6 +91,7 @@ TAP = {
     "hour_down": (562, 370),
     "hour_up": (562, 185),
     "minute_down": (770, 370),
+    "minute_up": (770, 185),
     "refresh": (1212, 510),
     "refresh_ok": (1053, 618),
     "confirm": (1222, 727),
@@ -353,17 +354,43 @@ class DailyRecruit(ScreenRunner):
         return rep
 
     def set_pickup_time(self, i: int) -> np.ndarray:
-        for key in ("hour_up", "hour_up", "minute_down"):
+        # Read the clock before every tap: a tap can be swallowed (seen live
+        # 2026-12-19: two hour_up taps 0.6 s apart gave 02:50), so step toward
+        # 03:50 one tap at a time and stop on any reading we cannot trust.
+        # The whole clock in one crop: Windows OCR reads a lone "01" as nothing,
+        # but "01 : 00 : 00" fine (checked live 2026-12-19).
+        box = (490, 235, 1040, 335)
+        readings: list[str] = []
+        # Each scale sometimes drops the hour (": 50 : 00"), so take a value that
+        # at least two scales agree on, stop if any two disagree, and re-read
+        # without tapping when fewer than two parse.
+        for _ in range(10):
+            bgr = self.frame()
+            if not self.seen(bgr, "recruit_setup"):
+                break
+            readings = self.ocr.read([ocr_crop(bgr, box, scale, False) for scale in (1, 2, 3)])
+            hm = [m.groups() for t in readings
+                  if (m := re.match(r"(\d\d):(\d\d)", re.sub(r"\s", "", t).replace("O", "0").replace("：", ":")))]
+            if len(set(hm)) > 1:
+                break
+            if len(hm) < 2:
+                self.sleep(0.5)
+                continue
+            hour, minute = int(hm[0][0]), int(hm[0][1])
+            if (hour, minute) == (3, 50):
+                return bgr
+            if hour < 3:
+                key = "hour_up"
+            elif hour > 3:
+                key = "hour_down"
+            elif minute == 0:
+                key = "minute_down"
+            else:
+                key = "minute_up"
             self.tap(key)
-            self.sleep(0.6)
-        bgr = self.frame()
-        boxes = [(490, 235, 640, 335), (695, 235, 837, 335)]
-        readings = self.ocr.read([ocr_crop(bgr, box, scale, False) for scale in (1, 2) for box in boxes])
-        digits = [re.sub(r"\s", "", t).replace("O", "0") for t in readings]
-        if not self.seen(bgr, "recruit_setup") or digits != ["03", "50"] * 2:
-            self.snapshot(bgr, f"slot{i + 1}_time")
-            raise NeedsAttention(f"slot {i + 1}: cannot verify 03:50 ({readings})")
-        return bgr
+            self.sleep(0.8)
+        self.snapshot(bgr, f"slot{i + 1}_time")
+        raise NeedsAttention(f"slot {i + 1}: cannot verify 03:50 ({readings})")
 
     def set_nine_hours(self, i: int, bgr: np.ndarray) -> np.ndarray:
         # A refresh toast can swallow the tap. A second decrement from 09
