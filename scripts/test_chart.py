@@ -15,9 +15,10 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from ak_backend import GameBackend
+from battle_clock import BarPhase, BattleClock, SpawnMarks, appearances, common_marks
 from chart import (FAILED, INDETERMINATE, MISSED, OK, SKIPPED, ChartError, Observation, Progress, decide, judge_time,
                    load_chart, settle, validate)
-from chart_device import Board, CostBarClock, DeviceOps, rehearse, screen_reader
+from chart_device import Board, DeviceOps, rehearse, screen_reader
 from chart_ops import METHODS, Method, choose_method, methods_from_profile, run_chart
 from chart_sim import SimOps
 from step_ctrl import DEFAULT_BUTTONS
@@ -69,6 +70,7 @@ class FakeGame(GameBackend):
         self.lose_taps: list[int] = []  # numbers of pause taps that get lost
         self.pause_taps = 0
         self.hide_bar = False
+        self.recovery = 1.0
         self.speeds: set[str] = set()
 
     # -- time
@@ -104,7 +106,7 @@ class FakeGame(GameBackend):
         unit = self.selected and self.selected[0] == "unit"
         st = {"scene": "battle_running" if self.running else "battle_paused", "cost": self.dp, "enemies": [0, 9], "life": 3,
               "deploy_left": 6 - len(self.units), "speed": self.speed(), "panel_open": bool(unit),
-              "bar_width": None if self.hide_bar else round(self.frame % 30 * 5),
+              "bar_width": None if self.hide_bar else int(self.frames * self.recovery + 1e-9) % 30 * 5,
               "skill_ready": bool(unit) and self.ready(self.selected[1])}  # type: ignore[index]
         if hand:
             st["cards"] = [{"x": self.card_x(i), "name": n, "sure": True, "ready": self.dp >= COST[n]} for i, n in enumerate(self.hand)]
@@ -327,23 +329,102 @@ class TestTiming(unittest.TestCase):
         self.assertEqual([at(0, 1.5), at(1, 0.5), at(3, 1.5)], ["indeterminate", "indeterminate", "missed"])
         self.assertEqual(judge_time(10.0, 1, Observation()), "indeterminate")
 
-    def test_clock(self) -> None:
-        c = CostBarClock(5, frame_exact=True)
-        for f in range(0, 9000, 7):
-            c.update(f % 30 * 5 + (f // 7 % 3 - 1), 9)  # +-1 px of noise must not add up
-        self.assertEqual(c.read(), (f / 30, 0.0))
-        c.update(None, 5)
-        self.assertIsNone(c.read()[0])
-        c.update(round((f + 5) % 30 * 5), 3)
-        self.assertAlmostEqual(c.read()[0], (f + 5) / 30)
-        c.update(None, 40)  # it may have wrapped unseen
-        c.update(10, 1)
-        self.assertTrue(c.lost)
+    @staticmethod
+    def drive(clock: BattleClock, seconds: float, speed: str = "1x", recovery: float = 1.0, bar0: float = 0.0,
+              now: float = 0.0, step: float = 0.03) -> tuple[float, float]:
+        """Run the battle; returns (real time, bar frames) at the end."""
+        for _ in range(round(seconds / step)):
+            now += step
+            bar0 += step * 30 * recovery * {"1x": 1, "2x": 2, "slow": 0.2, "paused": 0}[speed]
+            clock.update(now, {"scene": "battle_paused" if speed == "paused" else "battle_running",
+                               "speed": "1x" if speed == "paused" else speed, "bar_width": int(bar0 + 1e-6) % 30 * 5})
+        return now, bar0
 
-    def test_clock_start(self) -> None:
-        c = CostBarClock(5, start_time=12.4, frame_exact=True)
-        c.update(round(9 * 5), 0)
-        self.assertAlmostEqual(c.read()[0], 12.3)
+    def test_run_clock_follows_speed(self) -> None:
+        c, now, bar = BattleClock(), 0.0, 0.0
+        for seconds, speed in ((3, "1x"), (9, "paused"), (3, "2x"), (3, "slow"), (5, "paused"), (6, "1x")):
+            now, bar = self.drive(c, seconds, speed, now=now, bar0=bar)
+        t, err = c.read()
+        self.assertAlmostEqual(t, 3 + 6 + 0.6 + 6, delta=0.12)
+        self.assertGreaterEqual(err, abs(t - 15.6))
+
+    def test_bar_gives_the_frame_at_normal_recovery(self) -> None:
+        c = BattleClock(12.4, 0.5, BarPhase(5, frame_exact=True))
+        now, bar = self.drive(c, 5, bar0=369)  # really 12.3
+        self.assertEqual(c.read(), (int(bar + 1e-6) / 30, 0.0))
+        c.update(now, {"scene": "battle_paused", "speed": "1x", "bar_width": None})
+        self.assertGreaterEqual(c.read()[0], bar / 30 - 0.1)  # an unreadable bar does not stop the clock
+
+    def test_changed_recovery_does_not_pull_the_clock(self) -> None:
+        for recovery in (0.25, 0.5, 1.1, 1.15):
+            c = BattleClock(bar=BarPhase(5, frame_exact=True))
+            now, bar = self.drive(c, 20)
+            self.drive(c, 60, recovery=recovery, now=now, bar0=bar)
+            self.assertTrue(c.bar.broken, recovery)
+            t, err = c.read()
+            self.assertAlmostEqual(t, 80, delta=0.25, msg=str(recovery))
+            c = BattleClock(bar=BarPhase(5))
+            self.drive(c, 60, recovery=recovery)
+            self.assertAlmostEqual(c.read()[0], 60, delta=0.25, msg=str(recovery))
+
+    def test_hidden_screen_loses_the_clock(self) -> None:
+        c = BattleClock()
+        now, _ = self.drive(c, 5)
+        for i in range(1, 60):
+            c.update(now + i * 0.03, {"scene": "other"})
+            if i == 20:
+                self.assertAlmostEqual(c.read()[0], 5.6, delta=0.1)  # a short flash is bridged
+        self.assertIsNone(c.read()[0])
+
+    @staticmethod
+    def marks(*times: float, use: bool = True) -> SpawnMarks:
+        return SpawnMarks({"boxes": {"gate": {"box": [0, 0, 20, 20]}}, "events": [{"box": "gate", "t": t, "use": use} for t in times]},
+                          backgrounds={"gate": np.zeros((10, 10), np.uint8)})
+
+    def watch(self, clock: BattleClock, seconds: float, spawns: tuple[float, ...], ahead: float = 0.0) -> None:
+        """The clock starts `ahead` seconds ahead of the battle; an enemy stays 1 s on the tile."""
+        for i in range(round(seconds * 30)):
+            t = i / 30
+            loud = any(s <= t < s + 1 for s in spawns)
+            clock.update(t, {"scene": "battle_running", "speed": "1x"}, {"gate": 30.0 if loud else 3.0})
+
+    def test_mark_sets_the_clock_right(self) -> None:
+        for wrong in (-0.6, 0.4, 0.7):
+            c = BattleClock(5 + wrong, 0.8, marks=self.marks(9.0, 20.0))
+            self.watch(c, 6, (4.0,))  # it appears at 9.0
+            t, err = c.read()
+            self.assertAlmostEqual(t, 5 + 6 - 1 / 30, delta=0.05)
+            self.assertLess(err, 0.12)
+            self.assertEqual(len(c.fixes), 1)
+
+    def test_doubtful_marks_are_ignored(self) -> None:
+        near = BattleClock(5.4, 0.8, marks=self.marks(9.0, 10.2))  # which of the two?
+        self.watch(near, 6, (4.0,))
+        early = BattleClock(5, 0.3, marks=self.marks(9.0))  # an effect, far from any mark
+        self.watch(early, 3, (2.0,))
+        unused = BattleClock(5, 0.3, marks=self.marks(9.0, use=False))
+        self.watch(unused, 6, (4.0,))
+        for c in (near, early, unused):
+            self.assertEqual(c.fixes, [])
+            self.assertFalse(c.lost)
+
+    def test_missing_enemies_stop_the_clock(self) -> None:
+        c = BattleClock(marks=self.marks(5.0, 9.0, 30.0))
+        self.watch(c, 8, ())
+        self.assertFalse(c.lost)
+        c = BattleClock(marks=self.marks(5.0, 9.0, 30.0))
+        self.watch(c, 12, ())
+        self.assertTrue(c.lost)
+        self.assertIsNone(c.read()[0])
+
+    def test_learning_keeps_common_appearances(self) -> None:
+        def seen(spawns: tuple[float, ...], drift: float) -> list[float]:
+            return appearances([(i / 30 * (1 + drift), 30.0 if any(s <= i / 30 < s + 1 for s in spawns) else 3.0) for i in range(3600)])
+
+        marks = common_marks([seen((10, 40, 70, 100), 0), seen((10, 40, 73, 100), 0.004), seen((10, 40, 71, 100), 0.002)])
+        self.assertEqual([m["use"] for m in marks], [True, True, False, True])
+        self.assertAlmostEqual(marks[0]["t"], 10, delta=0.05)
+        self.assertEqual([m["use"] for m in common_marks([[10.0, 20.0]])], [False, False])  # one recording proves nothing
 
 
 # ----------------------------------------------------------------------------- running a chart
@@ -422,20 +503,30 @@ class TestRun(unittest.TestCase):
     def test_coarse_clock_is_indeterminate(self) -> None:
         game = FakeGame(start_dp=20)
         ops = device(game)
-        ops.clock = CostBarClock(5, px_err=5)  # +-1.5F
+        ops.clock = BattleClock(bar=BarPhase(5, px_err=5))  # +-1.5F
         c = chart_of({"id": "in", "op": "deploy", "name": "A", "pos": [2, 1], "facing": "up"},
                      {"id": "out", "at": 5, "precision": "1F", "op": "retreat", "name": "A"})
         res = run_chart(c, ops)
         self.assertEqual(res["steps"][-1]["result"], INDETERMINATE, res)
         self.assertIn("A", game.units)
 
-    def test_unreadable_clock_is_indeterminate(self) -> None:
+    def test_without_the_bar_1f_is_indeterminate(self) -> None:
         game = FakeGame(start_dp=20)
         ops = device(game)
         c = chart_of({"id": "in", "op": "deploy", "name": "A", "pos": [2, 1], "facing": "up"},
-                     {"id": "out", "at": 5, "precision": "10F", "op": "retreat", "name": "A"})
+                     {"id": "out", "at": 5, "precision": "1F", "op": "retreat", "name": "A"})
         game.hide_bar = True
         self.assertEqual(run_chart(c, ops)["steps"][-1]["result"], INDETERMINATE)
+
+    def test_other_recovery_speed(self) -> None:
+        # -75% and +15% (bar runs at another speed): the bar must not be believed, 10F still works.
+        for recovery in (0.25, 1.15):
+            game = FakeGame(start_dp=20)
+            game.recovery = recovery
+            row = self.retreat_at("10F", game)["steps"][-1]
+            self.assertEqual(row["result"], OK, row)
+            self.assertLessEqual(abs(game.done[-1][3] - 600), 10)
+            self.assertLessEqual(abs(row["error_frames"] - (game.done[-1][3] - 600)), row["error_uncertainty_frames"] + 0.5)
 
     def test_two_actions_in_one_pause(self) -> None:
         game = FakeGame(start_dp=40)
@@ -498,9 +589,7 @@ class TestScreen(unittest.TestCase):
                 self.assertEqual((st["panel_open"], st["skill_ready"]), (panel, False), (name, size))
 
     def test_uncalibrated_clock_does_not_promise_1f(self) -> None:
-        c = CostBarClock(5)
-        c.update(50, 0)
-        self.assertGreater(c.read()[1] * 30, 0.5)
+        self.assertGreater(BarPhase(5).err, 0.5)
 
 
 class TestBoard(unittest.TestCase):

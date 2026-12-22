@@ -265,6 +265,7 @@ class Player:
 
 
 def play_chart(data: dict[str, Any], args: argparse.Namespace) -> dict[str, Any]:
+    from battle_clock import load_marks
     from chart import load_chart
     from chart_device import Board, DeviceOps, rehearse, screen_reader
     from chart_ops import methods_from_profile, run_chart
@@ -276,7 +277,7 @@ def play_chart(data: dict[str, Any], args: argparse.Namespace) -> dict[str, Any]
     reader = screen_reader(cfg, Roster.load(args.roster))
     methods = methods_from_profile(cfg["profile"])
     with open_backend(cfg) as be:
-        ops = DeviceOps(be, cfg, board, reader, start_time=args.time)
+        ops = DeviceOps(be, cfg, board, reader, start_time=args.time, marks=load_marks(args.marks) if args.marks else None)
         if args.dry_run:
             return rehearse(chart, ops)
         return run_chart(chart, ops, methods, cruise=args.cruise, timeout_s=args.event_timeout_ms / 1000.0)
@@ -295,6 +296,7 @@ def main() -> int:
     p_play.add_argument("--event-timeout-ms", type=float, default=60000.0)
     p_play.add_argument("--board", help="Chart only: tile calibration of the stage (see chart_device.py)")
     p_play.add_argument("--roster", help="Chart only: roster.json from squad_roster.py read")
+    p_play.add_argument("--marks", help="Chart only: known enemy appearances that set the clock right (battle_clock.py learn)")
     p_play.add_argument("--time", type=float, default=0.0,
                         help="Chart only: battle seconds already passed, to within half a second (default 0)")
     p_play.add_argument("--cruise", choices=["normal", "fast"], default="normal",

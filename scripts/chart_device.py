@@ -29,7 +29,8 @@ import numpy as np
 
 from ak_backend import GameBackend
 from ak_window import precise_sleep_ms
-from chart import FPS, Chart, Observation
+from battle_clock import START_ERR, BarPhase, BattleClock, SpawnMarks, watchable
+from chart import Chart, Observation
 from chart_ops import Method, OpFailed, Ops, WaitTimeout
 from state_detect import detect_state, hud_config, to_ref
 
@@ -47,8 +48,9 @@ SKILL_READY_MIN = 0.3
 # The cost bar itself, in 1600x900 pixels (x0, y0, x1, y1). cost_bar.py searches a wider box that also holds
 # a piece of the map, which can win over the bar. Full width 150 px = 30 frames, from saved MuMu frames;
 # not yet calibrated against a running battle, so the clock does not claim to know the exact frame.
-# Override with "chart_clock" in the profile; set "frame_exact": true once px_per_tick is measured.
-CHART_CLOCK = {"bar": [1449, 676, 1599, 681], "px_per_tick": 5.0, "frame_exact": False}
+# Override with "chart_clock" in the profile; set "frame_exact": true once px_per_tick is measured, and
+# "use_bar": false when cost recovery is not 1 per second (contracts) or changes during the battle (Ulpianus).
+CHART_CLOCK = {"bar": [1449, 676, 1599, 681], "px_per_tick": 5.0, "frame_exact": False, "use_bar": True}
 RESUME_RETRY_S = 0.5  # still paused this long after the resume tap: the tap was lost
 
 
@@ -82,52 +84,6 @@ class Board:
         if not (0 <= rx <= 1 and 0 <= ry <= 1):
             raise OpFailed(f"tile {list(pos)} is off the screen in the {view} view")
         return rx, ry
-
-
-class CostBarClock:
-    """Battle time from the cost bar (1 cost = 30 frames), without adding up reading errors.
-
-    The bar gives the frame within the second; whole seconds are counted when it wraps. After a gap in
-    which it may have wrapped unseen the time is unknown for good. Only valid at the normal cost
-    recovery of 1 per second.
-    """
-
-    def __init__(self, px_per_tick: float, start_time: float = 0.0, frame_exact: bool = False, px_err: float = 1.0) -> None:
-        self.ppt = px_per_tick
-        self.start = start_time * FPS
-        err = px_err / px_per_tick
-        self.whole = frame_exact and err < 0.5
-        self.err = 0.0 if self.whole else err + 0.5
-        self.total: float | None = None
-        self.gap = 0.0
-        self.lost = False
-        self.readable = False
-
-    def update(self, width: float | None, max_frames: float) -> None:
-        """`max_frames`: the most game frames that can have passed since the last call."""
-        self.gap += max_frames
-        self.readable = width is not None
-        if width is None or self.lost:
-            return
-        phase = min(29.9, max(0.0, width / self.ppt))
-        if self.whole:
-            phase = min(29.0, float(round(phase)))
-        if self.total is None:
-            self.total = max(0, round((self.start - phase) / FPS)) * FPS + phase
-        else:
-            step = (phase - self.total) % FPS
-            if FPS - step <= 1.0 + self.err:
-                step -= FPS  # one frame back: reading jitter
-            if step > self.gap + 1.0 + 2 * self.err or step + FPS <= self.gap:
-                self.lost = True
-                return
-            self.total += step
-        self.gap = 0.0
-
-    def read(self) -> tuple[float | None, float]:
-        if self.lost or not self.readable or self.total is None:
-            return None, 0.0
-        return self.total / FPS, self.err / FPS
 
 
 def bar_width(frame: np.ndarray, box: Any) -> int | None:
@@ -180,30 +136,36 @@ def screen_reader(cfg: dict[str, Any], roster: Any) -> Callable[[np.ndarray, boo
 
 class DeviceOps(Ops):
     def __init__(self, be: GameBackend, cfg: dict[str, Any], board: Board, reader: Callable[[Any, bool], dict[str, Any]],
-                 start_time: float = 0.0, units: Mapping[str, list[int]] | None = None,
+                 start_time: float = 0.0, units: Mapping[str, list[int]] | None = None, marks: SpawnMarks | None = None,
                  wall: Callable[[], float] = time.perf_counter, sleep_ms: Callable[[float], None] = precise_sleep_ms) -> None:
         """`units`: tiles of units already deployed when the chart starts."""
         self.be, self.cfg, self.board, self.reader = be, cfg, board, reader
         self.wall, self.sleep_ms = wall, sleep_ms
         clock = clock_config(cfg)
-        self.clock = CostBarClock(clock["px_per_tick"], start_time, clock["frame_exact"])
+        bar = BarPhase(clock["px_per_tick"], clock["frame_exact"]) if clock["use_bar"] else None
+        # A start time given by hand is only good to half a second; the bar or a mark sets it right.
+        self.clock = BattleClock(start_time, 0.5 if start_time else START_ERR, bar, marks)
         self.where: dict[str, list[int]] = dict(units or {})
         self.selected: tuple[str, str, tuple[int, int] | None] | None = None  # ("card" | "unit", name, tile)
         self.card_rel: tuple[float, float] | None = None
         self.buttons = {**PANEL_BUTTONS, **cfg["buttons"]}
-        self._read_at: float | None = None
-        self._ran = False  # the battle may have run since the last reading
 
     # -- reading
     def _read(self, hand: bool = False) -> dict[str, Any]:
         frame = self.be.capture_full()
         now = self.wall()
         st = self.reader(frame, hand)
-        elapsed = 0.0 if self._read_at is None else now - self._read_at
-        self.clock.update(st.get("bar_width"), elapsed * FPS * 2 + 2 if self._ran else 0.0)
-        self._read_at = now
-        self._ran = st.get("scene") != "battle_paused"
+        marks = self.clock.marks
+        self.clock.update(now, st, marks.energies(frame) if marks and watchable(st) else None)
         return st
+
+    def _watch(self, ms: float) -> dict[str, Any]:
+        """Wait with open eyes: the clock has to see when the battle stops or changes speed."""
+        end = self.wall() + ms / 1000
+        while True:
+            st = self._read()
+            if self.wall() >= end:
+                return st
 
     def _observation(self, st: dict[str, Any]) -> Observation:
         t, err = self.clock.read()
@@ -237,17 +199,15 @@ class DeviceOps(Ops):
         self.be.click_rel(rel[0], rel[1], hold_ms=self.cfg["hold_ms"])
 
     def _toggle_pause(self) -> None:
-        self._ran = True
+        self.clock.touch(self.wall())
         self._tap(self.buttons["pause_btn"])
 
     def _pause(self) -> dict[str, Any]:
         self._toggle_pause()
-        self.sleep_ms(120.0)
-        st = self._read()
+        st = self._watch(120.0)
         if st.get("scene") == "battle_running":  # the tap was lost
             self._toggle_pause()
-            self.sleep_ms(120.0)
-            st = self._read()
+            st = self._watch(120.0)
             if st.get("scene") == "battle_running":
                 raise RuntimeError("could not pause the battle")
         return st
@@ -268,9 +228,9 @@ class DeviceOps(Ops):
                 timeout_s: float) -> Observation:
         if not method.needs_selection:
             self._set_speed("2x" if method.name == "fast" else "1x")
-        self._toggle_pause()
         if method.pulse:
-            return self._observation(self._pause_after_pulse())
+            return self._observation(self._pulse())
+        self._toggle_pause()
         start = resumed = self.wall()
         while True:
             st = self._read()
@@ -296,9 +256,15 @@ class DeviceOps(Ops):
         self._pause()
         return self.observe()
 
-    def _pause_after_pulse(self) -> dict[str, Any]:
+    def _pulse(self) -> dict[str, Any]:
+        """Resume and pause at once, with something selected (0.2x)."""
+        begin, before = self.wall(), self.clock.run.raw
         self._toggle_pause()
-        self.sleep_ms(120.0)
+        between = self.wall() - begin
+        self._toggle_pause()
+        self._watch(120.0)
+        if self.clock.run.raw == before:  # over before the first look
+            self.clock.run.add_unseen(between * 0.2, 0.02)
         st = self._settled()
         return self._pause() if st.get("scene") == "battle_running" else st
 
@@ -344,8 +310,9 @@ class DeviceOps(Ops):
             # A deployed unit cannot be selected while paused: resume, tap it, pause.
             target = self.board.locate(key[2], "normal")
             self._toggle_pause()
+            self._read()
             self._tap(target)
-            self.sleep_ms(80.0)
+            self._watch(80.0)
             self._pause()
             self.sleep_ms(200.0)
         self.selected = key
