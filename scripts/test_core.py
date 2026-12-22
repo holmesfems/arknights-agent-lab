@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 import tempfile
@@ -29,11 +30,14 @@ from step_ctrl import (
     TickCounter,
     capture_bundle,
     parse_condition,
+    read_bar,
+    resolve_config,
     run_batch_ops,
     run_wait_until,
 )
 
 TESTDATA = SCRIPTS_DIR / "testdata" / "state"
+MUMU_PROFILE = SCRIPTS_DIR.parent / "knowledge" / "profiles" / "mumu-cn.json"
 
 
 class TestCoordinateHelpers(unittest.TestCase):
@@ -71,6 +75,16 @@ class TestCostBarMath(unittest.TestCase):
         self.assertEqual(res["left"], 12)
         self.assertEqual(res["width"], 85)
         self.assertIn(res["row"], (22, 23, 24))
+
+    def test_measure_ignores_specks_and_slanted_highlights(self) -> None:
+        img = np.zeros((40, 220, 3), dtype=np.uint8)
+        img[3, 2:4] = 255  # speck left of the bar
+        img[5, 2:8] = 255  # one-row glint
+        for k in range(12):  # slanted white edge of a map tile
+            img[8 + k, 4 + 3 * k : 24 + 3 * k] = 255
+        self.assertIsNone(measure_cost_bar_array(img))
+        img[30:35, 60:60 + 40] = 250
+        self.assertEqual(measure_cost_bar_array(img), {"row": 30, "left": 60, "width": 40})
 
     def test_estimate_px_per_tick(self) -> None:
         # Simulate 30 phases with 5.0 px per tick starting at 4 px
@@ -266,6 +280,32 @@ class TestBatchOps(unittest.TestCase):
 def _read_rgb(path: Path) -> np.ndarray:
     bgr = cv2.imdecode(np.fromfile(str(path), np.uint8), cv2.IMREAD_COLOR)
     return cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
+
+
+class TestCostBarScreenshots(unittest.TestCase):
+    """Real MuMu CN 1600x900 frames read with the shipped profile."""
+
+    def setUp(self) -> None:
+        self.cfg = resolve_config(argparse.Namespace(profile=str(MUMU_PROFILE)))
+
+    def test_widths(self) -> None:
+        # d4 is the dimmed screen while choosing a direction (bar brightness about 155)
+        for name, width in {"m10": 83, "n36": 97, "r20": 134, "d4": 138}.items():
+            with self.subTest(name):
+                bar = read_bar(_read_rgb(TESTDATA / f"{name}.jpg"), self.cfg)
+                self.assertIsNotNone(bar)
+                self.assertAlmostEqual(bar["width"], width, delta=2)
+                self.assertLessEqual(bar["left"], 1)
+
+    def test_result_screen_is_not_a_bar(self) -> None:
+        self.assertIsNone(read_bar(_read_rgb(TESTDATA / "end.jpg"), self.cfg))
+
+    def test_empty_track_is_not_a_bar(self) -> None:
+        for name in ("m10", "n36", "r20", "d4"):
+            with self.subTest(name):
+                img = _read_rgb(TESTDATA / f"{name}.jpg")
+                img[670:685, 1449:1590] = img[670:685, 1591:1592]  # paint the unfilled track over the bar
+                self.assertIsNone(read_bar(img, self.cfg))
 
 
 class TestStateDetect(unittest.TestCase):

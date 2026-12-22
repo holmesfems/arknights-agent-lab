@@ -25,28 +25,54 @@ from ak_window import load_profile, save_profile
 # Relative search box inside the active game frame: [x0, y0, x1, y1]
 DEFAULT_BAR_BOX_REL = [0.85, 0.79, 0.998, 0.85]
 DEFAULT_PX_PER_TICK = 5.33
+# A pixel belongs to the bar when min(R, G, B) is above this. A profile whose box holds only the bar
+# track can set a lower "cost_bar_threshold", which also reads the bar on dimmed screens.
+DEFAULT_BAR_THRESHOLD = 190
+MIN_BAR_PX = 3
+MIN_BAR_ROWS = 2
+# The bar has one flat colour. Only matters for low thresholds: above 190 the spread is at most 65.
+MAX_BAR_SPREAD = 65
 
 
-def measure_cost_bar_array(im: np.ndarray, threshold: int = 190) -> dict[str, int] | None:
+def measure_cost_bar_array(im: np.ndarray, threshold: int = DEFAULT_BAR_THRESHOLD) -> dict[str, int] | None:
     """Detect the white horizontal cost progress bar inside a cropped RGB image.
 
+    The bar is a filled rectangle: neighbouring rows start and end at the same x. White specks and
+    slanted highlights of the map do not, so a candidate needs MIN_BAR_ROWS rows with equal ends.
     Returns dict(row, left, width) or None if no plausible bar is found.
     """
     if im.ndim != 3 or im.shape[2] < 3:
         raise ValueError(f"Expected HxWx3 RGB array, got {im.shape}")
     rgb = im[:, :, :3].astype(np.int16)
-    mask = rgb.min(axis=2) > threshold
+    level = rgb.min(axis=2)
+    mask = level > threshold
 
     best: tuple[int, int, int] | None = None
+    # Rectangles that reach the previous row: (first row, left, right, row count)
+    open_rects: list[tuple[int, int, int, int]] = []
     for y in range(mask.shape[0]):
         xs = np.where(mask[y])[0]
-        if len(xs) < 3:
-            continue
-        run = np.split(xs, np.where(np.diff(xs) > 2)[0] + 1)[0]
-        cand = (int(y), int(run[0]), int(run[-1] + 1 - run[0]))
-        # Prefer the run starting furthest left; break ties by longest width.
-        if best is None or (cand[1] < best[1] - 2) or (abs(cand[1] - best[1]) <= 2 and cand[2] > best[2]):
-            best = cand
+        rects: list[tuple[int, int, int, int]] = []
+        for run in np.split(xs, np.where(np.diff(xs) > 2)[0] + 1):
+            if len(run) < MIN_BAR_PX:
+                continue
+            inner = level[y, run[1:-1]]  # the end pixels are blended with the background
+            if int(inner.max()) - int(inner.min()) > MAX_BAR_SPREAD:
+                continue
+            rect = (y, int(run[0]), int(run[-1]) + 1, 1)
+            for y0, left, right, n in open_rects:
+                # Compare with the first row, so that a slanted edge cannot drift along.
+                if abs(rect[1] - left) <= 1 and abs(rect[2] - right) <= 1:
+                    rect = (y0, left, right, n + 1)
+                    break
+            rects.append(rect)
+            if rect[3] < MIN_BAR_ROWS:
+                continue
+            cand = (rect[0], rect[1], rect[2] - rect[1])
+            # Prefer the rectangle starting furthest left; break ties by longest width.
+            if best is None or (cand[1] < best[1] - 2) or (abs(cand[1] - best[1]) <= 2 and cand[2] > best[2]):
+                best = cand
+        open_rects = rects
 
     if best is None:
         return None
@@ -114,7 +140,7 @@ def read_cost_bar_from_frame(
     bar_box_rel: list[float] = DEFAULT_BAR_BOX_REL,
     px_per_tick: float = DEFAULT_PX_PER_TICK,
     bar_px_at_phase0: float = 0.0,
-    threshold: int = 190,
+    threshold: int = DEFAULT_BAR_THRESHOLD,
 ) -> dict[str, Any] | None:
     sub = crop_relative(full_arr, bar_box_rel)
     m = measure_cost_bar_array(sub, threshold=threshold)
@@ -135,7 +161,7 @@ def read_cost_bar(
     bar_box_rel: list[float] = DEFAULT_BAR_BOX_REL,
     px_per_tick: float = DEFAULT_PX_PER_TICK,
     bar_px_at_phase0: float = 0.0,
-    threshold: int = 190,
+    threshold: int = DEFAULT_BAR_THRESHOLD,
 ) -> dict[str, Any] | None:
     sub = be.capture_rel_box(bar_box_rel)
     m = measure_cost_bar_array(sub, threshold=threshold)
@@ -155,7 +181,7 @@ def save_calibration_overlay(
     be: GameBackend,
     out_path: str | Path,
     bar_box_rel: list[float] = DEFAULT_BAR_BOX_REL,
-    threshold: int = 190,
+    threshold: int = DEFAULT_BAR_THRESHOLD,
 ) -> dict[str, Any]:
     full = be.capture_full()
     h, w = full.shape[:2]
@@ -208,7 +234,7 @@ def main() -> None:
     parser.add_argument("--px-per-tick", type=float, default=None)
     parser.add_argument("--phase0-px", type=float, default=None)
     parser.add_argument("--bar-box-rel", help="Override relative bar search box x0,y0,x1,y1")
-    parser.add_argument("--threshold", type=int, default=190)
+    parser.add_argument("--threshold", type=int, default=None, help="Override the profile's cost_bar_threshold")
     parser.add_argument("--sample", type=float, help="Sample bar widths for N seconds while running")
     parser.add_argument("--calib", help="Save visual calibration overlay image to path")
     args = parser.parse_args()
@@ -231,12 +257,15 @@ def main() -> None:
         if args.bar_box_rel
         else prof.get("cost_bar_box_rel", DEFAULT_BAR_BOX_REL)
     )
+    threshold = (
+        args.threshold if args.threshold is not None else int(prof.get("cost_bar_threshold", DEFAULT_BAR_THRESHOLD))
+    )
     px_per_tick = args.px_per_tick or float(prof.get("px_per_tick", DEFAULT_PX_PER_TICK))
     phase0_px = args.phase0_px if args.phase0_px is not None else float(prof.get("bar_px_at_phase0", 0.0))
 
     with open_backend(cfg) as be:
         if args.calib:
-            res = save_calibration_overlay(be, args.calib, bar_box_rel=bar_box_rel, threshold=args.threshold)
+            res = save_calibration_overlay(be, args.calib, bar_box_rel=bar_box_rel, threshold=threshold)
             print(json.dumps(res, ensure_ascii=False, indent=2))
             return
 
@@ -245,7 +274,7 @@ def main() -> None:
             samples = 0
             t0 = time.perf_counter()
             while time.perf_counter() - t0 < args.sample:
-                m = measure_cost_bar_array(be.capture_rel_box(bar_box_rel), threshold=args.threshold)
+                m = measure_cost_bar_array(be.capture_rel_box(bar_box_rel), threshold=threshold)
                 samples += 1
                 if m:
                     widths.append(m["width"])
@@ -284,7 +313,7 @@ def main() -> None:
             bar_box_rel=bar_box_rel,
             px_per_tick=px_per_tick,
             bar_px_at_phase0=phase0_px,
-            threshold=args.threshold,
+            threshold=threshold,
         )
         if reading is None:
             sys.exit("cost bar not found (not in battle, cost capped at 99, or window covered)")

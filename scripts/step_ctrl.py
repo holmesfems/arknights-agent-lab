@@ -41,6 +41,7 @@ from ak_backend import GameBackend, crop_relative, open_backend
 from ak_window import load_profile, precise_sleep_ms
 from cost_bar import (
     DEFAULT_BAR_BOX_REL,
+    DEFAULT_BAR_THRESHOLD,
     DEFAULT_PX_PER_TICK,
     compute_tick_delta,
     read_cost_bar_from_frame,
@@ -80,6 +81,7 @@ def resolve_config(args: argparse.Namespace) -> dict[str, Any]:
         "mumu_flip_y": bool(prof.get("mumu_flip_y", True)),
         "mumu_channel_order": prof.get("mumu_channel_order", "RGBA"),
         "cost_bar_box_rel": prof.get("cost_bar_box_rel", DEFAULT_BAR_BOX_REL),
+        "cost_bar_threshold": int(prof.get("cost_bar_threshold", DEFAULT_BAR_THRESHOLD)),
         "px_per_tick": float(prof.get("px_per_tick", DEFAULT_PX_PER_TICK)),
         "bar_px_at_phase0": float(prof.get("bar_px_at_phase0", 0.0)),
         "buttons": buttons,
@@ -154,6 +156,7 @@ def read_bar(arr: np.ndarray, cfg: dict[str, Any]) -> dict[str, Any] | None:
         bar_box_rel=cfg["cost_bar_box_rel"],
         px_per_tick=cfg["px_per_tick"],
         bar_px_at_phase0=cfg["bar_px_at_phase0"],
+        threshold=cfg.get("cost_bar_threshold", DEFAULT_BAR_THRESHOLD),
     )
 
 

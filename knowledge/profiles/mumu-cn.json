@@ -11,7 +11,8 @@
   "px_per_tick": 4.86,
   "bar_px_at_phase0": 0.0,
   "click_hold_ms": 18.0,
-  "cost_bar_box_rel": [0.85, 0.79, 0.998, 0.85],
+  "cost_bar_box_rel": [0.9056, 0.75, 1.0, 0.757],
+  "cost_bar_threshold": 90,
   "buttons": {
     "pause_btn": [0.945, 0.065],
     "speed_btn": [0.875, 0.065],
