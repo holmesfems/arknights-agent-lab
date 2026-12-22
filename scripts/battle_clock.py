@@ -3,8 +3,8 @@
   1. RunClock   counts how long the battle was really running, frame by frame: paused 0, 1x 1, 2x 2,
                 card or unit selected 0.2. Works in every stage; drifts a few milliseconds per pause.
   2. SpawnMarks sets the clock right when an enemy appears on a known spawn tile at a known time.
-  3. BarPhase   reads the frame within the second from the cost bar, only while the bar is seen to move at
-                the normal 1 cost per second.
+  3. BarClock   counts exact frames from the cost bar, at the recovery speed the stage and the units give,
+                only while the bar is seen to move at that speed.
 
 Marks are learned from recordings of ak_recorder.py (battle.mp4 + battle.frames.csv). Use two or more
 recordings: only appearances at the same time in all of them are kept, which drops enemies that wait for
@@ -42,6 +42,7 @@ LOUD = 12.0  # mean grey difference from the empty tile that counts as "somethin
 QUIET_BEFORE = 1.0  # game s the tile must have been empty before an appearance
 SAMPLE_GAP = 0.25  # game s between two looks at a tile; more, and the moment in between was not seen
 MARK_SLACK = 0.15
+SIGHT_ERR = 0.03  # s, how much the first visible frame of the same enemy varies
 
 
 def game_rate(state: Mapping[str, Any]) -> float | None:
@@ -110,48 +111,177 @@ class RunClock:
         self.stops += 1
 
 
-class BarPhase:
-    """Frame within the second from the cost bar, and whether the bar can be believed."""
+class BarClock:
+    """Battle time from the cost bar, at any known recovery speed.
 
-    WINDOW = 3.0
+    The bar fills once per recovered cost. How long that takes depends on the stage or contract (`recovery`, 1 =
+    normal), on units on the field (set_scale) and on the sign of the cost: below zero it runs at `negative` of the
+    speed. Progress is added up and turned into seconds piece by piece, with a knot wherever the speed changes.
+    If the bar does not move as predicted, the speeds are wrong and the bar is given up (`broken`).
+    """
+
+    WINDOW = 4.0
     VERIFY = 2.0
-    TOLERANCE = 4.0  # frames the bar may gain or lose against the running time within WINDOW
+    TOLERANCE = 6.0  # frames the bar may gain or lose against the running time within WINDOW
+    JUMP = 3.0  # frames a single reading may be off after the battle ran on
 
-    def __init__(self, px_per_tick: float, frame_exact: bool = False, px_err: float = 1.0) -> None:
-        self.ppt = px_per_tick
-        err = px_err / px_per_tick
-        self.whole = frame_exact and err < 0.5
-        self.err = 0.0 if self.whole else err + 0.5  # frames
+    def __init__(self, px_per_tick: float, frame_exact: bool = False, px_err: float = 1.0, recovery: float = 1.0,
+                 negative: float = 0.5, px0: float = 0.0, px_max: float | None = None) -> None:
+        """`px_per_tick`: pixels per frame at normal recovery. `px0`: width that means empty; negative when the
+        first pixels are hidden. From `px_max` on the end is hidden. No reading where more than a frame is hidden."""
+        self.full, self.px0, self.px_max = px_per_tick * FPS, px0, px_max
+        self.exact = frame_exact
+        # Calibrated: half a pixel of rounding (the bar has no soft edge) and about as much in px0.
+        self.px_err = min(px_err, 1.1) if frame_exact else px_err
+        self.recovery, self.negative = recovery, negative
+        self.scale = 1.0
         self.broken = False
-        self._last: tuple[float, float] | None = None
-        self._sum = 0.0
-        self._log: deque[tuple[float, float]] = deque()
-        self._first = 0.0
+        self.segment = 0  # times of different segments cannot be compared
+        self.time = 0.0  # seconds, within the segment
+        self.dev = 0.0  # time - raw at the last reading
+        self.overrun = 0.0  # when broken: seconds the bar had gone wrong before that was noticed
+        self._neg = False
+        self._restart()
 
-    def update(self, width: float | None, raw: float) -> float | None:
-        """Phase in frames, or None while the bar is unreadable, unverified or not at normal speed."""
+    def _restart(self) -> None:
+        self._raw: float | None = None
+        self._q = 0.0  # recovered cost
+        self._anchor = (0.0, 0.0)  # (recovered cost, seconds) of the last knot
+        self._before: tuple[tuple[float, float], bool, float] | None = None  # to undo a sign change seen only once
+        self._var = 0.0
+        self._first = 0.0
+        self._log: deque[tuple[float, float, float]] = deque()
+
+    def stop(self) -> None:
+        """The bar stands still (cost 99) or could not be followed: start over."""
+        if self._raw is not None:
+            self.segment += 1
+            self._restart()
+
+    @property
+    def rate(self) -> float:
+        return self.recovery * self.scale * (self.negative if self._neg else 1.0)
+
+    @property
+    def err(self) -> float:
+        """Frames."""
+        e = self.px_err / (self.full * self.rate) * FPS + 2.5 * self._var ** 0.5
+        if self.exact:
+            return 0.0 if e < 0.5 else e  # less than half a frame: the frame is certain
+        return e + 0.5
+
+    @property
+    def var(self) -> float:
+        return self._var
+
+    @property
+    def read_at(self) -> float | None:
+        """The running time at the last reading."""
+        return self._raw
+
+    def err_since(self, var0: float) -> float:
+        """Frames, for the time between two readings: px0 cancels out, and so does what was wrong before."""
+        if self.err == 0:
+            return 0.0
+        return 1.0 / (self.full * self.rate) * FPS + (0.0 if self.exact else 1.0) + 2.5 * max(0.0, self._var - var0) ** 0.5
+
+    def _at(self, q: float) -> float:
+        return self._anchor[1] + (q - self._anchor[0]) / self.rate
+
+    def _knot(self, q: float, neg: bool, scale: float) -> None:
+        old, t = self.rate, self._at(q)
+        if q != round(q):  # not at a wrap: the same reading error counts at two speeds
+            f = round(t * FPS) / FPS
+            if self.exact and self.segment == 0 and self.err == 0:  # the frame is certain, so is the progress
+                q, t = q + (f - t) * old, f
+                self._neg, self.scale, self._var = neg, scale, 0.0
+            else:
+                self._neg, self.scale = neg, scale
+                self._var += (self.px_err / self.full * abs(1 / old - 1 / self.rate) * FPS) ** 2 / 3
+        self._neg, self.scale = neg, scale
+        self._anchor = (q, t)
+
+    def set_scale(self, scale: float) -> None:
+        """Units on the field that change the recovery came or went."""
+        if scale != self.scale:
+            self._knot(self._q, self._neg, scale)
+            self._before = None
+
+    def update(self, width: float | None, raw: float, cost: int | None = None, start: float = 0.0,
+               stops: float = 0.0) -> float | None:
+        """Seconds within the segment; None while the bar is unreadable or not verified yet.
+
+        `start`: about the battle second of the first reading. Segment 0 counts from the start of the battle.
+        `stops`: pauses so far; each makes `raw` a little less certain.
+        """
+        if cost == 99:
+            self.stop()
+            return None
         if width is None or self.broken:
             return None
-        phase = min(29.9, max(0.0, width / self.ppt))
-        if self.whole:
-            phase = min(29.0, float(round(phase)))
-        if self._last is None:
+        tick = self.full * self.rate / FPS
+        if width <= 0 and self.px0 < 0:
+            if 0.5 - self.px0 >= tick:
+                return None
+            width = self.px0  # only the first frame hides everything
+        if self.px_max is not None and width >= self.px_max and self.full + self.px0 - self.px_max + 0.5 >= tick:
+            return None
+        part = min(0.9999, max(0.0, (width - self.px0) / self.full))
+        neg = self._neg if cost is None else cost < 0
+        if self._raw is None:
+            self._neg = neg
+            guess = start * self.rate if self.segment == 0 else part
             self._first = raw
         else:
-            ran = (raw - self._last[1]) * FPS
-            if ran > FPS:  # may have stood still at 99 meanwhile
-                self.broken = True
-                return None
-            self._sum += (phase - self._last[0] - ran + FPS / 2) % FPS - FPS / 2
-        self._last = phase, raw
-        self._log.append((raw, self._sum))
+            ran = raw - self._raw
+            if ran > 1.0:  # may have stood still meanwhile
+                self.stop()
+                return self.update(width, raw, cost, start, stops)
+            guess = self._q + ran * self.rate
+        q = max(0.0, guess + (part - guess + 0.5) % 1.0 - 0.5)
+        if self._raw is not None:
+            # Late frames make the bar stand still and then catch up, so any recent lead or lag will do.
+            allowed = 1 + min(self.JUMP, (raw - self._raw) * FPS) + 2 * self.px_err / (self.full * self.rate) * FPS
+            now = self._at(q) - raw
+            if min(abs(now - d) for _, d, _ in self._log) * FPS > allowed:
+                return None  # an effect over the bar: a wrong speed shows as a drift, not as a jump
+        if self._raw is not None:
+            if self._before is not None and neg == self._before[1]:
+                self._anchor, self._neg, self._var = self._before  # a single misread sign
+                self._before = None
+            elif neg != self._neg:
+                keep = (self._anchor, self._neg, self._var)
+                wrap = float(np.floor(q))
+                ran = (raw - self._raw) * FPS
+                if self._neg and wrap > self._q:
+                    self._knot(wrap, neg, self.scale)
+                elif ran < 0.01:
+                    self._knot(self._q, neg, self.scale)
+                else:  # somewhere between the two readings
+                    old = self.rate
+                    self._anchor = ((self._q + q) / 2, self._at((self._q + q) / 2))
+                    self._neg = neg
+                    self._var += (min(ran, FPS) * abs(1 - old / self.rate)) ** 2 / 12
+                    self._var += (self.px_err / self.full * abs(1 / old - 1 / self.rate) * FPS) ** 2 / 3
+                self._before = keep
+            else:
+                self._before = None
+        self._q, self._raw = q, raw
+        self.time = self._at(q)
+        if self.exact and self.segment == 0 and self.err == 0:
+            self.time = round(self.time * FPS) / FPS
+        self.dev = self.time - raw
+        self._log.append((raw, self.dev, stops))
         while len(self._log) > 1 and raw - self._log[1][0] >= self.WINDOW:
             self._log.popleft()
-        sums = [s for _, s in self._log]
-        if max(sums) - min(sums) > self.TOLERANCE + 2 * self.err:
+        devs = [d for _, d, _ in self._log]
+        n = stops - self._log[0][2]
+        shaky = (n * STOP_BIAS + 2 * n ** 0.5 * STOP_NOISE) * FPS
+        if (max(devs) - min(devs)) * FPS > self.TOLERANCE + 2 * self.err + shaky:
             self.broken = True
+            self.overrun = devs[-1] - devs[0]
             return None
-        return phase if raw - self._first >= self.VERIFY else None
+        return self.time if raw - self._first >= self.VERIFY else None
 
 
 @dataclass
@@ -187,7 +317,9 @@ class SpawnMarks:
 
       {"ref_size": [1600, 900],
        "boxes": {"gate": {"box": [x0, y0, x1, y1], "background": "marks_gate.png"}},
-       "events": [{"box": "gate", "t": 14.2, "use": true, "err": 0.05}, ...]}
+       "events": [{"box": "gate", "t": 14.2, "use": true, "err": 0.05, "name": "gate@14.2"}, ...]}
+
+    `name` is what a chart's after_enemy refers to; rename it as you like.
 
     Events with "use": false are not used to set the clock, but make a nearby mark ambiguous.
     """
@@ -210,6 +342,12 @@ class SpawnMarks:
         self.tiles = {k: _Tile() for k in self.boxes}
         self._judged: set[int] = set()
         self.misses = 0
+        names = [e["name"] for e in self.events if "name" in e]
+        if len(names) != len(set(names)):
+            raise ValueError("marks: names must be unique")
+        self.names = set(names)
+        self.sighted: dict[str, tuple[float, float]] = {}  # name -> (raw second it appeared, uncertainty)
+        self.missed: set[str] = set()
 
     def energies(self, frame_rgb: np.ndarray) -> dict[str, float]:
         out = {}
@@ -227,7 +365,9 @@ class SpawnMarks:
                 continue
             gap = seen[1] - seen[0]
             near = [i for i, ev in enumerate(self.events) if ev["box"] == k and abs(ev["t"] - time) <= err + MARK_SLACK]
-            if len(near) == 1 and self.events[near[0]].get("use", True):
+            if len(near) == 1 and near[0] not in self._judged and "name" in self.events[near[0]]:
+                self.sighted[self.events[near[0]]["name"]] = (seen[1] - max(0.0, gap / 2 - 0.5 / FPS), gap / 2 + SIGHT_ERR)
+            if len(near) == 1 and near[0] not in self._judged and self.events[near[0]].get("use", True):
                 # Learned times are those of the first frame, at 30 fps, that shows the enemy.
                 ev = self.events[near[0]]
                 hit = (ev["t"] + max(0.0, gap / 2 - 0.5 / FPS), gap / 2 + 0.07 + ev.get("err", 0.0), near[0])
@@ -237,6 +377,8 @@ class SpawnMarks:
             if i in self._judged or time < ev["t"] + err + 2 * MARK_SLACK:
                 continue
             self._judged.add(i)
+            if "name" in ev and ev["name"] not in self.sighted:
+                self.missed.add(ev["name"])
             q = self.tiles[ev["box"]].quiet_from
             if ev.get("use", True) and q is not None and time - (raw - q) <= ev["t"] - err - MARK_SLACK:
                 self.misses += 1  # the tile was watched all the time and stayed empty
@@ -258,7 +400,7 @@ class BattleClock:
 
     start: float = 0.0
     start_err: float = START_ERR
-    bar: BarPhase | None = None
+    bar: BarClock | None = None
     marks: SpawnMarks | None = None
     run: RunClock = field(default_factory=RunClock)
     fixes: list[dict[str, Any]] = field(default_factory=list)
@@ -268,6 +410,11 @@ class BattleClock:
         self._base = self.start_err
         self._stops0 = self._var0 = 0.0
         self.reason: str | None = None
+        # name -> (raw second, uncertainty, stops and var of the run clock then, (bar segment, bar second, bar var))
+        self._sights: dict[str, tuple[float, float, float, float, tuple[int, float, float] | None]] = {}
+        self._done: dict[str, tuple[float, float, float, float, tuple[int, float, float] | None]] = {}
+        self._on_bar = False
+        self._bar_at: tuple[int, float, float] | None = None  # (segment, battle second - bar second, uncertainty)
 
     @property
     def lost(self) -> bool:
@@ -298,26 +445,80 @@ class BattleClock:
             return
         if self.marks and energies:
             hit = self.marks.look(energies, self.run.raw, self.time, self.err)
+            for name, (raw, err) in self.marks.sighted.items():
+                if name not in self._sights:
+                    self._sights[name] = self._moment(raw, err)
             if self.marks.misses >= 2:
                 self.reason = "two marked enemies in a row did not appear when expected"
                 return
             if hit and hit[1] < self.err:
                 self.fixes.append({"mark": self.marks.events[hit[2]]["t"], "moved": round(hit[0] - self.time, 3)})
                 self._set(hit[0], hit[1])
-        phase = self.bar.update(state.get("bar_width"), self.run.raw) if self.bar and rate is not None else None
-        if phase is not None and self.err <= 0.5:
-            assert self.bar is not None
-            near = self.time * FPS
-            total = near + (phase - near + FPS / 2) % FPS - FPS / 2
-            if abs(total - near) > self.err * FPS + self.bar.err + 1:
-                self.bar.broken = True
+                self._bar_at = None  # the bar goes on from here
+        if self.bar is not None and rate is not None:
+            self._use_bar(self.bar, state)
+
+    def _use_bar(self, bar: BarClock, state: Mapping[str, Any]) -> None:
+        was_broken = bar.broken
+        t = bar.update(state.get("bar_width"), self.run.raw, state.get("cost"), self.start, self.run.stops)
+        if bar.broken and not was_broken and self._on_bar:
+            self._set(self.time - bar.overrun, self.err + 0.05)
+        if t is None:
+            self._on_bar = self._on_bar and not bar.broken and self._bar_at is not None and self._bar_at[0] == bar.segment
+            return
+        if self._bar_at is None or self._bar_at[0] != bar.segment:
+            # Counted from an empty bar at the start of the battle, the bar gives the time itself. So does the
+            # second of the bar at normal speed. Otherwise it only carries on from what is known now.
+            whole = bar.segment == 0 and (self.start == 0 or bar.rate == 1) and not self.fixes
+            if whole and abs(t - self.time) <= self.err + bar.err / FPS + 1 / FPS:
+                self._bar_at = (bar.segment, 0.0, 0.0)
             else:
-                self._set(max(0.0, total / FPS), self.bar.err / FPS)
+                self._bar_at = (bar.segment, self.time - t, self.err)
+        self._on_bar = True
+        self._set(max(0.0, t + self._bar_at[1]), self._bar_at[2] + bar.err / FPS)
 
     def read(self) -> tuple[float | None, float]:
         if self.lost or not self.run.started:
             return None, 0.0
         return self.time, self.err
+
+
+    def _moment(self, raw: float, err: float) -> tuple[float, float, float, float, tuple[int, float, float] | None]:
+        then = (self.bar.segment, raw + self.bar.dev, self.bar.var) if self._on_bar and self.bar else None
+        return raw, err + (self._stale() if then else 0.0), self.run.stops, self.run.var, then
+
+    def _stale(self) -> float:
+        """What the battle time lost since the bar was last read."""
+        if self.bar is None or self.bar.read_at == self.run.raw:
+            return 0.0
+        return self.run.drift(self._stops0, self._var0) + 0.5 / FPS
+
+    def note(self, name: str) -> None:
+        """Something was done now; since() counts from here."""
+        self._done[name] = self._moment(self.run.raw, 0.0 if self._on_bar else 1.0 / FPS)
+
+    def _ago(self, moment: tuple[float, float, float, float, tuple[int, float, float] | None]) -> tuple[float, float]:
+        raw, err, stops, var, then = moment
+        ago, drift = self.run.raw - raw, self.run.drift(stops, var)
+        if then is not None and self._on_bar and self.bar is not None and then[0] == self.bar.segment:
+            ago, drift = self.run.raw + self.bar.dev - then[1], min(drift + 1 / FPS, self.bar.err_since(then[2]) / FPS + self._stale())
+        return max(0.0, ago), err + drift
+
+    def since(self) -> dict[str, tuple[float, float]]:
+        """Per note(): (battle seconds since, uncertainty). Better than the difference of two battle times."""
+        return {} if self.lost else {k: self._ago(m) for k, m in self._done.items()}
+
+    def seen(self) -> dict[str, tuple[float, float] | None]:
+        """Per mark name: (battle seconds since the enemy appeared, uncertainty), None if that was missed."""
+        out: dict[str, tuple[float, float] | None] = {}
+        if self.marks is None:
+            return out
+        for name in self.marks.names:
+            if name in self._sights and not self.run.lost:
+                out[name] = self._ago(self._sights[name])
+            elif name in self._sights or name in self.marks.missed or self.lost:
+                out[name] = None
+        return out
 
 
 def watchable(state: Mapping[str, Any]) -> bool:
@@ -418,7 +619,7 @@ def learn(videos: Sequence[Path], boxes: Mapping[str, Sequence[int]], profile: d
         backgrounds[k] = bg
         data["boxes"][k] = {"box": list(box)}
         runs = [appearances([(t, float(np.abs(p.astype(np.int16) - bg).mean())) for t, p in zip(*s[k])]) for s in seen]
-        data["events"] += [{"box": k, **e} for e in common_marks(runs)]
+        data["events"] += [{"box": k, "name": f"{k}@{e['t']:.1f}", **e} for e in common_marks(runs)]
     data["events"].sort(key=lambda e: e["t"])
     return data, backgrounds
 

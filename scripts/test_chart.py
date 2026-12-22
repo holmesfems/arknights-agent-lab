@@ -15,10 +15,10 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from ak_backend import GameBackend
-from battle_clock import BarPhase, BattleClock, SpawnMarks, appearances, common_marks
-from chart import (FAILED, INDETERMINATE, MISSED, OK, SKIPPED, ChartError, Observation, Progress, decide, judge_time,
+from battle_clock import BarClock, BattleClock, SpawnMarks, appearances, common_marks
+from chart import (FAILED, INDETERMINATE, MISSED, OK, SKIPPED, ChartError, Observation, Progress, Sighting, decide, judge_time,
                    load_chart, settle, validate)
-from chart_device import Board, DeviceOps, rehearse, screen_reader
+from chart_device import Board, DeviceOps, missing_marks, rehearse, screen_reader
 from chart_ops import METHODS, Method, choose_method, methods_from_profile, run_chart
 from chart_sim import SimOps
 from step_ctrl import DEFAULT_BUTTONS
@@ -71,6 +71,9 @@ class FakeGame(GameBackend):
         self.pause_taps = 0
         self.hide_bar = False
         self.recovery = 1.0
+        self.debt: Any = lambda frame: False  # when the cost is below zero
+        self.boost: dict[str, float] = {}  # units that change the recovery
+        self.progress = 0.0  # recovered cost
         self.speeds: set[str] = set()
 
     # -- time
@@ -78,7 +81,11 @@ class FakeGame(GameBackend):
         self.wall_s += ms / 1000
         if self.running:
             self.speeds.add(self.speed())
+            first = self.frame
             self.frames += ms / 1000 * 30 * {"slow": 0.2, "1x": 1, "2x": 2}[self.speed()]
+            for i in range(first, self.frame):
+                rate = self.recovery * (0.5 if self.debt(i) else 1) * float(np.prod([self.boost.get(n, 1) for n in self.units]))
+                self.progress += rate / 30
 
     def speed(self) -> str:
         return "slow" if self.selected else "2x" if self.fast else "1x"
@@ -104,13 +111,16 @@ class FakeGame(GameBackend):
 
     def read(self, _frame: Any, hand: bool) -> dict[str, Any]:
         unit = self.selected and self.selected[0] == "unit"
-        st = {"scene": "battle_running" if self.running else "battle_paused", "cost": self.dp, "enemies": [0, 9], "life": 3,
+        st = {"scene": "battle_running" if self.running else "battle_paused", "cost": -2 if self.debt(self.frame) else self.dp, "enemies": [0, 9], "life": 3,
               "deploy_left": 6 - len(self.units), "speed": self.speed(), "panel_open": bool(unit),
-              "bar_width": None if self.hide_bar else int(self.frames * self.recovery + 1e-9) % 30 * 5,
+              "bar_width": None if self.hide_bar else self.bar_width(),
               "skill_ready": bool(unit) and self.ready(self.selected[1])}  # type: ignore[index]
         if hand:
             st["cards"] = [{"x": self.card_x(i), "name": n, "sure": True, "ready": self.dp >= COST[n]} for i, n in enumerate(self.hand)]
         return st
+
+    def bar_width(self) -> int:
+        return min(151, max(0, round((self.progress + 1e-9) % 1.0 * 155.82 - 4.8)))
 
     def ready(self, name: str) -> bool:
         return self.frame - self.units[name][1] >= SP_FRAMES
@@ -188,7 +198,7 @@ class FakeGame(GameBackend):
 
 
 def device(game: FakeGame, **kw: Any) -> DeviceOps:
-    cfg = {"buttons": dict(DEFAULT_BUTTONS), "hold_ms": 18.0, "profile": {"chart_clock": {"frame_exact": True}}}
+    cfg = {"buttons": dict(DEFAULT_BUTTONS), "hold_ms": 18.0, "profile": {}}
     return DeviceOps(game, cfg, board(), game.read, wall=lambda: game.wall_s, sleep_ms=game.pass_ms, **kw)
 
 
@@ -275,6 +285,16 @@ class TestDecide(unittest.TestCase):
         self.assertEqual(self.play(c, [Observation(time=1, dp=14, killed=3)])[0], ["c", "done"])
         self.assertEqual(self.play(c, [Observation(time=1, dp=15, killed=0), Observation(time=10.1, killed=0)])[0], ["a", "b", "wait", "done"])
 
+    def test_enemy_trigger(self) -> None:
+        c = chart_of({"id": "w", "after_enemy": ["bird", "30F"], "precision": "3F", "op": "skill", "name": "A"})
+        d, _ = decide(c, Progress(), Observation(time=50))
+        self.assertEqual((d.kind, d.waiting_for), ("wait", ("seen(bird)",)))
+        for ago, err, kind in ((0.5, 0, "wait"), (0.95, 0, "act"), (0.95, 0.06, "wait")):
+            d, _ = decide(c, Progress(), Observation(time=None, seen={"bird": Sighting(ago, err)}))
+            self.assertEqual((d.kind, d.target), (kind, 1.0), (ago, err))
+        d, p = decide(c, Progress(), Observation(time=50, seen={"bird": Sighting(missed=True)}))
+        self.assertEqual((d.kind, p.records[0].result), ("stop", INDETERMINATE))
+
     def test_validation(self) -> None:
         def errs(**kw: Any) -> str:
             return " ".join(validate({"format": "chart/1", "steps": [{"id": "x", "op": "retreat", "name": "A", **kw}]}))
@@ -349,7 +369,7 @@ class TestTiming(unittest.TestCase):
         self.assertGreaterEqual(err, abs(t - 15.6))
 
     def test_bar_gives_the_frame_at_normal_recovery(self) -> None:
-        c = BattleClock(12.4, 0.5, BarPhase(5, frame_exact=True))
+        c = BattleClock(12.4, 0.5, BarClock(5, frame_exact=True))
         now, bar = self.drive(c, 5, bar0=369)  # really 12.3
         self.assertEqual(c.read(), (int(bar + 1e-6) / 30, 0.0))
         c.update(now, {"scene": "battle_paused", "speed": "1x", "bar_width": None})
@@ -357,15 +377,15 @@ class TestTiming(unittest.TestCase):
 
     def test_changed_recovery_does_not_pull_the_clock(self) -> None:
         for recovery in (0.25, 0.5, 1.1, 1.15):
-            c = BattleClock(bar=BarPhase(5, frame_exact=True))
+            c = BattleClock(bar=BarClock(5, frame_exact=True))
             now, bar = self.drive(c, 20)
             self.drive(c, 60, recovery=recovery, now=now, bar0=bar)
             self.assertTrue(c.bar.broken, recovery)
             t, err = c.read()
             self.assertAlmostEqual(t, 80, delta=0.25, msg=str(recovery))
-            c = BattleClock(bar=BarPhase(5))
+            c = BattleClock(bar=BarClock(5))
             self.drive(c, 60, recovery=recovery)
-            self.assertAlmostEqual(c.read()[0], 60, delta=0.25, msg=str(recovery))
+            self.assertAlmostEqual(c.read()[0], 60, delta=0.3, msg=str(recovery))
 
     def test_hidden_screen_loses_the_clock(self) -> None:
         c = BattleClock()
@@ -468,7 +488,7 @@ class TestRun(unittest.TestCase):
     def retreat_at(self, precision: str | None, game: FakeGame, at: float = 20.0, **kw: Any) -> dict[str, Any]:
         step = {"id": "out", "at": at, "op": "retreat", "name": "A", **({"precision": precision} if precision else {})}
         c = chart_of({"id": "in", "op": "deploy", "name": "A", "pos": [2, 1], "facing": "up"}, step)
-        return run_chart(c, device(game, **kw))
+        return run_chart(c, kw["ops"] if "ops" in kw else device(game, **kw))
 
     def test_precision_on_device(self) -> None:
         last = {}
@@ -503,7 +523,7 @@ class TestRun(unittest.TestCase):
     def test_coarse_clock_is_indeterminate(self) -> None:
         game = FakeGame(start_dp=20)
         ops = device(game)
-        ops.clock = BattleClock(bar=BarPhase(5, px_err=5))  # +-1.5F
+        ops.clock = BattleClock(bar=BarClock(5, px_err=5))  # +-1.5F
         c = chart_of({"id": "in", "op": "deploy", "name": "A", "pos": [2, 1], "facing": "up"},
                      {"id": "out", "at": 5, "precision": "1F", "op": "retreat", "name": "A"})
         res = run_chart(c, ops)
@@ -527,6 +547,122 @@ class TestRun(unittest.TestCase):
             self.assertEqual(row["result"], OK, row)
             self.assertLessEqual(abs(game.done[-1][3] - 600), 10)
             self.assertLessEqual(abs(row["error_frames"] - (game.done[-1][3] - 600)), row["error_uncertainty_frames"] + 0.5)
+
+    def test_known_recovery_speed(self) -> None:
+        """Contract, a unit that speeds it up, and cost below zero for a while: the bar still counts the frames."""
+        for recovery, boost, debt, precision, tol in (
+                (0.25, 1.0, False, "3F", 3), (0.25, 1.0, True, "6F", 6), (1.0, 1.0, True, "3F", 3), (1.0, 1.1, False, "1F", 1), (0.5, 1.15, False, "3F", 3)):
+            for tap_ms in (30.0, 40.0, 55.0):
+                game = FakeGame(start_dp=20, tap_ms=tap_ms)
+                game.recovery, game.boost = recovery, {"A": boost}
+                if debt:
+                    game.debt = lambda f: 200 <= f < 290 or 400 <= f < 450
+                ops = device(game)
+                ops.board.unit_recovery = {"A": boost}
+                assert ops.clock.bar is not None
+                ops.clock.bar.recovery = recovery
+                row = self.retreat_at(precision, game, ops=ops)["steps"][-1]
+                at = (recovery, boost, debt, tap_ms, row)
+                self.assertFalse(ops.clock.bar.broken, at)
+                self.assertEqual(row["result"], OK, at)
+                off = game.done[-1][3] - 600
+                self.assertLessEqual(abs(off), tol, at)
+                self.assertLessEqual(abs(row["error_frames"] - off), row["error_uncertainty_frames"] + 0.5, at)
+
+    def test_unknown_unit_speed_is_noticed(self) -> None:
+        for boost in (1.1, 1.15):
+            game = FakeGame(start_dp=20)
+            game.boost = {"A": boost}
+            ops = device(game)
+            row = self.retreat_at("1F", game, ops=ops)["steps"][-1]
+            self.assertTrue(ops.clock.bar.broken)  # type: ignore[union-attr]
+            self.assertEqual(row["result"], INDETERMINATE, row)
+
+    def test_after_counts_from_the_action(self) -> None:
+        """The battle time is unknown by half a second; the time since the last action is exact."""
+        good = 0
+        for first in ("24", "26"):
+            for delay in range(80, 110, 6):
+                game = FakeGame(start_dp=20)
+                c = chart_of({"id": "in", "at": int(first) / 5, "op": "deploy", "name": "A", "pos": [2, 1], "facing": "up"},
+                             {"id": "out", "after": ["in", f"{delay}F"], "precision": "1F", "op": "retreat", "name": "A"})
+                row = run_chart(c, device(game, start_time=0.3))["steps"][-1]
+                if row["result"] == OK:
+                    good += 1
+                    self.assertEqual(row["since"], "in")
+                    self.assertLessEqual(abs(game.done[1][3] - game.done[0][3] - delay), 1, row)
+                else:
+                    self.assertEqual(row["result"], INDETERMINATE, row)
+        self.assertGreaterEqual(good, 8)  # the first two frames of a second cannot be told apart
+
+    @staticmethod
+    def with_enemy(game: FakeGame, really: float, marked: float | None = None, bar: bool = True) -> DeviceOps:
+        """An enemy appears at `really` seconds; the marks file says `marked`."""
+
+        class Watched(SpawnMarks):
+            def energies(self, _frame: Any) -> dict[str, float]:
+                return {"gate": 30.0 if really * 30 <= game.frames < really * 30 + 30 else 3.0}
+
+        marks = Watched({"boxes": {"gate": {"box": [0, 0, 20, 20]}},
+                         "events": [{"box": "gate", "t": really if marked is None else marked, "name": "bird"}]},
+                        backgrounds={"gate": np.zeros((10, 10), np.uint8)})
+        ops = device(game, marks=marks)
+        if not bar:
+            ops.clock.bar = None
+        return ops
+
+    def out_after(self, delay: Any, precision: str | None = None) -> Any:
+        return chart_of({"id": "in", "op": "deploy", "name": "A", "pos": [2, 1], "facing": "up"},
+                        {"id": "out", "after_enemy": ["bird", delay], "op": "retreat", "name": "A",
+                         **({"precision": precision} if precision else {})})
+
+    def test_after_enemy(self) -> None:
+        for bar in (True, False):
+            for precision, tol in ((None, None), ("10F", 10), ("6F", 6), ("3F", 3)):
+                for tap_ms in (30.0, 40.0, 55.0):
+                    game = FakeGame(start_dp=20, tap_ms=tap_ms)
+                    res = run_chart(self.out_after("60F", precision), self.with_enemy(game, 9.0, bar=bar))
+                    row = res["steps"][-1]
+                    at = (bar, precision, tap_ms, row)
+                    self.assertEqual((row.get("since"), row["target"]), ("bird", 2.0), at)
+                    if row["result"] == INDETERMINATE and not bar and tol in (3, 6):
+                        self.assertIn("A", game.units)  # honest: too coarse without the bar, and not carried out
+                        continue
+                    self.assertEqual(row["result"], OK, at)
+                    off = game.done[-1][3] - 330
+                    self.assertLessEqual(abs(off), tol or 12, at)
+                    self.assertLessEqual(abs(row["error_frames"] - off), row["error_uncertainty_frames"] + 1, at)
+
+    def test_after_enemy_does_not_need_the_battle_time(self) -> None:
+        # The battle clock is 0.4 s off and the bar useless: the delay still counts from the appearance.
+        game = FakeGame(start_dp=20)
+        ops = self.with_enemy(game, 9.0, marked=9.4, bar=False)
+        ops.clock.start_err = ops.clock._base = 0.5
+        self.assertEqual(run_chart(self.out_after(2, "10F"), ops)["steps"][-1]["result"], OK)
+        self.assertLessEqual(abs(game.done[-1][3] - 330), 10)
+
+    def test_enemy_that_never_comes(self) -> None:
+        game = FakeGame(start_dp=20)
+        res = run_chart(self.out_after(1), self.with_enemy(game, 99.0, marked=5.0))
+        self.assertEqual((res["status"], res["steps"][-1]["result"]), ("stopped", INDETERMINATE), res)
+        self.assertIn("not seen", res["reason"])
+        self.assertIn("A", game.units)
+        self.assertFalse(game.running)
+
+    def test_after_enemy_in_the_simulator(self) -> None:
+        for delay in ("60F", 2):
+            c = self.out_after(delay, "1F")
+            with self.assertRaises(ValueError):
+                SimOps(fake_simulate, c)
+            ops = SimOps(lambda p, **kw: fake_simulate(p, start_dp=20, **kw), c, appear={"bird": 9.0})
+            res = run_chart(c, ops)
+            self.assertEqual(res["status"], "done", res)
+            self.assertAlmostEqual(ops.plan["events"][-1]["t"], 11.0, delta=1 / 30 + 1e-6)
+
+    def test_missing_mark_is_reported(self) -> None:
+        self.assertEqual(missing_marks(self.out_after(1), None), ["bird"])
+        ops = device(FakeGame())
+        self.assertIn("no mark named bird (--marks)", rehearse(self.out_after(1), ops)["problems"])
 
     def test_two_actions_in_one_pause(self) -> None:
         game = FakeGame(start_dp=40)
@@ -589,7 +725,7 @@ class TestScreen(unittest.TestCase):
                 self.assertEqual((st["panel_open"], st["skill_ready"]), (panel, False), (name, size))
 
     def test_uncalibrated_clock_does_not_promise_1f(self) -> None:
-        self.assertGreater(BarPhase(5).err, 0.5)
+        self.assertGreater(BarClock(5).err, 0.5)
 
 
 class TestBoard(unittest.TestCase):

@@ -17,221 +17,259 @@
  "events": [
   {
    "box": "gate",
+   "name": "gate@3.6",
    "t": 3.57,
    "use": true,
    "err": 0.117
   },
   {
    "box": "gate",
+   "name": "gate@14.3",
    "t": 14.277,
    "use": false
   },
   {
    "box": "gate",
+   "name": "gate@23.2",
    "t": 23.239,
    "use": true,
    "err": 0.065
   },
   {
    "box": "gate",
+   "name": "gate@26.4",
    "t": 26.436,
    "use": true,
    "err": 0.094
   },
   {
    "box": "gate",
+   "name": "gate@30.4",
    "t": 30.436,
    "use": true,
    "err": 0.044
   },
   {
    "box": "gate",
+   "name": "gate@34.2",
    "t": 34.17,
    "use": true,
    "err": 0.095
   },
   {
    "box": "gate",
+   "name": "gate@41.2",
    "t": 41.21,
    "use": true,
    "err": 0.099
   },
   {
    "box": "gate",
+   "name": "gate@42.4",
    "t": 42.41,
    "use": true,
    "err": 0.1
   },
   {
    "box": "gate",
+   "name": "gate@43.6",
    "t": 43.557,
    "use": true,
    "err": 0.101
   },
   {
    "box": "gate",
+   "name": "gate@44.8",
    "t": 44.768,
    "use": true,
    "err": 0.106
   },
   {
    "box": "gate",
+   "name": "gate@46.0",
    "t": 45.977,
    "use": true,
    "err": 0.098
   },
   {
    "box": "gate",
+   "name": "gate@47.2",
    "t": 47.165,
    "use": true,
    "err": 0.119
   },
   {
    "box": "gate",
+   "name": "gate@48.4",
    "t": 48.365,
    "use": true,
    "err": 0.103
   },
   {
    "box": "gate",
+   "name": "gate@53.5",
    "t": 53.481,
    "use": true,
    "err": 0.121
   },
   {
    "box": "gate",
+   "name": "gate@60.1",
    "t": 60.125,
    "use": false
   },
   {
    "box": "gate",
+   "name": "gate@67.3",
    "t": 67.33,
    "use": true,
    "err": 0.166
   },
   {
    "box": "gate",
+   "name": "gate@70.6",
    "t": 70.569,
    "use": true,
    "err": 0.145
   },
   {
    "box": "gate",
+   "name": "gate@75.6",
    "t": 75.599,
    "use": true,
    "err": 0.145
   },
   {
    "box": "gate",
+   "name": "gate@94.6",
    "t": 94.64,
    "use": true,
    "err": 0.17
   },
   {
    "box": "gate",
+   "name": "gate@102.9",
    "t": 102.851,
    "use": true,
    "err": 0.162
   },
   {
    "box": "gate",
+   "name": "gate@110.6",
    "t": 110.59,
    "use": true,
    "err": 0.154
   },
   {
    "box": "gate",
+   "name": "gate@111.5",
    "t": 111.48,
    "use": true,
    "err": 0.106
   },
   {
    "box": "gate",
+   "name": "gate@129.2",
    "t": 129.237,
    "use": true,
    "err": 0.135
   },
   {
    "box": "gate",
+   "name": "gate@139.5",
    "t": 139.51,
    "use": true,
    "err": 0.204
   },
   {
    "box": "gate",
+   "name": "gate@146.6",
    "t": 146.59,
    "use": true,
    "err": 0.142
   },
   {
    "box": "gate",
+   "name": "gate@150.6",
    "t": 150.636,
    "use": false
   },
   {
    "box": "gate",
+   "name": "gate@162.7",
    "t": 162.684,
    "use": true,
    "err": 0.184
   },
   {
    "box": "gate",
+   "name": "gate@167.6",
    "t": 167.631,
    "use": false
   },
   {
    "box": "gate",
+   "name": "gate@176.1",
    "t": 176.111,
    "use": true,
    "err": 0.225
   },
   {
    "box": "gate",
+   "name": "gate@181.7",
    "t": 181.732,
    "use": true,
    "err": 0.244
   },
   {
    "box": "gate",
+   "name": "gate@190.6",
    "t": 190.614,
    "use": true,
    "err": 0.225
   },
   {
    "box": "gate",
+   "name": "gate@208.2",
    "t": 208.18,
    "use": true,
    "err": 0.2
   },
   {
    "box": "gate",
+   "name": "gate@227.3",
    "t": 227.288,
    "use": false
   },
   {
    "box": "gate",
+   "name": "gate@230.5",
    "t": 230.536,
    "use": false
   },
   {
    "box": "gate",
+   "name": "gate@243.6",
    "t": 243.637,
    "use": true,
    "err": 0.196
   },
   {
    "box": "gate",
+   "name": "gate@270.7",
    "t": 270.715,
    "use": true,
    "err": 0.202
   },
   {
    "box": "gate",
+   "name": "gate@306.6",
    "t": 306.636,
    "use": false
   },
   {
    "box": "gate",
+   "name": "gate@350.7",
    "t": 350.706,
    "use": false
   }

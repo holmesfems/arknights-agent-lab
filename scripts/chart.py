@@ -17,10 +17,11 @@ device, no wall clock, no sleeping. The same observations always give the same a
   }
 
 Steps run in order; each one waits for its trigger:
-  at         battle time in seconds           after      ["step id", seconds] since that step was done
+  at         battle time in seconds           after      ["step id", delay] since that step was done
+  after_enemy  ["mark name", delay] since that enemy was seen appearing (delays: seconds or "42F")
   when       conditions that must all hold    by         give up waiting after this battle time
   if         judged once, when the trigger fires; false = pass this step over (a tactical skip)
-  precision  "NF": act within N game frames (30 per second) of at/after
+  precision  "NF": act within N game frames (30 per second) of at/after/after_enemy
 Where to go (forward only): "next" | "stop" | {"goto": "step id"}
   else (when `if` is false, default next), on_late (when `by` passed, default stop),
   on_fail (the operation failed or missed its precision, default stop)
@@ -34,7 +35,7 @@ A condition on a value that could not be read is unknown: neither true nor false
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from typing import Any, Iterable, Mapping
 
 FORMAT = "chart/1"
@@ -48,7 +49,9 @@ OPS: dict[str, tuple[set[str], set[str]]] = {  # op -> (required, optional) fiel
     "retreat": ({"name"}, {"pos"}),
     "wait": (set(), set()),
 }
-COMMON = {"id", "op", "at", "after", "when", "if", "else", "by", "on_late", "on_fail", "precision", "note"}
+COMMON = {"id", "op", "at", "after", "after_enemy", "when", "if", "else", "by", "on_late", "on_fail", "precision", "note"}
+
+TRIGGERS = {"at", "after", "after_enemy"}
 
 # Results of a step. Only OK counts as done; SKIPPED is a decision, the others are failures.
 OK, SKIPPED, LATE = "ok", "skipped", "late"
@@ -79,6 +82,15 @@ class ChartError(ValueError):
 
 
 @dataclass(frozen=True)
+class Sighting:
+    """An enemy that was seen appearing `ago` battle seconds ago (+- err), or that can no longer be seen."""
+
+    ago: float = 0.0
+    err: float = 0.0
+    missed: bool = False
+
+
+@dataclass(frozen=True)
 class Observation:
     """What is known about the battle at one moment. None = could not be read."""
 
@@ -91,6 +103,8 @@ class Observation:
     ready: Mapping[str, bool] = field(default_factory=dict)  # skill readiness, where known
     field_units: frozenset[str] | None = None
     in_battle: bool = True
+    seen: Mapping[str, Sighting] = field(default_factory=dict)  # by mark name; absent = not yet
+    done: Mapping[str, Sighting] = field(default_factory=dict)  # by step id: time since it was done, where known
 
 
 @dataclass(frozen=True)
@@ -146,6 +160,15 @@ def parse_precision(text: Any) -> int:
     return int(m.group(1))
 
 
+def parse_delay(value: Any) -> float:
+    """Seconds, or game frames as "42F"."""
+    if isinstance(value, str) and re.fullmatch(r"\d+F", value):
+        return int(value[:-1]) / FPS
+    if not _is_num(value):
+        raise ValueError(f'a delay is seconds or "42F", not {value!r}')
+    return float(value)
+
+
 def _is_num(v: Any) -> bool:
     return isinstance(v, (int, float)) and not isinstance(v, bool) and 0 <= v < float("inf")
 
@@ -192,16 +215,23 @@ def validate(data: dict[str, Any]) -> list[str]:
             errs.append(f"{where}: pos must be [column, row]")
         if "facing" in s and s["facing"] not in FACINGS:
             errs.append(f"{where}: facing must be one of {list(FACINGS)}")
-        if "at" in s and "after" in s:
-            errs.append(f"{where}: give at or after, not both")
+        if len(TRIGGERS & s.keys()) > 1:
+            errs.append(f"{where}: give only one of at, after and after_enemy")
         for key in ("at", "by"):
             if key in s and not _is_num(s[key]):
                 errs.append(f"{where}: {key} must be battle seconds")
-        if "after" in s:
-            a = s["after"]
-            if not (isinstance(a, list) and len(a) == 2 and _is_num(a[1])):
-                errs.append(f'{where}: after must be ["step id", seconds]')
-            elif order.get(a[0], len(steps)) >= i:
+        for key in ("after", "after_enemy"):
+            if key not in s:
+                continue
+            a = s[key]
+            try:
+                if not (isinstance(a, list) and len(a) == 2 and isinstance(a[0], str) and a[0]):
+                    raise ValueError("needs a name and a delay")
+                parse_delay(a[1])
+            except ValueError as e:
+                errs.append(f'{where}: {key} must be ["{"step id" if key == "after" else "mark name"}", seconds or "42F"] ({e})')
+                continue
+            if key == "after" and order.get(a[0], len(steps)) >= i:
                 errs.append(f"{where}: after must name an earlier step, not {a[0]!r}")
         if "precision" in s:
             try:
@@ -210,8 +240,8 @@ def validate(data: dict[str, Any]) -> list[str]:
                 errs.append(f"{where}: {e}")
             if op == "wait":
                 errs.append(f"{where}: precision needs an operation")
-            if "at" not in s and "after" not in s:
-                errs.append(f"{where}: precision needs at or after")
+            if not TRIGGERS & s.keys():
+                errs.append(f"{where}: precision needs at, after or after_enemy")
         for key in ("when", "if"):
             conds = s.get(key, [])
             if not isinstance(conds, list):
@@ -288,16 +318,37 @@ def _leave(chart: Chart, progress: Progress, record: Record, to: Any) -> Progres
     return Progress(index=progress.index if stopped else index, records=progress.records + (record,), stopped=stopped)
 
 
-def _target(step: Mapping[str, Any], progress: Progress) -> tuple[float | None, str | None]:
-    """(battle second to act at, problem)."""
+def timing(step: Mapping[str, Any], obs: Observation) -> Observation:
+    """The observation with the clock this step is timed by: the battle time, or the time since its enemy appeared
+    or since the step it follows."""
+    if "after" in step and step["after"][0] in obs.done:
+        d = obs.done[step["after"][0]]
+        return replace(obs, time=d.ago, time_err=d.err)
+    if "after_enemy" not in step:
+        return obs
+    s = obs.seen.get(step["after_enemy"][0])
+    return replace(obs, time=None, time_err=0.0) if s is None or s.missed else replace(obs, time=s.ago, time_err=s.err)
+
+
+def enemies(chart: Chart) -> list[str]:
+    """Mark names the chart needs."""
+    return sorted({s["after_enemy"][0] for s in chart.steps if "after_enemy" in s})
+
+
+def _target(step: Mapping[str, Any], progress: Progress, obs: Observation) -> tuple[float | None, str | None]:
+    """(when to act, in the time of timing(); problem)."""
     if "at" in step:
         return float(step["at"]), None
     if "after" in step:
         ref, delay = step["after"]
+        if ref in obs.done:
+            return parse_delay(delay), None
         rec = progress.result_of(ref)
         if rec is None or rec.result != OK or rec.time is None:
             return None, f"after: step {ref!r} was not done at a known time"
-        return rec.time + float(delay), None
+        return rec.time + parse_delay(delay), None
+    if "after_enemy" in step:
+        return parse_delay(step["after_enemy"][1]), None
     return None, None
 
 
@@ -316,7 +367,7 @@ def decide(chart: Chart, progress: Progress, obs: Observation) -> tuple[Decision
         if not obs.in_battle:
             return Decision("stop", step, reason=f"{step['id']}: the battle ended"), progress
 
-        target, problem = _target(step, progress)
+        target, problem = _target(step, progress, obs)
         if problem:
             rec = Record(step["id"], FAILED, obs.time, problem)
             progress = _leave(chart, progress, rec, step.get("on_fail", "stop"))
@@ -329,10 +380,19 @@ def decide(chart: Chart, progress: Progress, obs: Observation) -> tuple[Decision
 
         waiting: list[str] = []
         due: bool | None = True
+        now = timing(step, obs)
+        if "after_enemy" in step and now.time is None:
+            enemy = step["after_enemy"][0]
+            if enemy in obs.seen:
+                rec = Record(step["id"], INDETERMINATE, obs.time, f"{enemy} was not seen appearing")
+                progress = _leave(chart, progress, rec, step.get("on_fail", "stop"))
+                continue
+            target, due = None, None
+            waiting.append(f"seen({enemy})")
         if target is not None:
             # With a tolerance the window opens early, but only once the time is surely inside it.
-            opens = target if tol is None else target - tol / FPS + obs.time_err
-            due = None if obs.time is None else obs.time >= opens - EPS
+            opens = target if tol is None else target - tol / FPS + now.time_err
+            due = None if now.time is None else now.time >= opens - EPS
             if not due:
                 waiting.append(f"time>={target:g}")
         when = {c: evaluate(c, obs, progress) for c in step.get("when", [])}
