@@ -718,7 +718,7 @@ class FakeScenes(Scenes):
     """Knows the game's frame; `zero` is the frame of the moment, templates cover first..last."""
 
     def __init__(self, game: FakeGame, zero: int, first: int = -12, last: int = 3, select: Any = None) -> None:
-        super().__init__({"s": Scene([0, 0, 2, 2], first, 1.0, np.zeros((last - first + 1, 2, 2)), select)})
+        super().__init__({"s": Scene([0, 0, 2, 2], first, [1.0] * (last - first + 1), np.zeros((last - first + 1, 2, 2)), select)})
         self.game, self.zero = game, zero
         self.blind: Any = lambda n: False
         self.lie: dict[int, int] = {}
@@ -886,6 +886,13 @@ class TestScreen(unittest.TestCase):
                 st = read(cv2.resize(bgr, size, interpolation=cv2.INTER_AREA)[:, :, ::-1].copy(), False)
                 self.assertAlmostEqual(st["bar_width"], width, delta=2, msg=(name, size))
                 self.assertEqual((st["panel_open"], st["skill_ready"]), (panel, False), (name, size))
+
+    def test_ready_plate_is_found(self) -> None:
+        cfg = {"profile": json.loads((SAMPLE.parents[2] / "knowledge/profiles/mumu-cn.json").read_text(encoding="utf-8"))}
+        st = screen_reader(cfg, None)(read_image(SAMPLE.parent / "state" / "ready_bd1.jpg")[:, :, ::-1].copy(), False)
+        self.assertTrue(st["panel_open"] and st["skill_ready"])
+        self.assertAlmostEqual(st["skill_btn"][0] * 1600, 1088, delta=12)
+        self.assertAlmostEqual(st["skill_btn"][1] * 900, 512, delta=12)
 
     def test_uncalibrated_clock_does_not_promise_1f(self) -> None:
         self.assertGreater(BarClock(5).err, 0.5)

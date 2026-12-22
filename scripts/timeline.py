@@ -310,7 +310,7 @@ def main() -> int:
     p_play.add_argument("--scenes", help="Chart only: templates for after_match (scene_match.py build)")
     p_play.add_argument("--record-scene", metavar="DIR",
                         help="Chart only: play up to the first after_match step whose scene is not in --scenes, record its moment in small steps and stop")
-    p_play.add_argument("--record-steps", type=int, default=260, help="Small steps to record, about 10 per game frame (default 260)")
+    p_play.add_argument("--record-steps", type=int, default=130, help="Small steps to record, 5 per game frame (default 130)")
     p_play.add_argument("--time", type=float, default=0.0,
                         help="Chart only: battle seconds already passed, to within half a second (default 0)")
     p_play.add_argument("--cruise", choices=["normal", "fast"], default="normal",
