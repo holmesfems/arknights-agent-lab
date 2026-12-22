@@ -1,0 +1,13 @@
+{
+  "format": "chart/1",
+  "stage": "SAMPLE",
+  "note": "Deploy -> skill -> retreat with a DP branch: B goes down only if 15 DP are there at 6 s.",
+  "squad": {"A": {"skill": 1}, "B": {"skill": 1}},
+  "steps": [
+    {"id": "a_in", "when": ["dp>=10"], "op": "deploy", "name": "A", "pos": [2, 1], "facing": "right"},
+    {"id": "b_in", "at": 6, "if": ["dp>=15"], "op": "deploy", "name": "B", "pos": [3, 2], "facing": "down"},
+    {"id": "a_skill", "when": ["ready(A)"], "by": 40, "op": "skill", "name": "A"},
+    {"id": "a_out", "at": 20.2, "precision": "1F", "op": "retreat", "name": "A"},
+    {"id": "b_out", "if": ["done(b_in)"], "after": ["a_out", 1.5], "op": "retreat", "name": "B"}
+  ]
+}

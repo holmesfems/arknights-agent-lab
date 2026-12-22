@@ -4,6 +4,9 @@ The agent writes the plan (when / who / where / direction / skill) as JSON; this
 it with the cost-bar clock (step_ctrl.wait-until) and stops as soon as the battle departs from
 the plan, returning the state as numbers so the agent only has to think at that point.
 
+Two file formats are accepted. New plans should be charts ("format": "chart/1", see chart.py): tactics
+only, playable on the device and in a simulator. The pixel-based format below keeps working.
+
 Timeline file (JSON):
   {
     "stage": "CF-8",
@@ -29,7 +32,8 @@ Usage:
   python scripts/timeline.py --profile knowledge/profiles/mumu-cn.json play knowledge/stages/cf-8.timeline.json
   python scripts/timeline.py --profile knowledge/profiles/mumu-cn.json play plan.json --dry-run
   python scripts/timeline.py check plan.json
-Exit code: 0 = all events played, 2 = stopped on a deviation (see "deviation"), 1 = error.
+  python scripts/timeline.py --profile P.json play chart.json --board board.json --roster roster.json
+Exit code: 0 = all events played, 2 = stopped on a deviation (see "deviation" / "reason"), 1 = error.
 """
 
 from __future__ import annotations
@@ -42,6 +46,7 @@ from typing import Any, Callable
 
 from ak_backend import GameBackend, open_backend
 from ak_window import precise_sleep_ms
+from chart import is_chart, validate as validate_chart
 from state_detect import detect_state
 from step_ctrl import (
     ObsOptions,
@@ -259,7 +264,26 @@ class Player:
         return out
 
 
+def play_chart(data: dict[str, Any], args: argparse.Namespace) -> dict[str, Any]:
+    from chart import load_chart
+    from chart_device import Board, DeviceOps, rehearse, screen_reader
+    from chart_ops import methods_from_profile, run_chart
+    from squad_roster import Roster
+
+    chart = load_chart(data)
+    cfg = resolve_config(argparse.Namespace(profile=args.profile))
+    board = Board(json.loads(Path(args.board).read_text(encoding="utf-8")))
+    reader = screen_reader(cfg, Roster.load(args.roster))
+    methods = methods_from_profile(cfg["profile"])
+    with open_backend(cfg) as be:
+        ops = DeviceOps(be, cfg, board, reader, start_time=args.time)
+        if args.dry_run:
+            return rehearse(chart, ops)
+        return run_chart(chart, ops, methods, cruise=args.cruise, timeout_s=args.event_timeout_ms / 1000.0)
+
+
 def main() -> int:
+    sys.stdout.reconfigure(encoding="utf-8")  # names are Japanese / Chinese; the Windows console default is cp932
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--profile", help="Profile JSON")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -269,13 +293,28 @@ def main() -> int:
     p_play.add_argument("timeline")
     p_play.add_argument("--dry-run", action="store_true", help="Read the screen and check cards/expectations, never click")
     p_play.add_argument("--event-timeout-ms", type=float, default=60000.0)
+    p_play.add_argument("--board", help="Chart only: tile calibration of the stage (see chart_device.py)")
+    p_play.add_argument("--roster", help="Chart only: roster.json from squad_roster.py read")
+    p_play.add_argument("--time", type=float, default=0.0,
+                        help="Chart only: battle seconds already passed, to within half a second (default 0)")
+    p_play.add_argument("--cruise", choices=["normal", "fast"], default="normal",
+                        help="Chart only: speed of waits without a precision")
     args = ap.parse_args()
 
     tl = json.loads(Path(args.timeline).read_text(encoding="utf-8"))
-    errs = validate(tl)
+    new = is_chart(tl)
+    errs = validate_chart(tl) if new else validate(tl)
     if args.cmd == "check" or errs:
-        print(json.dumps({"ok": not errs, "errors": errs, "events": len(tl.get("events") or [])}, ensure_ascii=False, indent=2))
+        print(json.dumps({"ok": not errs, "errors": errs, "format": "chart/1" if new else "timeline",
+                          "events": len(tl.get("steps" if new else "events") or [])}, ensure_ascii=False, indent=2))
         return 1 if errs else 0
+
+    if new:
+        if not (args.board and args.roster):
+            ap.error("a chart needs --board and --roster")
+        res = play_chart(tl, args)
+        print(json.dumps(res, ensure_ascii=False, indent=2))
+        return {"done": 0, "stopped": 2, "dry_run": 2 if res.get("problems") else 0}[res["status"]]
 
     cfg = resolve_config(argparse.Namespace(profile=args.profile))
     with open_backend(cfg) as be:
