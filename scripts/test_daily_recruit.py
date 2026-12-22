@@ -118,7 +118,9 @@ class FakeRecruit:
         self.tags: list[str | None] = []
         self.sel = [False] * 5
         self.hour = 1
+        self.minute = 0
         self.ignore_hour_taps = 0
+        self.ignore_hour_up_taps = 0
         self.splash_taps = 0
         self.started: list[dict] = []
         self.hired = 0
@@ -196,9 +198,14 @@ class FakeRecruit:
                     self.sel[k] = not self.sel[k]
                     return
             if near(xy, TAP["hour_up"]):
-                self.hour += 1
+                if self.ignore_hour_up_taps:
+                    self.ignore_hour_up_taps -= 1
+                    return
+                self.hour = 1 if self.hour == 9 else self.hour + 1
             elif near(xy, TAP["minute_down"]):
-                self.minute = 50
+                self.minute = (self.minute - 10) % 60
+            elif near(xy, TAP["minute_up"]):
+                self.minute = (self.minute + 10) % 60
             elif near(xy, TAP["hour_down"]):
                 if self.ignore_hour_taps:
                     self.ignore_hour_taps -= 1
@@ -358,23 +365,37 @@ class TestFlowJP(unittest.TestCase):
             self.assertIsNone(drm.choose(query_options(["ロボット"], JP), JP))
 
     def test_pickup_time(self):
-        for minute in ("50", "00"):
-            g = FakeRecruit(["start", "running", "running", "running"],
-                            [["近距離", "COST回復", "医療タイプ", "遠距離", "治療"]], assets=JP_ASSETS)
-            runner = make(g, combos=None, region=JP)
-            runner.ocr.read = lambda images: ["03", minute] * 2
-            with patch("recruit_api.query_tags", return_value={"reply": "遠距離 ->★1,2,3,4,5\nGALLUS²(他★1が3人)\n"}):
-                res = runner.run()
-            self.assertEqual(g.refresh_left, 3)
-            self.assertEqual((g.hour, g.minute), (3, 50))
-            if minute == "50":
-                self.assertEqual(res.status, "ok", res.reason)
-                self.assertEqual(res.slots[0].duration, "03:50")
-                self.assertEqual(res.slots[0].pickup, "GALLUS²")
-                self.assertEqual(g.started, [{"slot": 1, "hour": 3, "tags": ["遠距離"]}])
-            else:
-                self.assertEqual(res.status, "needs_attention")
-                self.assertEqual(g.started, [])
+        # dropped: hour_up taps the game swallows (seen live: 01 -> 02 -> 02).
+        # ocr: None reads the fake clock at every scale; "drop" loses the hour at
+        # the first scale (seen live); a fixed list is returned as is.
+        for dropped, ocr, ok in ((0, None, True), (1, None, True), (3, None, True), (1, "drop", True),
+                                 (0, ["03 : 00 : 00"] * 3, False), (0, ["0? : 50 : 00"] * 3, False),
+                                 (0, ["03 : 50 : 00", "08 : 50 : 00", "03 : 50 : 00"], False)):
+            with self.subTest(dropped=dropped, ocr=ocr):
+                g = FakeRecruit(["start", "running", "running", "running"],
+                                [["近距離", "COST回復", "医療タイプ", "遠距離", "治療"]], assets=JP_ASSETS)
+                g.ignore_hour_up_taps = dropped
+                runner = make(g, combos=None, region=JP)
+                clock = lambda: f"{g.hour:02d} : {g.minute:02d} : 00"  # noqa: E731
+                if ocr is None:
+                    runner.ocr.read = lambda images: [clock()] * len(images)
+                elif ocr == "drop":
+                    runner.ocr.read = lambda images: [f": {g.minute:02d} : 00"] + [clock()] * (len(images) - 1)
+                else:
+                    runner.ocr.read = lambda images, ocr=ocr: list(ocr)
+                with patch("recruit_api.query_tags", return_value={"reply": "遠距離 ->★1,2,3,4,5\nGALLUS²(他★1が3人)\n"}):
+                    res = runner.run()
+                self.assertEqual(g.refresh_left, 3)
+                self.assertEqual(g.unknown_taps, [])
+                if ok:
+                    self.assertEqual(res.status, "ok", res.reason)
+                    self.assertEqual((g.hour, g.minute), (3, 50))
+                    self.assertEqual(res.slots[0].duration, "03:50")
+                    self.assertEqual(res.slots[0].pickup, "GALLUS²")
+                    self.assertEqual(g.started, [{"slot": 1, "hour": 3, "tags": ["遠距離"]}])
+                else:
+                    self.assertEqual(res.status, "needs_attention")
+                    self.assertEqual(g.started, [])
 
     def test_hire_and_start(self) -> None:
         g = FakeRecruit(["hire", "running", "running", "running"],
