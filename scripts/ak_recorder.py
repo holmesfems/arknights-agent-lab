@@ -32,7 +32,7 @@ import numpy as np
 
 from ak_backend import crop_relative, open_backend
 from ak_window import load_profile
-from cost_bar import DEFAULT_BAR_BOX_REL, measure_cost_bar_array
+from cost_bar import DEFAULT_BAR_BOX_REL, DEFAULT_BAR_THRESHOLD, measure_cost_bar_array
 
 
 def record_loop(
@@ -46,6 +46,7 @@ def record_loop(
     track_cost_bar: bool = False,
     bar_box_rel: list[float] = DEFAULT_BAR_BOX_REL,
     queue_size: int = 120,
+    bar_threshold: int = DEFAULT_BAR_THRESHOLD,
 ) -> dict[str, Any]:
     """Record frames from capture_fn into an MP4 file using a dedicated writer thread."""
     out = Path(out_path)
@@ -86,7 +87,7 @@ def record_loop(
                 idx, ts, rgb = item
                 bar_w = -1
                 if track_cost_bar:
-                    m = measure_cost_bar_array(crop_relative(rgb, bar_box_rel))
+                    m = measure_cost_bar_array(crop_relative(rgb, bar_box_rel), threshold=bar_threshold)
                     if m:
                         bar_w = m["width"]
                 bgr = cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR)
@@ -240,6 +241,7 @@ def main() -> None:
             scale=args.scale,
             track_cost_bar=args.track_cost_bar,
             bar_box_rel=bar_box_rel,
+            bar_threshold=int(prof.get("cost_bar_threshold", DEFAULT_BAR_THRESHOLD)),
         )
         print(json.dumps(summary, ensure_ascii=False, indent=2))
 

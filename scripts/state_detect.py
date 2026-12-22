@@ -369,19 +369,13 @@ def main() -> None:
 
     if args.images == ["live"]:
         from ak_window import load_profile
-        from cost_bar import DEFAULT_BAR_BOX_REL, DEFAULT_PX_PER_TICK, read_cost_bar_from_frame
-        from step_ctrl import resolve_config
+        from step_ctrl import read_bar, resolve_config
         from ak_backend import open_backend
 
         cfg = resolve_config(argparse.Namespace(profile=args.profile))
         with open_backend(cfg) as be:
             arr = be.capture_full()
-        bar = read_cost_bar_from_frame(
-            arr,
-            bar_box_rel=prof.get("cost_bar_box_rel", DEFAULT_BAR_BOX_REL),
-            px_per_tick=float(prof.get("px_per_tick", DEFAULT_PX_PER_TICK)),
-            bar_px_at_phase0=float(prof.get("bar_px_at_phase0", 0.0)),
-        )
+        bar = read_bar(arr, cfg)
         results["live"] = with_names(detect_state(arr, prof, cost_bar=bar, with_cards=not args.no_cards), arr)
     else:
         for p in args.images:
