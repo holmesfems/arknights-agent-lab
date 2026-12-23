@@ -1,0 +1,126 @@
+﻿run,stage,id,observed_jst,plan,scene,speed,dp,k,total,life,free,check
+R06,安全点検（緊急）,24,15:23:24.333,pause,battle_paused,1x,17,0,22,4,6,
+R06,安全点検（緊急）,25,15:23:32.055,speed 2+cost>=23+card,battle_paused,slow,23,0,22,4,6,
+R06,安全点検（緊急）,26,15:23:39.941,put+cost>=8+card+put+cost>=13+card,battle_paused,2x,23,0,22,4,6,review
+R06,安全点検（緊急）,27,15:23:59.383,card+put+cost>=8+card+put+cost>=13+card,battle_paused,slow,13,0,22,4,4,
+R06,安全点検（緊急）,28,15:24:14.041,put+play,battle_paused,2x,19,1,22,4,3,
+R06,安全点検（緊急）,29,15:24:49.986,enemies>=10,battle_paused,2x,92,9,22,4,4,timeout
+R06,安全点検（緊急）,30,15:24:56.572,play,battle_paused,2x,93,10,22,3,4,life 4->3
+R06,安全点検（緊急）,31,15:25:01.761,play+card,battle_paused,2x,94,11,22,2,4,life 3->2
+R06,安全点検（緊急）,32,15:25:11.279,play+card,battle_paused,2x,99,13,22,1,5,life 2->1
+R06,安全点検（緊急）,33,15:25:17.366,run+end,other,,,,,,,pause check
+R07,氷河期,48,15:28:17.607,pause,battle_paused,1x,12,0,31,6,6,
+R07,氷河期,49,15:28:30.508,speed 2+cost>=23+card,battle_paused,slow,23,0,31,6,6,
+R07,氷河期,50,15:28:42.438,put+cost>=8+card,battle_paused,slow,8,1,31,6,5,
+R07,氷河期,51,15:29:16.371,put+cost>=13+card+put+enemies>=10,battle_paused,2x,40,10,31,6,3,
+R07,氷河期,52,15:29:39.619,run+end,battle_paused,2x,82,21,31,6,4,slots 3->4
+R07,氷河期,53,15:30:23.544,run+end,other,,,,,,,
+R07,見守りの河水,123,15:41:07.272,pause,battle_paused,1x,11,0,39,6,6,
+R07,見守りの河水,124,15:41:17.996,card,battle_paused,slow,11,0,39,6,6,
+R07,見守りの河水,125,15:41:26.360,put+speed 2+cost>=26+card,battle_paused,1x,11,0,39,6,6,review
+R07,見守りの河水,126,15:41:44.626,card+put+speed 2+cost>=26+card,battle_paused,slow,26,0,39,6,5,
+R07,見守りの河水,127,15:41:52.819,put+cost>=16,battle_paused,2x,1,2,39,5,4,life 6->5
+R07,見守りの河水,128,15:42:04.170,cost>=16+card,battle_paused,slow,17,6,39,5,4,
+R07,見守りの河水,129,15:42:18.201,put+cost>=14+card,battle_paused,slow,14,7,39,5,3,
+R07,見守りの河水,130,15:42:31.765,put+play,battle_paused,2x,25,8,39,5,2,
+R07,見守りの河水,131,15:42:38.869,card,battle_paused,slow,25,8,39,5,2,
+R07,見守りの河水,132,15:42:46.344,put+enemies>=15,battle_paused,2x,25,8,39,5,2,review
+R07,見守りの河水,133,15:43:22.046,card+put+enemies>=15,battle_paused,2x,99,15,39,5,2,
+R07,見守りの河水,134,15:43:37.713,play+unit,battle_paused,slow,99,15,39,5,2,
+R07,見守りの河水,135,15:43:51.631,skill+play,battle_paused,2x,99,17,39,5,2,
+R07,見守りの河水,136,15:44:03.898,play,battle_paused,2x,99,20,39,5,2,
+R07,見守りの河水,137,15:44:17.465,enemies>=28,battle_paused,2x,99,28,39,5,2,
+R07,見守りの河水,138,15:44:41.625,play,battle_paused,2x,99,28,39,5,2,
+R07,見守りの河水,139,15:44:57.141,play+unit+skill,battle_paused,2x,99,28,39,5,2,
+R07,見守りの河水,140,15:45:46.660,run+end,other,,,,,,,
+R07,サルカズの軍隊（緊急）,196,15:54:51.350,pause,battle_paused,1x,10,0,38,6,6,
+R07,サルカズの軍隊（緊急）,197,15:55:00.019,speed 2+cost>=14+card,battle_paused,slow,14,0,38,6,6,
+R07,サルカズの軍隊（緊急）,198,15:55:12.340,put+cost>=22,battle_paused,2x,6,0,38,6,6,slots 5->6
+R07,サルカズの軍隊（緊急）,199,15:55:30.181,cost>=26+card,battle_paused,slow,26,0,38,6,6,
+R07,サルカズの軍隊（緊急）,200,15:55:40.744,put+play+unit+skill,battle_paused,2x,3,0,38,6,6,slots 5->6
+R07,サルカズの軍隊（緊急）,201,15:55:58.955,cost>=24+card,battle_paused,slow,24,0,38,6,6,
+R07,サルカズの軍隊（緊急）,202,15:56:12.633,card,battle_paused,2x,24,0,38,6,6,review
+R07,サルカズの軍隊（緊急）,203,15:56:28.704,card+put+play,battle_paused,2x,6,0,38,6,5,
+R07,サルカズの軍隊（緊急）,204,15:56:39.072,unit+skill+cost>=8+card,battle_paused,2x,8,0,38,6,5,review
+R07,サルカズの軍隊（緊急）,205,15:56:53.158,cost>=47,battle_paused,2x,14,1,38,5,6,life 6->5
+R07,サルカズの軍隊（緊急）,206,15:57:09.897,cost>=40+card,battle_paused,2x,32,2,38,4,6,life 5->4
+R07,サルカズの軍隊（緊急）,207,15:57:23.806,cost>=47+card,battle_paused,2x,44,3,38,3,6,life 4->3
+R07,サルカズの軍隊（緊急）,208,15:57:32.925,cost>=47+card,battle_paused,slow,47,3,38,3,6,
+R07,サルカズの軍隊（緊急）,209,15:57:41.377,put+card+put+play,battle_paused,2x,47,3,38,3,6,review
+R07,サルカズの軍隊（緊急）,210,15:57:53.390,card+put+card+put+play,battle_paused,2x,3,3,38,3,5,slots 4->5
+R07,サルカズの軍隊（緊急）,211,15:58:03.113,unit+skill+play,battle_paused,2x,5,4,38,2,5,life 3->2
+R07,サルカズの軍隊（緊急）,212,15:58:11.487,cost>=11,battle_paused,2x,8,10,38,1,5,life 2->1
+R07,サルカズの軍隊（緊急）,213,15:58:19.451,cost>=11+card+put,other,,,,,,,review
+R08,存亡の戦い,274,16:10:01.101,pause,battle_paused,1x,11,0,25,6,6,
+R08,存亡の戦い,275,16:10:54.897,speed 2+cost>=23+card+put+cost>=13+card+put+enemies>=8,battle_paused,2x,54,7,25,6,5,slots 4->5
+R08,存亡の戦い,276,16:11:03.938,card,battle_paused,slow,54,7,25,6,5,
+R08,存亡の戦い,277,16:11:41.215,put+enemies>=12,battle_paused,2x,99,12,25,6,4,
+R08,存亡の戦い,278,16:12:00.861,enemies>=14,battle_paused,2x,99,14,25,6,4,
+R08,存亡の戦い,279,16:12:23.286,unit+skill+enemies>=18,battle_paused,2x,99,18,25,6,4,
+R08,存亡の戦い,280,16:13:24.186,run+end,other,,,,,,,
+R08,緊急授業,334,16:23:40.540,pause,battle_paused,1x,11,0,70,10,4,
+R08,緊急授業,335,16:23:54.233,cost>=12+card,battle_paused,slow,12,0,70,10,4,
+R08,緊急授業,336,16:24:07.525,put+speed 2+cost>=11,battle_paused,2x,7,0,70,10,4,slots 3->4
+R08,緊急授業,337,16:24:28.132,cost>=23+card,battle_paused,slow,23,0,70,10,4,
+R08,緊急授業,338,16:24:52.021,put+play+unit+skill+play,battle_paused,2x,23,15,70,10,3,
+R08,緊急授業,339,16:25:02.391,play,battle_paused,2x,28,15,70,10,3,
+R08,緊急授業,340,16:25:12.655,unit,battle_paused,slow,28,15,70,10,3,
+R08,緊急授業,341,16:25:25.836,play,battle_paused,2x,48,15,70,10,4,
+R08,緊急授業,342,16:25:43.374,play+card+put+play,battle_paused,2x,40,16,70,10,3,
+R08,緊急授業,343,16:25:55.788,play,battle_paused,2x,47,16,70,10,3,
+R08,緊急授業,344,16:26:12.101,card+put+play,battle_paused,2x,47,17,70,10,3,slots 2->3
+R08,緊急授業,345,16:26:32.866,play+card+put+play,battle_paused,2x,45,22,70,10,2,
+R08,緊急授業,346,16:26:49.505,unit+skill+play,battle_paused,2x,70,25,70,10,2,
+R08,緊急授業,347,16:27:00.738,play,battle_paused,2x,77,28,70,10,2,
+R08,緊急授業,348,16:28:18.461,enemies>=51,battle_paused,2x,99,51,70,10,2,
+R08,緊急授業,349,16:29:20.914,unit+skill+enemies>=61,battle_paused,2x,99,61,70,10,2,
+R08,緊急授業,350,16:30:19.656,unit+skill+run+end,other,,,,,,,
+R09,存亡の戦い,407,16:43:10.954,pause,battle_paused,1x,11,0,25,6,6,
+R09,存亡の戦い,408,16:44:41.383,speed 2+cost>=23+card+put+cost>=17+card+put+cost>=8+card+put+enemies>=14,battle_paused,2x,99,14,25,6,3,
+R09,存亡の戦い,409,16:45:06.710,unit+skill+enemies>=18,battle_paused,2x,99,18,25,6,3,
+R09,存亡の戦い,410,16:46:08.252,run+end,other,,,,,,,
+R09,緊急授業,459,16:58:30.636,pause,battle_paused,1x,10,0,70,9,6,
+R09,緊急授業,460,16:58:55.957,speed 2+cost>=23+card+put+play+unit+skill+play,battle_paused,2x,21,13,70,9,5,
+R09,緊急授業,461,16:59:03.050,play,battle_paused,2x,26,13,70,9,5,
+R09,緊急授業,462,16:59:09.986,unit+play,battle_paused,2x,40,13,70,9,6,
+R09,緊急授業,463,16:59:19.643,card+put+play,battle_paused,2x,35,13,70,9,5,
+R09,緊急授業,464,16:59:28.680,play,battle_paused,2x,43,13,70,9,5,
+R09,緊急授業,465,16:59:38.059,card+put+play,battle_paused,2x,32,14,70,9,5,slots 4->5
+R09,緊急授業,466,16:59:51.847,play,battle_paused,2x,50,16,70,9,5,
+R09,緊急授業,467,17:00:03.730,card+put+play,battle_paused,2x,26,19,70,9,4,
+R09,緊急授業,468,17:00:22.074,play+unit+skill+play,battle_paused,2x,49,23,70,9,4,
+R09,緊急授業,469,17:00:32.069,play,battle_paused,2x,56,24,70,9,4,
+R09,緊急授業,470,17:01:46.215,enemies>=51,battle_paused,2x,99,51,70,9,4,
+R09,緊急授業,471,17:02:40.018,unit+skill+enemies>=61,battle_paused,2x,99,61,70,9,4,
+R09,緊急授業,472,17:03:37.294,unit+skill+run+end,other,,,,,,,
+R10,武勲を語らず,540,17:14:39.695,pause,battle_paused,1x,12,0,38,8,3,
+R10,武勲を語らず,541,17:15:13.302,card+put+speed 2+cost>=23+card+put+cost>=13+card+put+enemies>=9,battle_paused,2x,8,3,38,8,1,slots 0->1
+R10,武勲を語らず,542,17:15:33.910,enemies>=8,battle_paused,2x,37,8,38,8,1,
+R10,武勲を語らず,543,17:15:58.779,play+unit+skill+enemies>=14,battle_paused,2x,71,14,38,8,1,
+R10,武勲を語らず,544,17:16:13.883,unit+skill+play+card,battle_paused,slow,54,15,38,8,2,
+R10,武勲を語らず,545,17:16:37.716,put+enemies>=28,battle_paused,2x,84,18,38,8,2,slots 1->2
+R10,武勲を語らず,546,17:17:06.755,enemies>=24,battle_paused,2x,99,24,38,8,2,
+R10,武勲を語らず,547,17:17:16.960,unit+skill+play,battle_paused,2x,84,25,38,8,3,
+R10,武勲を語らず,548,17:17:27.138,play+unit,battle_paused,slow,96,25,38,8,3,
+R10,武勲を語らず,549,17:17:45.760,enemies>=30,battle_paused,2x,99,30,38,8,3,
+R10,武勲を語らず,550,17:17:56.483,play+card+put+play,battle_paused,2x,99,30,38,7,3,life 8->7
+R10,武勲を語らず,551,17:18:44.338,unit+skill+play+card+put+run+end,other,,,,,,,
+R10,緊急授業,614,17:27:37.648,pause,battle_paused,1x,0,0,70,13,6,
+R10,緊急授業,615,17:27:55.410,speed 2+cost>=6+card+put+play+unit+skill+play,battle_paused,2x,16,1,70,13,5,
+R10,緊急授業,616,17:28:12.528,card+put+cost>=7+card+put+play,battle_paused,2x,21,12,70,13,3,
+R10,緊急授業,617,17:28:31.810,unit,battle_paused,slow,22,13,70,13,3,
+R10,緊急授業,618,17:28:40.144,play,battle_paused,2x,27,13,70,13,4,
+R10,緊急授業,619,17:28:47.419,card,battle_paused,slow,27,13,70,13,4,
+R10,緊急授業,620,17:29:04.106,put+play,battle_paused,2x,32,13,70,13,3,
+R10,緊急授業,621,17:29:16.867,play,battle_paused,2x,51,13,70,13,3,
+R10,緊急授業,622,17:29:29.023,play,battle_paused,2x,65,14,70,13,3,
+R10,緊急授業,623,17:29:40.832,card+put+play,battle_paused,2x,56,14,70,13,3,slots 2->3
+R10,緊急授業,624,17:30:01.873,card+put+play+unit+skill+play,battle_paused,2x,68,17,70,13,2,
+R10,緊急授業,625,17:30:16.625,play,battle_paused,2x,97,19,70,13,2,
+R10,緊急授業,626,17:30:42.279,play+unit+skill+play,battle_paused,2x,99,26,70,13,3,
+R10,緊急授業,627,17:30:52.958,play,battle_paused,2x,99,29,70,13,3,
+R10,緊急授業,628,17:32:10.949,enemies>=51,battle_paused,2x,99,51,70,13,3,
+R10,緊急授業,629,17:33:11.238,unit+skill+enemies>=61,battle_paused,2x,99,61,70,13,3,
+R10,緊急授業,630,17:33:30.778,unit+skill+run+end,battle_paused,2x,99,64,70,13,4,slots 3->4
+R10,緊急授業,631,17:33:58.067,card,battle_paused,slow,99,64,70,13,4,
+R10,緊急授業,632,17:34:53.345,put+play+unit+skill+run+end,other,,,,,,,
