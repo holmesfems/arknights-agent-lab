@@ -17,6 +17,8 @@
 
 ## 次の探索で開くもの
 
+[7マップの座標表と使い方](boards/README.md)を参照。たとえば `python scripts/timeline.py plan experiments/2026-12-22_is5-sarkaz-d10/lesson.chart.json` で「緊急授業」の初手を端末に接続せず確認できる。通常時の選択と札を持ったときの配置には別の座標を使う。
+
 耐久値を入力する[配置と判断の早見表](../../experiments/2026-12-22_is5-sarkaz-d10/field-guide.html)と、[ボス撃破後の確認条件](../../experiments/2026-12-22_is5-sarkaz-d10/checkpoints.py)を残した。最終戦は撃破51・61を次の確認点とし、耐久が下がるか空き枠が増えれば前倒しする。初手の配置と向きは実験フォルダの chart/1、試行との対応は runs.json の openings に記録した。
 
 この端末の `tmp/is5-20261222/index.html` では、R04の敗退前とR05の突破時など、全11戦の観測画像を2枚ずつ見比べられる。画像と比較ページはGit管理外。

@@ -125,6 +125,14 @@ $profilePath = "tmp/mumu-jp.local.json"
 
 ### 配置マスを照合する
 
+まず[登録済みのマップ](../knowledge/stages/boards/README.md)を確認します。`stage` が一致する場合は、次のコマンドで実機に接続せず座標を確認できます。チャートにステージ名がない場合は `--stage 緊急授業` のように指定します。
+
+```powershell
+& $py scripts/timeline.py plan experiments/2026-12-22_is5-sarkaz-d10/lesson.chart.json
+```
+
+登録済みなら以下のコピーと記入を省き、`board_preview.py` と `play` でも `--board tmp/board.json` を省略できます。ゲーム上のマップ名と座標の基準は自分で照合してください。
+
 [盤面のひな形](../knowledge/stages/board.template.json)をコピーして編集します。初期値のマスは例です。左上を `[0,0]` とし、`[列,行]` で同じ高さの離れた 4 マス以上を四隅に近い位置から選びます。各視点の `px` に、対応する足元の画素 `[x,y]` を `tiles` と同じ順番で記入します。高台の補正例は `"exact": {"4,3":[750,378]}`。契約による自然回復倍率も `recovery` に設定します。
 
 ```powershell

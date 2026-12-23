@@ -177,9 +177,15 @@ python scripts/timeline.py --profile knowledge/profiles/mumu-cn.json play chart.
 python scripts/timeline.py --profile knowledge/profiles/mumu-cn.json play chart.json --board board.json --roster tmp/roster/roster.json
 ```
 
-実機だけが使うものは別ファイルに置く。
+`check` は書式だけを検査する。`plan` はさらにマップを選び、全分岐の各マスを通常時・札選択時の画素に変換する。どちらも端末に接続しない。実行は同じチャートを `play` に渡す。`--dry-run` は実機の画面を読む。
 
-- `--board`：そのステージのマスと画素の対応。何も選んでいない視点（`normal`）と札を選んだ傾いた視点（`tilted`）で、それぞれ 4 マス以上の足元の画素を書くと残りは射影で求める。高台などずれるマスは `exact` で直に指定する。チャートの名前と `roster.json` の名前が違うときは `names` に対応を書く
+```powershell
+python scripts/timeline.py plan experiments/2026-12-22_is5-sarkaz-d10/lesson.chart.json
+```
+
+`plan`、`board_preview.py`、`play` は [chart_board.py](chart_board.py) で[マップごとの設定](../knowledge/stages/boards/README.md)を共有する。`--board` を省くと `stage` の完全一致で選ぶ。操作だけのチャートなら `--stage 緊急授業` のように指定できる。未登録・同名の重複・ステージ名の矛盾・変換できないマスがあれば、実機に接続する前に止まる。
+
+- `--board` でそのステージのマスと画素の対応ファイルを直接指定できる。何も選んでいない視点（`normal`）と札を選んだ傾いた視点（`tilted`）で、それぞれ 4 マス以上の足元の画素を書くと残りは射影で求める。高台などずれるマスは `exact` で直に指定する。`tiles` と `px` を両方省けば `exact` にあるマスだけ使える。チャートの名前と `roster.json` の名前が違うときは `names` に対応を書く
 
   ```json
   {"ref_size": [1600, 900],

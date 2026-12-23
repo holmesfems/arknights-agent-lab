@@ -1,7 +1,7 @@
 """Play a battle chart in the running game (issue #20): reading, clock, coordinates and input.
 
-Everything that depends on the device or the camera is here or in two files next to the chart's data:
-the profile (--profile, as for step_ctrl.py) and a board file with the tile calibration:
+The profile (--profile, as for step_ctrl.py) describes the device. chart_board.py looks up
+the camera calibration by chart stage or loads an explicit --board. Example with anchors:
 
   {
     "ref_size": [1600, 900],
@@ -17,7 +17,8 @@ the profile (--profile, as for step_ctrl.py) and a board file with the tile cali
 
 normal = nothing selected (used to tap units), tilted = while a card is selected (used to place).
 Four or more tiles give the perspective; "exact" overrides single tiles, e.g. high ground, which the
-flat perspective puts too low. `names` maps chart names to the names in roster.json. `tokens` are
+flat perspective puts too low. A view with only "exact" permits only listed tiles.
+`names` maps chart names to the names in roster.json. `tokens` are
 summons and devices whose retreat does not free a deployment slot. `recovery` is the cost recovery of the
 stage or contract (1 = 1 per second, 0.25 = -75%), `unit_recovery` what units on the field multiply it by.
 """
@@ -35,6 +36,7 @@ from ak_backend import GameBackend
 from ak_window import precise_sleep_ms
 from battle_clock import START_ERR, BarClock, BattleClock, SpawnMarks, watchable
 from chart import FPS, Chart, Observation, Sighting, enemies, parse_delay, scenes as scenes_of
+from chart_board import Board
 from chart_ops import Method, OpFailed, Ops, WaitTimeout
 from scene_match import Scenes, grey, save_run
 from state_detect import detect_state, hud_config, to_ref
@@ -59,56 +61,8 @@ READY_TO_BUTTON = (-8, -93)
 # Override with "chart_clock" in the profile. "use_bar": false when the recovery is unknown.
 CHART_CLOCK = {"bar": [1449, 676, 1600, 681], "px_per_tick": 5.194, "px0": -4.8, "negative": 0.5, "frame_exact": True,
                "use_bar": True}
-UNIT_RECOVERY = {"ウルピスフォリア": 1.1}  # talent, from the game data; 1.15 with module Y stage 3
 VIEW_SETTLE_MS = 600.0  # the camera still moves this long after a selection
 RESUME_RETRY_S = 0.5  # still paused this long after the resume tap: the tap was lost
-
-
-class Board:
-    def __init__(self, data: Mapping[str, Any]) -> None:
-        self.ref_w, self.ref_h = data["ref_size"]
-        size = (self.ref_w, self.ref_h)
-        if not all(type(n) is int and n > 0 for n in size):
-            raise ValueError("ref_size must be [width, height] in pixels")
-        self.names: dict[str, str] = dict(data.get("names", {}))
-        self.tokens = set(data.get("tokens", []))
-        self.recovery = float(data.get("recovery", 1.0))
-        self.unit_recovery: dict[str, float] = {**UNIT_RECOVERY, **data.get("unit_recovery", {})}
-        if self.recovery <= 0 or min(self.unit_recovery.values()) <= 0:
-            raise ValueError("board: recovery must be positive")
-        self._h: dict[str, np.ndarray] = {}
-        self._exact: dict[str, dict[tuple[int, int], tuple[float, float]]] = {}
-        for view in ("normal", "tilted"):
-            v = data["views"][view]
-            tiles, px = np.array(v["tiles"], np.float64), np.array(v["px"], np.float64)
-            # Reject the unfinished onboarding template before connecting to a device.
-            if (data.get("calibrated") is False or v.get("calibrated") is False
-                    or px.ndim != 2 or px.shape[1] != 2 or len(px) < 4
-                    or not ((px >= 0) & (px < size)).all()
-                    or len(np.unique(px, axis=0)) != len(px)
-                    or np.linalg.matrix_rank(px - px[0]) < 2):
-                raise ValueError(f"{view}: fill px with at least four non-collinear points inside ref_size")
-            if (tiles.shape != px.shape or not np.isfinite(tiles).all() or (tiles < 0).any()
-                    or len(np.unique(tiles, axis=0)) != len(tiles)):
-                raise ValueError(f"{view}: give a unique tile for each point")
-            h, _ = cv2.findHomography(tiles, px)
-            if h is None or not np.isfinite(h).all() or np.linalg.matrix_rank(h) < 3:
-                raise ValueError(f"board view {view}: the tiles must not lie on one line")
-            self._h[view] = h
-            self._exact[view] = {tuple(int(n) for n in k.split(",")): tuple(p) for k, p in v.get("exact", {}).items()}  # type: ignore[misc]
-
-    def locate(self, pos: Any, view: str) -> tuple[float, float]:
-        """Tile -> position relative to the frame (0..1), the same at any resolution."""
-        c, r = pos
-        if (c, r) in self._exact[view]:
-            x, y = self._exact[view][(c, r)]
-        else:
-            x, y, w = self._h[view] @ np.array([c, r, 1.0])
-            x, y = x / w, y / w
-        rx, ry = float(x) / self.ref_w, float(y) / self.ref_h
-        if not (0 <= rx < 1 and 0 <= ry < 1):
-            raise OpFailed(f"tile {list(pos)} is off the screen in the {view} view")
-        return rx, ry
 
 
 def bar_width(frame: np.ndarray, box: Any) -> int | None:
