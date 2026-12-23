@@ -371,12 +371,29 @@ class DailyBase(ScreenRunner):
             self.tap_expect("home_base", ["base"], "home", timeout_s=20)
             self.sleep(2.0)  # arrival toasts
 
+    def seen(self, bgr: np.ndarray, name: str) -> bool:
+        if super().seen(bgr, name):
+            return True
+        if name != "base":
+            return False
+        # The last rest action removes the bell. Check the blue 进驻总览
+        # button AND a facility on the zoomed-out map, not just a missing bell.
+        blue = cv2.inRange(bgr[110:190, 30:290], (125, 95, 25), (175, 145, 80))
+        return bool(cv2.countNonZero(blue) > blue.size * 0.6 and
+                    find_all(bgr, self.tiles["tile_factory"], (0, 90, 800, 830), SEEN_THRESHOLD))
+
     def open_bar(self) -> np.ndarray | None:
         # The bell drops below the EMERGENCY banner when one is shown: tap where it is.
-        xy = self.det.locate(self.frame(), "base")
-        name, bgr = self.tap_expect("bell", ["todo_bar"], "base", xy=xy, optional=True)
-        if not name:
-            return None
+        frame = self.frame()
+        if self.seen(frame, "todo_bar"):
+            return frame
+        xy = self.det.locate(frame, "base")
+        if xy is None:
+            if self.seen(frame, "base"):
+                return None
+            self.snapshot(frame, "unknown_before_bell")
+            raise NeedsAttention("base not recognised before opening 待办事项")
+        _, bgr = self.tap_expect("bell", ["todo_bar"], "base", xy=xy)
         # The bar header can appear before its moving labels settle.
         self.sleep(0.6)
         return self.frame()
@@ -384,6 +401,9 @@ class DailyBase(ScreenRunner):
     def collect_bar(self, bgr: np.ndarray, collected: list[str]) -> np.ndarray | None:
         """Tap every collect label of the open bar; returns the frame with the bar open (None: it closed)."""
         for _ in range(12):
+            bgr = self.settled_bar(bgr)
+            if bgr is None:
+                return None
             labels = self.bar_labels(bgr)
             todo = [n for n in BAR_COLLECT if n in labels]
             if not todo:
@@ -396,33 +416,66 @@ class DailyBase(ScreenRunner):
                 self.tap("item_dialog_ok")
                 self.sleep(1.5)
                 bgr = self.frame()
-            if not self.seen(bgr, "todo_bar"):
-                bgr = self.open_bar()
-                if bgr is None:
-                    return None
+        else:
+            raise NeedsAttention("too many collection attempts in 待办事项")
         return bgr
 
-    def do_bar(self, shift: bool) -> None:
+    def settled_bar(self, bgr: np.ndarray, pressed: str | None = None) -> np.ndarray | None:
+        """Wait out network overlays and sliding buttons. Never repeat a rotation."""
+        start = self.clock()
+        previous = None
+        while self.clock() - start < 10:
+            elapsed = self.clock() - start
+            if self.seen(bgr, "todo_bar"):
+                labels = self.bar_labels(bgr)
+                # A header alone can precede the buttons by several frames.
+                if (labels == previous and (pressed is None or pressed not in labels)
+                        and (labels or elapsed >= 3)
+                        and ("fatigue" not in labels or "rotate_queue" in labels or elapsed >= 3)
+                        and (pressed != "rotate_queue" or "rest" in labels or elapsed >= 5)):
+                    return bgr
+                previous = labels
+            else:
+                previous = None
+                if elapsed >= 2 and self.seen(bgr, "base"):
+                    if self.det.locate(bgr, "base") is None:
+                        return None
+                    reopened = self.open_bar()
+                    if reopened is None:
+                        break
+                    bgr = reopened
+                    continue
+            self.sleep(self.poll_s)
+            bgr = self.frame()
+        self.snapshot(bgr, "unconfirmed_" + (pressed or "bar"))
+        raise NeedsAttention(f"could not confirm {pressed or '待办事项'}")
+
+    def do_bar(self, shift: bool, after_drones: bool = False) -> None:
         bgr = self.open_bar()
         if bgr is None:
-            self.result.notes.append("待办事项 bar did not open")
             return
-        bgr = self.collect_bar(bgr, self.result.bar_collected)
+        collected = self.result.bar_collected_after_drones if after_drones else self.result.bar_collected
+        bgr = self.collect_bar(bgr, collected)
         if bgr is None:
+            self.result.pointers_left = []
             return
         if shift:
             for name in ("rotate_queue", "rest"):
                 labels = self.bar_labels(bgr)
-                if name in labels:
+                if name in labels and name not in self.result.shift_done:
                     self.tap(name, labels[name])
+                    self.sleep(1.0)
+                    bgr = self.settled_bar(self.frame(), name)
                     self.result.shift_done.append(name)
-                    self.sleep(3.0)
-                    bgr = self.frame()
-                    if not self.seen(bgr, "todo_bar"):
-                        bgr = self.open_bar()
-                        if bgr is None:
-                            return
+                    if bgr is None:
+                        self.result.pointers_left = []
+                        return
         self.result.pointers_left = [n for n in self.bar_labels(bgr) if n in BAR_POINTERS]
+        if shift and "fatigue" in self.result.pointers_left:
+            self.snapshot(bgr, "fatigue_remaining")
+        if after_drones:
+            self.tap("bar_blank")
+            self.sleep(1.5)
 
     def overview(self) -> dict[str, list[tuple[float, int, int]]]:
         """Open + close the bar (zooms the base out to show every facility), then find tiles."""
@@ -440,17 +493,6 @@ class DailyBase(ScreenRunner):
         if not any(tiles.values()):
             self.snapshot(bgr, "overview_no_tiles")
         return tiles
-
-    def collect_after_drones(self) -> None:
-        """Drones finish orders / products at once: collect them from the bar again."""
-        self.sleep(1.5)
-        bgr = self.open_bar()
-        if bgr is None:
-            self.result.notes.append("待办事项 bar did not open after the drones")
-            return
-        if self.collect_bar(bgr, self.result.bar_collected_after_drones) is not None:
-            self.tap("bar_blank")
-            self.sleep(1.5)
 
     def back_to_base(self) -> None:
         for _ in range(3):
@@ -640,7 +682,8 @@ class DailyBase(ScreenRunner):
                     else:
                         r.notes.append("factory tile not found")
                 if r.drones_after is not None and r.drones_before != r.drones_after:
-                    self.collect_after_drones()
+                    self.sleep(1.5)
+                    self.do_bar(shift, after_drones=True)
                 if clues:
                     if r.drone_target:
                         tiles = self.overview()
@@ -648,6 +691,9 @@ class DailyBase(ScreenRunner):
                         self.clues(tiles["tile_reception"][0][1:])
                     else:
                         r.notes.append("reception tile not found")
+            if shift and "fatigue" in r.pointers_left:
+                r.status = "needs_attention"
+                r.reason = "干员疲劳 remains after checking the shift queue"
             if leave:
                 self.leave()
             if "mastery" in r.pointers_left:

@@ -344,6 +344,78 @@ def make(game: FakeBase) -> DailyBase:
 
 
 class TestFlow(unittest.TestCase):
+    def test_fatigue_alone_reports_attention_without_tapping_pointer(self) -> None:
+        g = FakeBase(screen="base", bar=["fatigue"])
+        r = make(g).run(drones=False, clues=False, leave=False)
+        self.assertEqual(r.status, "needs_attention")
+        self.assertEqual(r.pointers_left, ["fatigue"])
+        self.assertEqual([s for s, _ in g.taps], ["base"])
+
+    def test_delayed_rotation_and_sliding_rest(self) -> None:
+        g = FakeBase(screen="base", bar=["rotate_queue", "fatigue"])
+        render = g.render
+        pending = iter(["header", "header", "ready", "ready"])
+        rotating = iter(["overlay"] * 7 + ["sliding"])
+
+        def delayed():
+            if g.screen == "bar":
+                if "rotate_queue" in g.bar and next(pending, "") == "header":
+                    bgr = canvas()
+                    paste_box(bgr, "todo_bar")
+                    return bgr
+                if "rest" in g.bar:
+                    state = next(rotating, "")
+                    if state == "overlay":
+                        return canvas()
+                    if state == "sliding":
+                        g.bar.remove("fatigue")
+                        bgr = canvas()
+                        paste_box(bgr, "todo_bar")
+                        paste_at(bgr, BAR_TPL["rest"], 536, 868)
+                        return bgr
+            return render()
+
+        g.render = delayed
+        r = make(g).run(drones=False, clues=False, leave=False)
+        self.assertEqual(r.shift_done, ["rotate_queue", "rest"])
+        self.assertEqual(r.pointers_left, [])
+        self.assertEqual([xy for s, xy in g.taps if s == "bar"], [(316, 868)] * 2)
+
+    def test_ignored_rotation_is_not_success_or_repeated(self) -> None:
+        g = FakeBase(screen="base", bar=["rotate_queue", "fatigue"])
+        g.swallow = {"bar": 1}
+        r = make(g).run()
+        self.assertEqual(r.status, "needs_attention")
+        self.assertEqual(r.shift_done, [])
+        self.assertEqual([s for s, _ in g.taps], ["base", "bar"])
+
+    def test_rest_closes_bar_and_removes_bell(self) -> None:
+        g = FakeBase(screen="base", bar=["rest"])
+        render = g.render
+
+        def closed():
+            if not g.bar:
+                bgr = canvas()
+                bgr[110:190, 30:290] = (147, 116, 46)
+                paste_at(bgr, TILE_TPL["tile_factory"], 397, 384)
+                return bgr
+            return render()
+
+        g.render = closed
+        r = make(g).run(drones=False, clues=False, leave=False)
+        self.assertEqual(r.status, "ok", r.reason)
+        self.assertEqual(r.shift_done, ["rest"])
+        self.assertEqual([s for s, _ in g.taps], ["base", "bar"])
+
+    def test_late_shift_after_drones_respects_skip(self) -> None:
+        for shift in (True, False):
+            g = FakeBase(screen="base", bar=["deliver_orders", "rotate_queue"])
+            runner = make(g)
+            runner.do_bar(shift, after_drones=True)
+            self.assertEqual(runner.result.shift_done, ["rotate_queue", "rest"] if shift else [])
+            self.assertEqual(runner.result.bar_collected_after_drones, ["deliver_orders"])
+            self.assertEqual(g.screen, "base")
+
     def test_trade_tile_first_tap_lost(self) -> None:
         g = FakeBase(screen="base", drones=70, orders=2)
         g.zoomed = True
