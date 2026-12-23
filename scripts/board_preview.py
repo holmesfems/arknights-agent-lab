@@ -10,16 +10,13 @@ import cv2
 from PIL import Image, ImageDraw
 
 from chart import load_chart
-from chart_device import Board
+from chart_board import VIEWS, resolve_board
 from chart_ops import OpFailed
-
-VIEWS = ("normal", "tilted")
 
 
 def overlay(board, tiles, view, path):
     with Image.open(path) as src:
-        if src.width * board.ref_h != src.height * board.ref_w:
-            raise ValueError(f"{path}: aspect ratio differs from board ref_size")
+        board.check_aspect(src.width, src.height)
         image = src.convert("RGB")
     draw = ImageDraw.Draw(image)
     for tile in tiles:
@@ -36,9 +33,9 @@ def overlay(board, tiles, view, path):
     return image
 
 
-def preview(board, chart, normal, tilted, out):
-    camera = Board(json.loads(board.read_text(encoding="utf-8-sig")))
+def preview(board, chart, normal, tilted, out, stage=None):
     plan = load_chart(json.loads(chart.read_text(encoding="utf-8-sig")))
+    camera = resolve_board(plan, board, stage)
     tiles = sorted({tuple(s["pos"]) for s in plan.steps if "pos" in s})
     if not tiles:
         raise ValueError("chart has no tile positions")
@@ -57,7 +54,9 @@ def preview(board, chart, normal, tilted, out):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    for key in ("board", "chart", "normal", "tilted", "out"):
+    parser.add_argument("--board", type=Path, help="Explicit calibration instead of lookup by stage")
+    parser.add_argument("--stage", help="Stage name if absent in the chart")
+    for key in ("chart", "normal", "tilted", "out"):
         parser.add_argument("--" + key, type=Path, required=True)
     args = parser.parse_args()
     try:

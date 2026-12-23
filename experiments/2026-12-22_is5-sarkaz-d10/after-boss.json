@@ -1,0 +1,9 @@
+{
+  "stage": "緊急授業",
+  "scene": "battle_paused",
+  "speed": "2x",
+  "enemies": [28, 70],
+  "life": 19,
+  "deploy_left": 3,
+  "check": ""
+}

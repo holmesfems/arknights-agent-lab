@@ -1,0 +1,312 @@
+[
+  {
+    "id": "R01",
+    "difficulty": 10,
+    "team": "位置測定分隊",
+    "history": 66,
+    "end": "未来への憧憬",
+    "result": "clear",
+    "seconds": 2837,
+    "units": 8,
+    "items": 29,
+    "spots": 29,
+    "score": 987,
+    "combat": [
+      1,
+      2,
+      0
+    ],
+    "sheets": 1144,
+    "points": 5,
+    "source": [
+      272,
+      275
+    ],
+    "battles": [
+      [
+        "安全点検",
+        10,
+        20
+      ],
+      [
+        "武勲を語らず",
+        126,
+        150
+      ],
+      [
+        "緊急授業",
+        235,
+        267
+      ]
+    ],
+    "final_plan": "crane",
+    "wish2": {
+      "hp": 1,
+      "observations": [
+        81
+      ],
+      "item": "王様の新しき槍"
+    },
+    "openings": [
+      "inspection",
+      "merit",
+      "lesson"
+    ],
+    "history_after": 67,
+    "history_balance": 2,
+    "points_basis": "after_run_balance_minus_initial"
+  },
+  {
+    "id": "R02",
+    "difficulty": 10,
+    "team": "位置測定分隊",
+    "history": 67,
+    "end": "未来への憧憬",
+    "result": "clear",
+    "seconds": 1631,
+    "units": 8,
+    "items": 25,
+    "spots": 29,
+    "score": 939,
+    "combat": [
+      0,
+      2,
+      0
+    ],
+    "sheets": 1089,
+    "points": 5,
+    "source": [
+      457,
+      459
+    ],
+    "battles": [
+      [
+        "存亡の戦い",
+        362,
+        373
+      ],
+      [
+        "緊急授業",
+        438,
+        456
+      ]
+    ],
+    "final_plan": "crane",
+    "wish2": {
+      "hp": 1,
+      "observations": [
+        331
+      ],
+      "item": "王様の新しき槍"
+    },
+    "openings": [
+      "survival",
+      "lesson"
+    ],
+    "history_after": 68,
+    "history_balance": 4
+  },
+  {
+    "id": "R03",
+    "difficulty": 10,
+    "team": "位置測定分隊",
+    "history": 68,
+    "end": "未来への憧憬",
+    "result": "clear",
+    "seconds": 1808,
+    "units": 7,
+    "items": 18,
+    "spots": 29,
+    "score": 880,
+    "combat": [
+      0,
+      2,
+      0
+    ],
+    "sheets": 1020,
+    "points": 4,
+    "source": [
+      615,
+      617
+    ],
+    "battles": [
+      [
+        "武勲を語らず",
+        530,
+        539
+      ],
+      [
+        "緊急授業",
+        596,
+        614
+      ]
+    ],
+    "preview": {
+      "count": 148,
+      "lost": 0,
+      "zero": 0,
+      "pixels": 31427436,
+      "cut": 41,
+      "types": {
+        "s": 36,
+        "m": 37,
+        "r": 30,
+        "o": 19,
+        "f": 24,
+        "b": 2,
+        "z": 0,
+        "n": 0
+      }
+    },
+    "final_plan": "reserve",
+    "wish2": {
+      "hp": 1,
+      "observations": [
+        482
+      ],
+      "item": "王様の新しき槍"
+    },
+    "openings": [
+      "merit-fang",
+      "castling"
+    ],
+    "history_after": 70,
+    "history_balance": 0
+  },
+  {
+    "id": "R04",
+    "difficulty": 10,
+    "team": "位置測定分隊",
+    "history": 70,
+    "end": "3層・武勲を語らず",
+    "result": "loss",
+    "seconds": 834,
+    "units": 4,
+    "items": 10,
+    "spots": 15,
+    "score": 223,
+    "combat": [
+      0,
+      0,
+      0
+    ],
+    "sheets": 258,
+    "points": 1,
+    "source": [
+      704,
+      705
+    ],
+    "battles": [
+      [
+        "武勲を語らず",
+        695,
+        701
+      ]
+    ],
+    "preview": {
+      "count": 80,
+      "lost": 0,
+      "zero": 0,
+      "pixels": 14532756,
+      "cut": 49.5,
+      "types": {
+        "s": 31,
+        "m": 22,
+        "r": 4,
+        "o": 11,
+        "f": 8,
+        "b": 4,
+        "z": 0,
+        "n": 0
+      }
+    },
+    "final_plan": null,
+    "wish2": {
+      "hp": 3,
+      "observations": [
+        657,
+        658,
+        675
+      ],
+      "item": "バニラルートビア"
+    },
+    "openings": [
+      null
+    ],
+    "history_after": 70,
+    "history_balance": 1
+  },
+  {
+    "id": "R05",
+    "difficulty": 10,
+    "team": "位置測定分隊",
+    "history": 70,
+    "end": "未来への憧憬",
+    "result": "clear",
+    "seconds": 1859,
+    "units": 7,
+    "items": 19,
+    "spots": 29,
+    "score": 906,
+    "combat": [
+      1,
+      2,
+      0
+    ],
+    "sheets": 1050,
+    "points": 5,
+    "source": [
+      852,
+      853
+    ],
+    "battles": [
+      [
+        "武勲を語らず",
+        765,
+        772
+      ],
+      [
+        "巫術とアーツの同盟",
+        811,
+        821
+      ],
+      [
+        "緊急授業",
+        840,
+        851
+      ]
+    ],
+    "preview": {
+      "count": 144,
+      "lost": 0,
+      "zero": 1,
+      "pixels": 27550008,
+      "cut": 46.9,
+      "types": {
+        "s": 49,
+        "m": 37,
+        "r": 8,
+        "o": 18,
+        "f": 22,
+        "b": 9,
+        "z": 0,
+        "n": 1
+      }
+    },
+    "final_plan": "reserve",
+    "wish2": {
+      "hp": 1,
+      "observations": [
+        740
+      ],
+      "item": "王様の新しき槍"
+    },
+    "openings": [
+      "merit-fang",
+      "alliance",
+      "castling-first"
+    ],
+    "history_after": 71,
+    "history_balance": 1
+  }
+]

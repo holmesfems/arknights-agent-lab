@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>サルカズの炉辺奇談 ｜ 難易度10の判断と配置</title>
+<style>
+:root {
+  --bg:#f5f4ef; --ink:#202b2d; --dim:#51605f; --sheet:#fffefb; --line:#ced5d0;
+  --accent:#00695d; --wash:#def0e9; --mark:#985018; --markbg:#faead3;
+  --gate:#19568a; --gatebg:#deedff; --grid:#ebece7;
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#111817;--ink:#f1f3ef;--dim:#b1bfbe;--sheet:#192221;--line:#40514f;
+    --accent:#83dfc6;--wash:#183e35;--mark:#ffc288;--markbg:#47301d;
+    --gate:#a4d0ff;--gatebg:#21394f;--grid:#263330}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 system-ui,"Yu Gothic UI","Meiryo",sans-serif;
+  font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+main{width:min(1080px,94%);margin:clamp(14px,4vw,45px) auto}
+h1,h2,h3,p,figure,ol{margin:0}
+h1{font-size:clamp(23px,3.4vw,37px);font-family:"Yu Mincho","Hiragino Mincho ProN",serif;line-height:1.35;letter-spacing:.055em}
+h2{font-size:clamp(18px,2.3vw,23px);line-height:1.45}
+h3{font-size:16px}
+header,.meta,.acts,.steps,footer,.key{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px}
+header,footer{justify-content:space-between}
+header{border-top:3px solid var(--ink);padding:19px 0 18px}
+.meta,footer,small,figcaption,.dim{font-size:13px;color:var(--dim)}
+.meta{margin-top:6px}
+.issue{font-weight:700;color:var(--accent);letter-spacing:.13em;font-size:12px}
+.number{font-size:clamp(24px,3vw,34px);line-height:1.3;font-weight:690}
+.bar{border-left:1px solid var(--line);padding-left:16px}
+section{padding:clamp(14px,2.3vw,26px);background:var(--sheet);border:1px solid var(--line);border-radius:9px;margin-bottom:15px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(15px,3vw,36px)}
+.route{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.eyebrow{color:var(--accent);font-size:12px;letter-spacing:.14em;font-weight:700;margin-bottom:4px}
+.control{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:15px;align-items:center}
+label{display:grid;gap:3px;font-size:13px;color:var(--dim);font-weight:600}
+button,select,input{font:inherit;background:var(--sheet);color:var(--ink);border:1px solid var(--line);border-radius:5px;min-height:42px;padding:7px 12px;max-width:100%}
+input,select{font-size:16px;line-height:1.35}
+input{width:90px}
+button,select{cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--sheet);font-weight:650}
+button:hover{border-color:var(--accent)}
+.decision{background:var(--wash);color:var(--accent);border-left:4px solid currentColor;align-self:stretch;padding:16px 19px;display:flex;flex-direction:column;justify-content:center}
+.decision.warn{background:var(--markbg);color:var(--mark)}
+.decision h3{font-size:20px;margin:2px 0 4px;line-height:1.45}
+.decision p{color:var(--ink);font-size:14px}
+details{border-top:1px solid var(--line);padding-top:12px;margin-top:16px}
+summary{cursor:pointer;font-size:14px;font-weight:650}
+details p{margin-top:7px;color:var(--dim);font-size:14px}
+.acts,.steps{gap:6px;margin-top:12px}
+.steps button{min-height:37px;font-size:14px;border-radius:2px}
+.steps button[aria-pressed=true]{color:var(--accent);background:var(--wash);border-color:var(--accent)}
+.board-area{border-top:1px solid var(--line);margin-top:17px;padding-top:18px}
+.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:9px 0 10px}
+.cell{display:grid;place-content:center;text-align:center;position:relative;min-height:clamp(62px,6vw,80px);background:var(--grid);font-size:14px;line-height:1.3;border-radius:3px}
+.high{background-image:repeating-linear-gradient(135deg,transparent,transparent 6px,color-mix(in srgb,var(--dim) 10%,transparent) 6px,color-mix(in srgb,var(--dim) 10%,transparent) 8px)}
+.long{font-size:12px}
+.merit .cell{min-height:48px}
+.merit .cell b{font-size:15px}
+.inside{margin-top:12px}
+.ally,.hero,.goal,.space{font-weight:700}
+.ally{background:var(--wash);color:var(--accent)}
+.hero{background:var(--markbg);color:var(--mark)}
+.goal{background:var(--gatebg);color:var(--gate)}
+.space{border:1px dashed var(--dim);color:var(--dim)}
+.cell b{font-size:19px}
+.key{line-height:1.5;font-size:13px;color:var(--dim)}
+.tactics h3{font-size:19px;line-height:1.4}
+ol{padding-left:1.45em;margin:11px 0}
+li{padding-left:3px;margin-bottom:6px}
+li::marker{font-weight:700;color:var(--accent)}
+.source{border-left:3px solid var(--line);font-size:13px;color:var(--dim);padding-left:10px}
+.alert{font-weight:700;color:var(--mark)}
+table{width:100%;font-size:14px;border-collapse:collapse;margin-top:12px}
+th,td{padding:9px 6px;text-align:right;border-top:1px solid var(--line)}
+th:first-child,td:first-child,td:nth-child(2),th:nth-child(2){text-align:left}
+thead th{color:var(--dim);font-size:12px}
+.good{color:var(--accent);font-weight:700}
+footer{padding:5px 0 20px}
+@media(max-width:780px){
+  .split{grid-template-columns:1fr}.bar{padding-left:0;border:0;display:flex;align-items:baseline;gap:8px}
+  .number{font-size:22px}.cell{min-height:68px}.control{gap:8px}
+}
+@media(max-width:480px){
+  body{font-size:14px}header{gap:9px}.cell{font-size:12px;min-height:57px}
+  .board{gap:3px}.steps button,button{padding:6px 9px;font-size:13px}
+  td,th{padding:8px 2px;font-size:12px}.decision{padding:12px}label{flex:auto}
+  input,select{width:100%}.meta{gap:2px 9px}section{padding:13px}
+}
+@media(pointer:coarse){button,select,input,.steps button{min-height:44px}}
+@media print{section{break-inside:avoid}body{font-size:12px}main{width:100%;margin:0}.cell{border:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div>
+    <div class="issue">IS5　/　魂に直面 10</div>
+    <h1>サルカズの炉辺奇談</h1>
+    <div class="meta"><span>位置測定分隊</span><span>先手必勝</span><span>通常エンド「未来への憧憬」</span></div>
+  </div>
+  <div class="bar"><div class="number">4勝 1敗</div><small>日本版　2026.12.22</small></div>
+</header>
+<section>
+  <div class="split route">
+    <div>
+      <div class="eyebrow">01　／　探索</div>
+      <h2>「願うままに」へ進む前に</h2>
+      <p class="dim">「理想の時代への未練」を所持。移動前の値を選択。</p>
+      <div class="control">
+        <label for="hp">耐久値<input id="hp" type="number" value="2" min="1" step="1" inputmode="numeric"></label>
+        <label for="mind">思考状態<select id="mind"><option>混乱</option><option>明晰</option><option>阻害</option></select></label>
+        <label for="target">目的<select id="target"><option>王様系</option><option>咆哮の手</option></select></label>
+      </div>
+    </div>
+    <div class="decision" id="decision" aria-live="polite">
+      <strong id="estimate"></strong><h3 id="advice"></h3><p id="reason"></p>
+    </div>
+  </div>
+  <details>
+    <summary>入場時の判定と負荷の調整</summary>
+    <p>王様系が確定するのは入場時に耐久1のとき。シールドは加算しない。咆哮の手に続く2回目の選択で、耐久1の4周はすべて王様の新しき槍。耐久3のR04ではバニラルートビアを取得した。</p>
+    <p>混乱で耐久を下げ、1になったら分担者を戻して明晰へ。宿願の増加と構想の消費で負荷が変わる。休息の前には耐久を戻すための移動数が残っているか確認する。表示は通常の移動1回分の見込み。</p>
+    <p>王様の新しき槍で攻撃速度+50、諸王の冠で攻撃力+50%。王様系3個以上なら冠の上昇量は+150%。甲冑でシールドを確保し、延伸でSP・HPを回復。未取得の候補がなくなればほかの秘宝を選ぶ。</p>
+  </details>
+</section>
+<section>
+  <div class="eyebrow">02　／　最終戦</div>
+  <h2>緊急授業　フレモント戦</h2>
+  <p class="dim">開戦前に明晰、耐久1、シールド、妙想、昇進2のウィシャデルS3を確認。混乱のままだと第3形態に入る。</p>
+  <div class="acts" role="group" aria-label="支援クレーンの所持">
+    <button type="button" data-path="crane" aria-pressed="true">クレーンあり</button>
+    <button type="button" data-path="reserve" aria-pressed="false">なし・凛御シルバーアッシュS3</button>
+  </div>
+  <div class="steps" role="group" aria-label="戦闘の局面">
+    <button type="button" data-step="0" aria-pressed="true">第1形態</button>
+    <button type="button" data-step="1" aria-pressed="false">復活前後</button>
+    <button type="button" data-step="2" aria-pressed="false">第2形態</button>
+    <button type="button" data-step="3" aria-pressed="false">残敵</button>
+  </div>
+  <div class="split board-area" aria-live="polite">
+    <figure>
+      <figcaption>右の防衛点付近　位置関係の略図</figcaption>
+      <div id="board" class="board" role="img"></div>
+      <div class="key">矢印は向き。空欄は省略した範囲。強制移動先はランダム。</div>
+    </figure>
+    <div class="tactics">
+      <h3 id="title"></h3>
+      <ol id="moves"></ol>
+      <p class="source" id="source"></p>
+    </div>
+  </div>
+  <details>
+    <summary>3層「武勲を語らず」の配置と昇進計画</summary>
+    <div class="split inside">
+      <figure>
+        <figcaption>上の防衛点を基準にした配置順　R05</figcaption>
+        <div class="board merit" role="img" aria-label="防衛点から左1下2にフェン、右3下2にウィシャデル、右1下2に医療。フェン離脱後は防衛点の下1にグム、下3にブリキ。いずれも左向き。">
+          <div class="cell"></div><div class="cell goal">防衛点</div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+          <div class="cell"></div><div class="cell ally">④ グム<b>←</b></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+          <div class="cell ally">① フェン<b>←</b></div><div class="cell"></div><div class="cell ally">③ 医療<b>←</b></div><div class="cell"></div><div class="cell hero long">② ウィシャデル<b>←</b></div>
+          <div class="cell"></div><div class="cell ally">⑤ ブリキ<b>←</b></div><div class="cell"></div><div class="cell"></div><div class="cell"></div>
+        </div>
+        <div class="key">④と⑤はフェン離脱と装置起動の後に配置。全員が同時にいるわけではない。</div>
+      </figure>
+      <div>
+        <p>2層の「先ゆく者」でウィシャデルを派遣。クレーンがなければ、3層の報酬や店で凛御シルバーアッシュを招集し、4層で派遣する。戦闘が残る場合は出せる主力を確保。</p>
+        <p>R05は撃破10でウィシャデルS3。左下の右側の装置はコスト20とSP100が必要。撃破13〜16で準備表示を確認。撃破25でウィシャデルのSPが49/50だったため、点灯を待ってから再発動した。</p>
+        <p>R04は王様系を持たず昇進1のまま入り、撃破27で敗退。耐久低下、読み取り失敗、空き枠の増加、待機時間の上限が見直しの合図。</p>
+      </div>
+    </div>
+  </details>
+</section>
+<section>
+  <div class="eyebrow">03　／　検証記録</div>
+  <h2>難易度10で挑んだ5周</h2>
+  <table>
+    <thead><tr><th>試行</th><th>結果</th><th>探索時間</th><th>スコア</th><th>最終戦の観測</th></tr></thead>
+    <tbody>
+      <tr><td>R01</td><td class="good">クリア</td><td>47分17秒</td><td>987</td><td>33件</td></tr>
+      <tr><td>R02</td><td class="good">クリア</td><td>27分11秒</td><td>939</td><td>19件</td></tr>
+      <tr><td>R03</td><td class="good">クリア</td><td>30分08秒</td><td>880</td><td>19件</td></tr>
+      <tr><td>R04</td><td class="alert">3層敗退</td><td>13分54秒</td><td>223</td><td>—</td></tr>
+      <tr><td>R05</td><td class="good">クリア</td><td>30分59秒</td><td>906</td><td>12件</td></tr>
+    </tbody>
+  </table>
+  <p class="dim">観測は戦闘開始の操作から終了の初回確認まで。端末側の判定回数と課金トークン数は含まない。各周の秘宝と歴史再編の状況は異なる。</p>
+</section>
+<noscript>判断と配置の切り替えにはJavaScriptが必要です。詳細は同梱の report.md にあります。</noscript>
+<footer><span>実測はR01〜R05。王様系の確定条件はプレイヤーの補足。</span><span>オフライン専用　端末操作なし</span></footer>
+</main>
+<script>
+'use strict';
+function route(hp,mind,target) {
+  if (!Number.isSafeInteger(hp) || hp<1) {
+    return ['入力を確認','耐久値は1以上の整数','マップ左上の耐久値を入力する。シールドは含めない。',true];
+  }
+  if (mind==='阻害') {
+    return ['移動できない','負荷分担者を調整','宿願や妙想が増えていないか確認する。移動できる状態に戻してから再判定する。',true];
+  }
+  const next=mind==='混乱'?Math.max(1,hp-1):hp;
+  const estimate='入場時の耐久　'+hp+' → '+next;
+  if(target==='咆哮の手'){
+    return [estimate,'咆哮の手を先に確保','耐久2や3でも出現を確認。次の王様系を狙うときは入場時の耐久を1に合わせる。',false];
+  }
+  if(next===1){
+    return [estimate,'王様系の確定条件を満たす','咆哮の手を所持し、まだ取れる王様系がある場合。先頭の秘宝名を確認し、耐久1に達したら戦闘前に明晰へ。',false];
+  }
+  const gap=Math.max(0,hp-2);
+  const note=gap>0?'混乱で先に別の安全なスポットを'+gap+'回通り、耐久2から混乱のまま入る。':'負荷分担を調整して混乱にできれば、この移動で耐久1になる。';
+  return [estimate,'いま入ると確定しない',note+' 進めるルートがあるか確認する。',true];
+}
+const stages={
+  crane:[
+    ['ウィシャデルを先に置く',[[9,4,'ウィシャデル','←','hero'],[10,4,'空ける','','space']],
+      ['右の防衛点から左2、下1の高台に左向き。再配置用の右隣を空けておく。','フレモントが中央で射程に入り、S3が点灯したら発動。','第1形態にダメージが通っている間は待つ。撃破14だけで回収を始めない。'],
+      'R01・R02　初回の配置コスト23。ボスが復活する演出を目視。'],
+    ['右隣から左向きに回収',[[9,4,'ウィシャデル','←','hero'],[10,4,'クレーン','←','ally']],
+      ['第1形態を倒したら本体の右隣の地上に支援クレーンを置く。','手札に本人が戻ったことと、空き配置枠の増加を確認。位置がずれたらクレーンを確認する。','紫の演出が終わるまで次の防衛役は温存。'],
+      'R01は1段ずれて修正。R02は1回で回収。通常撤退は不可。'],
+    ['防衛線を作ってから戻す',[[10,3,'ブロック','←','ally'],[11,4,'遠距離','←','ally'],[11,5,'医療','←','ally'],[9,4,'ウィシャデル','←','hero']],
+      ['強制移動後、防衛点左隣にブロック役。右端の高台に火力と医療を置く。','ボスが左へ回り、下の道に入るときにウィシャデルを元の高台へ戻す。','ボスが射程に入ったら点灯を確認してS3。'],
+      'R02の再配置コストは34。撃破24〜25でボスが消えたことを確認。'],
+  ],
+  reserve:[
+    ['ウィシャデルは手札で待機',[[8,3,'凛御','←','hero'],[9,4,'医療','←','ally'],[7,3,'前衛等','↑','ally'],[7,4,'ブリキ','↑','ally']],
+      ['凛御シルバーアッシュを防衛点から左3に置く。ワルファリンS1はその右下の高台。','S3の点灯を見て発動。最高・最低コストの交換で手札の並びが変わる。','左隣にラップランドかグムを上向き。その下の高台にブリキを上向き。'],
+      'R03はワルファリン→S3、R05はS3→ワルファリン。凛御は凛御シルバーアッシュの略。'],
+    ['移動先を確認してから防衛',[[10,3,'ブレイズ','←','ally'],[9,4,'温存','','space']],
+      ['強制移動と黒棺に入った味方を確認。移動する前にブレイズやウィシャデルを置かない。','防衛点の左が空いていればブレイズS2を左向き。','ウィシャデルの高台が埋まっていた場合は止めて再検討する。'],
+      'R03は撃破13、R05は撃破9の時点で移動を確認。移動した味方は図から省略。'],
+    ['ボスが左へ移ったら配置',[[10,3,'ブレイズ','←','ally'],[9,4,'ウィシャデル','←','hero']],
+      ['ボスがまだ中央にいる間は待つ。高台と手札のウィシャデルを再照合。','左へ動いたところで左向きに配置。点灯と射程を見てS3を発動。','黒棺が解けて再配置カウントが進み始めたか確認。'],
+      'R05では撃破16で待機、撃破18で配置、撃破28でボス撃破後の状態を確認。'],
+  ]
+};
+const lastWave=['撃破数で確認間隔を延ばす',[[9,4,'ウィシャデル','←','hero'],[10,3,'ブロック','←','ally']],
+  ['ボスが消え、防衛線が安定していることを確認。','撃破51付近、次に61付近で重い敵とS3の点灯を確認。残りは70体まで。','耐久が下がる、配置枠が増える、画面が変わる、待機上限に達する場合は先に止めて確認。'],
+  'R05は撃破28 → 51 → 61 → 終了。途中で追加配置が必要な場合もある。'];
+const get=id=>document.getElementById(id);
+function advise(){
+  const [estimate,advice,reason,warn]=route(get('hp').valueAsNumber,get('mind').value,get('target').value);
+  get('estimate').textContent=estimate;
+  get('advice').textContent=advice;
+  get('reason').textContent=reason;
+  get('decision').classList.toggle('warn',warn);
+}
+let path='crane',step=0;
+function draw(){
+  const [title,units,moves,source]=step===3?lastWave:stages[path][step];
+  get('title').textContent=title;
+  get('source').textContent=source;
+  const list=get('moves');
+  list.replaceChildren();
+  for(const move of moves){
+    const li=document.createElement('li');
+    li.textContent=move;
+    list.append(li);
+  }
+  const board=get('board');
+  board.replaceChildren();
+  const places=[[11,3,'防衛点','','goal'],...units];
+  const labels=[];
+  for(let y=3;y<=5;y++)for(let x=7;x<=11;x++){
+    const cell=document.createElement('div');
+    const p=places.find(u=>u[0]===x&&u[1]===y);
+    cell.className='cell';
+    if(p){
+      const [, ,name,dir,style]=p;
+      cell.classList.add(style);
+      const label=document.createElement('span');
+      label.textContent=name;
+      if(name==='ウィシャデル')label.classList.add('long');
+      cell.append(label);
+      if(dir){
+        const arrow=document.createElement('b');
+        arrow.textContent=dir;
+        cell.append(arrow);
+      }
+      labels.push(name+' '+dir+' 防衛点から左'+(11-x)+' 下'+(y-3));
+    }else if((y===4&&[7,9,11].includes(x))||(x===11&&y===5)){
+      cell.classList.add('high');
+    }
+    board.append(cell);
+  }
+  board.setAttribute('aria-label',labels.join('、'));
+  for(const button of document.querySelectorAll('[data-path]'))button.setAttribute('aria-pressed',String(button.dataset.path===path));
+  for(const button of document.querySelectorAll('[data-step]'))button.setAttribute('aria-pressed',String(Number(button.dataset.step)===step));
+}
+for(const field of ['hp','mind','target'])get(field).addEventListener('input',advise);
+for(const button of document.querySelectorAll('[data-path]'))button.addEventListener('click',()=>{path=button.dataset.path;draw()});
+for(const button of document.querySelectorAll('[data-step]'))button.addEventListener('click',()=>{step=Number(button.dataset.step);draw()});
+advise();
+draw();
+</script>
+</body>
+</html>

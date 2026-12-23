@@ -32,6 +32,8 @@ Usage:
   python scripts/timeline.py --profile knowledge/profiles/mumu-cn.json play knowledge/stages/cf-8.timeline.json
   python scripts/timeline.py --profile knowledge/profiles/mumu-cn.json play plan.json --dry-run
   python scripts/timeline.py check plan.json
+  python scripts/timeline.py plan chart.json                     # offline, choose board by stage
+  python scripts/timeline.py --profile P.json play chart.json --roster roster.json
   python scripts/timeline.py --profile P.json play chart.json --board board.json --roster roster.json
 Exit code: 0 = all events played, 2 = stopped on a deviation (see "deviation" / "reason"), 1 = error.
 """
@@ -41,12 +43,17 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from dataclasses import replace
 from pathlib import Path
 from typing import Any, Callable
 
+import cv2
+
 from ak_backend import GameBackend, open_backend
 from ak_window import precise_sleep_ms
-from chart import is_chart, validate as validate_chart
+from chart import Chart, is_chart, load_chart, validate as validate_chart
+from chart_board import Board, plan_tiles, resolve_board
+from chart_ops import OpFailed
 from state_detect import detect_state
 from step_ctrl import (
     ObsOptions,
@@ -264,17 +271,14 @@ class Player:
         return out
 
 
-def play_chart(data: dict[str, Any], args: argparse.Namespace) -> dict[str, Any]:
+def play_chart(chart: Chart, board: Board, args: argparse.Namespace) -> dict[str, Any]:
     from battle_clock import load_marks
-    from chart import load_chart
-    from chart_device import Board, DeviceOps, missing_marks, rehearse, scene_problems, screen_reader
+    from chart_device import DeviceOps, missing_marks, rehearse, scene_problems, screen_reader
     from chart_ops import methods_from_profile, run_chart
     from scene_match import load_scenes
     from squad_roster import Roster
 
-    chart = load_chart(data)
     cfg = resolve_config(argparse.Namespace(profile=args.profile))
-    board = Board(json.loads(Path(args.board).read_text(encoding="utf-8-sig")))
     reader = screen_reader(cfg, Roster.load(args.roster))
     methods = methods_from_profile(cfg["profile"])
     marks = load_marks(args.marks) if args.marks else None
@@ -286,6 +290,10 @@ def play_chart(data: dict[str, Any], args: argparse.Namespace) -> dict[str, Any]
     if problems:
         raise SystemExit("; ".join(problems))
     with open_backend(cfg) as be:
+        try:
+            board.check_aspect(*be.get_size())
+        except ValueError as exc:
+            raise SystemExit(str(exc)) from exc
         ops = DeviceOps(be, cfg, board, reader, start_time=args.time, marks=marks, scenes=scenes, record_to=args.record_scene)
         if args.dry_run:
             return rehearse(chart, ops)
@@ -293,18 +301,20 @@ def play_chart(data: dict[str, Any], args: argparse.Namespace) -> dict[str, Any]
                          record=args.record_steps if args.record_scene else 0)
 
 
-def main() -> int:
-    sys.stdout.reconfigure(encoding="utf-8")  # names are Japanese / Chinese; the Windows console default is cp932
+def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--profile", help="Profile JSON")
     sub = ap.add_subparsers(dest="cmd", required=True)
     p_chk = sub.add_parser("check", help="Validate a timeline file (no game needed)")
     p_chk.add_argument("timeline")
+    p_plan = sub.add_parser("plan", help="Resolve chart tiles for both views offline (no game or roster needed)")
     p_play = sub.add_parser("play", help="Replay a timeline; stops on the first deviation")
-    p_play.add_argument("timeline")
+    for parser in (p_plan, p_play):
+        parser.add_argument("timeline")
+        parser.add_argument("--stage", help="Chart only: stage name if absent in the chart")
+        parser.add_argument("--board", type=Path, help="Chart only: explicit calibration instead of lookup by stage")
     p_play.add_argument("--dry-run", action="store_true", help="Read the screen and check cards/expectations, never click")
     p_play.add_argument("--event-timeout-ms", type=float, default=60000.0)
-    p_play.add_argument("--board", help="Chart only: tile calibration of the stage (see chart_device.py)")
     p_play.add_argument("--roster", help="Chart only: roster.json from squad_roster.py read")
     p_play.add_argument("--marks", help="Chart only: known enemy appearances that set the clock right (battle_clock.py learn)")
     p_play.add_argument("--scenes", help="Chart only: templates for after_match (scene_match.py build)")
@@ -315,7 +325,7 @@ def main() -> int:
                         help="Chart only: battle seconds already passed, to within half a second (default 0)")
     p_play.add_argument("--cruise", choices=["normal", "fast"], default="normal",
                         help="Chart only: speed of waits without a precision")
-    args = ap.parse_args()
+    args = ap.parse_args(argv)
 
     tl = json.loads(Path(args.timeline).read_text(encoding="utf-8-sig"))
     new = is_chart(tl)
@@ -326,12 +336,23 @@ def main() -> int:
         return 1 if errs else 0
 
     if new:
-        if not (args.board and args.roster):
-            ap.error("a chart needs --board and --roster")
-        res = play_chart(tl, args)
+        chart = load_chart(tl)
+        try:
+            board = resolve_board(chart, args.board, args.stage)
+            plan = plan_tiles(chart, board)
+        except (OSError, ValueError, TypeError, KeyError, OpFailed, cv2.error) as exc:
+            ap.error(str(exc))
+        if args.cmd == "plan":
+            print(json.dumps(plan, ensure_ascii=False))
+            return 0
+        if not args.roster:
+            ap.error("playing a chart needs --roster")
+        res = play_chart(replace(chart, stage=board.stage), board, args)
         print(json.dumps(res, ensure_ascii=False, indent=2))
         return {"done": 0, "stopped": 2, "dry_run": 2 if res.get("problems") else 0}[res["status"]]
 
+    if args.cmd == "plan" or args.stage is not None or args.board is not None:
+        ap.error("plan, --stage and --board require a chart/1 file")
     cfg = resolve_config(argparse.Namespace(profile=args.profile))
     with open_backend(cfg) as be:
         res = Player(be, cfg, tl, dry_run=args.dry_run, event_timeout_ms=args.event_timeout_ms).play()
@@ -340,4 +361,6 @@ def main() -> int:
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")  # names are Japanese / Chinese; the Windows console default is cp932
+    sys.stderr.reconfigure(encoding="utf-8")
     sys.exit(main())

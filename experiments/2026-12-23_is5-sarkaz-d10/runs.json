@@ -1,0 +1,386 @@
+[
+  {
+    "id": "R06",
+    "difficulty": 10,
+    "team": "位置測定分隊",
+    "history": 71,
+    "end": "1層・緊急作戦「安全点検」",
+    "result": "loss",
+    "seconds": 320,
+    "units": 3,
+    "items": 2,
+    "spots": 3,
+    "score": 19,
+    "combat": [
+      0,
+      0,
+      0
+    ],
+    "sheets": 22,
+    "points": 0,
+    "source": [
+      35,
+      37
+    ],
+    "battles": [
+      [
+        "安全点検（緊急）",
+        24,
+        33
+      ]
+    ],
+    "range": [
+      1,
+      38
+    ],
+    "history_after": 71,
+    "spent": 0,
+    "balance": 1,
+    "openings": [
+      "inspection-emergency"
+    ],
+    "wishes": [],
+    "preview": {
+      "count": 38,
+      "extra": [
+        [
+          20,
+          800,
+          450
+        ]
+      ],
+      "types": {
+        "s": 19,
+        "m": 13,
+        "o": 2,
+        "b": 1,
+        "f": 3
+      },
+      "pixels": 8890364,
+      "cut": 35
+    }
+  },
+  {
+    "difficulty": 10,
+    "team": "位置測定分隊",
+    "id": "R07",
+    "history": 71,
+    "end": "5層・緊急作戦「サルカズの軍隊」",
+    "result": "loss",
+    "seconds": 1943,
+    "units": 6,
+    "items": 24,
+    "spots": 25,
+    "score": 697,
+    "combat": [
+      1,
+      1,
+      0
+    ],
+    "sheets": 808,
+    "points": 3,
+    "source": [
+      216,
+      217
+    ],
+    "battles": [
+      [
+        "氷河期",
+        48,
+        53
+      ],
+      [
+        "見守りの河水",
+        123,
+        140
+      ],
+      [
+        "サルカズの軍隊（緊急）",
+        196,
+        213
+      ]
+    ],
+    "range": [
+      39,
+      218
+    ],
+    "wishes": [
+      81,
+      87,
+      95,
+      103,
+      107,
+      150,
+      153,
+      163,
+      171
+    ],
+    "unlock": "悠久なる祝福Ⅲ",
+    "history_after": 72,
+    "spent": 3,
+    "balance": 1,
+    "openings": [
+      "ice",
+      "river",
+      null
+    ],
+    "preview": {
+      "count": 179,
+      "extra": [
+        [
+          40,
+          464,
+          261
+        ],
+        [
+          91,
+          733,
+          260
+        ]
+      ],
+      "types": {
+        "m": 63,
+        "s": 46,
+        "b": 9,
+        "f": 30,
+        "r": 15,
+        "o": 13,
+        "d": 3
+      },
+      "pixels": 42723865,
+      "cut": 34.1
+    }
+  },
+  {
+    "difficulty": 10,
+    "team": "位置測定分隊",
+    "id": "R08",
+    "history": 72,
+    "end": "未来への憧憬",
+    "result": "clear",
+    "seconds": 1804,
+    "units": 5,
+    "items": 16,
+    "spots": 29,
+    "score": 862,
+    "combat": [
+      0,
+      2,
+      0
+    ],
+    "sheets": 999,
+    "points": 5,
+    "source": [
+      351,
+      352
+    ],
+    "battles": [
+      [
+        "存亡の戦い",
+        274,
+        280
+      ],
+      [
+        "緊急授業",
+        334,
+        350
+      ]
+    ],
+    "range": [
+      223,
+      352
+    ],
+    "wishes": [
+      230,
+      246,
+      252,
+      258,
+      261,
+      288,
+      296,
+      302,
+      311
+    ],
+    "unlock": "擬態学者分隊強化",
+    "final_plan": "manual-retreat",
+    "history_after": 73,
+    "spent": 5,
+    "balance": 1,
+    "openings": [
+      "survival-no-medic",
+      null
+    ],
+    "king_from_shop": {
+      "id": 238,
+      "item": "王様の延伸"
+    },
+    "preview": {
+      "count": 130,
+      "extra": [],
+      "types": {
+        "s": 43,
+        "b": 7,
+        "o": 21,
+        "f": 16,
+        "r": 2,
+        "m": 29,
+        "d": 12
+      },
+      "pixels": 26153075,
+      "cut": 44.1
+    }
+  },
+  {
+    "difficulty": 10,
+    "team": "位置測定分隊",
+    "history_after": 74,
+    "id": "R09",
+    "history": 73,
+    "end": "未来への憧憬",
+    "result": "clear",
+    "seconds": 1883,
+    "units": 8,
+    "items": 17,
+    "spots": 29,
+    "score": 879,
+    "combat": [
+      0,
+      2,
+      0
+    ],
+    "sheets": 1019,
+    "points": 4,
+    "source": [
+      473,
+      474
+    ],
+    "battles": [
+      [
+        "存亡の戦い",
+        407,
+        410
+      ],
+      [
+        "緊急授業",
+        459,
+        472
+      ]
+    ],
+    "range": [
+      358,
+      474
+    ],
+    "wishes": [
+      366,
+      378,
+      383,
+      393,
+      395,
+      416,
+      418,
+      424,
+      428,
+      434
+    ],
+    "unlock": "未来の想像",
+    "final_plan": "manual-retreat",
+    "spent": 3,
+    "balance": 2,
+    "openings": [
+      "survival-medic",
+      null
+    ],
+    "preview": {
+      "count": 117,
+      "extra": [],
+      "types": {
+        "s": 43,
+        "b": 7,
+        "o": 18,
+        "f": 9,
+        "m": 30,
+        "r": 3,
+        "d": 7
+      },
+      "pixels": 23468276,
+      "cut": 44.3
+    }
+  },
+  {
+    "difficulty": 10,
+    "team": "位置測定分隊",
+    "history_after": 75,
+    "id": "R10",
+    "history": 74,
+    "end": "未来への憧憬",
+    "result": "clear",
+    "seconds": 1781,
+    "units": 5,
+    "items": 24,
+    "spots": 29,
+    "score": 922,
+    "combat": [
+      0,
+      2,
+      0
+    ],
+    "sheets": 1069,
+    "points": 5,
+    "source": [
+      633,
+      634
+    ],
+    "battles": [
+      [
+        "武勲を語らず",
+        540,
+        551
+      ],
+      [
+        "緊急授業",
+        614,
+        632
+      ]
+    ],
+    "range": [
+      480,
+      634
+    ],
+    "wishes": [
+      515,
+      517,
+      524,
+      531,
+      534,
+      558,
+      563,
+      569,
+      576,
+      584,
+      597,
+      603
+    ],
+    "unlock": "博学多識分隊強化Ⅱ",
+    "final_plan": "silverash-manual-retreat",
+    "spent": 5,
+    "balance": 2,
+    "openings": [
+      "merit-three",
+      null
+    ],
+    "preview": {
+      "count": 155,
+      "extra": [],
+      "types": {
+        "s": 72,
+        "m": 38,
+        "o": 18,
+        "f": 7,
+        "d": 19,
+        "r": 1
+      },
+      "pixels": 29771526,
+      "cut": 46.6
+    }
+  }
+]
