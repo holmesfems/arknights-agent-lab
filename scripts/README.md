@@ -148,6 +148,8 @@ python scripts/step_ctrl.py --profile knowledge/profiles/mumu-cn.json wait-until
 
 #### 攻略チャート（`"format": "chart/1"`）
 
+操作の間も録画するには `play` に `--record-video tmp/film/run1` を付ける。各試行に新しいフォルダーを使う。終了後に `python scripts/recording_review.py tmp/film run1` で、選択・入力・確認の目印から再生できる。[録画と見返し方](../docs/compare-runs.md#一つの戦闘を操作から見返す)を参照。
+
 「どの戦況で、誰を、どのマスに、どう動かすか」だけを書く。画面座標・待機ミリ秒・端末の設定は書けない（`check` がはじく）。同じファイルを実機とシミュレータで使う。
 
 ```json

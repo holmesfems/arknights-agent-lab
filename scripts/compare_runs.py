@@ -65,6 +65,9 @@ class Movie:
             if "wall_s" not in r:
                 continue
             t = self.nearest(r["wall_s"])
+            if "label" in r:
+                rows.append([t, f"{r['wall_s']:.2f}s  {r['label']}"])
+                continue
             kills = (r.get("enemies") or ["?"])[0]
             rows.append([t, f"{r.get('game_t','?')}s  {r.get('id','')}  ·  {kills}撃破  DP {r.get('cost','?')}"])
         return rows
@@ -139,7 +142,7 @@ def serve(paths, out, launch, port):
             (96.7, "右の兵を抜く"), (104.7, "ケルシー S2"), (109.8, "イネス S2"),
             (121.6, "バグパイプ再配置"), (129.2, "猫③ 配置"), (141.2, "マントラ S3")]
     # These annotations only match the original recording, not a user's reference.mp4.
-    left = [[ref.nearest(t), label] for t, label in cues] if ref.path.name == "39810040170-1-192.mp4" else []
+    left = [[ref.nearest(t), label] for t, label in cues] if ref.path.name == "39810040170-1-192.mp4" else ref.events()
     meta = dict(movies=[m.info for m in movies], cues=[left, movies[1].events()],
                 folder=str(folder), categories=CATEGORIES)
     # Read-only comparison bookmarks are separate from the reviewer's own notes.
