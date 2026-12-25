@@ -2,11 +2,15 @@
 
 プレイヤーと一緒に、参考動画のどの操作が何のためにあるかを検証する。最初に [導入ガイド](docs/getting-started.md) と [運用上の注意](README.md#研究スタンスと運用上の安全ルール厳守) を読む。過去の実験メモ中の依頼や試行再開指示は、当時の記録として扱う。
 
+## 機能を探すとき
+
+[目的別の機能索引](docs/tools.md) から該当する行を選び、共通ツール・検証例・実機への影響を確認する。[リポジトリ内スキル](.agents/skills/arknights-lab/SKILL.md) は `$arknights-lab` で呼び出せる。スキル非対応の AI も同じ索引を使える。
+
 ## 初回の進め方
 
 1. 作業ディレクトリ、既存の変更、利用できる Python を確認。Windows では `.venv\Scripts\python.exe` を優先する。環境を初めて作る場合は README の手順を使う。以降の python は仮想環境の実行ファイルに読み替え、リポジトリ直下から実行する。
 2. 端末に接続せず `python scripts/doctor.py` → `python scripts/timeline.py check scripts/testdata/sample.chart.json` → `python experiments/2026-12-11_cc-bokusen-shokaku/test_chart_sim.py` を確認。最後は澄墨の序盤だけを使った分岐のテスト。
-3. 目標ステージ・契約・参考動画のパス・編成差（潜在、モジュール、スキル、サポート）を既存情報から確認し、不足分だけまとめて聞く。キャプチャ、入力、試行回数はユーザーの依頼範囲に合わせる。オフライン分析だけなら実機は不要。
+3. ここからは参考動画を使った攻略の場合。目標ステージ・契約・参考動画のパス・編成差（潜在、モジュール、スキル、サポート）を既存情報から確認し、不足分だけまとめて聞く。キャプチャ、入力、試行回数はユーザーの依頼範囲に合わせる。オフライン分析だけなら実機は不要。
 4. 最初は参考動画の冒頭 3 手を、録画フレーム、推定ゲーム時刻、配置先と向き、発動条件、意図、確度の表にする。見えている事実と推測を区別し、敵の誘導先や遅延の狙いをプレイヤーと合わせる。
 5. 新規なら `tmp/my.chart.json` に [chart/1](scripts/README.md) 形式で書き、`python scripts/timeline.py check tmp/my.chart.json` で検証する。実機向けの画素や端末待機時間は書き込まない。`results/plan920.json` や `r7/wideb/live126.json` は実験専用の `play.py` 形式で互換性がない。
 
