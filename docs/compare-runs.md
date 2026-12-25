@@ -6,6 +6,20 @@
 
     python scripts/compare_runs.py "実機.mp4" "参考.mp4"
 
+## 一つの戦闘を操作から見返す
+
+`chart/1` の実行時に `--record-video` と**未使用のフォルダー**を指定する。実機の映像と操作の目印を実行の間だけ残す。最初は編成とマップを確認してから `--dry-run` で試す。下の例は端末の画面を読む。入力を伴う試行では実行範囲を決め、別の新規フォルダーを使う。
+
+    python scripts/timeline.py --profile tmp/mumu-jp.local.json play tmp/my.chart.json --board tmp/board.json --roster tmp/roster.json --record-video tmp/film/test1 --dry-run
+    python scripts/recording_review.py tmp/film test1
+
+生成した `tmp/film/recording-review.html` を開く。サーバーは不要。操作を選ぶと、その操作の少し前に移動できる。検索で名前を絞り、再生速度を落とすか、停止して左右キーで追う。変換には ffmpeg または imageio-ffmpeg を使う。元の動画を再生できる環境なら `--no-convert` でもよい。動画は端末の画面のみで音声は含まない。録画・ログ・閲覧用コピーはすべて `tmp/` に置く。
+
+- 初期設定は30 fps、上限は実時間10分。上限到達後は次の記録時にエラーになる。録画を続けるための自動再試行はしない。画面照合の見本だけを保存する `--record-scene` は引き続き使える。
+- `battle.mp4` と `battle.frames.csv` は各コマの映像と実測時刻、`battle.meta.json` は書き込み枚数・破棄枚数・最長収録間隔など。`index.jsonl` の `wall_s` は先頭の収録時刻からの経過秒。タップやドラッグは入力直前、確認は画面を読み直した後の印。スキルはポーズを解除してから発動する場合がある。録画 F、推定戦闘時刻 `game_t`、実際の効果が映るコマは別々に確認する。
+- 既存の操作プログラムからも `with BattleRecording(folder, be.capture_full) as rec:` として記録できる。手前の画面読み取りも `rec.capture()` に一本化し、`rec.mark("配置前", kind="step")` と `rec.mark("配置確認", kind="seen", cost=5)` のように両側で印を付ける。範囲を抜けると書き込みが完了する。
+- 複数本なら `python scripts/recording_review.py tmp/film run1 run2 --notes tmp/notes.json`。メモは `{"run1":{"title":"1回目","highlights":[[120,"敵が防衛ラインへ"]]}}` の形式。F は0始まり。フォルダー名の省略時は直下の収録済みフォルダーが対象。比較室でも左側の `index.jsonl` を利用できる。
+
 ## 比較の例
 
 1. 左右の秒数欄から同じ配置へ移動する。専用の見どころや実機の操作ログがある場合はそこから移動できる。1、2 キーで操作側を選び、左右キーで1コマ、Shift 併用で10コマ動く。Space は再生と停止。表示の F は0始まりの録画フレーム。

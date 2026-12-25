@@ -6,8 +6,11 @@ from io import StringIO
 import json
 from pathlib import Path
 import tempfile
+import threading
 import unittest
 from unittest.mock import patch
+
+import numpy as np
 
 from chart import load_chart
 from chart_board import Board, VIEWS, plan_tiles, resolve_board
@@ -98,6 +101,26 @@ class BoardTests(unittest.TestCase):
         self.assertEqual(game.actions(), [("deploy", "A", ((2, 1), "right")), ("skill", "A", None),
                                           ("retreat", "A", None)])
 
+    def test_video_does_not_change_operations(self):
+        game = fake.FakeGame(size=(1280, 720), hand="CBA")
+        caller = threading.current_thread()
+
+        def capture():
+            if threading.current_thread() is caller:
+                game.pass_ms(9)
+            return np.zeros((90, 160, 3), np.uint8)
+
+        folder = self.root / "clip"
+        with patch.object(game, "capture_full", capture):
+            result = self.play_fake(game, fake.SAMPLE, "--board", str(self.path), "--record-video", str(folder))
+        self.assertEqual(result["recording"], str(folder))
+        self.assertEqual(game.actions(), [("deploy", "A", ((2, 1), "right")), ("skill", "A", None),
+                                          ("retreat", "A", None)])
+        markers = [json.loads(s) for s in (folder / "index.jsonl").read_text(encoding="utf-8").splitlines()]
+        self.assertEqual(sum(m["kind"] == "drag" for m in markers), 2)
+        self.assertEqual([m["slots"] for m in markers if "slots" in m], [5, 5, 6])
+        self.assertTrue((folder / "battle.meta.json").exists())
+
     def test_lesson_uses_its_own_board_for_drag_then_tap(self):
         lesson = Path(__file__).resolve().parents[1] / "experiments/2026-12-22_is5-sarkaz-d10/lesson.chart.json"
         game = fake.FakeGame(start_dp=23)
@@ -120,7 +143,7 @@ class BoardTests(unittest.TestCase):
 
     def test_is5_openings(self):
         root = Path(__file__).resolve().parents[1] / "experiments"
-        for day in ("2026-12-22", "2026-12-23"):
+        for day in ("2026-12-22", "2026-12-23", "2026-12-24"):
             charts = sorted((root / f"{day}_is5-sarkaz-d10").glob("*.chart.json"))
             self.assertTrue(charts)
             for path in charts:

@@ -43,6 +43,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from contextlib import ExitStack
 from dataclasses import replace
 from pathlib import Path
 from typing import Any, Callable
@@ -272,6 +273,7 @@ class Player:
 
 
 def play_chart(chart: Chart, board: Board, args: argparse.Namespace) -> dict[str, Any]:
+    from battle_recording import BattleRecording
     from battle_clock import load_marks
     from chart_device import DeviceOps, missing_marks, rehearse, scene_problems, screen_reader
     from chart_ops import methods_from_profile, run_chart
@@ -289,16 +291,27 @@ def play_chart(chart: Chart, board: Board, args: argparse.Namespace) -> dict[str
     problems = [] if args.dry_run or args.record_scene else scene_problems(chart, scenes)
     if problems:
         raise SystemExit("; ".join(problems))
-    with open_backend(cfg) as be:
+    with open_backend(cfg) as be, ExitStack() as resources:
         try:
             board.check_aspect(*be.get_size())
         except ValueError as exc:
             raise SystemExit(str(exc)) from exc
-        ops = DeviceOps(be, cfg, board, reader, start_time=args.time, marks=marks, scenes=scenes, record_to=args.record_scene)
+        recording = None
+        if args.record_video:
+            recording = resources.enter_context(BattleRecording(args.record_video, be.capture_full))
+            recording.mark(board.stage, kind="start")
+        ops = DeviceOps(be, cfg, board, reader, start_time=args.time, marks=marks, scenes=scenes,
+                        record_to=args.record_scene, recording=recording)
         if args.dry_run:
-            return rehearse(chart, ops)
-        return run_chart(chart, ops, methods, cruise=args.cruise, timeout_s=args.event_timeout_ms / 1000.0,
-                         record=args.record_steps if args.record_scene else 0)
+            result = rehearse(chart, ops)
+        else:
+            result = run_chart(chart, ops, methods, cruise=args.cruise, timeout_s=args.event_timeout_ms / 1000.0,
+                               record=args.record_steps if args.record_scene else 0)
+        if recording:
+            stopped = result["status"] == "stopped"
+            recording.mark(str(result.get("reason") or result["status"]), kind="error" if stopped else "seen")
+            result["recording"] = str(args.record_video)
+        return result
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -314,6 +327,8 @@ def main(argv: list[str] | None = None) -> int:
         parser.add_argument("--stage", help="Chart only: stage name if absent in the chart")
         parser.add_argument("--board", type=Path, help="Chart only: explicit calibration instead of lookup by stage")
     p_play.add_argument("--dry-run", action="store_true", help="Read the screen and check cards/expectations, never click")
+    p_play.add_argument("--record-video", metavar="DIR", type=Path,
+                        help="Chart only: record frames and operation markers into a new folder (30 fps, up to 10 min)")
     p_play.add_argument("--event-timeout-ms", type=float, default=60000.0)
     p_play.add_argument("--roster", help="Chart only: roster.json from squad_roster.py read")
     p_play.add_argument("--marks", help="Chart only: known enemy appearances that set the clock right (battle_clock.py learn)")
@@ -351,8 +366,8 @@ def main(argv: list[str] | None = None) -> int:
         print(json.dumps(res, ensure_ascii=False, indent=2))
         return {"done": 0, "stopped": 2, "dry_run": 2 if res.get("problems") else 0}[res["status"]]
 
-    if args.cmd == "plan" or args.stage is not None or args.board is not None:
-        ap.error("plan, --stage and --board require a chart/1 file")
+    if args.cmd == "plan" or args.stage is not None or args.board is not None or args.record_video:
+        ap.error("plan, --stage, --board and --record-video require a chart/1 file")
     cfg = resolve_config(argparse.Namespace(profile=args.profile))
     with open_backend(cfg) as be:
         res = Player(be, cfg, tl, dry_run=args.dry_run, event_timeout_ms=args.event_timeout_ms).play()

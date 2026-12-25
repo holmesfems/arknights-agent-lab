@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>録画と操作の記録</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10161e;color:#edf1f8;font:15px/1.55 system-ui,'Yu Gothic UI',sans-serif}
+main{max-width:1620px;margin:auto;padding:2vw}header,.bar,.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:18px}h1{font-size:21px;margin:0}h1 span{font-size:12px;margin-right:15px;letter-spacing:.17em;color:#76decd}
+button,select,input{font:inherit;background:#202e3d;color:inherit;border:1px solid #415368;border-radius:6px;padding:6px 10px}
+button,select{cursor:pointer}button:hover,:focus-visible{border-color:#83eadb;outline:1px solid #83eadb}input{min-width:0;width:110px;flex:auto}
+#choice{max-width:100%;flex:1;min-width:180px}article{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,28%);gap:20px}
+video{display:block;width:100%;background:black;aspect-ratio:16/9}#flags{margin:14px 0;color:#acc0d3;font-size:13px}
+.bar{margin-top:12px}aside{background:#182330;border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:12px}
+#list{overflow:auto;max-height:66vh;min-height:170px}#list button{display:block;width:100%;text-align:left;font-size:14px;padding:10px;border:0;border-bottom:1px solid #324151;background:transparent;border-radius:0;overflow-wrap:anywhere}
+#list button.current{background:#254a50;box-shadow:inset 3px 0 #76decd}#list button:hover{background:#293d50}
+small{display:block;color:#a8bdd1;font:12px/1.8 ui-monospace,monospace}.note{color:#84ebdb}.error{color:#ffb896}
+#stamp{font:15px/1.5 ui-monospace,monospace;color:#84ebdb}#now{margin:10px 0;overflow-wrap:anywhere}p{font-size:13px;color:#b3c4d4}
+@media(max-width:960px){article{display:block}aside{margin-top:16px}main{padding:12px}#list{max-height:43vh}}
+</style>
+
+<main>
+<header><h1><span>ARKNIGHTS</span>録画と操作の記録</h1><div class="row"><label for="choice">収録区間</label><select id="choice"></select></div></header>
+<article>
+<section>
+<video id="v" controls muted playsinline preload="metadata"></video>
+<div class="bar">
+<button id="prev">−1 コマ</button><button id="next">＋1 コマ</button>
+<select id="rate" aria-label="再生速度"><option>0.25</option><option>0.5</option><option selected>1</option><option>2</option><option>4</option></select>倍
+<output id="stamp"></output>
+</div>
+<div id="now"></div><div id="flags"></div>
+<p>矢印キーで1コマ、Shift併用で10コマ。スペースで再生・停止。F は0始まりの録画フレームです。収録秒は実際のキャプチャ時刻です。ゲーム内の経過時間とは異なります。</p>
+</section>
+<aside>
+<div class="row"><select id="filter" aria-label="表示する操作"><option value="brief">主な操作</option><option value="note">見どころ</option><option value="error">停止の記録</option><option value="seen">画面の確認</option><option value="all">すべての入力</option></select>
+<input id="search" aria-label="操作の検索" type="search" placeholder="番号・操作名"></div>
+<label>選んだ場面の <select id="lead"><option value="0">そのコマ</option><option value="1">1秒前</option><option value="2" selected>2秒前</option><option value="5">5秒前</option></select> へ移動</label>
+<div id="list"></div>
+</aside>
+</article>
+</main>
+<script>
+const clips=/*RECORDINGS*/;
+
+const el=id=>document.getElementById(id);
+const v=el('v'), choice=el('choice'), list=el('list'), lead=el('lead');
+let clip,rows=[],current,queued=0;
+const sec=t=>Math.floor(t/60)+':'+(t%60).toFixed(2).padStart(5,'0');
+const bound=n=>Math.min(clip.frames-1,Math.max(0,n));
+const frame=()=>bound(Math.floor(v.currentTime*clip.fps+1e-5));
+function seek(n){
+  v.pause();
+  queued=bound(n);
+  if(v.readyState>=1) v.currentTime=(queued+.25)/clip.fps;
+}
+function jump(e){
+  let n=e.frame;
+  if(+lead.value) while(n>0 && clip.times[n]>e.wall-Number(lead.value)) n--;
+  seek(n);
+}
+function describe(e){
+  return [e.label, e.kills&&e.kills.join('/')+'撃破', e.life!=null&&'耐久表示 '+e.life,
+          e.cost!=null&&'DP '+e.cost, e.slots!=null&&'空き '+e.slots].filter(Boolean).join('  ·  ');
+}
+function renderList(){
+  list.replaceChildren();
+  const f=el('filter').value, q=el('search').value.toLowerCase();
+  rows=[];
+  for(const e of clip.events){
+    if(f==='brief' ? ['tap','drag'].includes(e.kind)||/^\d+ (unit|put|card) /.test(e.label) :
+          f!=='all'&&f!==e.kind) continue;
+    const text=describe(e);
+    if(!text.toLowerCase().includes(q))continue;
+    const b=document.createElement('button'), mark=document.createElement('small');
+    mark.textContent=sec(e.wall)+'   F'+e.frame;
+    b.className=e.kind;
+    b.append(mark,text); b.onclick=()=>jump(e);
+    list.append(b);rows.push([e,b]);
+  }
+  if(!rows.length)list.textContent='該当する記録がありません。';
+  current=null;update();
+}
+function update(){
+  const n=frame();
+  el('stamp').textContent='F'+n+' / '+(clip.frames-1)+'　収録 '+sec(clip.times[n]);
+  const r=rows.findLast(([e])=>e.frame<=n);
+  if(current!==r){
+    if(current)current[1].classList.remove('current');
+    if(r)r[1].classList.add('current');
+    current=r;
+  }
+  el('now').textContent=r ? describe(r[0]) : '';
+}
+
+function openClip(){
+  v.pause();
+  clip=clips[choice.selectedIndex];
+  queued=0;v.src=clip.src;
+  el('flags').textContent=clip.frames.toLocaleString('ja-JP')+'コマ　'+clip.fps.toFixed(2)+' fps　書き込み待ちで破棄 '+clip.dropped+' 枚'+(clip.gap==null?'':'　最長収録間隔 '+Math.round(clip.gap*1000)+' ms');
+  el('search').value='';
+  el('filter').value=clip.events.some(e=>e.kind==='note')?'note':'brief';
+  renderList();list.scrollTop=0;
+}
+for(const c of clips)choice.add(new Option(c.title,c.key));
+el('rate').onchange=()=>{v.playbackRate=Number(el('rate').value)};
+v.onloadedmetadata=()=>{el('rate').onchange();seek(queued)};
+v.ontimeupdate=v.onseeked=v.onpause=update;
+v.onerror=()=>{el('flags').textContent='動画を開けません。録画フォルダーと閲覧用の動画を確認してください。'};
+el('filter').onchange=el('search').oninput=renderList;
+el('prev').onclick=()=>seek(frame()-1);
+el('next').onclick=()=>seek(frame()+1);
+document.addEventListener('keydown',e=>{
+  if(e.target.matches('input,select,video')||e.ctrlKey||e.altKey||e.metaKey)return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+    e.preventDefault();seek(frame()+(e.key==='ArrowRight'?1:-1)*(e.shiftKey?10:1));
+  }else if(e.code==='Space'&&!e.target.matches('button')){
+    e.preventDefault();v.paused?v.play():v.pause();
+  }
+});
+choice.onchange=openClip;
+openClip();
+</script>
+</html>
