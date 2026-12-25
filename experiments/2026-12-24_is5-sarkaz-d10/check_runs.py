@@ -13,9 +13,9 @@ def require(ok, msg):
         raise ValueError(msg)
 
 
-def check_runs(runs, notes):
-    balance, previous, total, wins, observations = 2, 0, 0, 0, 0
-    for i, run in enumerate(runs, 11):
+def check_runs(runs, notes, *, start_run=11, initial_balance=2):
+    balance, previous, total, wins, observations = initial_balance, 0, 0, 0, 0
+    for i, run in enumerate(runs, start_run):
         label = f"R{i}"
         first, last = run["range"]
         require(label == run["run"] and previous < first <= last, label)

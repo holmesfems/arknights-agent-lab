@@ -143,15 +143,15 @@ class BoardTests(unittest.TestCase):
 
     def test_is5_openings(self):
         root = Path(__file__).resolve().parents[1] / "experiments"
-        for day in ("2026-12-22", "2026-12-23", "2026-12-24"):
-            charts = sorted((root / f"{day}_is5-sarkaz-d10").glob("*.chart.json"))
-            self.assertTrue(charts)
-            for path in charts:
-                with self.subTest(chart=path.name):
-                    chart = load_chart(json.loads(path.read_text(encoding="utf-8")))
-                    board = resolve_board(chart)
-                    self.assertEqual(chart.stage, board.stage)
-                    self.assertTrue(plan_tiles(chart, board)["tiles"])
+        charts = sorted(root.glob("*_is5-sarkaz-d10/*.chart.json"))
+        days = {path.parent.name.split("_")[0] for path in charts}
+        self.assertTrue({"2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"} <= days)
+        for path in charts:
+            with self.subTest(chart=path.relative_to(root)):
+                chart = load_chart(json.loads(path.read_text(encoding="utf-8")))
+                board = resolve_board(chart)
+                self.assertEqual(chart.stage, board.stage)
+                self.assertTrue(plan_tiles(chart, board)["tiles"])
 
 
 if __name__ == "__main__":
