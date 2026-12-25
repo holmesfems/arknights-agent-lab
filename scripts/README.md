@@ -2,6 +2,8 @@
 
 アークナイツを「一時停止＋可変タイムステップの疑似ターン制環境」として扱うための共通 CLI / Python モジュール群。
 
+目的から探す場合は [機能索引](../docs/tools.md) で、保存ファイルだけで試せる方法と実機への影響を確認してください。
+
 ## 構成
 
 | ファイル | 役割 |
@@ -422,7 +424,7 @@ python scripts/base_queue.py apply experiments/2026-12-09_base-shift-optimize/no
 python scripts/base_queue.py apply plan.json --only trade,office
 # 全部屋で队列1 の ⇌ を押す（队列轮换が飛ばした部屋の手当て）
 python scripts/base_queue.py activate-q1
-# 各部屋の队列の数と、队列1 が進駐中か（読むだけ）
+# 各部屋の队列の数と、队列1 が進駐中か（部屋切り替えのタップあり。队列の変更なし）
 python scripts/base_queue.py check
 # ピッカーを開いた状態で名前を選ぶ（--confirm で确认まで）／今の部屋の队列2 だけ
 python scripts/base_queue.py pick 德克萨斯 拉普兰德 冻河
