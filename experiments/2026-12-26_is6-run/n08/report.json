@@ -1,0 +1,176 @@
+{
+  "ro5_n_2_4": {
+    "name": "強盗と泥棒",
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      5,
+      6,
+      576.2
+    ],
+    "steps": [
+      [
+        1.0,
+        "ヴァーミル",
+        [
+          4,
+          4
+        ],
+        "right"
+      ],
+      [
+        19.6,
+        "エイヤフィヤトラ",
+        [
+          6,
+          4
+        ],
+        "left"
+      ],
+      [
+        35.6,
+        "グム",
+        [
+          7,
+          5
+        ],
+        "right"
+      ],
+      [
+        45.6,
+        "予備隊員-狙撃",
+        [
+          7,
+          4
+        ],
+        "left"
+      ],
+      [
+        60.6,
+        "フィリオプシス",
+        [
+          7,
+          2
+        ],
+        "down"
+      ],
+      [
+        83.6,
+        "斬業ホシグマ",
+        [
+          6,
+          5
+        ],
+        "right"
+      ]
+    ],
+    "results": [
+      {
+        "reason": "resolved",
+        "sec": 171.0,
+        "spawned": 12,
+        "extra": 0,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "ヴァーミル": 1189,
+          "エイヤフィヤトラ": 380,
+          "グム": 1450,
+          "予備隊員-狙撃": 656,
+          "フィリオプシス": 1000,
+          "斬業ホシグマ": 2512
+        },
+        "peak": {
+          "斬業ホシグマ": 1
+        },
+        "used": 6,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "g1": "ACTIVATE_PREDEFINED",
+          "g2": "ACTIVATE_PREDEFINED",
+          "s1": "1",
+          "te2": "EMPTY"
+        },
+        "total": 12,
+        "enemy_hp": 1,
+        "enemy_atk": 1,
+        "flags": []
+      },
+      {
+        "reason": "resolved",
+        "sec": 229.8,
+        "spawned": 12,
+        "extra": 0,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "ヴァーミル": 1189,
+          "エイヤフィヤトラ": 282,
+          "グム": 1355,
+          "予備隊員-狙撃": 76,
+          "フィリオプシス": 420,
+          "斬業ホシグマ": 1314
+        },
+        "peak": {
+          "斬業ホシグマ": 3,
+          "グム": 1
+        },
+        "used": 6,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "g1": "ACTIVATE_PREDEFINED",
+          "g2": "ACTIVATE_PREDEFINED",
+          "s1": "1",
+          "te2": "EMPTY"
+        },
+        "total": 12,
+        "enemy_hp": 1,
+        "enemy_atk": 1.08,
+        "flags": []
+      },
+      {
+        "reason": "resolved",
+        "sec": 175.4,
+        "spawned": 12,
+        "extra": 0,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "ヴァーミル": 1189,
+          "エイヤフィヤトラ": 380,
+          "グム": 1415,
+          "予備隊員-狙撃": 116,
+          "フィリオプシス": 500,
+          "斬業ホシグマ": 2010
+        },
+        "peak": {
+          "グム": 1,
+          "斬業ホシグマ": 3
+        },
+        "used": 6,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "g1": "ACTIVATE_PREDEFINED",
+          "g2": "trap_224_dyrbox#2",
+          "s1": "1",
+          "te2": "EMPTY"
+        },
+        "total": 12,
+        "enemy_hp": 1,
+        "enemy_atk": 1,
+        "flags": []
+      }
+    ]
+  }
+}

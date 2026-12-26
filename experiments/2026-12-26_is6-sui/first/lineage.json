@@ -1,0 +1,1080 @@
+[
+  {
+    "i": 1,
+    "parent": null,
+    "op": "greedy",
+    "actions": [
+      {
+        "f": 19,
+        "op": "deploy",
+        "name": "ヴァーミル",
+        "pos": [
+          6,
+          1
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 300,
+        "op": "deploy",
+        "name": "予備隊員-狙撃",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 489,
+        "op": "skill",
+        "name": "ヴァーミル"
+      },
+      {
+        "f": 600,
+        "op": "deploy",
+        "name": "予備隊員-近距離",
+        "pos": [
+          5,
+          4
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1080,
+        "op": "deploy",
+        "name": "予備隊員-支援",
+        "pos": [
+          6,
+          3
+        ],
+        "facing": "left"
+      },
+      {
+        "f": 1560,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1626,
+        "op": "skill",
+        "name": "ヴァーミル"
+      },
+      {
+        "f": 2070,
+        "op": "deploy",
+        "name": "予備隊員-術師",
+        "pos": [
+          4,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 2610,
+        "op": "deploy",
+        "name": "予備隊員-重装",
+        "pos": [
+          7,
+          2
+        ],
+        "facing": "right"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      4,
+      -100,
+      -9,
+      -5,
+      -4620
+    ],
+    "first_issue": {
+      "F": 3456,
+      "name": "予備隊員-近距離",
+      "pos": [
+        5,
+        4
+      ],
+      "enemy": 0,
+      "cause": "death"
+    },
+    "plan": "6a4ec4500058c589"
+  },
+  {
+    "i": 5,
+    "parent": 1,
+    "op": "time",
+    "actions": [
+      {
+        "f": 30,
+        "op": "deploy",
+        "name": "ヴァーミル",
+        "pos": [
+          6,
+          1
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 330,
+        "op": "deploy",
+        "name": "予備隊員-狙撃",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 530,
+        "op": "skill",
+        "name": "ヴァーミル"
+      },
+      {
+        "f": 630,
+        "op": "deploy",
+        "name": "予備隊員-近距離",
+        "pos": [
+          5,
+          4
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1110,
+        "op": "deploy",
+        "name": "予備隊員-支援",
+        "pos": [
+          6,
+          3
+        ],
+        "facing": "left"
+      },
+      {
+        "f": 1590,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1697,
+        "op": "skill",
+        "name": "ヴァーミル"
+      },
+      {
+        "f": 2100,
+        "op": "deploy",
+        "name": "予備隊員-術師",
+        "pos": [
+          4,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 2640,
+        "op": "deploy",
+        "name": "予備隊員-重装",
+        "pos": [
+          7,
+          2
+        ],
+        "facing": "right"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -9,
+      -6,
+      -4601
+    ],
+    "first_issue": {
+      "F": 3456,
+      "name": "予備隊員-近距離",
+      "pos": [
+        5,
+        4
+      ],
+      "enemy": 0,
+      "cause": "death"
+    },
+    "plan": "79ac623380cba361"
+  },
+  {
+    "i": 6,
+    "parent": 5,
+    "op": "reduce",
+    "actions": [
+      {
+        "f": 30,
+        "op": "deploy",
+        "name": "ヴァーミル",
+        "pos": [
+          6,
+          1
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 330,
+        "op": "deploy",
+        "name": "予備隊員-狙撃",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 530,
+        "op": "skill",
+        "name": "ヴァーミル"
+      },
+      {
+        "f": 810,
+        "op": "deploy",
+        "name": "予備隊員-支援",
+        "pos": [
+          6,
+          3
+        ],
+        "facing": "left"
+      },
+      {
+        "f": 1290,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1697,
+        "op": "skill",
+        "name": "ヴァーミル"
+      },
+      {
+        "f": 1800,
+        "op": "deploy",
+        "name": "予備隊員-術師",
+        "pos": [
+          4,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 2340,
+        "op": "deploy",
+        "name": "予備隊員-重装",
+        "pos": [
+          7,
+          2
+        ],
+        "facing": "right"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -8,
+      -1,
+      -4691
+    ],
+    "first_issue": null,
+    "plan": "98af6548eb57dabd"
+  },
+  {
+    "i": 8,
+    "parent": 6,
+    "op": "add",
+    "actions": [
+      {
+        "f": 30,
+        "op": "deploy",
+        "name": "ヴァーミル",
+        "pos": [
+          6,
+          1
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 330,
+        "op": "deploy",
+        "name": "予備隊員-狙撃",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 530,
+        "op": "skill",
+        "name": "ヴァーミル"
+      },
+      {
+        "f": 810,
+        "op": "deploy",
+        "name": "予備隊員-支援",
+        "pos": [
+          6,
+          3
+        ],
+        "facing": "left"
+      },
+      {
+        "f": 1290,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1697,
+        "op": "skill",
+        "name": "ヴァーミル"
+      },
+      {
+        "f": 1800,
+        "op": "deploy",
+        "name": "予備隊員-術師",
+        "pos": [
+          4,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 2100,
+        "op": "deploy",
+        "name": "予備隊員-近距離",
+        "pos": [
+          7,
+          4
+        ],
+        "facing": "up"
+      },
+      {
+        "f": 2640,
+        "op": "deploy",
+        "name": "予備隊員-重装",
+        "pos": [
+          7,
+          2
+        ],
+        "facing": "right"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -9,
+      -3,
+      -4691
+    ],
+    "first_issue": null,
+    "plan": "ab8403e2d5205956"
+  },
+  {
+    "i": 14,
+    "parent": 8,
+    "op": "time",
+    "actions": [
+      {
+        "f": 19,
+        "op": "deploy",
+        "name": "ヴァーミル",
+        "pos": [
+          6,
+          1
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 306,
+        "op": "deploy",
+        "name": "予備隊員-狙撃",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 786,
+        "op": "deploy",
+        "name": "予備隊員-支援",
+        "pos": [
+          6,
+          3
+        ],
+        "facing": "left"
+      },
+      {
+        "f": 1266,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1776,
+        "op": "deploy",
+        "name": "予備隊員-術師",
+        "pos": [
+          4,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 2076,
+        "op": "deploy",
+        "name": "予備隊員-近距離",
+        "pos": [
+          7,
+          4
+        ],
+        "facing": "up"
+      },
+      {
+        "f": 2616,
+        "op": "deploy",
+        "name": "予備隊員-重装",
+        "pos": [
+          7,
+          2
+        ],
+        "facing": "right"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -7,
+      -4,
+      -4667
+    ],
+    "first_issue": null,
+    "plan": "75c236970708a756"
+  },
+  {
+    "i": 16,
+    "parent": 14,
+    "op": "reduce",
+    "actions": [
+      {
+        "f": 19,
+        "op": "deploy",
+        "name": "ヴァーミル",
+        "pos": [
+          6,
+          1
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 306,
+        "op": "deploy",
+        "name": "予備隊員-狙撃",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 786,
+        "op": "deploy",
+        "name": "予備隊員-支援",
+        "pos": [
+          6,
+          3
+        ],
+        "facing": "left"
+      },
+      {
+        "f": 1266,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1776,
+        "op": "deploy",
+        "name": "予備隊員-術師",
+        "pos": [
+          4,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 2316,
+        "op": "deploy",
+        "name": "予備隊員-重装",
+        "pos": [
+          7,
+          2
+        ],
+        "facing": "right"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -6,
+      -2,
+      -4667
+    ],
+    "first_issue": null,
+    "plan": "d2e371741eeea483"
+  },
+  {
+    "i": 31,
+    "parent": 16,
+    "op": "time",
+    "actions": [
+      {
+        "f": 19,
+        "op": "deploy",
+        "name": "ヴァーミル",
+        "pos": [
+          6,
+          1
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 312,
+        "op": "deploy",
+        "name": "予備隊員-狙撃",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 792,
+        "op": "deploy",
+        "name": "予備隊員-支援",
+        "pos": [
+          6,
+          3
+        ],
+        "facing": "left"
+      },
+      {
+        "f": 1272,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1782,
+        "op": "deploy",
+        "name": "予備隊員-術師",
+        "pos": [
+          4,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 2322,
+        "op": "deploy",
+        "name": "予備隊員-重装",
+        "pos": [
+          7,
+          2
+        ],
+        "facing": "right"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -6,
+      -1,
+      -4673
+    ],
+    "first_issue": null,
+    "plan": "2607b7a3feb0a45f"
+  },
+  {
+    "i": 43,
+    "parent": 31,
+    "op": "reduce",
+    "actions": [
+      {
+        "f": 19,
+        "op": "deploy",
+        "name": "ヴァーミル",
+        "pos": [
+          6,
+          1
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 312,
+        "op": "deploy",
+        "name": "予備隊員-狙撃",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 792,
+        "op": "deploy",
+        "name": "予備隊員-支援",
+        "pos": [
+          6,
+          3
+        ],
+        "facing": "left"
+      },
+      {
+        "f": 1272,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1782,
+        "op": "deploy",
+        "name": "予備隊員-術師",
+        "pos": [
+          4,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 2352,
+        "op": "deploy",
+        "name": "エイヤフィヤトラ",
+        "pos": [
+          2,
+          2
+        ],
+        "facing": "down"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -6,
+      0,
+      -3083
+    ],
+    "first_issue": null,
+    "plan": "54c966a073edec85"
+  },
+  {
+    "i": 52,
+    "parent": 43,
+    "op": "reduce",
+    "actions": [
+      {
+        "f": 19,
+        "op": "deploy",
+        "name": "ヴァーミル",
+        "pos": [
+          6,
+          1
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 492,
+        "op": "deploy",
+        "name": "予備隊員-支援",
+        "pos": [
+          6,
+          3
+        ],
+        "facing": "left"
+      },
+      {
+        "f": 972,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1482,
+        "op": "deploy",
+        "name": "予備隊員-術師",
+        "pos": [
+          4,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 2052,
+        "op": "deploy",
+        "name": "エイヤフィヤトラ",
+        "pos": [
+          2,
+          2
+        ],
+        "facing": "down"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -5,
+      0,
+      -3071
+    ],
+    "first_issue": null,
+    "plan": "7c0c955f62c2dc63"
+  },
+  {
+    "i": 56,
+    "parent": 52,
+    "op": "reduce",
+    "actions": [
+      {
+        "f": 19,
+        "op": "deploy",
+        "name": "ヴァーミル",
+        "pos": [
+          6,
+          1
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 492,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1002,
+        "op": "deploy",
+        "name": "予備隊員-術師",
+        "pos": [
+          4,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 1572,
+        "op": "deploy",
+        "name": "エイヤフィヤトラ",
+        "pos": [
+          2,
+          2
+        ],
+        "facing": "down"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -4,
+      0,
+      -2830
+    ],
+    "first_issue": null,
+    "plan": "5bdcb1d3610aabe1"
+  },
+  {
+    "i": 61,
+    "parent": 56,
+    "op": "position",
+    "actions": [
+      {
+        "f": 19,
+        "op": "deploy",
+        "name": "ヴァーミル",
+        "pos": [
+          6,
+          1
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 492,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1002,
+        "op": "deploy",
+        "name": "予備隊員-術師",
+        "pos": [
+          4,
+          2
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 1572,
+        "op": "deploy",
+        "name": "エイヤフィヤトラ",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -4,
+      0,
+      -3685
+    ],
+    "first_issue": null,
+    "plan": "18c3c637ace6b667"
+  },
+  {
+    "i": 67,
+    "parent": 61,
+    "op": "reduce",
+    "actions": [
+      {
+        "f": 19,
+        "op": "deploy",
+        "name": "ヴァーミル",
+        "pos": [
+          6,
+          1
+        ],
+        "facing": "down"
+      },
+      {
+        "f": 492,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1062,
+        "op": "deploy",
+        "name": "エイヤフィヤトラ",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -3,
+      0,
+      -4165
+    ],
+    "first_issue": null,
+    "plan": "01ffcac4afe4431e"
+  },
+  {
+    "i": 80,
+    "parent": 67,
+    "op": "position",
+    "actions": [
+      {
+        "f": 19,
+        "op": "deploy",
+        "name": "ヴァーミル",
+        "pos": [
+          2,
+          2
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 492,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 1062,
+        "op": "deploy",
+        "name": "エイヤフィヤトラ",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -3,
+      0,
+      -4117
+    ],
+    "first_issue": null,
+    "plan": "7929f756f01b6f9d"
+  },
+  {
+    "i": 99,
+    "parent": 80,
+    "op": "reduce",
+    "actions": [
+      {
+        "f": 192,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 762,
+        "op": "deploy",
+        "name": "エイヤフィヤトラ",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -2,
+      0,
+      -4421
+    ],
+    "first_issue": null,
+    "plan": "ec602df78845fab1"
+  },
+  {
+    "i": 105,
+    "parent": 99,
+    "op": "time",
+    "actions": [
+      {
+        "f": 186,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 756,
+        "op": "deploy",
+        "name": "エイヤフィヤトラ",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down"
+      }
+    ],
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -2,
+      0,
+      -4319
+    ],
+    "first_issue": null,
+    "plan": "827ac6a3762ed9a0"
+  }
+]

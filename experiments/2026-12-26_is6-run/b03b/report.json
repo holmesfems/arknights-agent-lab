@@ -1,0 +1,204 @@
+{
+  "ro5_n_2_1": {
+    "name": "教え有りて類無し",
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      765.0
+    ],
+    "steps": [
+      [
+        1.0,
+        "ヴァーミル",
+        [
+          5,
+          3
+        ],
+        "right"
+      ],
+      [
+        19.6,
+        "エイヤフィヤトラ",
+        [
+          7,
+          5
+        ],
+        "up"
+      ],
+      [
+        29.6,
+        "予備隊員-狙撃",
+        [
+          5,
+          5
+        ],
+        "right"
+      ],
+      [
+        45.6,
+        "グム",
+        [
+          6,
+          4
+        ],
+        "right"
+      ],
+      [
+        62.6,
+        "予備隊員-術師",
+        [
+          8,
+          5
+        ],
+        "left"
+      ],
+      [
+        77.6,
+        "フィリオプシス",
+        [
+          5,
+          2
+        ],
+        "down"
+      ]
+    ],
+    "results": [
+      {
+        "reason": "resolved",
+        "sec": 185.8,
+        "spawned": 17,
+        "extra": 18,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "ヴァーミル": 1189,
+          "エイヤフィヤトラ": 1604,
+          "予備隊員-狙撃": 1156,
+          "グム": 2224,
+          "予備隊員-術師": 848,
+          "フィリオプシス": 1080
+        },
+        "peak": {
+          "グム": 1
+        },
+        "used": 6,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "ACTIVATE_PREDEFINED",
+          "s1": "EMPTY"
+        },
+        "total": 17,
+        "enemy_hp": 1,
+        "enemy_atk": 1,
+        "flags": []
+      },
+      {
+        "reason": "resolved",
+        "sec": 188.4,
+        "spawned": 17,
+        "extra": 18,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "ヴァーミル": 1189,
+          "エイヤフィヤトラ": 1604,
+          "予備隊員-狙撃": 1156,
+          "グム": 2191,
+          "予備隊員-術師": 780,
+          "フィリオプシス": 1046
+        },
+        "peak": {
+          "グム": 2
+        },
+        "used": 6,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "ACTIVATE_PREDEFINED",
+          "s1": "EMPTY"
+        },
+        "total": 17,
+        "enemy_hp": 1,
+        "enemy_atk": 1.08,
+        "flags": []
+      },
+      {
+        "reason": "resolved",
+        "sec": 182.4,
+        "spawned": 17,
+        "extra": 18,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "ヴァーミル": 1189,
+          "エイヤフィヤトラ": 1604,
+          "予備隊員-狙撃": 1156,
+          "グム": 2224,
+          "予備隊員-術師": 848,
+          "フィリオプシス": 1080
+        },
+        "peak": {
+          "グム": 1
+        },
+        "used": 6,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "trap_224_dyrbox#2",
+          "s1": "EMPTY"
+        },
+        "total": 17,
+        "enemy_hp": 0.8,
+        "enemy_atk": 1,
+        "flags": []
+      },
+      {
+        "reason": "resolved",
+        "sec": 208.4,
+        "spawned": 17,
+        "extra": 18,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "ヴァーミル": 1189,
+          "エイヤフィヤトラ": 1604,
+          "予備隊員-狙撃": 1156,
+          "グム": 2183,
+          "予備隊員-術師": 659,
+          "フィリオプシス": 1038
+        },
+        "peak": {
+          "グム": 3
+        },
+        "used": 6,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "ACTIVATE_PREDEFINED",
+          "s1": "EMPTY"
+        },
+        "total": 17,
+        "enemy_hp": 1,
+        "enemy_atk": 1.1,
+        "flags": []
+      }
+    ]
+  }
+}

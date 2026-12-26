@@ -1,0 +1,55 @@
+{
+  "base": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/40b8daff438a09f3b560b807a8b1c69f16545fda/jp/gamedata/",
+  "revision": "40b8daff438a09f3b560b807a8b1c69f16545fda",
+  "blobs": {
+    "excel/roguelike_topic_table.json": "ec07f8244b63b9b7ce7b4d9d443fc5ed5bb321ae",
+    "excel/character_table.json": "94ebe9b1ec06078de394dae06a03128331cccd39",
+    "excel/range_table.json": "2ad1ed68945ba85f3f9ea9040faf2572fbea0e94",
+    "excel/skill_table.json": "e1626238934cc91bcbf131375bc9c7db5f3a78ca",
+    "excel/enemy_handbook_table.json": "ca0baaeb0f9f02de21c18c97ab3c7bcda321960a",
+    "levels/enemydata/enemy_database.json": "a2958885bf3840411b61c9dfa2dde9a17babd797",
+    "levels/obt/roguelike/ro5/level_rogue5_1-1.json": "df136988df56f44f6f0cd4002c03dffbb5be5f31",
+    "levels/obt/roguelike/ro5/dlc1/level_rogue5_1-1_dlc1.json": "12e0b9230664349d3a8fa74840af21889ade89b0",
+    "levels/obt/roguelike/ro5/level_rogue5_1-3.json": "c80eaadbd8dfb4e74717ebbca13e51f95ad1488d",
+    "levels/obt/roguelike/ro5/dlc1/level_rogue5_1-3_dlc1.json": "9d7cd5ad94499e0d157a5f2823d903c53e5c5188"
+  },
+  "candidates": {
+    "ro5_n_1_1": {
+      "name": "鼷獣の巣穴",
+      "level": "Obt/Roguelike/RO5/level_rogue5_1-1",
+      "replacement": "Obt/Roguelike/RO5/DLC1/level_rogue5_1-1_dlc1",
+      "emergency_id": "ro5_e_1_1",
+      "emergency_mask": "FOUR_STAR",
+      "match_before_last_wave": true,
+      "match_routes": true,
+      "match_map": true
+    },
+    "ro5_n_1_3": {
+      "name": "まともな商売",
+      "level": "Obt/Roguelike/RO5/level_rogue5_1-3",
+      "replacement": "Obt/Roguelike/RO5/DLC1/level_rogue5_1-3_dlc1",
+      "emergency_id": "ro5_e_1_3",
+      "emergency_mask": "FOUR_STAR",
+      "match_before_last_wave": true,
+      "match_routes": true,
+      "match_map": true
+    }
+  },
+  "coins": {
+    "rogue_5_copper_buff_B_08_a": {
+      "trig_type": "TAKE_OUT",
+      "id": "rogue_5_population",
+      "count": 1.0
+    },
+    "rogue_5_copper_buff_B_07_a": {
+      "trig_type": "TAKE_OUT",
+      "id": "rogue_5_shield",
+      "count": 2.0
+    },
+    "rogue_5_copper_buff_B_10_a": {
+      "key": "enemy_max_hp_down",
+      "max_hp": -0.3,
+      "trig_type": "TAKE_OUT"
+    }
+  }
+}

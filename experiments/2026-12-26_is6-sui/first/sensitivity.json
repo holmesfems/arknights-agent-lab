@@ -1,0 +1,353 @@
+{
+  "nominal": {
+    "options": {},
+    "box_hp": 5000,
+    "win": true,
+    "reason": "cleared",
+    "F": 4319,
+    "loss": 0,
+    "life": 12,
+    "hp_loss": 0,
+    "leaks": 0,
+    "deaths": 0,
+    "kills": 22,
+    "pending": 0,
+    "extra": 5,
+    "left": 0,
+    "hp_left": 0,
+    "first_leak": null,
+    "first_death": null,
+    "errors": []
+  },
+  "no_summon": {
+    "options": {
+      "summon_period": 0
+    },
+    "box_hp": 5000,
+    "win": true,
+    "reason": "cleared",
+    "F": 4165,
+    "loss": 0,
+    "life": 12,
+    "hp_loss": 0,
+    "leaks": 0,
+    "deaths": 0,
+    "kills": 17,
+    "pending": 0,
+    "extra": 0,
+    "left": 0,
+    "hp_left": 0,
+    "first_leak": null,
+    "first_death": null,
+    "errors": []
+  },
+  "no_aura": {
+    "options": {
+      "statue": false
+    },
+    "box_hp": 5000,
+    "win": true,
+    "reason": "cleared",
+    "F": 4165,
+    "loss": 0,
+    "life": 12,
+    "hp_loss": 0,
+    "leaks": 0,
+    "deaths": 0,
+    "kills": 17,
+    "pending": 0,
+    "extra": 0,
+    "left": 0,
+    "hp_left": 0,
+    "first_leak": null,
+    "first_death": null,
+    "errors": []
+  },
+  "frequent": {
+    "options": {
+      "summon_period": 15
+    },
+    "box_hp": 5000,
+    "win": true,
+    "reason": "cleared",
+    "F": 4655,
+    "loss": 0,
+    "life": 12,
+    "hp_loss": 0,
+    "leaks": 0,
+    "deaths": 0,
+    "kills": 27,
+    "pending": 0,
+    "extra": 10,
+    "left": 0,
+    "hp_left": 0,
+    "first_leak": null,
+    "first_death": null,
+    "errors": []
+  },
+  "no_fences": {
+    "options": {
+      "fences": false
+    },
+    "box_hp": 5000,
+    "win": true,
+    "reason": "cleared",
+    "F": 3609,
+    "loss": 1,
+    "life": 11,
+    "hp_loss": 0,
+    "leaks": 1,
+    "deaths": 0,
+    "kills": 20,
+    "pending": 0,
+    "extra": 4,
+    "left": 0,
+    "hp_left": 0,
+    "first_leak": {
+      "F": 730,
+      "id": 2,
+      "route": 18,
+      "code": "B3",
+      "event": "leak",
+      "hp": 1085.0,
+      "pos": [
+        7,
+        0
+      ],
+      "by": null,
+      "contact_F": null
+    },
+    "first_death": null,
+    "errors": []
+  },
+  "no_static_target": {
+    "options": {
+      "target_statics": false
+    },
+    "box_hp": 5000,
+    "win": true,
+    "reason": "cleared",
+    "F": 4213,
+    "loss": 0,
+    "life": 12,
+    "hp_loss": 0,
+    "leaks": 0,
+    "deaths": 0,
+    "kills": 22,
+    "pending": 0,
+    "extra": 5,
+    "left": 0,
+    "hp_left": 0,
+    "first_leak": null,
+    "first_death": null,
+    "errors": []
+  },
+  "no_caster_bonus": {
+    "options": {
+      "caster_buff": false
+    },
+    "box_hp": 5000,
+    "win": true,
+    "reason": "cleared",
+    "F": 4415,
+    "loss": 0,
+    "life": 12,
+    "hp_loss": 0,
+    "leaks": 0,
+    "deaths": 0,
+    "kills": 22,
+    "pending": 0,
+    "extra": 5,
+    "left": 0,
+    "hp_left": 0,
+    "first_leak": null,
+    "first_death": null,
+    "errors": []
+  },
+  "extra_lag": {
+    "options": {
+      "hit_delay": 0.7,
+      "reach": 0.02,
+      "sp_lock": 2,
+      "splash": 0.5
+    },
+    "box_hp": 5000,
+    "win": true,
+    "reason": "cleared",
+    "F": 4378,
+    "loss": 0,
+    "life": 12,
+    "hp_loss": 0,
+    "leaks": 0,
+    "deaths": 0,
+    "kills": 22,
+    "pending": 0,
+    "extra": 5,
+    "left": 0,
+    "hp_left": 0,
+    "first_leak": null,
+    "first_death": null,
+    "errors": []
+  },
+  "fast": {
+    "options": {
+      "speed_scale": 2
+    },
+    "box_hp": 5000,
+    "win": true,
+    "reason": "cleared",
+    "F": 4043,
+    "loss": 0,
+    "life": 12,
+    "hp_loss": 0,
+    "leaks": 0,
+    "deaths": 0,
+    "kills": 22,
+    "pending": 0,
+    "extra": 5,
+    "left": 0,
+    "hp_left": 0,
+    "first_leak": null,
+    "first_death": null,
+    "errors": []
+  },
+  "slow": {
+    "options": {
+      "speed_scale": 0.75
+    },
+    "box_hp": 5000,
+    "win": true,
+    "reason": "cleared",
+    "F": 4748,
+    "loss": 0,
+    "life": 12,
+    "hp_loss": 0,
+    "leaks": 0,
+    "deaths": 0,
+    "kills": 23,
+    "pending": 0,
+    "extra": 6,
+    "left": 0,
+    "hp_left": 0,
+    "first_leak": null,
+    "first_death": null,
+    "errors": []
+  },
+  "no_coin": {
+    "options": {
+      "enemy_hp_scale": 1.4285714285714286
+    },
+    "box_hp": 5000,
+    "win": true,
+    "reason": "cleared",
+    "F": 4895,
+    "loss": 0,
+    "life": 12,
+    "hp_loss": 0,
+    "leaks": 0,
+    "deaths": 0,
+    "kills": 23,
+    "pending": 0,
+    "extra": 6,
+    "left": 0,
+    "hp_left": 0,
+    "first_leak": null,
+    "first_death": null,
+    "errors": []
+  },
+  "critical": {
+    "options": {
+      "crit_seed": 23
+    },
+    "box_hp": 5000,
+    "win": true,
+    "reason": "cleared",
+    "F": 4319,
+    "loss": 0,
+    "life": 12,
+    "hp_loss": 0,
+    "leaks": 0,
+    "deaths": 0,
+    "kills": 22,
+    "pending": 0,
+    "extra": 5,
+    "left": 0,
+    "hp_left": 0,
+    "first_leak": null,
+    "first_death": null,
+    "errors": []
+  },
+  "iron_box_bound": {
+    "options": {
+      "reflect": 0.4
+    },
+    "box_hp": 20000,
+    "win": true,
+    "reason": "cleared",
+    "F": 4319,
+    "loss": 0,
+    "life": 12,
+    "hp_loss": 0,
+    "leaks": 0,
+    "deaths": 0,
+    "kills": 22,
+    "pending": 0,
+    "extra": 5,
+    "left": 0,
+    "hp_left": 0,
+    "first_leak": null,
+    "first_death": null,
+    "errors": []
+  },
+  "joint_bound": {
+    "options": {
+      "reflect": 0.4,
+      "hit_delay": 0.7,
+      "speed_scale": 2,
+      "caster_buff": false,
+      "summon_period": 15,
+      "enemy_hp_scale": 1.25,
+      "sp_lock": 1.5,
+      "fences": false
+    },
+    "box_hp": 20000,
+    "win": true,
+    "reason": "cleared",
+    "F": 4034,
+    "loss": 5,
+    "life": 7,
+    "hp_loss": 3,
+    "leaks": 5,
+    "deaths": 1,
+    "kills": 20,
+    "pending": 0,
+    "extra": 8,
+    "left": 0,
+    "hp_left": 0,
+    "first_leak": {
+      "F": 397,
+      "id": 4,
+      "route": 20,
+      "code": "B3",
+      "event": "leak",
+      "hp": 1356.25,
+      "pos": [
+        7,
+        0
+      ],
+      "by": null,
+      "contact_F": null
+    },
+    "first_death": {
+      "F": 3941,
+      "name": "グム",
+      "pos": [
+        7,
+        1
+      ],
+      "enemy": 0,
+      "cause": "death"
+    },
+    "errors": []
+  }
+}

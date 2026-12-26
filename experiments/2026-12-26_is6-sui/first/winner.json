@@ -1,0 +1,132 @@
+{
+  "method": "local",
+  "seed": 23,
+  "proposals": 128,
+  "simulations": 640,
+  "first_win": 1,
+  "first_clean": 1,
+  "first_stable": 5,
+  "wins": 120,
+  "clean": 103,
+  "stable": 65,
+  "best": {
+    "i": 105,
+    "op": "time",
+    "parent": 99,
+    "plan": "827ac6a3762ed9a0",
+    "actions": [
+      {
+        "f": 186,
+        "op": "deploy",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right"
+      },
+      {
+        "f": 756,
+        "op": "deploy",
+        "name": "エイヤフィヤトラ",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down"
+      }
+    ],
+    "results": {
+      "base": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4319,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      },
+      "early4": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4213,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      },
+      "late4": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4419,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      },
+      "fast": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4377,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 26,
+        "pending": 0,
+        "extra": 9,
+        "left": 0,
+        "hp_left": 0
+      },
+      "attrition": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4655,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 23,
+        "pending": 0,
+        "extra": 6,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    "rank": [
+      1,
+      0,
+      5,
+      0,
+      -2,
+      0,
+      -4319
+    ],
+    "first_issue": null,
+    "leaks": [],
+    "remaining": [],
+    "pending": [],
+    "invalid": {}
+  },
+  "seconds": 16.4754
+}

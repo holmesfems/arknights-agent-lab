@@ -1,0 +1,121 @@
+{
+  "battle": "b08",
+  "source": "b08",
+  "parent": "b08p",
+  "sid": "ro5_n_5_2",
+  "start": 190.2,
+  "finish": 232,
+  "retreatTimes": [
+    190.2,
+    192.2,
+    195,
+    198.4,
+    201.2,
+    206.4,
+    211
+  ],
+  "deploymentTimes": [
+    207,
+    209,
+    211.2,
+    214,
+    217.2,
+    220,
+    224,
+    228,
+    232
+  ],
+  "observedTimes": [
+    8.2,
+    33.2,
+    49.2,
+    64.2,
+    83.2,
+    94.2
+  ],
+  "options": {
+    "rotation": {
+      "rank": 6
+    },
+    "shot_radius": 1.55,
+    "cast_after": {
+      "ケルシー・エスペランタ": [
+        17.4,
+        159.6,
+        220
+      ],
+      "エイヤフィヤトラ": [
+        99.2,
+        201.4
+      ],
+      "フィリオプシス": [
+        189.6
+      ],
+      "斬業ホシグマ": [
+        117.2,
+        195.6
+      ]
+    },
+    "force_medic": true,
+    "omit_bonus": true,
+    "observed_total": 54,
+    "choices": {
+      "x1": "EMPTY"
+    },
+    "scenarios": [
+      {},
+      {
+        "power": 0.88,
+        "speed": 1.04,
+        "atk_factor": 1.12,
+        "seed": 9,
+        "stealth": [
+          "enemy_1314_wdnjd_2",
+          "enemy_1316_wdpjd_2"
+        ],
+        "awake_speed": 3,
+        "wait_s": 200,
+        "rotation": {
+          "cooldown": 18,
+          "refund": 0.5,
+          "refresh": false
+        }
+      },
+      {
+        "power": 0.91,
+        "speed": 1.02,
+        "soil": false,
+        "seed": 18,
+        "awake_speed": 2,
+        "shot_radius": 1.4
+      }
+    ],
+    "forced": {
+      "ケルシー・エスペランタ": [
+        17.4,
+        159.6
+      ],
+      "斬業ホシグマ": [
+        117.2
+      ],
+      "エイヤフィヤトラ": [
+        99.2
+      ]
+    },
+    "stealth": [
+      "enemy_1314_wdnjd_2",
+      "enemy_1316_wdpjd_2"
+    ],
+    "observe": [
+      {
+        "sec": 159.6,
+        "ready": [
+          "ケルシー・エスペランタ"
+        ]
+      }
+    ],
+    "dp_cap": 100
+  },
+  "seed": 2680,
+  "perTime": 3
+}

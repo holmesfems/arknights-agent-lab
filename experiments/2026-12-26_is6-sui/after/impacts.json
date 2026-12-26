@@ -1,0 +1,491 @@
+{
+  "run_id": "sui-20261226-r01",
+  "battle_id": "b01",
+  "phase": "post hoc, same video",
+  "observed_reflection_F": [
+    1015,
+    1207,
+    1650,
+    1843,
+    2089,
+    2535,
+    2632,
+    2681,
+    2730,
+    2779,
+    2828
+  ],
+  "variants": [
+    {
+      "radius": 1.0,
+      "opening": [
+        {
+          "F": 805,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 8,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 853,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 8,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 901,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 9,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 949,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 9,
+          "kind": "arts",
+          "effect": "ignition",
+          "atk": 767.36
+        },
+        {
+          "F": 997,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 7,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        }
+      ],
+      "reflection_F": [
+        959,
+        1775,
+        1967,
+        2831,
+        2879,
+        2927,
+        3023,
+        3263,
+        3311,
+        3359,
+        3407
+      ],
+      "box_gone_F": 3407,
+      "hud_mean_abs_F": 41.54,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4383,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      },
+      "fences": {
+        "fence1": {
+          "initial_hit": 282,
+          "gone": 1251
+        },
+        "fence2": {
+          "initial_hit": 166,
+          "gone": 2448
+        },
+        "fence3": {
+          "initial_hit": 150,
+          "gone": 4245
+        }
+      }
+    },
+    {
+      "radius": 1.25,
+      "opening": [
+        {
+          "F": 805,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 8,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 853,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 8,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 901,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 9,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 949,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 9,
+          "kind": "arts",
+          "effect": "ignition",
+          "atk": 767.36
+        },
+        {
+          "F": 997,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 7,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        }
+      ],
+      "reflection_F": [
+        959,
+        1775,
+        1967,
+        2399,
+        2783,
+        2831,
+        2879,
+        2927,
+        3023,
+        3263,
+        3311,
+        3359
+      ],
+      "box_gone_F": 3359,
+      "hud_mean_abs_F": 45.23,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4335,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      },
+      "fences": {
+        "fence1": {
+          "initial_hit": 282,
+          "gone": 1251
+        },
+        "fence2": {
+          "initial_hit": 166,
+          "gone": 2448
+        },
+        "fence3": {
+          "initial_hit": 150,
+          "gone": 4245
+        }
+      }
+    },
+    {
+      "radius": 1.5,
+      "opening": [
+        {
+          "F": 805,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 8,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 853,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 8,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 901,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 9,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 949,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 9,
+          "kind": "arts",
+          "effect": "ignition",
+          "atk": 767.36
+        },
+        {
+          "F": 997,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 7,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        }
+      ],
+      "reflection_F": [
+        959,
+        1775,
+        1967,
+        2399,
+        2783,
+        2831,
+        2879,
+        2927,
+        3023,
+        3263,
+        3311,
+        3359
+      ],
+      "box_gone_F": 3359,
+      "hud_mean_abs_F": 45.23,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4335,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      },
+      "fences": {
+        "fence1": {
+          "initial_hit": 282,
+          "gone": 1251
+        },
+        "fence2": {
+          "initial_hit": 166,
+          "gone": 2448
+        },
+        "fence3": {
+          "initial_hit": 150,
+          "gone": 4245
+        }
+      }
+    },
+    {
+      "radius": 1.75,
+      "opening": [
+        {
+          "F": 805,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 8,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 853,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 8,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 901,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 9,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 949,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 9,
+          "kind": "arts",
+          "effect": "ignition",
+          "atk": 767.36
+        },
+        {
+          "F": 997,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 5,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        }
+      ],
+      "reflection_F": [
+        959,
+        1775,
+        1967,
+        2399,
+        2495,
+        2543,
+        2591,
+        2639,
+        2687,
+        2735,
+        2783
+      ],
+      "box_gone_F": 2783,
+      "hud_mean_abs_F": 183.23,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4659,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 23,
+        "pending": 0,
+        "extra": 6,
+        "left": 0,
+        "hp_left": 0
+      },
+      "fences": {
+        "fence1": {
+          "initial_hit": 282,
+          "gone": 1251
+        },
+        "fence2": {
+          "initial_hit": 166,
+          "gone": 2628
+        },
+        "fence3": {
+          "initial_hit": 150,
+          "gone": 4425
+        }
+      }
+    },
+    {
+      "radius": 2.0,
+      "opening": [
+        {
+          "F": 805,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 8,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 853,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 8,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 901,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 9,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        },
+        {
+          "F": 949,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 9,
+          "kind": "arts",
+          "effect": "ignition",
+          "atk": 767.36
+        },
+        {
+          "F": 997,
+          "event": "fire",
+          "name": "エイヤフィヤトラ",
+          "target": 5,
+          "kind": "arts",
+          "effect": null,
+          "atk": 767.36
+        }
+      ],
+      "reflection_F": [
+        959,
+        1151,
+        1295,
+        1343,
+        1391,
+        1439,
+        1487,
+        1583,
+        1775,
+        1967
+      ],
+      "box_gone_F": 1967,
+      "hud_mean_abs_F": 296.46,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4419,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      },
+      "fences": {
+        "fence1": {
+          "initial_hit": 282,
+          "gone": 1251
+        },
+        "fence2": {
+          "initial_hit": 166,
+          "gone": 2628
+        },
+        "fence3": {
+          "initial_hit": 150,
+          "gone": null
+        }
+      }
+    }
+  ]
+}

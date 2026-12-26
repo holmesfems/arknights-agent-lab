@@ -1,0 +1,419 @@
+{
+  "ro5_e_1_1": {
+    "name": "鼷獣の巣穴",
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      767.4
+    ],
+    "steps": [
+      [
+        9.6,
+        "エイヤフィヤトラ",
+        [
+          6,
+          5
+        ],
+        "left"
+      ],
+      [
+        25.6,
+        "グム",
+        [
+          4,
+          6
+        ],
+        "right"
+      ],
+      [
+        35.6,
+        "ヴァーミル",
+        [
+          3,
+          2
+        ],
+        "right"
+      ]
+    ],
+    "results": [
+      {
+        "reason": "resolved",
+        "sec": 271.0,
+        "spawned": 41,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "エイヤフィヤトラ": 1604,
+          "グム": 2374,
+          "ヴァーミル": 1189
+        },
+        "peak": {
+          "グム": 3
+        },
+        "used": 3,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "ACTIVATE_PREDEFINED",
+          "te2": "enemy_2125_dylnpp"
+        },
+        "total": 41,
+        "enemy_hp": 0.84,
+        "enemy_atk": 1.1,
+        "flags": []
+      },
+      {
+        "reason": "resolved",
+        "sec": 288.0,
+        "spawned": 41,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "エイヤフィヤトラ": 1604,
+          "グム": 1699,
+          "ヴァーミル": 1189
+        },
+        "peak": {
+          "グム": 3
+        },
+        "used": 3,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "ACTIVATE_PREDEFINED",
+          "te2": "enemy_2125_dylnpp"
+        },
+        "total": 41,
+        "enemy_hp": 0.84,
+        "enemy_atk": 1.2320000000000002,
+        "flags": []
+      },
+      {
+        "reason": "resolved",
+        "sec": 208.4,
+        "spawned": 40,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "エイヤフィヤトラ": 1604,
+          "グム": 2110,
+          "ヴァーミル": 1189
+        },
+        "peak": {
+          "グム": 3
+        },
+        "used": 3,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "trap_224_dyrbox#2",
+          "te2": "EMPTY"
+        },
+        "total": 40,
+        "enemy_hp": 0.9239999999999999,
+        "enemy_atk": 1.1,
+        "flags": []
+      }
+    ]
+  },
+  "ro5_n_1_6": {
+    "name": "入園受付",
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      738.8
+    ],
+    "steps": [
+      [
+        9.6,
+        "エイヤフィヤトラ",
+        [
+          5,
+          1
+        ],
+        "right"
+      ],
+      [
+        26.6,
+        "予備隊員-術師",
+        [
+          5,
+          3
+        ],
+        "right"
+      ],
+      [
+        36.6,
+        "ヴァーミル",
+        [
+          3,
+          3
+        ],
+        "right"
+      ]
+    ],
+    "results": [
+      {
+        "reason": "resolved",
+        "sec": 292.4,
+        "spawned": 25,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "エイヤフィヤトラ": 1604,
+          "予備隊員-術師": 1239,
+          "ヴァーミル": 1189
+        },
+        "peak": {},
+        "used": 3,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "ACTIVATE_PREDEFINED",
+          "w1": "enemy_1095_ccripr",
+          "w2": "enemy_1099_nbkght_2",
+          "w3": "enemy_1099_nbkght_2",
+          "w4": "enemy_1099_nbkght_2",
+          "w5": "enemy_1095_ccripr",
+          "g4": "enemy_2085_skzjxd"
+        },
+        "total": 25,
+        "enemy_hp": 0.7,
+        "enemy_atk": 1,
+        "flags": []
+      },
+      {
+        "reason": "resolved",
+        "sec": 273.4,
+        "spawned": 25,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [
+          [
+            273.2,
+            24,
+            "マルッコ",
+            [
+              7,
+              0
+            ],
+            7993,
+            0
+          ]
+        ],
+        "deaths": [],
+        "min_hp": {
+          "エイヤフィヤトラ": 1604,
+          "予備隊員-術師": 1239,
+          "ヴァーミル": 1189
+        },
+        "peak": {},
+        "used": 3,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "ACTIVATE_PREDEFINED",
+          "w1": "enemy_1095_ccripr",
+          "w2": "enemy_1099_nbkght_2",
+          "w3": "enemy_1099_nbkght_2",
+          "w4": "enemy_1099_nbkght_2",
+          "w5": "enemy_1095_ccripr",
+          "g4": "enemy_2085_skzjxd"
+        },
+        "total": 25,
+        "enemy_hp": 0.7,
+        "enemy_atk": 1.12,
+        "flags": []
+      },
+      {
+        "reason": "resolved",
+        "sec": 173.0,
+        "spawned": 24,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "エイヤフィヤトラ": 1604,
+          "予備隊員-術師": 1239,
+          "ヴァーミル": 1189
+        },
+        "peak": {},
+        "used": 3,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "trap_224_dyrbox#2",
+          "w1": "enemy_1099_nbkght_2",
+          "w2": "enemy_1095_ccripr",
+          "w3": "enemy_1099_nbkght_2",
+          "w4": "enemy_1099_nbkght_2",
+          "w5": "enemy_1095_ccripr",
+          "g4": "EMPTY"
+        },
+        "total": 24,
+        "enemy_hp": 0.77,
+        "enemy_atk": 1,
+        "flags": []
+      }
+    ]
+  },
+  "ro5_n_1_5": {
+    "name": "害虫駆除",
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      508.0
+    ],
+    "steps": [
+      [
+        1.0,
+        "エイヤフィヤトラ",
+        [
+          4,
+          4
+        ],
+        "right"
+      ],
+      [
+        15.6,
+        "グム",
+        [
+          5,
+          4
+        ],
+        "right"
+      ],
+      [
+        25.6,
+        "ヴァーミル",
+        [
+          4,
+          2
+        ],
+        "down"
+      ]
+    ],
+    "results": [
+      {
+        "reason": "resolved",
+        "sec": 169.6,
+        "spawned": 15,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "エイヤフィヤトラ": 1224,
+          "グム": 2488,
+          "ヴァーミル": 1189
+        },
+        "peak": {
+          "グム": 1
+        },
+        "used": 3,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "ACTIVATE_PREDEFINED",
+          "g1": "e2",
+          "g2": "enemy_10064_ftyzss",
+          "g4": "EMPTY"
+        },
+        "total": 15,
+        "enemy_hp": 0.7,
+        "enemy_atk": 1,
+        "flags": []
+      },
+      {
+        "reason": "resolved",
+        "sec": 169.2,
+        "spawned": 15,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "エイヤフィヤトラ": 1164,
+          "グム": 2127,
+          "ヴァーミル": 1189
+        },
+        "peak": {
+          "グム": 2
+        },
+        "used": 3,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "ACTIVATE_PREDEFINED",
+          "g1": "e2",
+          "g2": "enemy_10064_ftyzss",
+          "g4": "EMPTY"
+        },
+        "total": 15,
+        "enemy_hp": 0.7,
+        "enemy_atk": 1.12,
+        "flags": []
+      },
+      {
+        "reason": "resolved",
+        "sec": 169.2,
+        "spawned": 16,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "エイヤフィヤトラ": 1224,
+          "グム": 2290,
+          "ヴァーミル": 1189
+        },
+        "peak": {
+          "グム": 2
+        },
+        "used": 3,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "trap_224_dyrbox#2",
+          "g1": "e1",
+          "g2": "enemy_10064_ftyzss",
+          "g4": "EMPTY"
+        },
+        "total": 16,
+        "enemy_hp": 0.77,
+        "enemy_atk": 1,
+        "flags": []
+      }
+    ]
+  }
+}

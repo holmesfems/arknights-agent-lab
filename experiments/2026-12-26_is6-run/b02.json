@@ -1,0 +1,33 @@
+{
+  "battle": "b02",
+  "candidates": [
+    "ro5_e_1_1",
+    "ro5_n_1_6",
+    "ro5_n_1_5"
+  ],
+  "life": 10,
+  "shield": 2,
+  "hp": 0.7,
+  "seed": 2612,
+  "budget": 70,
+  "slots": 8,
+  "scenarios": [
+    {},
+    {
+      "power": 0.85,
+      "speed": 1.25,
+      "atk_factor": 1.12
+    },
+    {
+      "seed": 8,
+      "power": 0.9,
+      "speed": 1.12,
+      "hp": 0.77
+    }
+  ],
+  "cases": {
+    "ro5_e_1_1": {
+      "alt": 1
+    }
+  }
+}

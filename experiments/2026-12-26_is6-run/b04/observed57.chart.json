@@ -1,0 +1,149 @@
+{
+  "format": "chart/1",
+  "stage": "ひたすらな前進",
+  "note": "sui-20261226-r01/b04 予測。実行した手は観測記録を参照。",
+  "squad": {
+    "エイヤフィヤトラ": {
+      "skill": 2
+    },
+    "グム": {
+      "skill": 1
+    },
+    "ヴァーミル": {
+      "skill": 2
+    },
+    "斬業ホシグマ": {
+      "skill": 1
+    },
+    "フィリオプシス": {
+      "skill": 2
+    },
+    "予備隊員-術師": {},
+    "予備隊員-狙撃": {},
+    "血掟テキサス": {
+      "skill": 3
+    }
+  },
+  "steps": [
+    {
+      "op": "deploy",
+      "id": "step1",
+      "name": "グム",
+      "pos": [
+        8,
+        1
+      ],
+      "facing": "right",
+      "at": 6.2,
+      "by": 9.2,
+      "when": [
+        "dp>=16"
+      ]
+    },
+    {
+      "op": "deploy",
+      "id": "step2",
+      "name": "斬業ホシグマ",
+      "pos": [
+        9,
+        3
+      ],
+      "facing": "down",
+      "at": 29.2,
+      "by": 32.2,
+      "when": [
+        "dp>=23"
+      ]
+    },
+    {
+      "op": "deploy",
+      "id": "step3",
+      "name": "エイヤフィヤトラ",
+      "pos": [
+        8,
+        2
+      ],
+      "facing": "right",
+      "at": 48.2,
+      "by": 51.2,
+      "when": [
+        "dp>=19"
+      ]
+    },
+    {
+      "op": "deploy",
+      "id": "step4",
+      "name": "血掟テキサス",
+      "pos": [
+        9,
+        2
+      ],
+      "facing": "down",
+      "at": 57.2,
+      "by": 60.2,
+      "when": [
+        "dp>=8"
+      ]
+    },
+    {
+      "op": "deploy",
+      "id": "step5",
+      "name": "フィリオプシス",
+      "pos": [
+        8,
+        2
+      ],
+      "facing": "down",
+      "at": 71.4,
+      "by": 74.4,
+      "when": [
+        "dp>=15"
+      ]
+    },
+    {
+      "op": "deploy",
+      "id": "step6",
+      "name": "ヴァーミル",
+      "pos": [
+        8,
+        4
+      ],
+      "facing": "up",
+      "at": 81.4,
+      "by": 84.4,
+      "when": [
+        "dp>=10"
+      ]
+    },
+    {
+      "op": "deploy",
+      "id": "step7",
+      "name": "予備隊員-術師",
+      "pos": [
+        6,
+        4
+      ],
+      "facing": "right",
+      "at": 98.4,
+      "by": 101.4,
+      "when": [
+        "dp>=17"
+      ]
+    },
+    {
+      "op": "deploy",
+      "id": "step8",
+      "name": "予備隊員-狙撃",
+      "pos": [
+        4,
+        4
+      ],
+      "facing": "right",
+      "at": 108.4,
+      "by": 111.4,
+      "when": [
+        "dp>=10"
+      ]
+    }
+  ]
+}

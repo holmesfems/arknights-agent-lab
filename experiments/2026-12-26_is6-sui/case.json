@@ -1,0 +1,1142 @@
+{
+  "run_id": "sui-20261226-r01",
+  "battle_id": "b01",
+  "topic": "歳の界園志異",
+  "id": "ro5_n_1_3",
+  "stage": "まともな商売",
+  "grade": 0,
+  "groups": [
+    "copper_d",
+    "normal"
+  ],
+  "start": {
+    "cost": 10,
+    "slots": 8,
+    "hud_life": 12,
+    "total": 17,
+    "killed": 0,
+    "speed": "1x",
+    "paused": true,
+    "pause_F_est": 19
+  },
+  "shield": 2,
+  "enemy_hp_factor": 0.7,
+  "movement": 0.5,
+  "dp_s": 1.0,
+  "cap": 99,
+  "grid": [
+    "#######.#",
+    "#.#.#.HG#",
+    "#GHGHGHG#",
+    "#.#.#.HG#",
+    ".GGGGGGG#",
+    "#OOOOOOO#"
+  ],
+  "starts": [
+    [
+      0,
+      4
+    ]
+  ],
+  "goals": [
+    [
+      7,
+      0
+    ]
+  ],
+  "fences": [
+    {
+      "id": "trap_097_hstone",
+      "hp": 5000,
+      "armor": 300,
+      "res": 20.0,
+      "block": 20,
+      "pos": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "trap_097_hstone",
+      "hp": 5000,
+      "armor": 300,
+      "res": 20.0,
+      "block": 20,
+      "pos": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "trap_097_hstone",
+      "hp": 5000,
+      "armor": 300,
+      "res": 20.0,
+      "block": 20,
+      "pos": [
+        5,
+        3
+      ]
+    }
+  ],
+  "statue": {
+    "id": "trap_222_rgdysm",
+    "hp": 40000,
+    "armor": 200,
+    "res": 30.0,
+    "block": 0,
+    "pos": [
+      5,
+      1
+    ],
+    "aura": {
+      "damage_resistance": 0.75,
+      "move_speed": 0.5,
+      "attack_speed": 50.0,
+      "attri_duration": 15.0,
+      "is_four_tile": 1.0
+    },
+    "interval": 25.0,
+    "summon": "enemy_1007_slime_3"
+  },
+  "boxes": [
+    {
+      "id": "trap_223_dynbox",
+      "hp": 5000,
+      "armor": 200,
+      "res": 0.0,
+      "block": 0,
+      "pos": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "trap_223_dynbox",
+      "hp": 5000,
+      "armor": 200,
+      "res": 0.0,
+      "block": 0,
+      "pos": [
+        6,
+        4
+      ]
+    }
+  ],
+  "routes": {
+    "10": {
+      "start": [
+        1,
+        4
+      ],
+      "points": [
+        {
+          "wait": 20.0
+        },
+        {
+          "move": [
+            1,
+            3
+          ],
+          "offset": [
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "wait": 10.0
+        },
+        {
+          "move": [
+            3,
+            3
+          ],
+          "offset": [
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "wait": 30.0
+        },
+        {
+          "move": [
+            5,
+            3
+          ],
+          "offset": [
+            0.0,
+            -0.0
+          ]
+        },
+        {
+          "wait": 30.0
+        }
+      ],
+      "end": [
+        7,
+        0
+      ]
+    },
+    "13": {
+      "start": [
+        1,
+        2
+      ],
+      "points": [
+        {
+          "move": [
+            1,
+            2
+          ],
+          "offset": [
+            -0.19,
+            -0.26
+          ]
+        },
+        {
+          "wait": 5.0
+        },
+        {
+          "move": [
+            1,
+            3
+          ],
+          "offset": [
+            0.0,
+            -0.0
+          ]
+        }
+      ],
+      "end": [
+        7,
+        0
+      ]
+    },
+    "18": {
+      "start": [
+        3,
+        2
+      ],
+      "points": [
+        {
+          "move": [
+            3,
+            2
+          ],
+          "offset": [
+            0.27,
+            -0.25
+          ]
+        },
+        {
+          "wait": 3.0
+        },
+        {
+          "move": [
+            3,
+            3
+          ],
+          "offset": [
+            0.0,
+            -0.0
+          ]
+        }
+      ],
+      "end": [
+        7,
+        0
+      ]
+    },
+    "19": {
+      "start": [
+        3,
+        2
+      ],
+      "points": [
+        {
+          "move": [
+            3,
+            2
+          ],
+          "offset": [
+            -0.24,
+            -0.17
+          ]
+        },
+        {
+          "wait": 3.0
+        },
+        {
+          "move": [
+            3,
+            3
+          ],
+          "offset": [
+            0.0,
+            -0.0
+          ]
+        }
+      ],
+      "end": [
+        7,
+        0
+      ]
+    },
+    "20": {
+      "start": [
+        3,
+        2
+      ],
+      "points": [
+        {
+          "move": [
+            3,
+            2
+          ],
+          "offset": [
+            -0.31,
+            0.27
+          ]
+        },
+        {
+          "wait": 3.0
+        },
+        {
+          "move": [
+            3,
+            3
+          ],
+          "offset": [
+            0.0,
+            -0.0
+          ]
+        }
+      ],
+      "end": [
+        7,
+        0
+      ]
+    },
+    "22": {
+      "start": [
+        5,
+        2
+      ],
+      "points": [
+        {
+          "move": [
+            5,
+            2
+          ],
+          "offset": [
+            -0.24,
+            0.28
+          ]
+        },
+        {
+          "wait": 3.0
+        },
+        {
+          "move": [
+            5,
+            3
+          ],
+          "offset": [
+            0.0,
+            -0.0
+          ]
+        }
+      ],
+      "end": [
+        7,
+        0
+      ]
+    },
+    "23": {
+      "start": [
+        5,
+        2
+      ],
+      "points": [
+        {
+          "move": [
+            5,
+            2
+          ],
+          "offset": [
+            -0.34,
+            -0.35
+          ]
+        },
+        {
+          "wait": 3.0
+        },
+        {
+          "move": [
+            5,
+            3
+          ],
+          "offset": [
+            0.0,
+            -0.0
+          ]
+        }
+      ],
+      "end": [
+        7,
+        0
+      ]
+    },
+    "24": {
+      "start": [
+        5,
+        2
+      ],
+      "points": [
+        {
+          "move": [
+            5,
+            2
+          ],
+          "offset": [
+            0.32,
+            0.3
+          ]
+        },
+        {
+          "wait": 3.0
+        },
+        {
+          "move": [
+            5,
+            3
+          ],
+          "offset": [
+            0.0,
+            -0.0
+          ]
+        }
+      ],
+      "end": [
+        7,
+        0
+      ]
+    },
+    "25": {
+      "start": [
+        0,
+        4
+      ],
+      "points": [],
+      "end": [
+        7,
+        0
+      ]
+    },
+    "26": {
+      "start": [
+        0,
+        4
+      ],
+      "points": [],
+      "end": [
+        7,
+        0
+      ]
+    },
+    "27": {
+      "start": [
+        0,
+        4
+      ],
+      "points": [],
+      "end": [
+        7,
+        0
+      ]
+    },
+    "28": {
+      "start": [
+        0,
+        4
+      ],
+      "points": [],
+      "end": [
+        7,
+        0
+      ]
+    },
+    "29": {
+      "start": [
+        0,
+        4
+      ],
+      "points": [],
+      "end": [
+        7,
+        0
+      ]
+    },
+    "30": {
+      "start": [
+        0,
+        4
+      ],
+      "points": [],
+      "end": [
+        7,
+        0
+      ]
+    }
+  },
+  "waves": [
+    {
+      "pre": 0.0,
+      "post": 0.0,
+      "cap": 10.0,
+      "spawns": []
+    },
+    {
+      "pre": 0.0,
+      "post": 0.0,
+      "cap": -1.0,
+      "spawns": [
+        {
+          "key": "enemy_1001_bigbo",
+          "route": 10,
+          "delay": 0.0,
+          "interval": 1.0,
+          "count": 1
+        },
+        {
+          "key": "enemy_1010_demon",
+          "route": 13,
+          "delay": 0.0,
+          "interval": 1.0,
+          "count": 1
+        },
+        {
+          "key": "enemy_1007_slime_3",
+          "route": 18,
+          "delay": 0.0,
+          "interval": 1.0,
+          "count": 1
+        },
+        {
+          "key": "enemy_1007_slime_3",
+          "route": 19,
+          "delay": 0.0,
+          "interval": 1.0,
+          "count": 1
+        },
+        {
+          "key": "enemy_1007_slime_3",
+          "route": 20,
+          "delay": 0.0,
+          "interval": 1.0,
+          "count": 1
+        },
+        {
+          "key": "enemy_1007_slime_3",
+          "route": 22,
+          "delay": 0.0,
+          "interval": 1.0,
+          "count": 1
+        },
+        {
+          "key": "enemy_1007_slime_3",
+          "route": 23,
+          "delay": 0.0,
+          "interval": 1.0,
+          "count": 1
+        },
+        {
+          "key": "enemy_1007_slime_3",
+          "route": 24,
+          "delay": 0.0,
+          "interval": 1.0,
+          "count": 1
+        },
+        {
+          "key": "enemy_1007_slime_3",
+          "route": 25,
+          "delay": 10.0,
+          "interval": 1.0,
+          "count": 1
+        },
+        {
+          "key": "enemy_1007_slime_3",
+          "route": 26,
+          "delay": 20.0,
+          "interval": 1.0,
+          "count": 1
+        },
+        {
+          "key": "enemy_1007_slime_3",
+          "route": 27,
+          "delay": 30.0,
+          "interval": 1.0,
+          "count": 2
+        },
+        {
+          "key": "enemy_1007_slime_3",
+          "route": 28,
+          "delay": 70.0,
+          "interval": 1.0,
+          "count": 2
+        },
+        {
+          "key": "enemy_1007_slime_3",
+          "route": 29,
+          "delay": 90.0,
+          "interval": 1.0,
+          "count": 2
+        },
+        {
+          "key": "enemy_1010_demon",
+          "route": 30,
+          "delay": 50.0,
+          "interval": 1.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "pre": 0.0,
+      "post": 0.0,
+      "cap": -1.0,
+      "spawns": []
+    }
+  ],
+  "enemies": {
+    "enemy_1001_bigbo": {
+      "name": "Big Bob",
+      "code": "11",
+      "level": 0,
+      "hp": 22000,
+      "atk": 1900,
+      "armor": 800,
+      "res": 30.0,
+      "speed": 0.5,
+      "interval": 6.0,
+      "aspd": 100.0,
+      "loss": 1,
+      "override": {}
+    },
+    "enemy_1007_slime_3": {
+      "name": "オリジムシβ",
+      "code": "B3",
+      "level": 0,
+      "hp": 1550,
+      "atk": 240,
+      "armor": 0,
+      "res": 0.0,
+      "speed": 1.0,
+      "interval": 1.7,
+      "aspd": 100.0,
+      "loss": 1,
+      "override": {}
+    },
+    "enemy_1010_demon": {
+      "name": "サルカズ大剣士",
+      "code": "S1",
+      "level": 0,
+      "hp": 7500,
+      "atk": 400,
+      "armor": 230,
+      "res": 40.0,
+      "speed": 0.85,
+      "interval": 2.0,
+      "aspd": 100.0,
+      "loss": 1,
+      "override": {
+        "atk": 400,
+        "magicResistance": 40.0
+      }
+    }
+  },
+  "units": {
+    "ヴァーミル": {
+      "id": "char_190_clour",
+      "level": 60,
+      "image": "054",
+      "cost": 10,
+      "hp": 1189,
+      "atk": 525,
+      "armor": 150,
+      "res": 0,
+      "block": 1,
+      "position": "RANGED",
+      "interval": 1.0,
+      "kind": "physical",
+      "talent": {
+        "sp_recovery_per_sec": 0.15
+      },
+      "skill": {
+        "id": "skchr_clour_2",
+        "slot": 2,
+        "name": "デュアルアロー",
+        "start": 6,
+        "need": 24,
+        "charges": 1,
+        "duration": 17.0,
+        "params": {
+          "atk": 0.3,
+          "attack@max_target": 2.0
+        },
+        "mode": "MANUAL"
+      },
+      "respawn": 60.0,
+      "range": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          -1
+        ]
+      ]
+    },
+    "予備隊員-狙撃": {
+      "id": "char_507_rsnipe",
+      "level": 55,
+      "image": "059",
+      "cost": 10,
+      "hp": 1156,
+      "atk": 433,
+      "armor": 126,
+      "res": 0,
+      "block": 1,
+      "position": "RANGED",
+      "interval": 1.0,
+      "kind": "physical",
+      "talent": {},
+      "skill": {},
+      "respawn": 70,
+      "range": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          -1
+        ]
+      ]
+    },
+    "予備隊員-近距離": {
+      "id": "char_504_rguard",
+      "level": 55,
+      "image": "055",
+      "cost": 10,
+      "hp": 1375,
+      "atk": 334,
+      "armor": 306,
+      "res": 0,
+      "block": 2,
+      "position": "MELEE",
+      "interval": 1.05,
+      "kind": "physical",
+      "talent": {},
+      "skill": {},
+      "respawn": 70,
+      "range": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "グム": {
+      "id": "char_196_sunbr",
+      "level": 60,
+      "image": "057",
+      "cost": 16,
+      "hp": 2638,
+      "atk": 399,
+      "armor": 506,
+      "res": 10,
+      "block": 3,
+      "position": "MELEE",
+      "interval": 1.2,
+      "kind": "physical",
+      "talent": {
+        "prob": 0.13,
+        "atk_scale": 1.5,
+        "stun": 0.5
+      },
+      "skill": {
+        "id": "skchr_sunbr_1",
+        "slot": 1,
+        "name": "非常食",
+        "start": 0,
+        "need": 5,
+        "charges": 2,
+        "duration": 0.0,
+        "params": {
+          "heal_scale": 1.3,
+          "ct": 2.0
+        },
+        "mode": "AUTO",
+        "range": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      },
+      "respawn": 66.0,
+      "range": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "予備隊員-支援": {
+      "id": "char_506_rmedic",
+      "level": 55,
+      "image": "061",
+      "cost": 16,
+      "hp": 1274,
+      "atk": 365,
+      "armor": 112,
+      "res": 0,
+      "block": 1,
+      "position": "RANGED",
+      "interval": 2.85,
+      "kind": "heal",
+      "talent": {},
+      "skill": {},
+      "respawn": 70,
+      "range": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          -1
+        ]
+      ]
+    },
+    "予備隊員-術師": {
+      "id": "char_505_rcast",
+      "level": 55,
+      "image": "060",
+      "cost": 17,
+      "hp": 1239,
+      "atk": 492,
+      "armor": 92,
+      "res": 15,
+      "block": 1,
+      "position": "RANGED",
+      "interval": 1.6,
+      "kind": "arts",
+      "talent": {},
+      "skill": {},
+      "respawn": 70,
+      "range": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ]
+    },
+    "予備隊員-重装": {
+      "id": "char_514_rdfend",
+      "level": 55,
+      "image": "062",
+      "cost": 18,
+      "hp": 2201,
+      "atk": 308,
+      "armor": 587,
+      "res": 0,
+      "block": 3,
+      "position": "MELEE",
+      "interval": 1.2,
+      "kind": "physical",
+      "talent": {},
+      "skill": {},
+      "respawn": 70,
+      "range": [
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "エイヤフィヤトラ": {
+      "id": "char_180_amgoat",
+      "level": 80,
+      "image": "056",
+      "cost": 19,
+      "hp": 1604,
+      "atk": 704,
+      "armor": 120,
+      "res": 15,
+      "block": 1,
+      "position": "RANGED",
+      "interval": 1.6,
+      "kind": "arts",
+      "talent": {
+        "atk": 0.09
+      },
+      "skill": {
+        "id": "skchr_amgoat_2",
+        "slot": 2,
+        "name": "イグニッション",
+        "start": 0,
+        "need": 6,
+        "charges": 2,
+        "duration": -1.0,
+        "params": {
+          "atk_scale": 1.55,
+          "atk_scale_2": 1.55,
+          "fk": 3.1,
+          "ct": 2.0,
+          "duration": 6.0,
+          "magic_resistance": -0.2
+        },
+        "mode": "AUTO"
+      },
+      "respawn": 70,
+      "range": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ]
+    }
+  }
+}

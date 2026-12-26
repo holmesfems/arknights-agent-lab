@@ -1,0 +1,107 @@
+{
+  "format": "chart/1",
+  "stage": "見守りの河水",
+  "note": "R14 明晰・咆哮の手・王様の新しき槍。耐久1＋盾2から序盤1漏れ。要残り耐久確認。撃破4でS2、荒蕪ラップランドは撃破10でS3。簡易補給所と後続スキルは手動。",
+  "squad": {
+    "ウィシャデル": {
+      "skill": 2
+    },
+    "フェン": {
+      "skill": 1
+    },
+    "ブリキ": {
+      "skill": 1
+    },
+    "荒蕪ラップランド": {
+      "skill": 3
+    },
+    "ハニーベリー": {
+      "skill": 1
+    }
+  },
+  "steps": [
+    {
+      "id": "op1",
+      "when": [
+        "dp>=23"
+      ],
+      "op": "deploy",
+      "name": "ウィシャデル",
+      "pos": [
+        3,
+        2
+      ],
+      "facing": "right"
+    },
+    {
+      "id": "op2",
+      "when": [
+        "dp>=8"
+      ],
+      "op": "deploy",
+      "name": "フェン",
+      "pos": [
+        2,
+        2
+      ],
+      "facing": "up"
+    },
+    {
+      "id": "op3",
+      "when": [
+        "dp>=13"
+      ],
+      "op": "deploy",
+      "name": "ブリキ",
+      "pos": [
+        2,
+        3
+      ],
+      "facing": "left"
+    },
+    {
+      "id": "first_s2",
+      "op": "skill",
+      "name": "ウィシャデル",
+      "when": [
+        "killed>=4",
+        "ready(ウィシャデル)"
+      ]
+    },
+    {
+      "id": "op4",
+      "op": "deploy",
+      "name": "荒蕪ラップランド",
+      "when": [
+        "dp>=21"
+      ],
+      "pos": [
+        4,
+        2
+      ],
+      "facing": "right"
+    },
+    {
+      "id": "op5",
+      "op": "deploy",
+      "name": "ハニーベリー",
+      "when": [
+        "dp>=13"
+      ],
+      "pos": [
+        4,
+        1
+      ],
+      "facing": "down"
+    },
+    {
+      "id": "first_s3",
+      "op": "skill",
+      "name": "荒蕪ラップランド",
+      "when": [
+        "killed>=10",
+        "ready(荒蕪ラップランド)"
+      ]
+    }
+  ]
+}

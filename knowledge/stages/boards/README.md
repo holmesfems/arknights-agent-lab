@@ -61,16 +61,17 @@ python scripts/board_preview.py --chart $chart --normal tmp/normal.png --tilted 
 
 ## サルカズの炉辺奇談
 
-[12月22日](../../../experiments/2026-12-22_is5-sarkaz-d10/report.md)・[23日](../../../experiments/2026-12-23_is5-sarkaz-d10/report.md)の日本版の記録から、操作ログと保存画面で位置を確認しました。各マップの局所座標を引き継いでいます。実際にタップしていない位置には画面で読んだマス中心も含みます。
+[12月22日](../../../experiments/2026-12-22_is5-sarkaz-d10/report.md)・[23日](../../../experiments/2026-12-23_is5-sarkaz-d10/report.md)・[24日](../../../experiments/2026-12-24_is5-sarkaz-d10/report.md)・[25日](../../../experiments/2026-12-25_is5-sarkaz-d10/report.md)の日本版の記録から、操作ログと保存画面で位置を確認しました。各マップの局所座標を引き継いでいます。実際にタップしていない位置には画面で読んだマス中心も含みます。
 
 | マップ | 登録マス数 | チャート名（末尾の `.chart.json` を省略） |
 | --- | ---: | --- |
-| [緊急授業](is5-lesson.board.json) | 7 | lesson、castling、castling-first |
-| [存亡の戦い](is5-survival.board.json) | 4 | survival、survival-medic、survival-no-medic |
-| [武勲を語らず](is5-merit.board.json) | 6 | merit、merit-fang、merit-three |
+| [緊急授業](is5-lesson.board.json) | 9 | lesson、castling、castling-first、lesson-exusiai、lesson-crane |
+| [存亡の戦い](is5-survival.board.json) | 4 | survival、survival-medic、survival-no-medic、survival-logos、survival-perfumer |
+| [武勲を語らず](is5-merit.board.json) | 7 | merit、merit-fang、merit-three、merit-promoted、merit-lappland、merit-return |
 | [安全点検](is5-inspection.board.json) | 4 | inspection、inspection-emergency |
 | [氷河期](is5-ice.board.json) | 3 | ice |
-| [見守りの河水](is5-river.board.json) | 5 | river |
+| [見守りの河水](is5-river.board.json) | 8 | river、river-shu、river-lappland |
 | [巫術とアーツの同盟](is5-alliance.board.json) | 2 | alliance |
+| [神出鬼没](is5-apparition.board.json) | 7 | apparition |
 
-「安全点検」の緊急作戦には敗退例も含みます。「見守りの河水」の簡易補給所は編成外の札です。座標を確認できても、手札の認識、スキル設定、DP 条件、勝敗は別に検証が必要です。
+`lesson-crane` と `merit-return` は途中の状況を目視してから使う部分チャートです。初手には使いません。「安全点検」の緊急作戦には敗退例も含みます。「見守りの河水」の簡易補給所は編成外の札です。座標を確認できても、手札の認識、スキル設定、DP 条件、勝敗は別に検証が必要です。

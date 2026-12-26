@@ -1,0 +1,168 @@
+{
+  "run_id": "sui-20261226-r01",
+  "battle_id": "b01",
+  "phase": "post hoc, same video",
+  "events": [
+    {
+      "clip": "079",
+      "v": 264,
+      "F": 1015,
+      "caster_drop": 0.153846,
+      "box_left": 0.903846,
+      "red_fraction": 0.181818,
+      "kind": "splash"
+    },
+    {
+      "clip": "080",
+      "v": 155,
+      "F": 1207,
+      "caster_drop": 0.158654,
+      "box_left": 0.788462,
+      "red_fraction": 0.162072,
+      "kind": "splash"
+    },
+    {
+      "clip": "081",
+      "v": 81,
+      "F": 1650,
+      "caster_drop": 0.153846,
+      "box_left": 0.673077,
+      "red_fraction": 0.148387,
+      "kind": "splash"
+    },
+    {
+      "clip": "081",
+      "v": 273,
+      "F": 1843,
+      "caster_drop": 0.153846,
+      "box_left": 0.576923,
+      "red_fraction": 0.153079,
+      "kind": "splash"
+    },
+    {
+      "clip": "081",
+      "v": 519,
+      "F": 2089,
+      "caster_drop": 0.144231,
+      "box_left": 0.461538,
+      "red_fraction": 0.146237,
+      "kind": "splash"
+    },
+    {
+      "clip": "082",
+      "v": 319,
+      "F": 2535,
+      "caster_drop": 0.153846,
+      "box_left": 0.346154,
+      "red_fraction": 0.2,
+      "kind": "splash"
+    },
+    {
+      "clip": "082",
+      "v": 417,
+      "F": 2632,
+      "caster_drop": 0.096154,
+      "box_left": 0.288462,
+      "red_fraction": 0.0,
+      "kind": "normal"
+    },
+    {
+      "clip": "082",
+      "v": 465,
+      "F": 2681,
+      "caster_drop": 0.091346,
+      "box_left": 0.211538,
+      "red_fraction": 0.0,
+      "kind": "normal"
+    },
+    {
+      "clip": "082",
+      "v": 514,
+      "F": 2730,
+      "caster_drop": 0.144231,
+      "box_left": 0.115385,
+      "red_fraction": 0.134506,
+      "kind": "splash"
+    },
+    {
+      "clip": "082",
+      "v": 564,
+      "F": 2779,
+      "caster_drop": 0.091346,
+      "box_left": 0.038462,
+      "red_fraction": 0.0,
+      "kind": "normal"
+    },
+    {
+      "clip": "083",
+      "v": 12,
+      "F": 2828,
+      "caster_drop": 0.096154,
+      "box_left": 0.0,
+      "red_fraction": 0.0,
+      "kind": "normal"
+    }
+  ],
+  "groups": {
+    "normal": {
+      "n": 4,
+      "damage": 767.36,
+      "median_drop": 0.09375,
+      "median_effective_return": 0.19596
+    },
+    "splash": {
+      "n": 7,
+      "damage": 1189.408,
+      "median_drop": 0.153846,
+      "median_effective_return": 0.20747
+    }
+  },
+  "return_fit": {
+    "0.2": {
+      "mean_abs_fraction": 0.004571,
+      "worst_fraction": 0.010349
+    },
+    "0.4": {
+      "mean_abs_fraction": 0.127656,
+      "worst_fraction": 0.152379
+    }
+  },
+  "hp_fit": 11065.74,
+  "fixed_hits_no_heal": {
+    "caster_hp": 1604,
+    "effective_rate": 0.2,
+    "total": 2279.06,
+    "lethal_rate": 0.14076,
+    "first_lethal_hit": 8,
+    "first_lethal_F": 2681,
+    "measured_drops": 2305.75
+  },
+  "before_last": 10627.936,
+  "through_last": 11395.296,
+  "hp_checks": [
+    {
+      "hp": 5000,
+      "last_hit_matches": false,
+      "mean_abs_fraction": 0.252969,
+      "worst_fraction": 0.528449
+    },
+    {
+      "hp": 20000,
+      "last_hit_matches": false,
+      "mean_abs_fraction": 0.265849,
+      "worst_fraction": 0.430235
+    },
+    {
+      "hp": 14000.0,
+      "last_hit_matches": false,
+      "mean_abs_fraction": 0.122791,
+      "worst_fraction": 0.2024
+    },
+    {
+      "hp": 11200.0,
+      "last_hit_matches": true,
+      "mean_abs_fraction": 0.007454,
+      "worst_fraction": 0.016663
+    }
+  ]
+}

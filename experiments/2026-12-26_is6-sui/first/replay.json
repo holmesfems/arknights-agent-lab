@@ -1,0 +1,131 @@
+{
+  "execution": {
+    "status": "done",
+    "stage": "まともな商売",
+    "steps": [
+      {
+        "id": "step1",
+        "result": "ok",
+        "time": 6.2,
+        "op": "deploy",
+        "performed": true,
+        "methods": [
+          "exact"
+        ],
+        "name": "グム",
+        "target": 6.2,
+        "error_frames": 0.0,
+        "error_uncertainty_frames": 0.0
+      },
+      {
+        "id": "step2",
+        "result": "ok",
+        "time": 25.2,
+        "op": "deploy",
+        "performed": true,
+        "methods": [
+          "exact"
+        ],
+        "name": "エイヤフィヤトラ",
+        "target": 25.2,
+        "error_frames": 0.0,
+        "error_uncertainty_frames": 0.0
+      }
+    ],
+    "last": {
+      "time": 25.2,
+      "dp": 0,
+      "killed": 0,
+      "life": 12,
+      "deploy_left": 6,
+      "in_battle": true
+    }
+  },
+  "signature": "827ac6a3762ed9a0",
+  "results": {
+    "base": {
+      "win": true,
+      "reason": "cleared",
+      "F": 4319,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 0,
+      "kills": 22,
+      "pending": 0,
+      "extra": 5,
+      "left": 0,
+      "hp_left": 0
+    },
+    "early4": {
+      "win": true,
+      "reason": "cleared",
+      "F": 4213,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 0,
+      "kills": 22,
+      "pending": 0,
+      "extra": 5,
+      "left": 0,
+      "hp_left": 0
+    },
+    "late4": {
+      "win": true,
+      "reason": "cleared",
+      "F": 4419,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 0,
+      "kills": 22,
+      "pending": 0,
+      "extra": 5,
+      "left": 0,
+      "hp_left": 0
+    },
+    "fast": {
+      "win": true,
+      "reason": "cleared",
+      "F": 4377,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 0,
+      "kills": 26,
+      "pending": 0,
+      "extra": 9,
+      "left": 0,
+      "hp_left": 0
+    },
+    "attrition": {
+      "win": true,
+      "reason": "cleared",
+      "F": 4655,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 0,
+      "kills": 23,
+      "pending": 0,
+      "extra": 6,
+      "left": 0,
+      "hp_left": 0
+    }
+  },
+  "rank": [
+    1,
+    0,
+    5,
+    0,
+    -2,
+    0,
+    -4319
+  ]
+}

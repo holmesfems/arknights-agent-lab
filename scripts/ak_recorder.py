@@ -47,6 +47,8 @@ def record_loop(
     bar_box_rel: list[float] = DEFAULT_BAR_BOX_REL,
     queue_size: int = 120,
     bar_threshold: int = DEFAULT_BAR_THRESHOLD,
+    cancel: threading.Event | None = None,
+    on_started: Callable[[float], None] | None = None,
 ) -> dict[str, Any]:
     """Record frames from capture_fn into an MP4 file using a dedicated writer thread."""
     out = Path(out_path)
@@ -57,6 +59,7 @@ def record_loop(
 
     # Probe first frame to initialize dimensions & writer
     first_rgb = capture_fn()
+    t_start = time.perf_counter()
     h0, w0 = first_rgb.shape[:2]
     out_w = max(2, int(round(w0 * scale)) & ~1)
     out_h = max(2, int(round(h0 * scale)) & ~1)
@@ -114,7 +117,6 @@ def record_loop(
     worker = threading.Thread(target=_writer_worker, daemon=True)
     worker.start()
 
-    t_start = time.perf_counter()
     period = 1.0 / max(1.0, float(fps))
     frame_idx = 0
 
@@ -123,8 +125,10 @@ def record_loop(
         frame_q.put_nowait((0, 0.0, first_rgb))
         stats["captured"] = 1
         frame_idx = 1
+        if on_started is not None:
+            on_started(t_start)
 
-        while not stop_event.is_set():
+        while not stop_event.is_set() and not (cancel and cancel.is_set()):
             now = time.perf_counter()
             elapsed = now - t_start
             if duration_sec is not None and elapsed >= duration_sec:
@@ -149,8 +153,15 @@ def record_loop(
             except queue.Full:
                 stats["dropped"] += 1
     finally:
-        frame_q.put(None)
-        worker.join(timeout=30.0)
+        # A failed writer may leave a full queue. Never block forever trying to
+        # send it a sentinel, or release the writer while it is still in use.
+        while worker.is_alive():
+            try:
+                frame_q.put(None, timeout=0.1)
+                break
+            except queue.Full:
+                continue
+        worker.join()
         writer.release()
         if prev_sigint is not None:
             signal.signal(signal.SIGINT, prev_sigint)
@@ -172,6 +183,7 @@ def record_loop(
         "target_fps": fps,
         "actual_fps": round(stats["written"] / total_sec, 2),
         "duration_sec": round(total_sec, 3),
+        "max_gap_sec": round(max((b[1] - a[1] for a, b in zip(meta_rows, meta_rows[1:])), default=0.0), 4),
         "captured": stats["captured"],
         "written": stats["written"],
         "dropped": stats["dropped"],

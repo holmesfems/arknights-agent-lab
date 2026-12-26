@@ -1,0 +1,1747 @@
+{
+  "settings": {
+    "budget": 128,
+    "seeds": [
+      7,
+      23,
+      47,
+      89,
+      131
+    ],
+    "variants": [
+      "base",
+      "early4",
+      "late4",
+      "fast",
+      "attrition"
+    ],
+    "game_Fps": 30,
+    "run_id": "sui-20261226-r01",
+    "battle_id": "b01"
+  },
+  "wall_s": 173.4327,
+  "unique": 1241,
+  "unique_win": 1151,
+  "stats": {
+    "greedy": {
+      "unique": 1,
+      "unique_win": 1,
+      "unique_clean": 1,
+      "unique_stable": 0,
+      "simulations": 5,
+      "seconds": 0.1923,
+      "median_best_ops": 9,
+      "non_greedy_first_wins": [
+        null
+      ]
+    },
+    "random": {
+      "unique": 630,
+      "unique_win": 554,
+      "unique_clean": 288,
+      "unique_stable": 93,
+      "simulations": 3200,
+      "seconds": 91.3682,
+      "median_best_ops": 3,
+      "non_greedy_first_wins": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "local": {
+      "unique": 617,
+      "unique_win": 601,
+      "unique_clean": 498,
+      "unique_stable": 266,
+      "simulations": 3200,
+      "seconds": 81.4811,
+      "median_best_ops": 3,
+      "non_greedy_first_wins": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "rows": [
+    {
+      "method": "greedy",
+      "seed": null,
+      "proposals": 1,
+      "simulations": 5,
+      "first_win": 1,
+      "first_clean": 1,
+      "first_stable": null,
+      "wins": 1,
+      "clean": 1,
+      "stable": 0,
+      "best": {
+        "i": 1,
+        "op": "greedy",
+        "parent": null,
+        "plan": "6a4ec4500058c589",
+        "actions": [
+          {
+            "f": 19,
+            "op": "deploy",
+            "name": "ヴァーミル",
+            "pos": [
+              6,
+              1
+            ],
+            "facing": "down"
+          },
+          {
+            "f": 300,
+            "op": "deploy",
+            "name": "予備隊員-狙撃",
+            "pos": [
+              6,
+              2
+            ],
+            "facing": "down"
+          },
+          {
+            "f": 489,
+            "op": "skill",
+            "name": "ヴァーミル"
+          },
+          {
+            "f": 600,
+            "op": "deploy",
+            "name": "予備隊員-近距離",
+            "pos": [
+              5,
+              4
+            ],
+            "facing": "right"
+          },
+          {
+            "f": 1080,
+            "op": "deploy",
+            "name": "予備隊員-支援",
+            "pos": [
+              6,
+              3
+            ],
+            "facing": "left"
+          },
+          {
+            "f": 1560,
+            "op": "deploy",
+            "name": "グム",
+            "pos": [
+              7,
+              1
+            ],
+            "facing": "right"
+          },
+          {
+            "f": 1626,
+            "op": "skill",
+            "name": "ヴァーミル"
+          },
+          {
+            "f": 2070,
+            "op": "deploy",
+            "name": "予備隊員-術師",
+            "pos": [
+              4,
+              2
+            ],
+            "facing": "down"
+          },
+          {
+            "f": 2610,
+            "op": "deploy",
+            "name": "予備隊員-重装",
+            "pos": [
+              7,
+              2
+            ],
+            "facing": "right"
+          }
+        ],
+        "results": {
+          "base": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4620,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 23,
+            "pending": 0,
+            "extra": 6,
+            "left": 0,
+            "hp_left": 0
+          },
+          "early4": {
+            "win": false,
+            "reason": "invalid",
+            "F": 296,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 3,
+            "pending": 9,
+            "extra": 0,
+            "left": 5,
+            "hp_left": 23905.0
+          },
+          "late4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4624,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 23,
+            "pending": 0,
+            "extra": 6,
+            "left": 0,
+            "hp_left": 0
+          },
+          "fast": {
+            "win": true,
+            "reason": "cleared",
+            "F": 5025,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 28,
+            "pending": 0,
+            "extra": 11,
+            "left": 0,
+            "hp_left": 0
+          },
+          "attrition": {
+            "win": true,
+            "reason": "cleared",
+            "F": 5640,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 2,
+            "kills": 24,
+            "pending": 0,
+            "extra": 7,
+            "left": 0,
+            "hp_left": 0
+          }
+        },
+        "rank": [
+          1,
+          0,
+          4,
+          -100,
+          -9,
+          -5,
+          -4620
+        ],
+        "first_issue": {
+          "F": 3456,
+          "name": "予備隊員-近距離",
+          "pos": [
+            5,
+            4
+          ],
+          "enemy": 0,
+          "cause": "death"
+        },
+        "leaks": [],
+        "remaining": [],
+        "pending": [],
+        "invalid": {
+          "early4": [
+            {
+              "F": 296,
+              "reason": "insufficient DP",
+              "action": {
+                "f": 296,
+                "op": "deploy",
+                "name": "予備隊員-狙撃",
+                "pos": [
+                  6,
+                  2
+                ],
+                "facing": "down"
+              }
+            }
+          ]
+        }
+      },
+      "seconds": 0.1923
+    },
+    {
+      "method": "random",
+      "seed": 7,
+      "proposals": 128,
+      "simulations": 640,
+      "first_win": 1,
+      "first_clean": 1,
+      "first_stable": 6,
+      "wins": 112,
+      "clean": 52,
+      "stable": 13,
+      "best": {
+        "i": 15,
+        "op": "resample",
+        "parent": null,
+        "plan": "cea63ad69998efd8",
+        "actions": [
+          {
+            "f": 19,
+            "op": "deploy",
+            "name": "予備隊員-狙撃",
+            "pos": [
+              6,
+              1
+            ],
+            "facing": "down"
+          },
+          {
+            "f": 546,
+            "op": "deploy",
+            "name": "予備隊員-重装",
+            "pos": [
+              7,
+              1
+            ],
+            "facing": "right"
+          },
+          {
+            "f": 1116,
+            "op": "deploy",
+            "name": "エイヤフィヤトラ",
+            "pos": [
+              6,
+              2
+            ],
+            "facing": "down"
+          },
+          {
+            "f": 1596,
+            "op": "deploy",
+            "name": "グム",
+            "pos": [
+              5,
+              4
+            ],
+            "facing": "right"
+          }
+        ],
+        "results": {
+          "base": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4213,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "early4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4213,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "late4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4213,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "fast": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4443,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 26,
+            "pending": 0,
+            "extra": 9,
+            "left": 0,
+            "hp_left": 0
+          },
+          "attrition": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4174,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          }
+        },
+        "rank": [
+          1,
+          0,
+          5,
+          0,
+          -4,
+          -5,
+          -4213
+        ],
+        "first_issue": {
+          "F": 3996,
+          "name": "グム",
+          "pos": [
+            5,
+            4
+          ],
+          "enemy": 0,
+          "cause": "death"
+        },
+        "leaks": [],
+        "remaining": [],
+        "pending": [],
+        "invalid": {}
+      },
+      "seconds": 16.2905
+    },
+    {
+      "method": "local",
+      "seed": 7,
+      "proposals": 128,
+      "simulations": 640,
+      "first_win": 1,
+      "first_clean": 1,
+      "first_stable": 6,
+      "wins": 127,
+      "clean": 96,
+      "stable": 48,
+      "best": {
+        "i": 115,
+        "op": "time",
+        "parent": 108,
+        "plan": "1b2de27e1fbb9a89",
+        "actions": [
+          {
+            "f": 30,
+            "op": "deploy",
+            "name": "予備隊員-狙撃",
+            "pos": [
+              6,
+              3
+            ],
+            "facing": "left"
+          },
+          {
+            "f": 570,
+            "op": "deploy",
+            "name": "予備隊員-重装",
+            "pos": [
+              5,
+              4
+            ],
+            "facing": "left"
+          },
+          {
+            "f": 1140,
+            "op": "deploy",
+            "name": "エイヤフィヤトラ",
+            "pos": [
+              2,
+              2
+            ],
+            "facing": "down"
+          }
+        ],
+        "results": {
+          "base": {
+            "win": true,
+            "reason": "cleared",
+            "F": 2741,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 20,
+            "pending": 0,
+            "extra": 3,
+            "left": 0,
+            "hp_left": 0
+          },
+          "early4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 2734,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 20,
+            "pending": 0,
+            "extra": 3,
+            "left": 0,
+            "hp_left": 0
+          },
+          "late4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 2782,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 20,
+            "pending": 0,
+            "extra": 3,
+            "left": 0,
+            "hp_left": 0
+          },
+          "fast": {
+            "win": true,
+            "reason": "cleared",
+            "F": 2937,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 23,
+            "pending": 0,
+            "extra": 6,
+            "left": 0,
+            "hp_left": 0
+          },
+          "attrition": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4301,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          }
+        },
+        "rank": [
+          1,
+          0,
+          5,
+          0,
+          -3,
+          0,
+          -2741
+        ],
+        "first_issue": null,
+        "leaks": [],
+        "remaining": [],
+        "pending": [],
+        "invalid": {}
+      },
+      "seconds": 13.941
+    },
+    {
+      "method": "random",
+      "seed": 23,
+      "proposals": 128,
+      "simulations": 640,
+      "first_win": 1,
+      "first_clean": 1,
+      "first_stable": 1,
+      "wins": 114,
+      "clean": 63,
+      "stable": 18,
+      "best": {
+        "i": 69,
+        "op": "resample",
+        "parent": null,
+        "plan": "17b522061340705c",
+        "actions": [
+          {
+            "f": 300,
+            "op": "deploy",
+            "name": "エイヤフィヤトラ",
+            "pos": [
+              6,
+              2
+            ],
+            "facing": "down"
+          },
+          {
+            "f": 840,
+            "op": "deploy",
+            "name": "予備隊員-重装",
+            "pos": [
+              5,
+              4
+            ],
+            "facing": "right"
+          }
+        ],
+        "results": {
+          "base": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4261,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "early4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4261,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "late4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4261,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "fast": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4425,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 26,
+            "pending": 0,
+            "extra": 9,
+            "left": 0,
+            "hp_left": 0
+          },
+          "attrition": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4439,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          }
+        },
+        "rank": [
+          1,
+          0,
+          5,
+          0,
+          -2,
+          -5,
+          -4261
+        ],
+        "first_issue": {
+          "F": 3636,
+          "name": "予備隊員-重装",
+          "pos": [
+            5,
+            4
+          ],
+          "enemy": 0,
+          "cause": "death"
+        },
+        "leaks": [],
+        "remaining": [],
+        "pending": [],
+        "invalid": {}
+      },
+      "seconds": 17.2922
+    },
+    {
+      "method": "local",
+      "seed": 23,
+      "proposals": 128,
+      "simulations": 640,
+      "first_win": 1,
+      "first_clean": 1,
+      "first_stable": 5,
+      "wins": 120,
+      "clean": 103,
+      "stable": 65,
+      "best": {
+        "i": 105,
+        "op": "time",
+        "parent": 99,
+        "plan": "827ac6a3762ed9a0",
+        "actions": [
+          {
+            "f": 186,
+            "op": "deploy",
+            "name": "グム",
+            "pos": [
+              7,
+              1
+            ],
+            "facing": "right"
+          },
+          {
+            "f": 756,
+            "op": "deploy",
+            "name": "エイヤフィヤトラ",
+            "pos": [
+              6,
+              2
+            ],
+            "facing": "down"
+          }
+        ],
+        "results": {
+          "base": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4319,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "early4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4213,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "late4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4419,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "fast": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4377,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 26,
+            "pending": 0,
+            "extra": 9,
+            "left": 0,
+            "hp_left": 0
+          },
+          "attrition": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4655,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 23,
+            "pending": 0,
+            "extra": 6,
+            "left": 0,
+            "hp_left": 0
+          }
+        },
+        "rank": [
+          1,
+          0,
+          5,
+          0,
+          -2,
+          0,
+          -4319
+        ],
+        "first_issue": null,
+        "leaks": [],
+        "remaining": [],
+        "pending": [],
+        "invalid": {}
+      },
+      "seconds": 16.4754
+    },
+    {
+      "method": "random",
+      "seed": 47,
+      "proposals": 128,
+      "simulations": 640,
+      "first_win": 1,
+      "first_clean": 5,
+      "first_stable": 18,
+      "wins": 110,
+      "clean": 59,
+      "stable": 16,
+      "best": {
+        "i": 76,
+        "op": "resample",
+        "parent": null,
+        "plan": "a5b24c3f25b7a906",
+        "actions": [
+          {
+            "f": 252,
+            "op": "deploy",
+            "name": "予備隊員-重装",
+            "pos": [
+              5,
+              4
+            ],
+            "facing": "right"
+          },
+          {
+            "f": 822,
+            "op": "deploy",
+            "name": "エイヤフィヤトラ",
+            "pos": [
+              6,
+              3
+            ],
+            "facing": "left"
+          },
+          {
+            "f": 1302,
+            "op": "deploy",
+            "name": "予備隊員-支援",
+            "pos": [
+              6,
+              2
+            ],
+            "facing": "right"
+          }
+        ],
+        "results": {
+          "base": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4289,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "early4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4285,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "late4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4293,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "fast": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4155,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 26,
+            "pending": 0,
+            "extra": 9,
+            "left": 0,
+            "hp_left": 0
+          },
+          "attrition": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4433,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          }
+        },
+        "rank": [
+          1,
+          0,
+          5,
+          0,
+          -3,
+          -5,
+          -4289
+        ],
+        "first_issue": {
+          "F": 3636,
+          "name": "予備隊員-重装",
+          "pos": [
+            5,
+            4
+          ],
+          "enemy": 0,
+          "cause": "death"
+        },
+        "leaks": [],
+        "remaining": [],
+        "pending": [],
+        "invalid": {}
+      },
+      "seconds": 16.6228
+    },
+    {
+      "method": "local",
+      "seed": 47,
+      "proposals": 128,
+      "simulations": 640,
+      "first_win": 1,
+      "first_clean": 1,
+      "first_stable": 11,
+      "wins": 126,
+      "clean": 113,
+      "stable": 62,
+      "best": {
+        "i": 127,
+        "op": "aim",
+        "parent": 110,
+        "plan": "bebcad7b5313c6a0",
+        "actions": [
+          {
+            "f": 186,
+            "op": "deploy",
+            "name": "グム",
+            "pos": [
+              7,
+              1
+            ],
+            "facing": "right"
+          },
+          {
+            "f": 696,
+            "op": "deploy",
+            "name": "予備隊員-術師",
+            "pos": [
+              4,
+              2
+            ],
+            "facing": "left"
+          },
+          {
+            "f": 1266,
+            "op": "deploy",
+            "name": "エイヤフィヤトラ",
+            "pos": [
+              6,
+              3
+            ],
+            "facing": "down"
+          }
+        ],
+        "results": {
+          "base": {
+            "win": true,
+            "reason": "cleared",
+            "F": 3725,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 21,
+            "pending": 0,
+            "extra": 4,
+            "left": 0,
+            "hp_left": 0
+          },
+          "early4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 3721,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 21,
+            "pending": 0,
+            "extra": 4,
+            "left": 0,
+            "hp_left": 0
+          },
+          "late4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 3729,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 21,
+            "pending": 0,
+            "extra": 4,
+            "left": 0,
+            "hp_left": 0
+          },
+          "fast": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4585,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 27,
+            "pending": 0,
+            "extra": 10,
+            "left": 0,
+            "hp_left": 0
+          },
+          "attrition": {
+            "win": true,
+            "reason": "cleared",
+            "F": 3869,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          }
+        },
+        "rank": [
+          1,
+          0,
+          5,
+          0,
+          -3,
+          0,
+          -3725
+        ],
+        "first_issue": null,
+        "leaks": [],
+        "remaining": [],
+        "pending": [],
+        "invalid": {}
+      },
+      "seconds": 15.2888
+    },
+    {
+      "method": "random",
+      "seed": 89,
+      "proposals": 128,
+      "simulations": 640,
+      "first_win": 1,
+      "first_clean": 5,
+      "first_stable": 5,
+      "wins": 112,
+      "clean": 58,
+      "stable": 22,
+      "best": {
+        "i": 84,
+        "op": "resample",
+        "parent": null,
+        "plan": "e2010ad3bb45bb6e",
+        "actions": [
+          {
+            "f": 30,
+            "op": "deploy",
+            "name": "予備隊員-狙撃",
+            "pos": [
+              6,
+              2
+            ],
+            "facing": "down"
+          },
+          {
+            "f": 540,
+            "op": "deploy",
+            "name": "予備隊員-術師",
+            "pos": [
+              6,
+              3
+            ],
+            "facing": "right"
+          },
+          {
+            "f": 1020,
+            "op": "deploy",
+            "name": "グム",
+            "pos": [
+              7,
+              1
+            ],
+            "facing": "down"
+          },
+          {
+            "f": 1590,
+            "op": "deploy",
+            "name": "エイヤフィヤトラ",
+            "pos": [
+              2,
+              2
+            ],
+            "facing": "down"
+          }
+        ],
+        "results": {
+          "base": {
+            "win": true,
+            "reason": "cleared",
+            "F": 2993,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 20,
+            "pending": 0,
+            "extra": 3,
+            "left": 0,
+            "hp_left": 0
+          },
+          "early4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 2989,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 20,
+            "pending": 0,
+            "extra": 3,
+            "left": 0,
+            "hp_left": 0
+          },
+          "late4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 2997,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 20,
+            "pending": 0,
+            "extra": 3,
+            "left": 0,
+            "hp_left": 0
+          },
+          "fast": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4947,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 27,
+            "pending": 0,
+            "extra": 10,
+            "left": 0,
+            "hp_left": 0
+          },
+          "attrition": {
+            "win": true,
+            "reason": "cleared",
+            "F": 5181,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 23,
+            "pending": 0,
+            "extra": 6,
+            "left": 0,
+            "hp_left": 0
+          }
+        },
+        "rank": [
+          1,
+          0,
+          5,
+          0,
+          -4,
+          0,
+          -2993
+        ],
+        "first_issue": null,
+        "leaks": [],
+        "remaining": [],
+        "pending": [],
+        "invalid": {}
+      },
+      "seconds": 21.2802
+    },
+    {
+      "method": "local",
+      "seed": 89,
+      "proposals": 128,
+      "simulations": 640,
+      "first_win": 1,
+      "first_clean": 1,
+      "first_stable": 5,
+      "wins": 124,
+      "clean": 98,
+      "stable": 56,
+      "best": {
+        "i": 51,
+        "op": "order",
+        "parent": 40,
+        "plan": "3cdfc905c05d07a3",
+        "actions": [
+          {
+            "f": 19,
+            "op": "deploy",
+            "name": "予備隊員-狙撃",
+            "pos": [
+              6,
+              2
+            ],
+            "facing": "down"
+          },
+          {
+            "f": 582,
+            "op": "deploy",
+            "name": "エイヤフィヤトラ",
+            "pos": [
+              2,
+              2
+            ],
+            "facing": "down"
+          },
+          {
+            "f": 1122,
+            "op": "deploy",
+            "name": "予備隊員-重装",
+            "pos": [
+              7,
+              1
+            ],
+            "facing": "right"
+          }
+        ],
+        "results": {
+          "base": {
+            "win": true,
+            "reason": "cleared",
+            "F": 2734,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 20,
+            "pending": 0,
+            "extra": 3,
+            "left": 0,
+            "hp_left": 0
+          },
+          "early4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 2734,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 20,
+            "pending": 0,
+            "extra": 3,
+            "left": 0,
+            "hp_left": 0
+          },
+          "late4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 2734,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 20,
+            "pending": 0,
+            "extra": 3,
+            "left": 0,
+            "hp_left": 0
+          },
+          "fast": {
+            "win": true,
+            "reason": "cleared",
+            "F": 2800,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 23,
+            "pending": 0,
+            "extra": 6,
+            "left": 0,
+            "hp_left": 0
+          },
+          "attrition": {
+            "win": true,
+            "reason": "cleared",
+            "F": 3570,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 21,
+            "pending": 0,
+            "extra": 4,
+            "left": 0,
+            "hp_left": 0
+          }
+        },
+        "rank": [
+          1,
+          0,
+          5,
+          0,
+          -3,
+          0,
+          -2734
+        ],
+        "first_issue": null,
+        "leaks": [],
+        "remaining": [],
+        "pending": [],
+        "invalid": {}
+      },
+      "seconds": 14.6073
+    },
+    {
+      "method": "random",
+      "seed": 131,
+      "proposals": 128,
+      "simulations": 640,
+      "first_win": 1,
+      "first_clean": 1,
+      "first_stable": 6,
+      "wins": 111,
+      "clean": 57,
+      "stable": 24,
+      "best": {
+        "i": 110,
+        "op": "resample",
+        "parent": null,
+        "plan": "d3779e74a7a1a47d",
+        "actions": [
+          {
+            "f": 300,
+            "op": "deploy",
+            "name": "エイヤフィヤトラ",
+            "pos": [
+              6,
+              2
+            ],
+            "facing": "down"
+          },
+          {
+            "f": 840,
+            "op": "deploy",
+            "name": "予備隊員-重装",
+            "pos": [
+              5,
+              4
+            ],
+            "facing": "left"
+          }
+        ],
+        "results": {
+          "base": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4261,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "early4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4261,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "late4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4261,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "fast": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4425,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 26,
+            "pending": 0,
+            "extra": 9,
+            "left": 0,
+            "hp_left": 0
+          },
+          "attrition": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4439,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 1,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          }
+        },
+        "rank": [
+          1,
+          0,
+          5,
+          0,
+          -2,
+          -5,
+          -4261
+        ],
+        "first_issue": {
+          "F": 3636,
+          "name": "予備隊員-重装",
+          "pos": [
+            5,
+            4
+          ],
+          "enemy": 0,
+          "cause": "death"
+        },
+        "leaks": [],
+        "remaining": [],
+        "pending": [],
+        "invalid": {}
+      },
+      "seconds": 19.8825
+    },
+    {
+      "method": "local",
+      "seed": 131,
+      "proposals": 128,
+      "simulations": 640,
+      "first_win": 1,
+      "first_clean": 1,
+      "first_stable": 12,
+      "wins": 127,
+      "clean": 110,
+      "stable": 46,
+      "best": {
+        "i": 110,
+        "op": "position",
+        "parent": 46,
+        "plan": "fb9e77d815377c26",
+        "actions": [
+          {
+            "f": 30,
+            "op": "deploy",
+            "name": "ヴァーミル",
+            "pos": [
+              6,
+              1
+            ],
+            "facing": "down"
+          },
+          {
+            "f": 330,
+            "op": "deploy",
+            "name": "予備隊員-狙撃",
+            "pos": [
+              6,
+              3
+            ],
+            "facing": "left"
+          },
+          {
+            "f": 810,
+            "op": "deploy",
+            "name": "グム",
+            "pos": [
+              7,
+              1
+            ],
+            "facing": "right"
+          },
+          {
+            "f": 1320,
+            "op": "deploy",
+            "name": "予備隊員-術師",
+            "pos": [
+              4,
+              2
+            ],
+            "facing": "down"
+          }
+        ],
+        "results": {
+          "base": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4091,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "early4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4128,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "late4": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4080,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 22,
+            "pending": 0,
+            "extra": 5,
+            "left": 0,
+            "hp_left": 0
+          },
+          "fast": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4161,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 26,
+            "pending": 0,
+            "extra": 9,
+            "left": 0,
+            "hp_left": 0
+          },
+          "attrition": {
+            "win": true,
+            "reason": "cleared",
+            "F": 4571,
+            "loss": 0,
+            "life": 12,
+            "hp_loss": 0,
+            "leaks": 0,
+            "deaths": 0,
+            "kills": 23,
+            "pending": 0,
+            "extra": 6,
+            "left": 0,
+            "hp_left": 0
+          }
+        },
+        "rank": [
+          1,
+          0,
+          5,
+          0,
+          -4,
+          0,
+          -4091
+        ],
+        "first_issue": null,
+        "leaks": [],
+        "remaining": [],
+        "pending": [],
+        "invalid": {}
+      },
+      "seconds": 21.1686
+    }
+  ]
+}

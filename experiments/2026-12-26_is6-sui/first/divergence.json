@@ -1,0 +1,1969 @@
+{
+  "common": [],
+  "F": 19,
+  "before": {
+    "t": 0.6333333333333333,
+    "dp": 10.633333333333333,
+    "life": 12,
+    "units": {},
+    "kills": 0,
+    "slots": 8,
+    "enemies": {
+      "0": [
+        1,
+        4,
+        15400.0
+      ],
+      "1": [
+        0.8430434782608696,
+        1.7852173913043479,
+        5250.0
+      ],
+      "2": [
+        3.2230434782608697,
+        1.7934782608695652,
+        1085.0
+      ],
+      "3": [
+        2.76,
+        1.83,
+        1085.0
+      ],
+      "4": [
+        2.7644,
+        2.2052,
+        1085.0
+      ],
+      "5": [
+        4.76,
+        2.2800000000000002,
+        1085.0
+      ],
+      "6": [
+        4.682666666666667,
+        1.6733333333333333,
+        1085.0
+      ],
+      "7": [
+        5.32,
+        2.3,
+        1085.0
+      ]
+    }
+  },
+  "greedy": {
+    "next": {
+      "f": 19,
+      "op": "deploy",
+      "name": "ヴァーミル",
+      "pos": [
+        6,
+        1
+      ],
+      "facing": "down"
+    },
+    "next_only": {
+      "summary": {
+        "win": true,
+        "reason": "cleared",
+        "F": 5742,
+        "loss": 5,
+        "life": 7,
+        "hp_loss": 3,
+        "leaks": 5,
+        "deaths": 0,
+        "kills": 19,
+        "pending": 0,
+        "extra": 7,
+        "left": 0,
+        "hp_left": 0
+      },
+      "resolved": [
+        {
+          "F": 89,
+          "id": 5,
+          "route": 22,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "ヴァーミル",
+          "contact_F": null
+        },
+        {
+          "F": 179,
+          "id": 7,
+          "route": 24,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            3
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 118
+        },
+        {
+          "F": 269,
+          "id": 6,
+          "route": 23,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 144
+        },
+        {
+          "F": 659,
+          "id": 8,
+          "route": 25,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            6,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": null
+        },
+        {
+          "F": 839,
+          "id": 17,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 808
+        },
+        {
+          "F": 959,
+          "id": 9,
+          "route": 26,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            6,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": null
+        },
+        {
+          "F": 1259,
+          "id": 10,
+          "route": 27,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            6,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": null
+        },
+        {
+          "F": 1349,
+          "id": 11,
+          "route": 27,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            7,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": null
+        },
+        {
+          "F": 1846,
+          "id": 1,
+          "route": 13,
+          "code": "S1",
+          "event": "leak",
+          "hp": 825.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 225
+        },
+        {
+          "F": 2281,
+          "id": 12,
+          "route": 30,
+          "code": "S1",
+          "event": "leak",
+          "hp": 1120.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": null
+        },
+        {
+          "F": 2339,
+          "id": 18,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 1558
+        },
+        {
+          "F": 2429,
+          "id": 2,
+          "route": 18,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            6,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 157
+        },
+        {
+          "F": 2519,
+          "id": 3,
+          "route": 19,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            7,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 147
+        },
+        {
+          "F": 2609,
+          "id": 4,
+          "route": 20,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            7,
+            2
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 130
+        },
+        {
+          "F": 2699,
+          "id": 13,
+          "route": 28,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            7,
+            1
+          ],
+          "by": "ヴァーミル",
+          "contact_F": null
+        },
+        {
+          "F": 2790,
+          "id": 14,
+          "route": 28,
+          "code": "B3",
+          "event": "leak",
+          "hp": 35.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": null
+        },
+        {
+          "F": 2849,
+          "id": 19,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 2308
+        },
+        {
+          "F": 3059,
+          "id": 15,
+          "route": 29,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            6,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": null
+        },
+        {
+          "F": 3149,
+          "id": 16,
+          "route": 29,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            7,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": null
+        },
+        {
+          "F": 3239,
+          "id": 20,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 3058
+        },
+        {
+          "F": 4019,
+          "id": 21,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            6,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 3808
+        },
+        {
+          "F": 4679,
+          "id": 22,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            6,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": null
+        },
+        {
+          "F": 5610,
+          "id": 23,
+          "route": -1,
+          "code": "B3",
+          "event": "leak",
+          "hp": 560.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": null
+        },
+        {
+          "F": 5742,
+          "id": 0,
+          "route": 10,
+          "code": "11",
+          "event": "leak",
+          "hp": 13588.75,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 654
+        }
+      ],
+      "left": [],
+      "pending": [],
+      "deaths": [],
+      "first_hits": [
+        {
+          "F": 3449,
+          "event": "hit",
+          "id": 0,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 26.25,
+          "hp": 15373.75
+        },
+        {
+          "F": 1409,
+          "event": "hit",
+          "id": 1,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 295.0,
+          "hp": 4955.0
+        },
+        {
+          "F": 2369,
+          "event": "hit",
+          "id": 2,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 2459,
+          "event": "hit",
+          "id": 3,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 2549,
+          "event": "hit",
+          "id": 4,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 29,
+          "event": "hit",
+          "id": 5,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 209,
+          "event": "hit",
+          "id": 6,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 119,
+          "event": "hit",
+          "id": 7,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 599,
+          "event": "hit",
+          "id": 8,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 899,
+          "event": "hit",
+          "id": 9,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 1199,
+          "event": "hit",
+          "id": 10,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 1289,
+          "event": "hit",
+          "id": 11,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 1859,
+          "event": "hit",
+          "id": 12,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 295.0,
+          "hp": 4955.0
+        },
+        {
+          "F": 2639,
+          "event": "hit",
+          "id": 13,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 2729,
+          "event": "hit",
+          "id": 14,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 2999,
+          "event": "hit",
+          "id": 15,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 3089,
+          "event": "hit",
+          "id": 16,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        }
+      ]
+    },
+    "full": {
+      "summary": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4620,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 1,
+        "kills": 23,
+        "pending": 0,
+        "extra": 6,
+        "left": 0,
+        "hp_left": 0
+      },
+      "resolved": [
+        {
+          "F": 89,
+          "id": 5,
+          "route": 22,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "ヴァーミル",
+          "contact_F": null
+        },
+        {
+          "F": 179,
+          "id": 7,
+          "route": 24,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            3
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 118
+        },
+        {
+          "F": 269,
+          "id": 6,
+          "route": 23,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 144
+        },
+        {
+          "F": 599,
+          "id": 8,
+          "route": 25,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": null
+        },
+        {
+          "F": 809,
+          "id": 17,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 808
+        },
+        {
+          "F": 899,
+          "id": 9,
+          "route": 26,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            4,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 867
+        },
+        {
+          "F": 1199,
+          "id": 10,
+          "route": 27,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            4,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 1167
+        },
+        {
+          "F": 1237,
+          "id": 11,
+          "route": 27,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            4,
+            4
+          ],
+          "by": "予備隊員-近距離",
+          "contact_F": 1197
+        },
+        {
+          "F": 1649,
+          "id": 1,
+          "route": 13,
+          "code": "S1",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            4,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 225
+        },
+        {
+          "F": 1679,
+          "id": 18,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 1558
+        },
+        {
+          "F": 2013,
+          "id": 12,
+          "route": 30,
+          "code": "S1",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            4,
+            4
+          ],
+          "by": "予備隊員-近距離",
+          "contact_F": 1816
+        },
+        {
+          "F": 2176,
+          "id": 4,
+          "route": 20,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            3,
+            2
+          ],
+          "by": "予備隊員-術師",
+          "contact_F": 130
+        },
+        {
+          "F": 2309,
+          "id": 19,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 2308
+        },
+        {
+          "F": 2320,
+          "id": 2,
+          "route": 18,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            4,
+            4
+          ],
+          "by": "予備隊員-術師",
+          "contact_F": 157
+        },
+        {
+          "F": 2368,
+          "id": 3,
+          "route": 19,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            4,
+            4
+          ],
+          "by": "予備隊員-術師",
+          "contact_F": 147
+        },
+        {
+          "F": 2399,
+          "id": 13,
+          "route": 28,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            4,
+            4
+          ],
+          "by": "予備隊員-近距離",
+          "contact_F": 2367
+        },
+        {
+          "F": 2429,
+          "id": 14,
+          "route": 28,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            4,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 2397
+        },
+        {
+          "F": 2973,
+          "id": 15,
+          "route": 29,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            4,
+            4
+          ],
+          "by": "予備隊員-狙撃",
+          "contact_F": 2967
+        },
+        {
+          "F": 3005,
+          "id": 16,
+          "route": 29,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            4,
+            4
+          ],
+          "by": "予備隊員-近距離",
+          "contact_F": 2997
+        },
+        {
+          "F": 3059,
+          "id": 20,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 3058
+        },
+        {
+          "F": 4049,
+          "id": 21,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            3
+          ],
+          "by": "ヴァーミル",
+          "contact_F": 3808
+        },
+        {
+          "F": 4576,
+          "id": 0,
+          "route": 10,
+          "code": "11",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            3
+          ],
+          "by": "予備隊員-術師",
+          "contact_F": 654
+        },
+        {
+          "F": 4619,
+          "id": 22,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            4
+          ],
+          "by": "ヴァーミル",
+          "contact_F": null
+        }
+      ],
+      "left": [],
+      "pending": [],
+      "deaths": [
+        {
+          "F": 3456,
+          "name": "予備隊員-近距離",
+          "pos": [
+            5,
+            4
+          ],
+          "enemy": 0,
+          "cause": "death"
+        }
+      ],
+      "first_hits": [
+        {
+          "F": 2464,
+          "event": "hit",
+          "id": 0,
+          "name": "予備隊員-術師",
+          "scale": 1.0,
+          "amount": 344.4,
+          "hp": 15055.6
+        },
+        {
+          "F": 1386,
+          "event": "hit",
+          "id": 1,
+          "name": "予備隊員-狙撃",
+          "scale": 1.0,
+          "amount": 203.0,
+          "hp": 5047.0
+        },
+        {
+          "F": 2224,
+          "event": "hit",
+          "id": 2,
+          "name": "予備隊員-術師",
+          "scale": 1.0,
+          "amount": 492.0,
+          "hp": 593.0
+        },
+        {
+          "F": 2367,
+          "event": "hit",
+          "id": 3,
+          "name": "予備隊員-狙撃",
+          "scale": 1.0,
+          "amount": 433.0,
+          "hp": 652.0
+        },
+        {
+          "F": 2080,
+          "event": "hit",
+          "id": 4,
+          "name": "予備隊員-術師",
+          "scale": 1.0,
+          "amount": 492.0,
+          "hp": 593.0
+        },
+        {
+          "F": 29,
+          "event": "hit",
+          "id": 5,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 209,
+          "event": "hit",
+          "id": 6,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 119,
+          "event": "hit",
+          "id": 7,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 580,
+          "event": "hit",
+          "id": 8,
+          "name": "予備隊員-狙撃",
+          "scale": 1.0,
+          "amount": 433.0,
+          "hp": 652.0
+        },
+        {
+          "F": 873,
+          "event": "hit",
+          "id": 9,
+          "name": "予備隊員-狙撃",
+          "scale": 1.0,
+          "amount": 433.0,
+          "hp": 652.0
+        },
+        {
+          "F": 1173,
+          "event": "hit",
+          "id": 10,
+          "name": "予備隊員-狙撃",
+          "scale": 1.0,
+          "amount": 433.0,
+          "hp": 652.0
+        },
+        {
+          "F": 1229,
+          "event": "hit",
+          "id": 11,
+          "name": "ヴァーミル",
+          "scale": 1.0,
+          "amount": 525.0,
+          "hp": 560.0
+        },
+        {
+          "F": 1821,
+          "event": "hit",
+          "id": 12,
+          "name": "予備隊員-狙撃",
+          "scale": 1.0,
+          "amount": 203.0,
+          "hp": 5047.0
+        },
+        {
+          "F": 2397,
+          "event": "hit",
+          "id": 13,
+          "name": "予備隊員-狙撃",
+          "scale": 1.0,
+          "amount": 433.0,
+          "hp": 652.0
+        },
+        {
+          "F": 2416,
+          "event": "hit",
+          "id": 14,
+          "name": "予備隊員-術師",
+          "scale": 1.0,
+          "amount": 492.0,
+          "hp": 593.0
+        },
+        {
+          "F": 2896,
+          "event": "hit",
+          "id": 15,
+          "name": "予備隊員-術師",
+          "scale": 1.0,
+          "amount": 492.0,
+          "hp": 593.0
+        },
+        {
+          "F": 2992,
+          "event": "hit",
+          "id": 16,
+          "name": "予備隊員-術師",
+          "scale": 1.0,
+          "amount": 492.0,
+          "hp": 593.0
+        }
+      ]
+    }
+  },
+  "chosen": {
+    "next": {
+      "f": 186,
+      "op": "deploy",
+      "name": "グム",
+      "pos": [
+        7,
+        1
+      ],
+      "facing": "right"
+    },
+    "next_only": {
+      "summary": {
+        "win": false,
+        "reason": "lost",
+        "F": 3760,
+        "loss": 12,
+        "life": 0,
+        "hp_loss": 10,
+        "leaks": 12,
+        "deaths": 0,
+        "kills": 5,
+        "pending": 0,
+        "extra": 5,
+        "left": 5,
+        "hp_left": 21877.0
+      },
+      "resolved": [
+        {
+          "F": 1017,
+          "id": 8,
+          "route": 25,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            7,
+            2
+          ],
+          "by": "グム",
+          "contact_F": 867
+        },
+        {
+          "F": 1245,
+          "id": 9,
+          "route": 26,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            7,
+            2
+          ],
+          "by": "グム",
+          "contact_F": 1167
+        },
+        {
+          "F": 1581,
+          "id": 10,
+          "route": 27,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            7,
+            2
+          ],
+          "by": "グム",
+          "contact_F": 1467
+        },
+        {
+          "F": 1725,
+          "id": 11,
+          "route": 27,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            7,
+            2
+          ],
+          "by": "グム",
+          "contact_F": 1497
+        },
+        {
+          "F": 2754,
+          "id": 3,
+          "route": 19,
+          "code": "B3",
+          "event": "leak",
+          "hp": 1085.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 147
+        },
+        {
+          "F": 2754,
+          "id": 4,
+          "route": 20,
+          "code": "B3",
+          "event": "leak",
+          "hp": 1085.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 130
+        },
+        {
+          "F": 2760,
+          "id": 13,
+          "route": 28,
+          "code": "B3",
+          "event": "leak",
+          "hp": 1085.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": null
+        },
+        {
+          "F": 2790,
+          "id": 14,
+          "route": 28,
+          "code": "B3",
+          "event": "leak",
+          "hp": 1085.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": null
+        },
+        {
+          "F": 3165,
+          "id": 1,
+          "route": 13,
+          "code": "S1",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            7,
+            2
+          ],
+          "by": "グム",
+          "contact_F": 225
+        },
+        {
+          "F": 3390,
+          "id": 16,
+          "route": 29,
+          "code": "B3",
+          "event": "leak",
+          "hp": 1085.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": null
+        },
+        {
+          "F": 3609,
+          "id": 20,
+          "route": -1,
+          "code": "B3",
+          "event": "leak",
+          "hp": 1085.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 3058
+        },
+        {
+          "F": 3610,
+          "id": 5,
+          "route": 22,
+          "code": "B3",
+          "event": "leak",
+          "hp": 1085.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 114
+        },
+        {
+          "F": 3610,
+          "id": 6,
+          "route": 23,
+          "code": "B3",
+          "event": "leak",
+          "hp": 1085.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 144
+        },
+        {
+          "F": 3610,
+          "id": 17,
+          "route": -1,
+          "code": "B3",
+          "event": "leak",
+          "hp": 1085.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 808
+        },
+        {
+          "F": 3610,
+          "id": 18,
+          "route": -1,
+          "code": "B3",
+          "event": "leak",
+          "hp": 1085.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 1558
+        },
+        {
+          "F": 3610,
+          "id": 19,
+          "route": -1,
+          "code": "B3",
+          "event": "leak",
+          "hp": 1085.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 2308
+        },
+        {
+          "F": 3760,
+          "id": 7,
+          "route": 24,
+          "code": "B3",
+          "event": "leak",
+          "hp": 1085.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 118
+        }
+      ],
+      "left": [
+        {
+          "id": 0,
+          "route": 10,
+          "code": "11",
+          "pos": [
+            5,
+            3
+          ],
+          "hp": 15400.0,
+          "remaining": 7.0
+        },
+        {
+          "id": 2,
+          "route": 18,
+          "code": "B3",
+          "pos": [
+            7,
+            2
+          ],
+          "hp": 1085.0,
+          "remaining": 1.55
+        },
+        {
+          "id": 12,
+          "route": 30,
+          "code": "S1",
+          "pos": [
+            7,
+            2
+          ],
+          "hp": 3222.0,
+          "remaining": 1.549
+        },
+        {
+          "id": 15,
+          "route": 29,
+          "code": "B3",
+          "pos": [
+            7,
+            2
+          ],
+          "hp": 1085.0,
+          "remaining": 1.55
+        },
+        {
+          "id": 21,
+          "route": -1,
+          "code": "B3",
+          "pos": [
+            5,
+            1
+          ],
+          "hp": 1085.0,
+          "remaining": 8.783
+        }
+      ],
+      "pending": [],
+      "deaths": [],
+      "first_hits": [
+        null,
+        {
+          "F": 1761,
+          "event": "hit",
+          "id": 1,
+          "name": "グム",
+          "scale": 1.0,
+          "amount": 169.0,
+          "hp": 5081.0
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "F": 873,
+          "event": "hit",
+          "id": 8,
+          "name": "グム",
+          "scale": 1.0,
+          "amount": 399.0,
+          "hp": 686.0
+        },
+        {
+          "F": 1173,
+          "event": "hit",
+          "id": 9,
+          "name": "グム",
+          "scale": 1.0,
+          "amount": 399.0,
+          "hp": 686.0
+        },
+        {
+          "F": 1473,
+          "event": "hit",
+          "id": 10,
+          "name": "グム",
+          "scale": 1.0,
+          "amount": 399.0,
+          "hp": 686.0
+        },
+        {
+          "F": 1617,
+          "event": "hit",
+          "id": 11,
+          "name": "グム",
+          "scale": 1.0,
+          "amount": 399.0,
+          "hp": 686.0
+        },
+        {
+          "F": 3237,
+          "event": "hit",
+          "id": 12,
+          "name": "グム",
+          "scale": 1.0,
+          "amount": 169.0,
+          "hp": 5081.0
+        },
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "full": {
+      "summary": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4319,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      },
+      "resolved": [
+        {
+          "F": 814,
+          "id": 8,
+          "route": 25,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            7,
+            2
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": null
+        },
+        {
+          "F": 958,
+          "id": 9,
+          "route": 26,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            6,
+            4
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": null
+        },
+        {
+          "F": 1006,
+          "id": 7,
+          "route": 24,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            3
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": 118
+        },
+        {
+          "F": 1246,
+          "id": 10,
+          "route": 27,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            6,
+            4
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": null
+        },
+        {
+          "F": 1342,
+          "id": 11,
+          "route": 27,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            7,
+            4
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": null
+        },
+        {
+          "F": 1630,
+          "id": 1,
+          "route": 13,
+          "code": "S1",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            7,
+            3
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": 225
+        },
+        {
+          "F": 1678,
+          "id": 5,
+          "route": 22,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": 114
+        },
+        {
+          "F": 2206,
+          "id": 12,
+          "route": 30,
+          "code": "S1",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            7,
+            2
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": 2171
+        },
+        {
+          "F": 2254,
+          "id": 6,
+          "route": 23,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": 144
+        },
+        {
+          "F": 2398,
+          "id": 3,
+          "route": 19,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            4
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": 147
+        },
+        {
+          "F": 2398,
+          "id": 4,
+          "route": 20,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            4
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": 130
+        },
+        {
+          "F": 2398,
+          "id": 13,
+          "route": 28,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            4
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": null
+        },
+        {
+          "F": 2398,
+          "id": 14,
+          "route": 28,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            4,
+            4
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": null
+        },
+        {
+          "F": 2398,
+          "id": 2,
+          "route": 18,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            4
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": 157
+        },
+        {
+          "F": 2446,
+          "id": 17,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": 808
+        },
+        {
+          "F": 2590,
+          "id": 18,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": 1558
+        },
+        {
+          "F": 2782,
+          "id": 19,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": 2308
+        },
+        {
+          "F": 3022,
+          "id": 16,
+          "route": 29,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            4
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": null
+        },
+        {
+          "F": 3022,
+          "id": 15,
+          "route": 29,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            4
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": null
+        },
+        {
+          "F": 3214,
+          "id": 20,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            2
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": 3058
+        },
+        {
+          "F": 3838,
+          "id": 21,
+          "route": -1,
+          "code": "B3",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            3
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": null
+        },
+        {
+          "F": 4318,
+          "id": 0,
+          "route": 10,
+          "code": "11",
+          "event": "kill",
+          "hp": 0,
+          "pos": [
+            5,
+            3
+          ],
+          "by": "エイヤフィヤトラ",
+          "contact_F": 654
+        }
+      ],
+      "left": [],
+      "pending": [],
+      "deaths": [],
+      "first_hits": [
+        {
+          "F": 3454,
+          "event": "hit",
+          "id": 0,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 537.15,
+          "hp": 14862.85
+        },
+        {
+          "F": 1390,
+          "event": "hit",
+          "id": 1,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 1617.59,
+          "hp": 3632.41
+        },
+        {
+          "F": 2398,
+          "event": "hit",
+          "id": 2,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 2378.82,
+          "hp": -1293.82
+        },
+        {
+          "F": 2398,
+          "event": "hit",
+          "id": 3,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 1189.41,
+          "hp": -104.41
+        },
+        {
+          "F": 2398,
+          "event": "hit",
+          "id": 4,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 1189.41,
+          "hp": -104.41
+        },
+        {
+          "F": 1054,
+          "event": "hit",
+          "id": 5,
+          "name": "エイヤフィヤトラ",
+          "scale": 0.25,
+          "amount": 191.84,
+          "hp": 893.16
+        },
+        {
+          "F": 1150,
+          "event": "hit",
+          "id": 6,
+          "name": "エイヤフィヤトラ",
+          "scale": 0.25,
+          "amount": 297.35,
+          "hp": 787.65
+        },
+        {
+          "F": 862,
+          "event": "hit",
+          "id": 7,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 767.36,
+          "hp": 317.64
+        },
+        {
+          "F": 766,
+          "event": "hit",
+          "id": 8,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 767.36,
+          "hp": 317.64
+        },
+        {
+          "F": 910,
+          "event": "hit",
+          "id": 9,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 767.36,
+          "hp": 317.64
+        },
+        {
+          "F": 1198,
+          "event": "hit",
+          "id": 10,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 767.36,
+          "hp": 317.64
+        },
+        {
+          "F": 1294,
+          "event": "hit",
+          "id": 11,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 767.36,
+          "hp": 317.64
+        },
+        {
+          "F": 1822,
+          "event": "hit",
+          "id": 12,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 460.42,
+          "hp": 4789.58
+        },
+        {
+          "F": 2398,
+          "event": "hit",
+          "id": 13,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 1189.41,
+          "hp": -104.41
+        },
+        {
+          "F": 2398,
+          "event": "hit",
+          "id": 14,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 1189.41,
+          "hp": -104.41
+        },
+        {
+          "F": 2974,
+          "event": "hit",
+          "id": 15,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 767.36,
+          "hp": 317.64
+        },
+        {
+          "F": 3022,
+          "event": "hit",
+          "id": 16,
+          "name": "エイヤフィヤトラ",
+          "scale": 1.0,
+          "amount": 1189.41,
+          "hp": -104.41
+        }
+      ]
+    }
+  }
+}

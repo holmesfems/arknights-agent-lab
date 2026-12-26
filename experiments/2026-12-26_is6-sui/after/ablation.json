@@ -1,0 +1,2248 @@
+{
+  "run_id": "sui-20261226-r01",
+  "battle_id": "b01",
+  "comparisons": [
+    {
+      "label": "chosen",
+      "actions": [
+        {
+          "f": 186,
+          "op": "deploy",
+          "name": "グム",
+          "pos": [
+            7,
+            1
+          ],
+          "facing": "right"
+        },
+        {
+          "f": 756,
+          "op": "deploy",
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            2
+          ],
+          "facing": "down"
+        }
+      ],
+      "base": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4319,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -924.0,
+          "fence2": -1240.0,
+          "fence1": -1200.0,
+          "グム": 2618.0
+        },
+        "shots": {
+          "エイヤフィヤトラ": 75,
+          "グム": 2
+        }
+      },
+      "first_variant_losses": {
+        "base": 0,
+        "early4": 0,
+        "late4": 0,
+        "fast": 0,
+        "attrition": 0
+      },
+      "scaled": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4383,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -459.42999999999984,
+          "fence2": -75.42999999999984,
+          "fence1": -757.3300000000024,
+          "エイヤフィヤトラ": 1128.2368
+        },
+        "shots": {
+          "エイヤフィヤトラ": 70,
+          "グム": 11
+        }
+      },
+      "reflections": 11,
+      "heals": 9
+    },
+    {
+      "label": "reverse_affordable",
+      "actions": [
+        {
+          "f": 276,
+          "op": "deploy",
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            2
+          ],
+          "facing": "down"
+        },
+        {
+          "f": 756,
+          "op": "deploy",
+          "name": "グム",
+          "pos": [
+            7,
+            1
+          ],
+          "facing": "right"
+        }
+      ],
+      "base": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4357,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -916.0,
+          "fence2": -1240.0,
+          "fence1": -1200.0
+        },
+        "shots": {
+          "エイヤフィヤトラ": 85
+        }
+      },
+      "first_variant_losses": {
+        "base": 0,
+        "early4": 0,
+        "late4": 0,
+        "fast": 0,
+        "attrition": 0
+      },
+      "scaled": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4431,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": 416.56999999999994,
+          "fence2": -75.42999999999984,
+          "fence1": -757.3300000000024,
+          "エイヤフィヤトラ": 795.1672000000001
+        },
+        "shots": {
+          "エイヤフィヤトラ": 72,
+          "グム": 8
+        }
+      },
+      "reflections": 10,
+      "heals": 6
+    },
+    {
+      "label": "only_1",
+      "actions": [
+        {
+          "f": 186,
+          "op": "deploy",
+          "name": "グム",
+          "pos": [
+            7,
+            1
+          ],
+          "facing": "right"
+        }
+      ],
+      "base": {
+        "win": false,
+        "reason": "lost",
+        "F": 3760,
+        "loss": 12,
+        "life": 0,
+        "hp_loss": 10,
+        "leaks": 12,
+        "deaths": 0,
+        "kills": 5,
+        "pending": 0,
+        "extra": 5,
+        "left": 5,
+        "hp_left": 21877.0,
+        "first_leak": {
+          "F": 2754,
+          "id": 3,
+          "route": 19,
+          "code": "B3",
+          "event": "leak",
+          "hp": 1085.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 147
+        },
+        "first_death": null,
+        "remaining": [
+          {
+            "id": 0,
+            "route": 10,
+            "code": "11",
+            "pos": [
+              5,
+              3
+            ],
+            "hp": 15400.0,
+            "remaining": 7.0
+          },
+          {
+            "id": 2,
+            "route": 18,
+            "code": "B3",
+            "pos": [
+              7,
+              2
+            ],
+            "hp": 1085.0,
+            "remaining": 1.55
+          },
+          {
+            "id": 12,
+            "route": 30,
+            "code": "S1",
+            "pos": [
+              7,
+              2
+            ],
+            "hp": 3222.0,
+            "remaining": 1.549
+          },
+          {
+            "id": 15,
+            "route": 29,
+            "code": "B3",
+            "pos": [
+              7,
+              2
+            ],
+            "hp": 1085.0,
+            "remaining": 1.55
+          },
+          {
+            "id": 21,
+            "route": -1,
+            "code": "B3",
+            "pos": [
+              5,
+              1
+            ],
+            "hp": 1085.0,
+            "remaining": 8.783
+          }
+        ],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -4.0,
+          "fence2": -1240.0,
+          "fence1": -1200.0,
+          "グム": 2482.0
+        },
+        "shots": {
+          "グム": 74
+        }
+      },
+      "first_variant_losses": {
+        "base": "lost",
+        "early4": "lost",
+        "late4": "lost",
+        "fast": "lost",
+        "attrition": "lost"
+      },
+      "scaled": {
+        "win": false,
+        "reason": "lost",
+        "F": 4138,
+        "loss": 12,
+        "life": 0,
+        "hp_loss": 10,
+        "leaks": 12,
+        "deaths": 0,
+        "kills": 5,
+        "pending": 0,
+        "extra": 5,
+        "left": 5,
+        "hp_left": 15237.0,
+        "first_leak": {
+          "F": 2790,
+          "id": 14,
+          "route": 28,
+          "code": "B3",
+          "event": "leak",
+          "hp": 868.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": null
+        },
+        "first_death": null,
+        "remaining": [
+          {
+            "id": 0,
+            "route": 10,
+            "code": "11",
+            "pos": [
+              5,
+              3
+            ],
+            "hp": 12320.0,
+            "remaining": 7.0
+          },
+          {
+            "id": 7,
+            "route": 24,
+            "code": "B3",
+            "pos": [
+              7,
+              3
+            ],
+            "hp": 868.0,
+            "remaining": 2.5
+          },
+          {
+            "id": 12,
+            "route": 30,
+            "code": "S1",
+            "pos": [
+              7,
+              2
+            ],
+            "hp": 313.0,
+            "remaining": 1.549
+          },
+          {
+            "id": 13,
+            "route": 28,
+            "code": "B3",
+            "pos": [
+              7,
+              2
+            ],
+            "hp": 868.0,
+            "remaining": 1.55
+          },
+          {
+            "id": 15,
+            "route": 29,
+            "code": "B3",
+            "pos": [
+              7,
+              2
+            ],
+            "hp": 868.0,
+            "remaining": 1.55
+          }
+        ],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -1.7799999999997453,
+          "fence2": -75.42999999999984,
+          "fence1": -757.3300000000024,
+          "グム": 2482.0
+        },
+        "shots": {
+          "グム": 79
+        }
+      },
+      "reflections": 0,
+      "heals": 19
+    },
+    {
+      "label": "rotate_1_down",
+      "actions": [
+        {
+          "f": 186,
+          "op": "deploy",
+          "name": "グム",
+          "pos": [
+            7,
+            1
+          ],
+          "facing": "down"
+        },
+        {
+          "f": 756,
+          "op": "deploy",
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            2
+          ],
+          "facing": "down"
+        }
+      ],
+      "base": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4319,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -924.0,
+          "fence2": -1240.0,
+          "fence1": -1200.0,
+          "グム": 2618.0
+        },
+        "shots": {
+          "エイヤフィヤトラ": 75,
+          "グム": 2
+        }
+      },
+      "first_variant_losses": {
+        "base": 0,
+        "early4": 0,
+        "late4": 0,
+        "fast": 0,
+        "attrition": 0
+      },
+      "scaled": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4383,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -459.42999999999984,
+          "fence2": -75.42999999999984,
+          "fence1": -757.3300000000024,
+          "エイヤフィヤトラ": 1128.2368
+        },
+        "shots": {
+          "エイヤフィヤトラ": 70,
+          "グム": 11
+        }
+      },
+      "reflections": 11,
+      "heals": 9
+    },
+    {
+      "label": "rotate_1_left",
+      "actions": [
+        {
+          "f": 186,
+          "op": "deploy",
+          "name": "グム",
+          "pos": [
+            7,
+            1
+          ],
+          "facing": "left"
+        },
+        {
+          "f": 756,
+          "op": "deploy",
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            2
+          ],
+          "facing": "down"
+        }
+      ],
+      "base": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4319,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -924.0,
+          "fence2": -1240.0,
+          "fence1": -1200.0,
+          "グム": 2618.0
+        },
+        "shots": {
+          "エイヤフィヤトラ": 75,
+          "グム": 2
+        }
+      },
+      "first_variant_losses": {
+        "base": 0,
+        "early4": 0,
+        "late4": 0,
+        "fast": 0,
+        "attrition": 0
+      },
+      "scaled": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4383,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -459.42999999999984,
+          "fence2": -75.42999999999984,
+          "fence1": -757.3300000000024,
+          "エイヤフィヤトラ": 1128.2368
+        },
+        "shots": {
+          "エイヤフィヤトラ": 70,
+          "グム": 11
+        }
+      },
+      "reflections": 11,
+      "heals": 9
+    },
+    {
+      "label": "rotate_1_up",
+      "actions": [
+        {
+          "f": 186,
+          "op": "deploy",
+          "name": "グム",
+          "pos": [
+            7,
+            1
+          ],
+          "facing": "up"
+        },
+        {
+          "f": 756,
+          "op": "deploy",
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            2
+          ],
+          "facing": "down"
+        }
+      ],
+      "base": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4319,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -924.0,
+          "fence2": -1240.0,
+          "fence1": -1200.0,
+          "グム": 2618.0
+        },
+        "shots": {
+          "エイヤフィヤトラ": 75,
+          "グム": 2
+        }
+      },
+      "first_variant_losses": {
+        "base": 0,
+        "early4": 0,
+        "late4": 0,
+        "fast": 0,
+        "attrition": 0
+      },
+      "scaled": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4383,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -459.42999999999984,
+          "fence2": -75.42999999999984,
+          "fence1": -757.3300000000024,
+          "エイヤフィヤトラ": 1128.2368
+        },
+        "shots": {
+          "エイヤフィヤトラ": 70,
+          "グム": 11
+        }
+      },
+      "reflections": 11,
+      "heals": 9
+    },
+    {
+      "label": "only_2",
+      "actions": [
+        {
+          "f": 756,
+          "op": "deploy",
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            2
+          ],
+          "facing": "down"
+        }
+      ],
+      "base": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4213,
+        "loss": 1,
+        "life": 11,
+        "hp_loss": 0,
+        "leaks": 1,
+        "deaths": 0,
+        "kills": 21,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": {
+          "F": 2281,
+          "id": 12,
+          "route": 30,
+          "code": "S1",
+          "event": "leak",
+          "hp": 225.33,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": null
+        },
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -804.0,
+          "fence2": -1240.0,
+          "fence1": -1200.0
+        },
+        "shots": {
+          "エイヤフィヤトラ": 69
+        }
+      },
+      "first_variant_losses": {
+        "base": 1,
+        "early4": 1,
+        "late4": 1,
+        "fast": 4,
+        "attrition": 4
+      },
+      "scaled": {
+        "win": true,
+        "reason": "cleared",
+        "F": 6360,
+        "loss": 9,
+        "life": 3,
+        "hp_loss": 7,
+        "leaks": 9,
+        "deaths": 1,
+        "kills": 16,
+        "pending": 0,
+        "extra": 8,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": {
+          "F": 2281,
+          "id": 12,
+          "route": 30,
+          "code": "S1",
+          "event": "leak",
+          "hp": 556.57,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": null
+        },
+        "first_death": {
+          "F": 2878,
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            2
+          ],
+          "enemy": null,
+          "cause": "death"
+        },
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -747.4299999999998,
+          "fence2": -75.42999999999984,
+          "fence1": -757.3300000000024,
+          "エイヤフィヤトラ": -45.82400000000047
+        },
+        "shots": {
+          "エイヤフィヤトラ": 44
+        }
+      },
+      "reflections": 7,
+      "heals": 0
+    },
+    {
+      "label": "only_2_affordable",
+      "actions": [
+        {
+          "f": 276,
+          "op": "deploy",
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            2
+          ],
+          "facing": "down"
+        }
+      ],
+      "base": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4357,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -916.0,
+          "fence2": -1240.0,
+          "fence1": -1200.0
+        },
+        "shots": {
+          "エイヤフィヤトラ": 85
+        }
+      },
+      "first_variant_losses": {
+        "base": 0,
+        "early4": 0,
+        "late4": 0,
+        "fast": 2,
+        "attrition": 4
+      },
+      "scaled": {
+        "win": false,
+        "reason": "lost",
+        "F": 4546,
+        "loss": 12,
+        "life": 0,
+        "hp_loss": 10,
+        "leaks": 12,
+        "deaths": 1,
+        "kills": 8,
+        "pending": 0,
+        "extra": 6,
+        "left": 3,
+        "hp_left": 14056.0,
+        "first_leak": {
+          "F": 2069,
+          "id": 1,
+          "route": 13,
+          "code": "S1",
+          "event": "leak",
+          "hp": 4200.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 225
+        },
+        "first_death": {
+          "F": 1390,
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            2
+          ],
+          "enemy": null,
+          "cause": "death"
+        },
+        "remaining": [
+          {
+            "id": 0,
+            "route": 10,
+            "code": "11",
+            "pos": [
+              5,
+              3
+            ],
+            "hp": 12320.0,
+            "remaining": 7.0
+          },
+          {
+            "id": 21,
+            "route": -1,
+            "code": "B3",
+            "pos": [
+              7,
+              0
+            ],
+            "hp": 868.0,
+            "remaining": 0.033
+          },
+          {
+            "id": 22,
+            "route": -1,
+            "code": "B3",
+            "pos": [
+              5,
+              2
+            ],
+            "hp": 868.0,
+            "remaining": 7.883
+          }
+        ],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -1107.4299999999998,
+          "fence2": -75.42999999999984,
+          "fence1": -757.3300000000024,
+          "エイヤフィヤトラ": -114.88640000000026
+        },
+        "shots": {
+          "エイヤフィヤトラ": 23
+        }
+      },
+      "reflections": 8,
+      "heals": 0
+    },
+    {
+      "label": "rotate_2_right",
+      "actions": [
+        {
+          "f": 186,
+          "op": "deploy",
+          "name": "グム",
+          "pos": [
+            7,
+            1
+          ],
+          "facing": "right"
+        },
+        {
+          "f": 756,
+          "op": "deploy",
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            2
+          ],
+          "facing": "right"
+        }
+      ],
+      "base": {
+        "win": true,
+        "reason": "cleared",
+        "F": 5782,
+        "loss": 1,
+        "life": 11,
+        "hp_loss": 0,
+        "leaks": 1,
+        "deaths": 1,
+        "kills": 23,
+        "pending": 0,
+        "extra": 7,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": {
+          "F": 5782,
+          "id": 0,
+          "route": 10,
+          "code": "11",
+          "event": "leak",
+          "hp": 296.07,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 654
+        },
+        "first_death": {
+          "F": 5596,
+          "name": "グム",
+          "pos": [
+            7,
+            1
+          ],
+          "enemy": 23,
+          "cause": "death"
+        },
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -4.0,
+          "fence2": -1240.0,
+          "fence1": -1200.0,
+          "グム": -11.899999999999864
+        },
+        "shots": {
+          "エイヤフィヤトラ": 38,
+          "グム": 20
+        }
+      },
+      "first_variant_losses": {
+        "base": 1,
+        "early4": 1,
+        "late4": 1,
+        "fast": 5,
+        "attrition": 1
+      },
+      "scaled": {
+        "win": true,
+        "reason": "cleared",
+        "F": 5795,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 24,
+        "pending": 0,
+        "extra": 7,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -1.7799999999997453,
+          "fence2": -75.42999999999984,
+          "fence1": -757.3300000000024,
+          "グム": 863.4000000000001
+        },
+        "shots": {
+          "エイヤフィヤトラ": 32,
+          "グム": 14
+        }
+      },
+      "reflections": 0,
+      "heals": 4
+    },
+    {
+      "label": "rotate_2_left",
+      "actions": [
+        {
+          "f": 186,
+          "op": "deploy",
+          "name": "グム",
+          "pos": [
+            7,
+            1
+          ],
+          "facing": "right"
+        },
+        {
+          "f": 756,
+          "op": "deploy",
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            2
+          ],
+          "facing": "left"
+        }
+      ],
+      "base": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4894,
+        "loss": 3,
+        "life": 9,
+        "hp_loss": 1,
+        "leaks": 3,
+        "deaths": 0,
+        "kills": 20,
+        "pending": 0,
+        "extra": 6,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": {
+          "F": 2790,
+          "id": 14,
+          "route": 28,
+          "code": "B3",
+          "event": "leak",
+          "hp": 1085.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": null
+        },
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -1036.0,
+          "fence2": -688.0,
+          "fence1": -1200.0,
+          "グム": 2482.0
+        },
+        "shots": {
+          "エイヤフィヤトラ": 87,
+          "グム": 106
+        }
+      },
+      "first_variant_losses": {
+        "base": 3,
+        "early4": 3,
+        "late4": 3,
+        "fast": 5,
+        "attrition": 6
+      },
+      "scaled": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4703,
+        "loss": 2,
+        "life": 10,
+        "hp_loss": 0,
+        "leaks": 2,
+        "deaths": 0,
+        "kills": 21,
+        "pending": 0,
+        "extra": 6,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": {
+          "F": 2790,
+          "id": 14,
+          "route": 28,
+          "code": "B3",
+          "event": "leak",
+          "hp": 868.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": null
+        },
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -1127.9799999999998,
+          "fence2": -863.98,
+          "fence1": -757.3300000000024,
+          "グム": 2482.0
+        },
+        "shots": {
+          "エイヤフィヤトラ": 82,
+          "グム": 90
+        }
+      },
+      "reflections": 0,
+      "heals": 22
+    },
+    {
+      "label": "rotate_2_up",
+      "actions": [
+        {
+          "f": 186,
+          "op": "deploy",
+          "name": "グム",
+          "pos": [
+            7,
+            1
+          ],
+          "facing": "right"
+        },
+        {
+          "f": 756,
+          "op": "deploy",
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            2
+          ],
+          "facing": "up"
+        }
+      ],
+      "base": {
+        "win": true,
+        "reason": "cleared",
+        "F": 5936,
+        "loss": 1,
+        "life": 11,
+        "hp_loss": 0,
+        "leaks": 1,
+        "deaths": 1,
+        "kills": 23,
+        "pending": 0,
+        "extra": 7,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": {
+          "F": 5936,
+          "id": 0,
+          "route": 10,
+          "code": "11",
+          "event": "leak",
+          "hp": 3585.74,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": 654
+        },
+        "first_death": {
+          "F": 5750,
+          "name": "グム",
+          "pos": [
+            7,
+            1
+          ],
+          "enemy": 0,
+          "cause": "death"
+        },
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -120.0,
+          "fence2": -1240.0,
+          "fence1": -1200.0,
+          "グム": -23.899999999999864
+        },
+        "shots": {
+          "エイヤフィヤトラ": 108,
+          "グム": 38
+        }
+      },
+      "first_variant_losses": {
+        "base": 1,
+        "early4": 1,
+        "late4": 1,
+        "fast": 3,
+        "attrition": 1
+      },
+      "scaled": {
+        "win": true,
+        "reason": "cleared",
+        "F": 6504,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 24,
+        "pending": 0,
+        "extra": 7,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -1391.9799999999998,
+          "fence2": -75.42999999999984,
+          "fence1": -757.3300000000024,
+          "グム": 12.100000000000136
+        },
+        "shots": {
+          "エイヤフィヤトラ": 112,
+          "グム": 34
+        }
+      },
+      "reflections": 0,
+      "heals": 9
+    },
+    {
+      "label": "move_1_7_2",
+      "actions": [
+        {
+          "f": 186,
+          "op": "deploy",
+          "name": "グム",
+          "pos": [
+            7,
+            2
+          ],
+          "facing": "right"
+        },
+        {
+          "f": 756,
+          "op": "deploy",
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            2
+          ],
+          "facing": "down"
+        }
+      ],
+      "base": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4213,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -804.0,
+          "fence2": -1240.0,
+          "fence1": -1200.0,
+          "グム": 2618.0
+        },
+        "shots": {
+          "エイヤフィヤトラ": 69,
+          "グム": 5
+        }
+      },
+      "first_variant_losses": {
+        "base": 0,
+        "early4": 0,
+        "late4": 0,
+        "fast": 0,
+        "attrition": 0
+      },
+      "scaled": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4383,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -231.42999999999984,
+          "fence2": -75.42999999999984,
+          "fence1": -757.3300000000024,
+          "エイヤフィヤトラ": 1128.2368,
+          "グム": 2618.0
+        },
+        "shots": {
+          "グム": 15,
+          "エイヤフィヤトラ": 68
+        }
+      },
+      "reflections": 11,
+      "heals": 11
+    },
+    {
+      "label": "move_2_6_1",
+      "actions": [
+        {
+          "f": 186,
+          "op": "deploy",
+          "name": "グム",
+          "pos": [
+            7,
+            1
+          ],
+          "facing": "right"
+        },
+        {
+          "f": 756,
+          "op": "deploy",
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            1
+          ],
+          "facing": "down"
+        }
+      ],
+      "base": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4655,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 23,
+        "pending": 0,
+        "extra": 6,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -928.0,
+          "fence2": -1240.0,
+          "fence1": -1200.0,
+          "グム": 2618.0
+        },
+        "shots": {
+          "エイヤフィヤトラ": 82,
+          "グム": 7
+        }
+      },
+      "first_variant_losses": {
+        "base": 0,
+        "early4": 0,
+        "late4": 0,
+        "fast": 0,
+        "attrition": 0
+      },
+      "scaled": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4463,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": 212.57000000000016,
+          "fence2": -75.42999999999984,
+          "fence1": -757.3300000000024,
+          "エイヤフィヤトラ": 1366.1183999999998,
+          "グム": 2618.0
+        },
+        "shots": {
+          "エイヤフィヤトラ": 77,
+          "グム": 11
+        }
+      },
+      "reflections": 1,
+      "heals": 4
+    },
+    {
+      "label": "move_2_6_3",
+      "actions": [
+        {
+          "f": 186,
+          "op": "deploy",
+          "name": "グム",
+          "pos": [
+            7,
+            1
+          ],
+          "facing": "right"
+        },
+        {
+          "f": 756,
+          "op": "deploy",
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            3
+          ],
+          "facing": "down"
+        }
+      ],
+      "base": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4213,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": null,
+        "first_death": null,
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -648.0,
+          "fence2": -1240.0,
+          "fence1": -1200.0,
+          "グム": 2598.0
+        },
+        "shots": {
+          "エイヤフィヤトラ": 67,
+          "グム": 8
+        }
+      },
+      "first_variant_losses": {
+        "base": 0,
+        "early4": 0,
+        "late4": 0,
+        "fast": 1,
+        "attrition": 0
+      },
+      "scaled": {
+        "win": true,
+        "reason": "cleared",
+        "F": 6468,
+        "loss": 2,
+        "life": 10,
+        "hp_loss": 0,
+        "leaks": 2,
+        "deaths": 2,
+        "kills": 23,
+        "pending": 0,
+        "extra": 8,
+        "left": 0,
+        "hp_left": 0,
+        "first_leak": {
+          "F": 6360,
+          "id": 24,
+          "route": -1,
+          "code": "B3",
+          "event": "leak",
+          "hp": 868.0,
+          "pos": [
+            7,
+            0
+          ],
+          "by": null,
+          "contact_F": null
+        },
+        "first_death": {
+          "F": 2926,
+          "name": "エイヤフィヤトラ",
+          "pos": [
+            6,
+            3
+          ],
+          "enemy": null,
+          "cause": "death"
+        },
+        "remaining": [],
+        "pending_ids": [],
+        "errors": [],
+        "min_hp": {
+          "fence3": -615.4299999999998,
+          "fence2": -75.42999999999984,
+          "fence1": -757.3300000000024,
+          "エイヤフィヤトラ": -30.476800000000196,
+          "グム": -506.5999999999999
+        },
+        "shots": {
+          "エイヤフィヤトラ": 45,
+          "グム": 49
+        }
+      },
+      "reflections": 9,
+      "heals": 15
+    }
+  ],
+  "stress": [
+    {
+      "contact": 0.4,
+      "hp": 0.75,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4203,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.4,
+      "hp": 0.75,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4203,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.4,
+      "hp": 0.8,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4251,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.4,
+      "hp": 0.8,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4251,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.4,
+      "hp": 0.85,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4347,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.4,
+      "hp": 0.85,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4347,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.4,
+      "hp": 1.0,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4395,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.4,
+      "hp": 1.0,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 6576,
+        "loss": 2,
+        "life": 10,
+        "hp_loss": 0,
+        "leaks": 2,
+        "deaths": 2,
+        "kills": 23,
+        "pending": 0,
+        "extra": 8,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.5,
+      "hp": 0.75,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4227,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.5,
+      "hp": 0.75,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4227,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.5,
+      "hp": 0.8,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4275,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.5,
+      "hp": 0.8,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4275,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.5,
+      "hp": 0.85,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4371,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.5,
+      "hp": 0.85,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4371,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.5,
+      "hp": 1.0,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4419,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.5,
+      "hp": 1.0,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 6624,
+        "loss": 2,
+        "life": 10,
+        "hp_loss": 0,
+        "leaks": 2,
+        "deaths": 2,
+        "kills": 23,
+        "pending": 0,
+        "extra": 8,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.55,
+      "hp": 0.75,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4383,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.55,
+      "hp": 0.75,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4383,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.55,
+      "hp": 0.8,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4383,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.55,
+      "hp": 0.8,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4383,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.55,
+      "hp": 0.85,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4431,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.55,
+      "hp": 0.85,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 6468,
+        "loss": 2,
+        "life": 10,
+        "hp_loss": 0,
+        "leaks": 2,
+        "deaths": 2,
+        "kills": 23,
+        "pending": 0,
+        "extra": 8,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.55,
+      "hp": 1.0,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4800,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 23,
+        "pending": 0,
+        "extra": 6,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.55,
+      "hp": 1.0,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 6468,
+        "loss": 2,
+        "life": 10,
+        "hp_loss": 0,
+        "leaks": 2,
+        "deaths": 2,
+        "kills": 23,
+        "pending": 0,
+        "extra": 8,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.6,
+      "hp": 0.75,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4347,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.6,
+      "hp": 0.75,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4347,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.6,
+      "hp": 0.8,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4395,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.6,
+      "hp": 0.8,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4395,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.6,
+      "hp": 0.85,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4491,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.6,
+      "hp": 0.85,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4491,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 22,
+        "pending": 0,
+        "extra": 5,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.6,
+      "hp": 1.0,
+      "reflect": 0.2,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 4848,
+        "loss": 0,
+        "life": 12,
+        "hp_loss": 0,
+        "leaks": 0,
+        "deaths": 0,
+        "kills": 23,
+        "pending": 0,
+        "extra": 6,
+        "left": 0,
+        "hp_left": 0
+      }
+    },
+    {
+      "contact": 0.6,
+      "hp": 1.0,
+      "reflect": 0.4,
+      "result": {
+        "win": true,
+        "reason": "cleared",
+        "F": 6492,
+        "loss": 2,
+        "life": 10,
+        "hp_loss": 0,
+        "leaks": 2,
+        "deaths": 2,
+        "kills": 23,
+        "pending": 0,
+        "extra": 8,
+        "left": 0,
+        "hp_left": 0
+      }
+    }
+  ]
+}

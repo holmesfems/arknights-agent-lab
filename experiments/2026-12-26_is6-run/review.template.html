@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>鎮撫之儀 ｜ 歳の界園志異・初回完走</title>
+<style>
+:root {--ink:#142e31;--sub:#536a6d;--jade:#00695a;--seal:#ae3544;--paper:#f7f5ee;--rule:#dcded2;--panel:#fffefa}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.72 "Yu Gothic UI","Hiragino Sans",sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--jade);text-underline-offset:.24em}main,header>div,nav{max-width:1240px;margin:auto;padding:0 clamp(16px,4.5vw,58px)}
+header{background:#15383a;color:#fff;position:relative;overflow:hidden}
+header:after{content:"";position:absolute;bottom:-300px;left:-240px;width:760px;height:760px;border-radius:50%;border:1px solid #f7f5ee25;box-shadow:0 0 0 44px #f7f5ee05,0 0 0 100px #f7f5ee03;pointer-events:none}
+header>div{display:grid;grid-template-columns:1fr 1.25fr;align-items:center;gap:36px;padding-block:40px;position:relative;z-index:1}
+header a{color:#e8d7ad}header img{display:block;width:100%;border:1px solid #fff4;box-shadow:0 12px 38px #0003}
+header p{margin:.4rem 0}header .id{color:#c8ded6;letter-spacing:.06em}
+h1,h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.075em}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.24;margin:.95rem 0 .4rem}
+header strong{font-weight:500;font-size:19px}header .meta{display:flex;gap:26px;flex-wrap:wrap;margin:18px 0 14px}
+.meta b{display:block;font-size:28px;font-weight:600;line-height:1.1}.meta span{font-size:13px;color:#c8ded6}
+nav{display:flex;gap:1.3em;flex-wrap:wrap;padding-block:14px;border-bottom:1px solid var(--rule);font-weight:650}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}section{margin:45px 0 54px}h2{margin:0 0 10px;font-size:clamp(24px,3vw,34px)}
+section p{margin:8px 0 16px}.label{color:var(--seal);font-weight:700;letter-spacing:.13em;font-size:12px}
+small,.muted{color:var(--sub)}small{font-size:13px}.table{overflow:auto;border-block:1px solid #acbcb1}table{width:100%;text-align:left;border-collapse:collapse;min-width:760px}
+td,th{padding:12px 14px;border-bottom:1px solid var(--rule);vertical-align:middle}
+td:first-child{width:21%}td.timing{width:29%}td:nth-child(3){width:14%;white-space:nowrap}
+th{font-size:13px;background:#e8ede5}.links{font-size:13px}td strong,td small{display:block}td:last-child{font-size:14px}
+td:first-child strong{font-size:16px}td:nth-child(3) strong{color:var(--seal)}tr:hover{background:var(--panel)}
+.bar{display:block;position:relative;margin:9px 2px 12px;height:2px;background:#c6d1cc}
+.bar i,.bar em{position:absolute;top:50%;transform:translate(-50%,-50%);background:var(--jade);width:3px;height:16px}
+.bar em{width:10px;height:10px;border-radius:50%;background:var(--seal);outline:1px solid #fff}
+.plan{color:var(--jade)}.measured{color:var(--seal)}.panels{display:grid;grid-template-columns:1.45fr 1fr;gap:22px;align-items:start}
+video{display:block;width:100%;aspect-ratio:16/9;background:#0d2524}
+button,input{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--rule);padding:.36em .8em;border-radius:4px}
+button{cursor:pointer}button:hover,button[aria-pressed=true]{background:var(--jade);color:white}button:focus-visible,input:focus-visible{outline:2px solid var(--seal)}
+.chapters,.filters{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;align-items:center}.chapters button{font-size:13px}
+#status{min-height:1.75em}.steps{margin:10px 0 0;padding:0;background:var(--panel);list-style:none;max-height:475px;overflow:auto;border:1px solid var(--rule)}
+.steps li{display:grid;grid-template-columns:4.4ch auto max-content;align-items:center;gap:10px;border-top:1px solid var(--rule);font-size:14px;padding:9px 12px}
+.steps time{font-size:13px;color:var(--sub);text-align:right}.steps button{background:none;color:var(--jade);padding:0;border:none;text-align:left}
+.steps button:hover{text-decoration:underline}.texas{background:#fae9e4}.texas button{color:var(--seal)}.steps small{white-space:nowrap}
+#query{width:min(100%,400px);padding:.48em .75em}.filters{margin:10px 0 20px}
+.decision{border-top:1px solid var(--rule)}.decision summary{padding:12px 10px;cursor:pointer}.decision b{color:var(--jade);display:inline-block;min-width:6em;font-size:14px}
+.decision[open]{background:#fffef7}.decision[open] summary{font-weight:bold}.decision dl{display:grid;grid-template-columns:5em 1fr;gap:8px;margin:0;padding:3px 22px 20px}.decision dt{color:var(--sub)}.decision dd{margin:0}
+aside{padding:16px 20px;background:#e8ede6;border-left:3px solid var(--jade);margin-block:20px}footer{padding:16px 0 40px;border-top:1px solid var(--rule)}
+@media(max-width:900px){header>div,.panels{grid-template-columns:1fr;gap:18px}header>div{padding-block:25px}.steps{max-height:360px}.decision dl{grid-template-columns:1fr;gap:2px;font-size:14px}.decision dd{margin-bottom:5px}nav{font-size:14px;gap:.5em 1em}section{margin:28px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div><div>
+<p class="id">歳の界園志異　／　日本版　　@@run@@</p>
+<h1>鎮撫之儀</h1>
+<strong>易を撃破し、エンディングに到達</strong>
+<p>迎客入園 0　・　特別行動分隊　・　スコア 626</p>
+<div class="meta"><div><b>9 / 9</b><span>戦闘勝利</span></div><div><b>0</b><span>戦闘での耐久損失</span></div><div><b>5層</b><span>29スポット通過</span></div></div>
+<p><a href="ending/1045/end-207.png">撃破とエンド名</a>　<a href="1048.png">公式集計</a>　<a href="1053.png">投資結果</a></p>
+</div><a href="b09/1036/mission-019.png"><img width="1600" style="height:auto" alt="最終戦の作戦終了。53/53、耐久表示15" src="b09/1036/mission-019.png"></a></div></header>
+<nav><a href="#final">最終戦の映像</a><a href="#comparison">9戦の比較</a><a href="#log">判断 @@count@@ 件</a>@@report@@　@@comparison@@　@@handoff@@</nav>
+<main>
+<section id="final">
+<div class="label">伍　見字祠</div><h2>歳破りし陣を祀る</h2>
+<p>序盤にグムと怒潮ズィマーが同時に退場。梁の起爆と次の波の開始を見直し、血掟テキサスを左右に計4回配置した。</p>
+<div class="panels"><div>
+<video id="video" preload="metadata" controls playsinline poster="1035.png" src="b09/review-run.mp4"></video>
+<div class="chapters">@@chapters@@</div>
+<p id="status" aria-live="polite" class="muted">見たい場面か実測の操作を選ぶと、その直前から再生します。</p>
+<small>一時停止中の検討時間は省略。録画のない22区間はその時の静止画を0.8秒ずつ表示。動画内の経過時間とゲーム内秒には差があります。<a href="b09/recording-review.html">元の区間としおり</a></small>
+</div><div><div><button id="actualButton" aria-pressed="true">実測 35手</button> <button id="planButton" aria-pressed="false">出撃前 28手</button></div>
+<small>左列はゲーム内秒。実測は停止と倍速を考慮した概算。</small>
+<ol class="steps" id="actual">@@steps@@</ol>
+<ol class="steps" id="initial" hidden>@@initial@@</ol></div></div>
+<aside>最終戦の血掟テキサスは8 → 12 → 16 → 16コスト。配置後に自動で発動するS3を利用した。最初の再配置比較では、常駐の最大損失3に対し、再配置案は0。実機で試したのは途中で再計画した1本だけ。</aside>
+</section>
+<section id="comparison"><div class="label">戦闘ごとの予測と観測</div><h2>どこで予測とずれたか</h2>
+<p><span class="plan">┃ 予測</span> は各時点の候補条件、<span class="measured">● 実測</span> は画面の分母まで進んだ概算時刻。操作を途中で変更した戦闘も含む。全9戦で戦闘中の耐久損失は0。第5層のイベントで1を使用した。</p>
+<div class="table"><table><thead><tr><th>戦闘</th><th>戦闘終端の予測と実測</th><th>実測と敵数表示</th><th>損失予測と観測後の判断</th></tr></thead>
+<tbody>@@battles@@</tbody></table></div>
+</section>
+<section id="log"><div class="label">第1戦の報酬から探索終了後まで</div><h2>判断の記録</h2>
+<div class="filters"><input type="search" id="query" aria-label="判断を絞り込む" placeholder="隊員、秘宝、戦闘IDなどで検索">
+<button data-query="血掟テキサス">血掟テキサス</button><button data-query="招集">招集</button><button data-query="b09">最終戦</button>
+<button data-query="">全件</button><span id="count" aria-live="polite">@@count@@ 件</span></div>
+@@decisions@@
+</section>
+<footer>@@run@@　／　ローカル閲覧用。1ランで確認した1エンド。画像・動画はこのPCに保存したものを表示します。</footer>
+</main>
+<script>
+const byId=id=>document.getElementById(id)
+const player=byId('video')
+document.querySelectorAll('[data-time]').forEach(btn=>btn.addEventListener('click',async()=>{
+  const at=Number(btn.dataset.time)
+  player.currentTime=Math.max(0,at-.45)
+  byId('status').textContent=btn.textContent+'　動画 '+at.toFixed(1)+'秒付近'
+  if(player.getBoundingClientRect().bottom<70)player.scrollIntoView({block:'center'})
+  try{await player.play()}catch{byId('status').textContent='再生ボタンで続きを確認してください。'}
+}))
+for(const [button,on] of [['actualButton',true],['planButton',false]]){
+  byId(button).addEventListener('click',()=>{
+    byId('actual').hidden=!on
+    byId('initial').hidden=on
+    byId('actualButton').setAttribute('aria-pressed',String(on))
+    byId('planButton').setAttribute('aria-pressed',String(!on))
+  })
+}
+const search=byId('query')
+const rows=[...document.querySelectorAll('details.decision')]
+function filter(){
+  const term=search.value.trim().toLowerCase().normalize('NFKC')
+  let count=0
+  for(const row of rows){
+    row.hidden=!row.textContent.toLowerCase().normalize('NFKC').includes(term)
+    if(!row.hidden)count++
+  }
+  byId('count').textContent=count+' 件'
+}
+search.addEventListener('input',filter)
+document.querySelectorAll('[data-query]').forEach(b=>b.addEventListener('click',()=>{
+  search.value=b.dataset.query
+  filter()
+}))
+</script>
+</body>
+</html>

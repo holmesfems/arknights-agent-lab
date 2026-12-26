@@ -1,0 +1,345 @@
+{
+  "run_id": "sui-20261226-r01",
+  "region": "jp",
+  "topic": "rogue_5",
+  "name": "歳の界園志異",
+  "data_revision": "40b8daff438a09f3b560b807a8b1c69f16545fda",
+  "mode": "NORMAL",
+  "difficulty": "迎客入園",
+  "grade": 0,
+  "team": "特別行動分隊",
+  "initial": "../2026-12-26_is6-sui/after/run.json",
+  "decisions": "decisions.jsonl",
+  "scope": "第1段階で開始した同じランのb01報酬（087）から第2段階を続行。最初に到達可能なエンドを1つ。新規ランなし。",
+  "goal": {
+    "declared_before": "b01の勝利後、報酬選択の前",
+    "any_ending": true,
+    "specific_ending": null,
+    "achieved": true
+  },
+  "runs_started_in_phase2": 0,
+  "abandoned": 0,
+  "manual_intervention": false,
+  "operator": "AIが逐次画面判定・戦術決定・通常入力を担当。ユーザーから探索機能の追加依頼あり。特定の戦術や操作の代行なし。",
+  "past_comparison": "未照合。別ランの攻略は参照していない。",
+  "local": "tmp/sui-20261226-r01",
+  "effects": {
+    "enemy_strength": 0,
+    "extra_hope_cost": 0,
+    "base_hp_pct": 18,
+    "base_atk_pct": 8,
+    "base_def_pct": 10,
+    "clues": [
+      "../2026-12-26_is6-sui/decisions.json",
+      "1059.png"
+    ]
+  },
+  "battles": [
+    {
+      "battle_id": "b01",
+      "floor": 1,
+      "stage_id": "ro5_n_1_3",
+      "name": "まともな商売",
+      "model_alt": 0,
+      "kind": "normal",
+      "input": "../2026-12-26_is6-sui/case.json",
+      "plan": "../2026-12-26_is6-sui/first/best.chart.json",
+      "model": {
+        "sec": [143.97],
+        "loss": [0]
+      },
+      "actual": {
+        "won": true,
+        "display": [17,17],
+        "life_and_shield_entering": [10,2],
+        "combat_loss": 0,
+        "sec_approx": 146.23,
+        "evidence": "086.png"
+      },
+      "observation": "初回2手を維持。モデルは4319F、実機は17/17表示時の推定4387F。"
+    },
+    {
+      "battle_id": "b02",
+      "floor": 1,
+      "stage_id": "ro5_e_1_1",
+      "name": "鼷獣の巣穴",
+      "model_alt": 1,
+      "kind": "elite",
+      "input": "b02.json",
+      "plan": "b02/ro5_e_1_1.chart.json",
+      "model": {
+        "sec": [271,288,208.4],
+        "loss": [0,0,0]
+      },
+      "actual": {
+        "won": true,
+        "display": [40,40],
+        "life_and_shield_entering": [10,2],
+        "combat_loss": 0,
+        "sec_approx": 198.9,
+        "evidence": "155.png"
+      },
+      "observation": "初動3人を維持。67秒から増員。孤立した術師の退場を受けて複数回復を補う。"
+    },
+    {
+      "battle_id": "b03",
+      "floor": 2,
+      "stage_id": "ro5_n_2_1",
+      "name": "教え有りて類無し",
+      "model_alt": 1,
+      "kind": "normal",
+      "input": "b03b.json",
+      "plan": "b03b/revised.chart.json",
+      "model": {
+        "sec": [185.8,188.4,182.4,208.4],
+        "loss": [0,0,0,0]
+      },
+      "actual": {
+        "won": true,
+        "display": [17,17],
+        "life_and_shield_entering": [10,4],
+        "combat_loss": 0,
+        "sec_approx": 172,
+        "evidence": "257.png"
+      },
+      "observation": "初期評価の6配置を反撃・回復順で修正。最終修正の基準175.4秒。",
+      "revised": "b03b/live-revision.chart.json"
+    },
+    {
+      "battle_id": "b04",
+      "floor": 3,
+      "stage_id": "ro5_n_3_2",
+      "name": "ひたすらな前進",
+      "model_alt": 0,
+      "kind": "normal",
+      "input": "b04d.json",
+      "plan": "b04d/ro5_n_3_2.chart.json",
+      "model": {
+        "sec": [242.8,324.8,252.2],
+        "loss": [0,1,0]
+      },
+      "actual": {
+        "won": true,
+        "display": [22,22],
+        "life_and_shield_entering": [12,4],
+        "combat_loss": 0,
+        "sec_approx": 194.5,
+        "evidence": "386.png"
+      },
+      "observation": "重複抽選を除去し初動を再選択。序盤にエイヤ退場、下側へ再配置。テキサスも撤退・再投入。"
+    },
+    {
+      "battle_id": "b05",
+      "floor": 3,
+      "stage_id": "ro5_b_1",
+      "name": "月華の寒気",
+      "model_alt": 0,
+      "kind": "boss",
+      "input": "b05live/input.json",
+      "plan": "b05live/ro5_b_1.chart.json",
+      "model": {
+        "sec": [191.4,188.4,191.8],
+        "loss": [0,0,0]
+      },
+      "actual": {
+        "won": true,
+        "display": [30,30],
+        "life_and_shield_entering": [12,4],
+        "combat_loss": 0,
+        "sec_approx": 233.9,
+        "evidence": "512.png"
+      },
+      "observation": "出現順を直列で再計算、基準230.6秒。発動・差し込みを調整。"
+    },
+    {
+      "battle_id": "b06",
+      "floor": 4,
+      "stage_id": "ro5_n_4_1",
+      "name": "山海の争い",
+      "model_alt": 0,
+      "kind": "normal",
+      "input": "n14.json",
+      "plan": "n14/b06.chart.json",
+      "model": {
+        "sec": [266.2,186,238],
+        "loss": [0,0,0]
+      },
+      "actual": {
+        "won": true,
+        "display": [28,28],
+        "life_and_shield_entering": [12,4],
+        "combat_loss": 0,
+        "sec_approx": 285,
+        "evidence": "620.png"
+      },
+      "observation": "斬業を温存、サントラで補う。下の柵による遅延を過小評価。"
+    },
+    {
+      "battle_id": "b07",
+      "floor": 4,
+      "stage_id": "ro5_n_4_2",
+      "name": "食い意地",
+      "model_alt": 0,
+      "kind": "normal",
+      "input": "n17.json",
+      "plan": "n17/b07.chart.json",
+      "model": {
+        "sec": [238.4,238.8,243.8],
+        "loss": [0,0,0]
+      },
+      "actual": {
+        "won": true,
+        "display": [20,20],
+        "life_and_shield_entering": [12,4],
+        "combat_loss": 0,
+        "sec_approx": 175.7,
+        "evidence": "703.png"
+      },
+      "observation": "都市防衛柵と召喚を追加。20体枝216.2秒、実機は召喚3体残存。"
+    },
+    {
+      "battle_id": "b08",
+      "floor": 5,
+      "stage_id": "ro5_n_5_2",
+      "name": "退場検査",
+      "model_alt": 2,
+      "kind": "normal",
+      "input": "b08.json",
+      "plan": "b08p/ro5_n_5_2.chart.json",
+      "model": {
+        "sec": [279.6,282,284.8],
+        "loss": [0,0,0]
+      },
+      "actual": {
+        "won": true,
+        "display": [54,54],
+        "life_and_shield_entering": [11,4],
+        "combat_loss": 0,
+        "sec_approx": 255,
+        "evidence": "841.png"
+      },
+      "observation": "実機の分母に合わせ再計算。常駐248.2秒。DP上限100。",
+      "revised": "b08reuse/stay.chart.json"
+    },
+    {
+      "battle_id": "b09",
+      "floor": 5,
+      "stage_id": "ro5_b_4",
+      "name": "歳破りし陣を祀る",
+      "model_alt": 1,
+      "kind": "boss",
+      "input": "b09a.json",
+      "plan": "b09check/initial.chart.json",
+      "model": {
+        "sec": [614.8,724.4,660],
+        "loss": [0,0,0]
+      },
+      "actual": {
+        "won": true,
+        "display": [53,53],
+        "life_and_shield_entering": [11,4],
+        "combat_loss": 0,
+        "sec_approx": 546,
+        "evidence": "b09/1036/mission-019.png"
+      },
+      "observation": "基本3条件は解決。感度16条件中11解決。73秒の2退場・形態移行を見て再計画。実測35手。",
+      "sensitivity": "b09check/grid.csv",
+      "observed": "b09actual.chart.json"
+    }
+  ],
+  "ending": {
+    "id": "ro5_ending_1",
+    "name": "鎮撫之儀",
+    "confirmed": true,
+    "condition": "観測済み",
+    "repeat": "未検証",
+    "route": "#886 奉碑の儀式は墨化の残碑がなく不可。儀式を行う→見字祠で易を撃破→物語→エンド。十分条件・必要条件は未確定。",
+    "battle_id": "b09",
+    "boss": "易",
+    "displayed_time": "2026/12/26 18:27:44",
+    "duration_display": "07:18:56",
+    "proof": [
+      "b09/1036/mission-019.png",
+      "ending/1045/end-207.png",
+      "1042.png",
+      "1046.png",
+      "1048.png"
+    ],
+    "video_frames": [
+      {
+        "path": "b09/1036/battle.mp4",
+        "frame": 19,
+        "target_fps": 15
+      },
+      {
+        "path": "ending/1045/battle.mp4",
+        "frame": 207,
+        "target_fps": 6
+      }
+    ]
+  },
+  "summary": {
+    "floors": 5,
+    "spots": 29,
+    "normal": 6,
+    "elite": 1,
+    "boss": 2,
+    "recruited": 16,
+    "final_roster": 15,
+    "items": 5,
+    "score": 626,
+    "score_multiplier": 1,
+    "event_life_spent": 1,
+    "event_evidence": "752.png",
+    "trace": "trace.json",
+    "chart": "b09actual.chart.json"
+  },
+  "investment": {
+    "entry": "n04",
+    "wallet_before": 20,
+    "wallet_after": 17,
+    "deliberate_investment": 3,
+    "balance_before": 154,
+    "balance_after_shop": 157,
+    "bonus_on_ending": {
+      "rogue_5_outbuff_21": 5,
+      "rogue_5_outbuff_51": 15
+    },
+    "balance_final": 177,
+    "cumulative_final": 177,
+    "locked": [250,500],
+    "withdrawals": 0,
+    "purchases": 0,
+    "evidence": [
+      "176.png",
+      "179.png",
+      "1043.png",
+      "1053.png",
+      "1060.png",
+      "1061.png"
+    ]
+  },
+  "post_battle": {
+    "manual_upgrades": 0,
+    "lost_knowledge": [1,4],
+    "learning": [31,71],
+    "souvenir": {
+      "gain": 676,
+      "level": 51,
+      "progress": [59,400]
+    },
+    "device": "通常探索トップに探索開始、次ラン未開始",
+    "evidence": "1063.png",
+    "raidian_exp": {
+      "name": "レイディアン",
+      "automatic": true,
+      "added": 16902,
+      "from": [86,29208,37638],
+      "to": [87,8472,39195],
+      "evidence": [
+        "1050.png",
+        "1051.png"
+      ]
+    }
+  }
+}

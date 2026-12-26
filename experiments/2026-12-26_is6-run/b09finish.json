@@ -1,0 +1,444 @@
+{
+  "battle": "b09finish",
+  "run_id": "sui-20261226-r01",
+  "evidence": "1017",
+  "candidates": [
+    "ro5_b_4"
+  ],
+  "life": 11,
+  "shield": 4,
+  "slots": 8,
+  "hp": 1,
+  "heal": 1.3,
+  "seed": 91017,
+  "budget": 176,
+  "scenarios": [
+    {
+      "choices": {
+        "t1": "s4",
+        "t2": "s1",
+        "t3": "s1",
+        "t5": "enemy_2105_dyrnge"
+      },
+      "route_draw": {
+        "t4": 42
+      }
+    },
+    {
+      "choices": {
+        "t1": "s4",
+        "t2": "s1",
+        "t3": "s1",
+        "t5": "enemy_2105_dyrnge"
+      },
+      "route_draw": {
+        "t4": 42
+      },
+      "power": 0.88,
+      "speed": 1.12,
+      "atk_factor": 1.1,
+      "relay": false
+    },
+    {
+      "choices": {
+        "t1": "s4",
+        "t2": "s1",
+        "t3": "s1",
+        "t5": "enemy_2105_dyrnge"
+      },
+      "route_draw": {
+        "t4": 42
+      },
+      "allow_slow": false,
+      "stun": 0.85,
+      "relay": false
+    }
+  ],
+  "chariot": true,
+  "soil": true,
+  "auto_ver": true,
+  "patch": {
+    "血掟テキサス": {
+      "hp": 2098,
+      "atk": 806,
+      "armor": 352,
+      "skill": {
+        "slot": 3
+      },
+      "level": 90,
+      "image": "308"
+    },
+    "エイヤフィヤトラ": {
+      "level": 90,
+      "image": "422",
+      "cost": 19,
+      "hp": 2269,
+      "atk": 893,
+      "armor": 134,
+      "res": 20,
+      "talent": {
+        "atk": 0.14
+      },
+      "skill": {
+        "slot": 3,
+        "wide": "x-3",
+        "delay": 18,
+        "need": 80,
+        "duration": 15,
+        "targets": 6,
+        "power": 2.3,
+        "interval": 0.5
+      }
+    },
+    "斬業ホシグマ": {
+      "level": 90,
+      "image": "432",
+      "cost": 25,
+      "hp": 4574,
+      "atk": 866,
+      "armor": 711,
+      "res": 15,
+      "skill": {
+        "slot": 3,
+        "wide": "x-2",
+        "delay": 8,
+        "need": 45,
+        "duration": 32,
+        "targets": 3,
+        "power": 3.3,
+        "hits": 2
+      },
+      "basis": "昇進後#432。残HPによる耐性や我執の恩恵は加算せず"
+    },
+    "ケルシー・エスペランタ": {
+      "level": 90,
+      "image": "639",
+      "hp": 2919,
+      "atk": 551,
+      "armor": 421,
+      "block": 2,
+      "skill": {
+        "slot": 2,
+        "need": 35,
+        "delay": 7,
+        "ammo": 10,
+        "power": 2.5,
+        "shot": 3.8,
+        "heal": 2
+      },
+      "basis": "再計測#974 最大4378を戦車込み1.5倍で補正。配置前の3128との差は未解決"
+    },
+    "フィリオプシス": {
+      "image": "745",
+      "level": 80,
+      "hp": 2018,
+      "atk": 495,
+      "armor": 165,
+      "skill": {
+        "slot": 2,
+        "delay": 15,
+        "duration": 40,
+        "reduce": 2.1
+      },
+      "range": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "aura_sp": 0.3,
+      "basis": "帰還後 #745 S2特化3、1710/458/150、通常中央1延長を含む"
+    },
+    "怒潮ズィマー": {
+      "splash": 1.05,
+      "splash_scale": 0.62,
+      "cost": 30
+    }
+  },
+  "fragment_packs": true,
+  "hit_tokens": true,
+  "mask": true,
+  "tactical": true,
+  "intensive": true,
+  "serial_fragments": true,
+  "sp_aura": true,
+  "alt": 1,
+  "local_packs": true,
+  "squad": [
+    "エイヤフィヤトラ",
+    "グム",
+    "アスカロン",
+    "斬業ホシグマ",
+    "フィリオプシス",
+    "ケルシー・エスペランタ",
+    "怒潮ズィマー",
+    "血掟テキサス",
+    "レイディアン",
+    "サントラ1",
+    "サントラ2",
+    "サントラ3"
+  ],
+  "towers": 3,
+  "rotation": {
+    "rank": 6
+  },
+  "relay": false,
+  "swallow": true,
+  "hover": true,
+  "dp_cap": 129,
+  "seconds": 750,
+  "shot_radius": 1.4,
+  "immune": [
+    "enemy_2118_dylbhm"
+  ],
+  "arts": [
+    "enemy_2118_dylbhm",
+    "enemy_2104_dycast",
+    "enemy_10054_cjhot_2"
+  ],
+  "seal": [
+    "enemy_2104_dycast"
+  ],
+  "ritual": {
+    "contact_radius": 0.32,
+    "extra_cycle": 21,
+    "centers": [
+      5,
+      5,
+      5,
+      3,
+      2,
+      2,
+      5,
+      5,
+      5
+    ],
+    "chant": 3,
+    "blast_radius": 1.2,
+    "wards": true,
+    "first_offset": 0.6,
+    "pulse_times": [
+      71.6,
+      115.6,
+      162.8,
+      209.4,
+      253.8,
+      298.4,
+      345.2,
+      390.4,
+      449.6
+    ],
+    "slash_beam": true,
+    "beam_hits": 4,
+    "cap_spawn": true,
+    "s3_health": true,
+    "skip_warp": true,
+    "wave_on_break": true,
+    "swap": "revive"
+  },
+  "route_draw": {
+    "t4": 40
+  },
+  "choices": {
+    "t1": "s4",
+    "t2": "s1",
+    "t3": "s1",
+    "t5": "enemy_2105_dyrnge"
+  },
+  "ambusher": true,
+  "preserve": true,
+  "samples": [
+    477,
+    484,
+    490,
+    495,
+    498,
+    503,
+    508,
+    512,
+    518,
+    526,
+    532,
+    537,
+    542,
+    546,
+    551,
+    556,
+    560,
+    565
+  ],
+  "force_medic": false,
+  "known": [],
+  "now": 476.8,
+  "despawn_tokens": true,
+  "resume": {
+    "now": 476.8,
+    "evidence": "1017",
+    "resolved": 38,
+    "total": 53,
+    "wave": 1,
+    "wave_start": 397,
+    "empty": true,
+    "swapped": true,
+    "dp": 129,
+    "tex_deployments": 2,
+    "tex_ready": 468.4,
+    "field": [
+      [
+        19.2,
+        "エイヤフィヤトラ",
+        [
+          1,
+          2
+        ],
+        "down"
+      ],
+      [
+        134.1,
+        "斬業ホシグマ",
+        [
+          2,
+          5
+        ],
+        "left"
+      ],
+      [
+        134.1,
+        "フィリオプシス",
+        [
+          2,
+          2
+        ],
+        "down"
+      ],
+      [
+        221.8,
+        "グム",
+        [
+          3,
+          2
+        ],
+        "right"
+      ],
+      [
+        237.6,
+        "ケルシー・エスペランタ",
+        [
+          3,
+          4
+        ],
+        "left"
+      ],
+      [
+        425,
+        "レイディアン",
+        [
+          4,
+          5
+        ],
+        "left"
+      ],
+      [
+        426,
+        "サントラ2",
+        [
+          8,
+          5
+        ],
+        "right"
+      ],
+      [
+        431.4,
+        "サントラ3",
+        [
+          8,
+          1
+        ],
+        "right"
+      ]
+    ],
+    "active_until": {
+      "フィリオプシス": 492.2
+    },
+    "ready_at": {
+      "フィリオプシス": 570,
+      "エイヤフィヤトラ": 536,
+      "斬業ホシグマ": 508.8,
+      "ケルシー・エスペランタ": 498,
+      "レイディアン": 495.2
+    },
+    "sp_rate": 1.3,
+    "charges": {
+      "グム": 2
+    },
+    "health": {
+      "サントラ2": 0.4,
+      "サントラ3": 0.9
+    }
+  },
+  "strict_swallow": true,
+  "times": [
+    488,
+    496,
+    503,
+    510,
+    517,
+    521,
+    526,
+    533,
+    537,
+    541,
+    546,
+    551,
+    556,
+    558
+  ]
+}

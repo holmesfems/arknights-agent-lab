@@ -33,6 +33,7 @@ import cv2
 import numpy as np
 
 from ak_backend import GameBackend
+from battle_recording import BattleRecording
 from ak_window import precise_sleep_ms
 from battle_clock import START_ERR, BarClock, BattleClock, SpawnMarks, watchable
 from chart import FPS, Chart, Observation, Sighting, enemies, parse_delay, scenes as scenes_of
@@ -125,13 +126,15 @@ class DeviceOps(Ops):
     def __init__(self, be: GameBackend, cfg: dict[str, Any], board: Board, reader: Callable[[Any, bool], dict[str, Any]],
                  start_time: float = 0.0, units: Mapping[str, list[int]] | None = None, marks: SpawnMarks | None = None,
                  scenes: Scenes | None = None, record_to: str | None = None,
-                 wall: Callable[[], float] = time.perf_counter, sleep_ms: Callable[[float], None] = precise_sleep_ms) -> None:
+                 wall: Callable[[], float] = time.perf_counter, sleep_ms: Callable[[float], None] = precise_sleep_ms,
+                 recording: BattleRecording | None = None) -> None:
         """`units`: tiles of units already deployed when the chart starts. `record_to`: folder for record()."""
         self.scenes, self.record_to = scenes or Scenes(), record_to
         self.frame: np.ndarray | None = None  # the last capture
         self.fresh = False  # selected, and the camera may still move
         self.last_match: tuple[int, int] | None = None  # (game frame of the scene, small steps since)
         self.be, self.cfg, self.board, self.reader = be, cfg, board, reader
+        self.recording = recording
         self.wall, self.sleep_ms = wall, sleep_ms
         clock = clock_config(cfg)
         box = clock["bar"]
@@ -146,7 +149,7 @@ class DeviceOps(Ops):
 
     # -- reading
     def _read(self, hand: bool = False) -> dict[str, Any]:
-        frame = self.be.capture_full()
+        frame = self.recording.capture() if self.recording else self.be.capture_full()
         now = self.wall()
         self.frame = frame
         st = self.reader(frame, hand)
@@ -195,7 +198,15 @@ class DeviceOps(Ops):
 
     # -- input
     def _tap(self, rel: Any) -> None:
+        if self.recording:
+            self.recording.mark(f"タップ {rel[0]:.3f}, {rel[1]:.3f}", kind="tap", rel=list(rel))
         self.be.click_rel(rel[0], rel[1], hold_ms=self.cfg["hold_ms"])
+
+    def _drag(self, x0: float, y0: float, x1: float, y1: float, duration_ms: float) -> None:
+        if self.recording:
+            self.recording.mark(f"ドラッグ {x0:.3f}, {y0:.3f} → {x1:.3f}, {y1:.3f}", kind="drag",
+                                rel=[x0, y0, x1, y1], ms=duration_ms)
+        self.be.drag_rel(x0, y0, x1, y1, duration_ms=duration_ms)
 
     def _toggle_pause(self) -> None:
         self.clock.touch(self.wall())
@@ -345,6 +356,8 @@ class DeviceOps(Ops):
     def prepare(self, step: Mapping[str, Any], now: bool) -> Observation:
         self.release()
         key = self._key(step)
+        if self.recording:
+            self.recording.mark(f"{step['id']} 選択 {step['name']}", kind="step")
         if key[0] == "card":
             card = self.find_card(step["name"], need_ready=now)
             self.card_rel = (card["x"] / self.board.ref_w, CARD_Y)
@@ -377,16 +390,20 @@ class DeviceOps(Ops):
     def commit(self, step: Mapping[str, Any]) -> None:
         name = step["name"]
         before = self._settled()
+        if self.recording:
+            tile = step.get("pos", "")
+            self.recording.mark(f"{step['id']} {step['op']} {name} {tile}".rstrip(), kind="step",
+                                cost=before.get("cost"), game_t=self.clock.read()[0])
         if step["op"] == "deploy":
             assert self.card_rel is not None
             x, y = self.board.locate(step["pos"], "tilted")
-            self.be.drag_rel(*self.card_rel, x, y, duration_ms=450.0)
+            self._drag(*self.card_rel, x, y, duration_ms=450.0)
             self.sleep_ms(280.0)
             if "facing" in step:
                 dx, dy = {"right": (1, 0), "left": (-1, 0), "up": (0, -1), "down": (0, 1)}[step["facing"]]
                 ex = min(0.999, max(0.001, x + dx * SWIPE / self.board.ref_w))
                 ey = min(0.999, max(0.001, y + dy * SWIPE / self.board.ref_h))
-                self.be.drag_rel(x, y, ex, ey, duration_ms=250.0)
+                self._drag(x, y, ex, ey, duration_ms=250.0)
                 self.sleep_ms(280.0)
             after = self._settled()
             self._confirm("deploy", [_dropped(before, after, "deploy_left"), _dropped(before, after, "cost")])
@@ -396,7 +413,8 @@ class DeviceOps(Ops):
                 raise OpFailed(f"the skill of {name} is not ready")
             self._tap(before.get("skill_btn") or self.buttons["skill_btn"])  # pressed while paused it fires when the battle resumes
             self.sleep_ms(300.0)
-            self._confirm("skill", [_closed(self._settled())])
+            after = self._settled()
+            self._confirm("skill", [_closed(after)])
         else:
             self._tap(self.buttons["retreat_btn"])
             self.sleep_ms(350.0)
@@ -406,6 +424,10 @@ class DeviceOps(Ops):
                 self.where.pop(name, None)
         self.selected = None
         self.clock.note(step["id"])
+        if self.recording:
+            self.recording.mark(f"{step['id']} 確認 {name}", kind="seen", game_t=self.clock.read()[0],
+                                cost=after.get("cost"), enemies=after.get("enemies"),
+                                life=after.get("life"), slots=after.get("deploy_left"))
 
     @staticmethod
     def _confirm(what: str, signs: list[bool | None]) -> None:

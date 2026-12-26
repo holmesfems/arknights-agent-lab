@@ -1,0 +1,45 @@
+{
+  "run": "b09rot",
+  "sid": "ro5_b_4",
+  "start": 382,
+  "seed": 909977,
+  "stay": [
+    0,
+    3,
+    3,
+    15,
+    0,
+    12,
+    2131.8
+  ],
+  "rotation_count": 60,
+  "valid_all": 40,
+  "max_cooldown": 16.0,
+  "best": [
+    0,
+    0,
+    0,
+    15,
+    0,
+    14,
+    2142.6
+  ],
+  "suffix": [
+    [
+      389.6,
+      "血掟テキサス",
+      null,
+      "retreat"
+    ],
+    [
+      449,
+      "血掟テキサス",
+      [
+        7,
+        2
+      ],
+      "right"
+    ]
+  ],
+  "selected": "reuse"
+}

@@ -1,0 +1,671 @@
+{
+  "ro5_b_1": {
+    "origin": "b05g",
+    "steps": [
+      [
+        15.6,
+        "斬業ホシグマ",
+        [
+          1,
+          5
+        ],
+        "up"
+      ],
+      [
+        30.6,
+        "フィリオプシス",
+        [
+          2,
+          4
+        ],
+        "right"
+      ],
+      [
+        49.6,
+        "エイヤフィヤトラ",
+        [
+          4,
+          3
+        ],
+        "right"
+      ],
+      [
+        65.6,
+        "グム",
+        [
+          1,
+          4
+        ],
+        "right"
+      ],
+      [
+        75.6,
+        "ヴァーミル",
+        [
+          4,
+          4
+        ],
+        "right"
+      ],
+      [
+        83.6,
+        "血掟テキサス",
+        [
+          3,
+          5
+        ],
+        "left"
+      ]
+    ],
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      -5,
+      46
+    ],
+    "results": [
+      {
+        "reason": "resolved",
+        "sec": 191.4,
+        "spawned": 30,
+        "extra": 0,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "斬業ホシグマ": 4502,
+          "フィリオプシス": 190,
+          "エイヤフィヤトラ": 1413,
+          "グム": 1954,
+          "ヴァーミル": 159,
+          "血掟テキサス": 1338
+        },
+        "peak": {
+          "斬業ホシグマ": 3,
+          "血掟テキサス": 1,
+          "グム": 1
+        },
+        "used": 6,
+        "pending": 0,
+        "alive": 0
+      },
+      {
+        "reason": "resolved",
+        "sec": 188.4,
+        "spawned": 30,
+        "extra": 0,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "斬業ホシグマ": 4301,
+          "フィリオプシス": 103,
+          "エイヤフィヤトラ": 1618,
+          "グム": 1886,
+          "ヴァーミル": 41,
+          "血掟テキサス": 1240
+        },
+        "peak": {
+          "斬業ホシグマ": 3,
+          "血掟テキサス": 1,
+          "グム": 1
+        },
+        "used": 6,
+        "pending": 0,
+        "alive": 0
+      },
+      {
+        "reason": "resolved",
+        "sec": 191.8,
+        "spawned": 30,
+        "extra": 0,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "斬業ホシグマ": 4336,
+          "フィリオプシス": 190,
+          "エイヤフィヤトラ": 1413,
+          "グム": 1954,
+          "ヴァーミル": 409,
+          "血掟テキサス": 1338
+        },
+        "peak": {
+          "斬業ホシグマ": 3,
+          "血掟テキサス": 1,
+          "グム": 1
+        },
+        "used": 6,
+        "pending": 0,
+        "alive": 0
+      }
+    ],
+    "scan": [
+      {
+        "swap": false,
+        "hold": 38,
+        "loss": [
+          1,
+          1,
+          1
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 39,
+        "loss": [
+          1,
+          1,
+          1
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 40,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 41,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 42,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 43,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 44,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 45,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 46,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 47,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 48,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 49,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 50,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 51,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 52,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 53,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 54,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 55,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 56,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 57,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 58,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 59,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 60,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 61,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 62,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": false,
+        "hold": 63,
+        "loss": [
+          6,
+          6,
+          6
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": true,
+        "hold": 23,
+        "loss": [
+          2,
+          3,
+          2
+        ],
+        "deaths": 18
+      },
+      {
+        "swap": true,
+        "hold": 24,
+        "loss": [
+          2,
+          3,
+          2
+        ],
+        "deaths": 18
+      },
+      {
+        "swap": true,
+        "hold": 25,
+        "loss": [
+          2,
+          3,
+          2
+        ],
+        "deaths": 18
+      },
+      {
+        "swap": true,
+        "hold": 26,
+        "loss": [
+          2,
+          3,
+          2
+        ],
+        "deaths": 18
+      },
+      {
+        "swap": true,
+        "hold": 27,
+        "loss": [
+          2,
+          3,
+          2
+        ],
+        "deaths": 18
+      },
+      {
+        "swap": true,
+        "hold": 28,
+        "loss": [
+          2,
+          3,
+          2
+        ],
+        "deaths": 18
+      },
+      {
+        "swap": true,
+        "hold": 29,
+        "loss": [
+          2,
+          3,
+          2
+        ],
+        "deaths": 18
+      },
+      {
+        "swap": true,
+        "hold": 30,
+        "loss": [
+          2,
+          3,
+          2
+        ],
+        "deaths": 18
+      },
+      {
+        "swap": true,
+        "hold": 31,
+        "loss": [
+          2,
+          3,
+          2
+        ],
+        "deaths": 18
+      },
+      {
+        "swap": true,
+        "hold": 32,
+        "loss": [
+          2,
+          0,
+          2
+        ],
+        "deaths": 13
+      },
+      {
+        "swap": true,
+        "hold": 33,
+        "loss": [
+          5,
+          0,
+          1
+        ],
+        "deaths": 13
+      },
+      {
+        "swap": true,
+        "hold": 34,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 1
+      },
+      {
+        "swap": true,
+        "hold": 35,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 1
+      },
+      {
+        "swap": true,
+        "hold": 36,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 1
+      },
+      {
+        "swap": true,
+        "hold": 37,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 1
+      },
+      {
+        "swap": true,
+        "hold": 38,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 1
+      },
+      {
+        "swap": true,
+        "hold": 39,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 1
+      },
+      {
+        "swap": true,
+        "hold": 40,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 1
+      },
+      {
+        "swap": true,
+        "hold": 41,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 1
+      },
+      {
+        "swap": true,
+        "hold": 42,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 1
+      },
+      {
+        "swap": true,
+        "hold": 43,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 1
+      },
+      {
+        "swap": true,
+        "hold": 44,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": true,
+        "hold": 45,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": true,
+        "hold": 46,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": true,
+        "hold": 47,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 0
+      },
+      {
+        "swap": true,
+        "hold": 48,
+        "loss": [
+          0,
+          0,
+          0
+        ],
+        "deaths": 0
+      }
+    ]
+  }
+}

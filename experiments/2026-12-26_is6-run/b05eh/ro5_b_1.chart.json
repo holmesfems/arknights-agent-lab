@@ -1,0 +1,134 @@
+{
+  "format": "chart/1",
+  "stage": "月華の寒気",
+  "note": "sui-20261226-r01/b05eh 予測。実行した手は観測記録を参照。",
+  "squad": {
+    "エイヤフィヤトラ": {
+      "skill": 3
+    },
+    "グム": {
+      "skill": 1
+    },
+    "ヴァーミル": {
+      "skill": 2
+    },
+    "斬業ホシグマ": {
+      "skill": 3
+    },
+    "フィリオプシス": {
+      "skill": 2
+    },
+    "予備隊員-術師": {},
+    "予備隊員-狙撃": {},
+    "血掟テキサス": {
+      "skill": 3
+    }
+  },
+  "steps": [
+    {
+      "op": "deploy",
+      "id": "step1",
+      "name": "エイヤフィヤトラ",
+      "pos": [
+        4,
+        3
+      ],
+      "facing": "down",
+      "at": 9.6,
+      "by": 12.6,
+      "when": [
+        "dp>=19"
+      ]
+    },
+    {
+      "op": "deploy",
+      "id": "step2",
+      "name": "フィリオプシス",
+      "pos": [
+        2,
+        4
+      ],
+      "facing": "right",
+      "at": 24.6,
+      "by": 27.6,
+      "when": [
+        "dp>=15"
+      ]
+    },
+    {
+      "op": "deploy",
+      "id": "step3",
+      "name": "グム",
+      "pos": [
+        1,
+        5
+      ],
+      "facing": "right",
+      "at": 40.6,
+      "by": 43.6,
+      "when": [
+        "dp>=16"
+      ]
+    },
+    {
+      "op": "deploy",
+      "id": "step4",
+      "name": "斬業ホシグマ",
+      "pos": [
+        6,
+        5
+      ],
+      "facing": "left",
+      "at": 65.6,
+      "by": 68.6,
+      "when": [
+        "dp>=25"
+      ]
+    },
+    {
+      "op": "deploy",
+      "id": "step5",
+      "name": "ヴァーミル",
+      "pos": [
+        4,
+        4
+      ],
+      "facing": "left",
+      "at": 75.6,
+      "by": 78.6,
+      "when": [
+        "dp>=10"
+      ]
+    },
+    {
+      "op": "deploy",
+      "id": "step6",
+      "name": "血掟テキサス",
+      "pos": [
+        2,
+        5
+      ],
+      "facing": "left",
+      "at": 83.6,
+      "by": 86.6,
+      "when": [
+        "dp>=8"
+      ]
+    },
+    {
+      "op": "deploy",
+      "id": "step7",
+      "name": "予備隊員-狙撃",
+      "pos": [
+        2,
+        2
+      ],
+      "facing": "down",
+      "at": 93.6,
+      "by": 96.6,
+      "when": [
+        "dp>=10"
+      ]
+    }
+  ]
+}
