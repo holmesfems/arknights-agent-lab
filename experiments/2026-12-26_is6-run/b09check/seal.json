@@ -1,0 +1,18 @@
+{
+  "run_id": "sui-20261226-r01",
+  "battle": "b09",
+  "formation": "896",
+  "first": "shortlist1",
+  "version": "40b8daff438a09f3b560b807a8b1c69f16545fda",
+  "seed": 962609,
+  "hashes": {
+    "b09a.json": "2f5c5ce40949d4770568bf81ee795f680b304def03449ad2e743d8dde3509db8",
+    "b09check.json": "908d65727bbb13afef45dfb64802303a6d62d179fefac5f8cd16eb5fbd2528fa",
+    "b09.json": "28384c5972f7fc6fb2b28586d1e0fd0a493b12052ebb34d72ee78ff99581f0e5",
+    "b09check/events.json": "6779b63a2cc1624dc8c3b4760b6192144e52131f094d4d999d47483e3e9850f7",
+    "b09check/initial.chart.json": "1768f4f6143031c63166dad8e0eee9d40217409dc3b5d310861f93d2fe1a7b05",
+    "b09check/grid.csv": "0f49d713b971b010e81571a8d94684c084a846cd94717ffdd052764a0dda69d7",
+    "b09check/report.json": "ac33f86ec5a779ff28a95063132be2d5af5c8e253a73c6ccbe0f102eacafffce",
+    "b09a/frontier.json": "ed78e59c6eff0a737b08ecf29e57661310f419d23635a0b1af50a8d63f4cadf3"
+  }
+}

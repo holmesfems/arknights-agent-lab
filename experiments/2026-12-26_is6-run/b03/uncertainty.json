@@ -1,0 +1,28 @@
+{
+  "seal": [
+    "enemy_2104_dycast"
+  ],
+  "scenarios": [
+    {},
+    {
+      "power": 0.85,
+      "speed": 1.12,
+      "atk_factor": 1.08,
+      "right_column": 0,
+      "feed": true
+    },
+    {
+      "seed": 8,
+      "speed": 1.15,
+      "hp": 0.8,
+      "feed": true
+    },
+    {
+      "power": 0.65,
+      "speed": 1.18,
+      "atk_factor": 1.1,
+      "feed": true,
+      "right_column": 0
+    }
+  ]
+}

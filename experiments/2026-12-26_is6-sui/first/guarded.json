@@ -1,0 +1,401 @@
+{
+  "greedy": [
+    {
+      "delta": -7,
+      "requested": [
+        19,
+        293,
+        482,
+        593,
+        1073,
+        1553,
+        1619,
+        2063,
+        2603
+      ],
+      "actual": [
+        19,
+        300,
+        489,
+        600,
+        1080,
+        1560,
+        1626,
+        2070,
+        2610
+      ],
+      "status": "done",
+      "win": true,
+      "reason": "cleared",
+      "F": 4620,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 1,
+      "kills": 23,
+      "pending": 0,
+      "extra": 6,
+      "left": 0,
+      "hp_left": 0,
+      "first_leak": null,
+      "first_death": {
+        "F": 3456,
+        "name": "予備隊員-近距離",
+        "pos": [
+          5,
+          4
+        ],
+        "enemy": 0,
+        "cause": "death"
+      },
+      "errors": []
+    },
+    {
+      "delta": -4,
+      "requested": [
+        19,
+        296,
+        485,
+        596,
+        1076,
+        1556,
+        1622,
+        2066,
+        2606
+      ],
+      "actual": [
+        19,
+        300,
+        489,
+        600,
+        1080,
+        1560,
+        1626,
+        2070,
+        2610
+      ],
+      "status": "done",
+      "win": true,
+      "reason": "cleared",
+      "F": 4620,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 1,
+      "kills": 23,
+      "pending": 0,
+      "extra": 6,
+      "left": 0,
+      "hp_left": 0,
+      "first_leak": null,
+      "first_death": {
+        "F": 3456,
+        "name": "予備隊員-近距離",
+        "pos": [
+          5,
+          4
+        ],
+        "enemy": 0,
+        "cause": "death"
+      },
+      "errors": []
+    },
+    {
+      "delta": 0,
+      "requested": [
+        19,
+        300,
+        489,
+        600,
+        1080,
+        1560,
+        1626,
+        2070,
+        2610
+      ],
+      "actual": [
+        19,
+        300,
+        489,
+        600,
+        1080,
+        1560,
+        1626,
+        2070,
+        2610
+      ],
+      "status": "done",
+      "win": true,
+      "reason": "cleared",
+      "F": 4620,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 1,
+      "kills": 23,
+      "pending": 0,
+      "extra": 6,
+      "left": 0,
+      "hp_left": 0,
+      "first_leak": null,
+      "first_death": {
+        "F": 3456,
+        "name": "予備隊員-近距離",
+        "pos": [
+          5,
+          4
+        ],
+        "enemy": 0,
+        "cause": "death"
+      },
+      "errors": []
+    },
+    {
+      "delta": 4,
+      "requested": [
+        23,
+        304,
+        493,
+        604,
+        1084,
+        1564,
+        1630,
+        2074,
+        2614
+      ],
+      "actual": [
+        23,
+        304,
+        493,
+        604,
+        1084,
+        1564,
+        1630,
+        2074,
+        2614
+      ],
+      "status": "done",
+      "win": true,
+      "reason": "cleared",
+      "F": 4624,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 1,
+      "kills": 23,
+      "pending": 0,
+      "extra": 6,
+      "left": 0,
+      "hp_left": 0,
+      "first_leak": null,
+      "first_death": {
+        "F": 3456,
+        "name": "予備隊員-近距離",
+        "pos": [
+          5,
+          4
+        ],
+        "enemy": 0,
+        "cause": "death"
+      },
+      "errors": []
+    },
+    {
+      "delta": 7,
+      "requested": [
+        26,
+        307,
+        496,
+        607,
+        1087,
+        1567,
+        1633,
+        2077,
+        2617
+      ],
+      "actual": [
+        26,
+        307,
+        496,
+        607,
+        1087,
+        1567,
+        1633,
+        2077,
+        2617
+      ],
+      "status": "done",
+      "win": true,
+      "reason": "cleared",
+      "F": 4680,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 1,
+      "kills": 23,
+      "pending": 0,
+      "extra": 6,
+      "left": 0,
+      "hp_left": 0,
+      "first_leak": null,
+      "first_death": {
+        "F": 3456,
+        "name": "予備隊員-近距離",
+        "pos": [
+          5,
+          4
+        ],
+        "enemy": 0,
+        "cause": "death"
+      },
+      "errors": []
+    }
+  ],
+  "chosen": [
+    {
+      "delta": -7,
+      "requested": [
+        179,
+        749
+      ],
+      "actual": [
+        180,
+        750
+      ],
+      "status": "done",
+      "win": true,
+      "reason": "cleared",
+      "F": 4313,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 0,
+      "kills": 22,
+      "pending": 0,
+      "extra": 5,
+      "left": 0,
+      "hp_left": 0,
+      "first_leak": null,
+      "first_death": null,
+      "errors": []
+    },
+    {
+      "delta": -4,
+      "requested": [
+        182,
+        752
+      ],
+      "actual": [
+        182,
+        752
+      ],
+      "status": "done",
+      "win": true,
+      "reason": "cleared",
+      "F": 4213,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 0,
+      "kills": 22,
+      "pending": 0,
+      "extra": 5,
+      "left": 0,
+      "hp_left": 0,
+      "first_leak": null,
+      "first_death": null,
+      "errors": []
+    },
+    {
+      "delta": 0,
+      "requested": [
+        186,
+        756
+      ],
+      "actual": [
+        186,
+        756
+      ],
+      "status": "done",
+      "win": true,
+      "reason": "cleared",
+      "F": 4319,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 0,
+      "kills": 22,
+      "pending": 0,
+      "extra": 5,
+      "left": 0,
+      "hp_left": 0,
+      "first_leak": null,
+      "first_death": null,
+      "errors": []
+    },
+    {
+      "delta": 4,
+      "requested": [
+        190,
+        760
+      ],
+      "actual": [
+        190,
+        760
+      ],
+      "status": "done",
+      "win": true,
+      "reason": "cleared",
+      "F": 4419,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 0,
+      "kills": 22,
+      "pending": 0,
+      "extra": 5,
+      "left": 0,
+      "hp_left": 0,
+      "first_leak": null,
+      "first_death": null,
+      "errors": []
+    },
+    {
+      "delta": 7,
+      "requested": [
+        193,
+        763
+      ],
+      "actual": [
+        193,
+        763
+      ],
+      "status": "done",
+      "win": true,
+      "reason": "cleared",
+      "F": 4422,
+      "loss": 0,
+      "life": 12,
+      "hp_loss": 0,
+      "leaks": 0,
+      "deaths": 0,
+      "kills": 22,
+      "pending": 0,
+      "extra": 5,
+      "left": 0,
+      "hp_left": 0,
+      "first_leak": null,
+      "first_death": null,
+      "errors": []
+    }
+  ]
+}

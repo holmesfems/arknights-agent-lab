@@ -1,0 +1,66 @@
+{
+  "battle": "b03",
+  "candidates": [
+    "ro5_n_2_1"
+  ],
+  "life": 10,
+  "shield": 4,
+  "slots": 8,
+  "hp": 1,
+  "heal": 1.3,
+  "seed": 2613,
+  "budget": 430,
+  "right_column": 60,
+  "scenarios": [
+    {},
+    {
+      "power": 0.85,
+      "speed": 1.12,
+      "atk_factor": 1.08,
+      "right_column": 0,
+      "feed": true
+    },
+    {
+      "seed": 8,
+      "speed": 1.15,
+      "hp": 0.8,
+      "feed": true
+    },
+    {
+      "power": 0.65,
+      "speed": 1.18,
+      "atk_factor": 1.1,
+      "feed": true,
+      "right_column": 0
+    }
+  ],
+  "squad": [
+    "エイヤフィヤトラ",
+    "グム",
+    "ヴァーミル",
+    "予備隊員-重装",
+    "フィリオプシス",
+    "予備隊員-術師",
+    "予備隊員-狙撃",
+    "血掟テキサス"
+  ],
+  "priority": [
+    "ヴァーミル",
+    "エイヤフィヤトラ",
+    "予備隊員-狙撃",
+    "グム",
+    "フィリオプシス",
+    "予備隊員-術師",
+    "予備隊員-重装",
+    "血掟テキサス"
+  ],
+  "arts": [
+    "enemy_2104_dycast"
+  ],
+  "min_ops": 6,
+  "alt": 1,
+  "seal": [
+    "enemy_2104_dycast"
+  ],
+  "max_ops": 7
+}

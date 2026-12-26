@@ -1,0 +1,196 @@
+{
+  "run_id": "sui-20261226-r01",
+  "battle_id": "b01",
+  "protocol": "録画を見てから設定した同一戦内の診断。別試行の検証ではない。座標は画像上のピクセルを含めず盤面基準。プレイヤー入力は元の2手だけ。",
+  "timing": "Fは推定ゲーム内30F/秒。clipのvはゼロ始まりの録画番号。cost=99以降は停止・再開と1倍速実測時間を積算。",
+  "fences": [
+    {
+      "name": "fence1",
+      "tile": [
+        1,
+        3
+      ],
+      "first_wound": {
+        "clip": "074",
+        "v": 100,
+        "F": 282
+      },
+      "big_hits": [
+        711,
+        891,
+        1072,
+        1253
+      ],
+      "last_hit": 1253,
+      "absent_by": 1282,
+      "evidence": "080 v201、v230。最初の大打撃までに小打撃約8回と仮定。青の長さは最初の大打撃直前で約94%。"
+    },
+    {
+      "name": "fence2",
+      "tile": [
+        3,
+        3
+      ],
+      "first_wound": {
+        "clip": "070",
+        "v": 152,
+        "F": 165
+      },
+      "big_hits": [
+        1997,
+        2178,
+        2360
+      ],
+      "bar_not_visible_by": 2460,
+      "last_hit": 2540,
+      "absent_by": 2580,
+      "evidence": "082 v245で青が読めなくなった後もv315に被弾光、v325で大剣。v366で本体消失。"
+    },
+    {
+      "name": "fence3",
+      "tile": [
+        5,
+        3
+      ],
+      "first_wound": {
+        "clip": "070",
+        "v": 137,
+        "F": 150
+      },
+      "big_hits": [
+        3888,
+        4067,
+        4248
+      ],
+      "bar_not_visible_by": 4248,
+      "standing_at": 4387,
+      "evidence": "085 v294、v433、v455。最後まで柵の輪郭。撃破時に残存HPを数値で読み取ることはできない。"
+    }
+  ],
+  "fit": {
+    "through_F": 1253,
+    "reference_width": 104,
+    "pre_slam_width": 98,
+    "drop_widths": [
+      24,
+      26,
+      26
+    ],
+    "prior_small_hits": 8,
+    "interpretation": "同じ柵への物理攻撃が減算式に従う場合の実効値のみ。内部パラメータ、強化の適用範囲や倍率の同定はしない。",
+    "caster": "エイヤフィヤトラ",
+    "first_landing_F": 816,
+    "first_landing_clip": "079",
+    "first_landing_v": 65,
+    "first_damage_counter": 863,
+    "first_bar": {
+      "clip": "079",
+      "v": 80,
+      "F": 831,
+      "remaining": 0.11,
+      "approx_error": 0.025,
+      "note": "初撃後のオリジムシβの橙色部分。移動、透過、圧縮の影響があるため概算に限る。"
+    }
+  },
+  "other_observations": {
+    "spit": [
+      [
+        "079",
+        26,
+        777
+      ],
+      [
+        "080",
+        477,
+        1529
+      ],
+      [
+        "082",
+        70,
+        2286
+      ],
+      [
+        "083",
+        198,
+        3013
+      ],
+      [
+        "084",
+        310,
+        3771
+      ]
+    ],
+    "spit_note": "口と影が重なるコマの例。開始時点や個体IDは確定できない。発生物は物理モデルに残し、17体の進捗表示との比較時だけ除外。",
+    "ignition": {
+      "clip": "079",
+      "v": 264,
+      "F": 1015,
+      "number": 1189,
+      "caster_hp_fraction_before": 1.0,
+      "caster_hp_fraction_after": 0.85,
+      "back_at_F": 1039
+    },
+    "box": {
+      "tile": [
+        6,
+        4
+      ],
+      "clip": "083",
+      "last_impact_v": 16,
+      "last_impact_F": 2831,
+      "absent_v": 41,
+      "absent_F": 2856,
+      "hypothesis": "trap_224_dyrbox",
+      "max_hp": 20000,
+      "armor": 200,
+      "res": 0,
+      "talent_scale": 0.2,
+      "override_scale": 0.4,
+      "basis": "範囲ダメージ1189、術師HP低下約15%と回復、右下だけ消滅、報酬の主なき財宝×5、鉄のひょうたんのデータ。反撃の算定・対象属性は未確定。左上は未同定。"
+    },
+    "last": {
+      "clip": "085",
+      "v": 433,
+      "F": 4387,
+      "screen": "17/17、残り配置可能数6、残り耐久12。v489で作戦終了"
+    },
+    "later_bar_check": "085 v120→v175でBig Bobのゲージが約15%減。904の2表示あり。初撃のHP比から推定した倍率とは整合するが、他の同時ダメージや演出の分離は未確認。",
+    "result": {
+      "image": "086.png",
+      "stage": "まともな商売",
+      "label": "戦闘勝利・完全勝利",
+      "life": 10,
+      "max_life": 10,
+      "shield": 2,
+      "loss": 0,
+      "level": 2,
+      "xp": 1,
+      "xp_next": 24,
+      "xp_gain": 11,
+      "hope": 6,
+      "hope_max": 12
+    },
+    "stopped": {
+      "image": "087.png",
+      "node": "洪陸楼 戦闘報酬",
+      "ingots": 12,
+      "choices": [
+        "源石錐×1",
+        "主なき財宝の源石錐×5",
+        "衡-匪風の交換",
+        "招集券【医療】",
+        "そのまま離れる"
+      ],
+      "chosen": null
+    },
+    "heal": {
+      "clip": "081",
+      "v": 544,
+      "F": 2114,
+      "healer": "グム",
+      "target": "エイヤフィヤトラ",
+      "value": 519,
+      "visibility": "緑の+519、発動姿勢と対象の回復光"
+    }
+  }
+}

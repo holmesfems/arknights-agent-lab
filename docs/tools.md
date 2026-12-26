@@ -9,7 +9,7 @@
 | 動画が読めるか確認する | [doctor.py](../scripts/doctor.py) `--video tmp/reference.mp4` | 環境と動画の読み込みを確認 |
 | 参考動画の冒頭 3 手を抜き出す、FK を調べる | [fk_video.py](../scripts/fk_video.py) の `frame` → `timeline` → `sheet` | 録画フレーム指定の切り出し → コストバーの推移 → tick ごとの一覧画像。[停止・倍速の扱い](../knowledge/mechanics/video-replay.md) |
 | 参考動画と自分の試行のずれを探す | [戦闘比較室](compare-runs.md) / [compare_runs.py](../scripts/compare_runs.py) | 比べる操作の手前で同期し、その後で最初に違う場面を探す |
-| 操作マーカー付きの戦闘をまとめて見返す | 録画レビュー機能を含むブランチ限定。先に `scripts/recording_review.py` の有無を確認 | `scripts/battle_recording.py` で収録した戦闘をローカル HTML で再生。通常の動画 2 本を比べる場合は戦闘比較室へ |
+| 操作マーカー付きの戦闘をまとめて見返す | [録画と再生の手順](compare-runs.md#一つの戦闘を操作から見返す) / [recording_review.py](../scripts/recording_review.py) | 保存済みの録画からローカル HTML を生成。選択・入力・確認の直前に移動できる。新しく収録する `play --record-video` は実機を操作する |
 | スクショから DP・撃破数・耐久・残り配置数を読む | [state_detect.py](../scripts/state_detect.py) に画像パスを渡す | 戦況を JSON 化。`live` は実機を読む |
 | 編成から手札の名前を割り出す | [squad_roster.py](../scripts/squad_roster.py) の `read` → `cards`。両方に `--image` を指定 | 編成画像と名前 → roster.json → 戦闘画像で照合。[日本版の枠番号](getting-started.md) と `sure` を確認 |
 | 敵の出現や演出から時刻を推定する | [battle_clock.py](../scripts/battle_clock.py) の `learn` / `replay`、[scene_match.py](../scripts/scene_match.py) | 敵の目印で時計を補正。特定の場面は画像の一部を照合。[時刻と精度](../knowledge/mechanics/timing-and-clock.md) |
@@ -62,5 +62,8 @@ $py = ".\.venv\Scripts\python.exe"
 
 - **危機契約・澄墨** — [900 / 920 の実機記録](../experiments/2026-12-11_cc-bokusen-shokaku/README.md)、[マゼラン 870 の試行](../experiments/2026-12-11_cc-bokusen-shokaku/r7/wideb/LIVE.md)。旧プランは実験専用形式。過去の再開指示は記録として読み、入力し得る play.py や film.py を調査目的で起動しない。
 - **統合戦略・サルカズ D10** — [攻略知見](../knowledge/stages/is5-sarkaz.md)、[初期の探索と緊急授業](../experiments/2026-12-22_is5-sarkaz-d10/report.md)、[初手の手札と配置枠](../experiments/2026-12-23_is5-sarkaz-d10/report.md)。
+  - [12/24 の 5 周](../experiments/2026-12-24_is5-sarkaz-d10/report.md) と [12/25 の R16・R17](../experiments/2026-12-25_is5-sarkaz-d10/report.md) で、フレモント第1形態の撃破時点を比較。影への着弾とウィシャデル S3 の残弾を同時に見る。
+- **統合戦略・歳の界園志異 grade 0** — [初戦「まともな商売」の探索](../experiments/2026-12-26_is6-sui/README.md) から [鎮撫之儀までの完走記録](../experiments/2026-12-26_is6-run/README.md) までが同じ 1 周。初戦を含む全 9 戦で戦闘中の耐久損失は 0。
+  - [全戦の予測と実測](../experiments/2026-12-26_is6-run/comparison.md) で、初戦の 2 手を維持できた例と、最終戦で最初の 3 配置の後に立て直した例を比較。[再検証の手順](../experiments/2026-12-26_is6-run/reproduce.md) から出撃前 28 手と実測 35 手を照合できる。
 - **フレーム検証・観測量の削減** — [CF-8 ホルン](../knowledge/stages/cf-8.md)、[画像と数値の使い分け](../experiments/2026-12-08_token-reduction/report.md)、[エージェントの操作知見](../knowledge/agent-operation.md)。
 - **新しい実験** — [レポートひな形](../experiments/_template/report.md) に試行条件と差を残し、再利用できる知見は [knowledge](../knowledge/README.md) へ移す。共通機能を追加したら、この索引の該当行に目的・入口・実機への影響を追記する。

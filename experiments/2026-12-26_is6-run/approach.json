@@ -1,0 +1,78 @@
+{
+  "battle_id": "b09",
+  "run_id": "sui-20261226-r01",
+  "note": "AI visual reading of the leading edge of the final group, about one tile uncertainty. No unit tracking across overlaps.",
+  "samples": [
+    {
+      "segment": 1030,
+      "frame": 32,
+      "game_start": 514.1,
+      "game_sec": 518.2,
+      "estimate": [
+        9,
+        0
+      ]
+    },
+    {
+      "segment": 1030,
+      "frame": 72,
+      "game_start": 514.1,
+      "game_sec": 523.5,
+      "estimate": [
+        11,
+        1
+      ]
+    },
+    {
+      "segment": 1030,
+      "frame": 96,
+      "game_start": 514.1,
+      "game_sec": 526.7,
+      "estimate": [
+        11,
+        4
+      ]
+    },
+    {
+      "segment": 1030,
+      "frame": 128,
+      "game_start": 514.1,
+      "game_sec": 531.0,
+      "estimate": [
+        10,
+        5
+      ]
+    },
+    {
+      "segment": 1031,
+      "frame": 23,
+      "game_start": 531,
+      "game_sec": 533.9,
+      "estimate": [
+        9,
+        4
+      ]
+    },
+    {
+      "segment": 1035,
+      "frame": 2,
+      "game_start": 535.3,
+      "game_sec": 535.4,
+      "estimate": [
+        9,
+        3
+      ]
+    }
+  ],
+  "sha256": {
+    "b09/1030/battle.frames.csv": "ba5a2ab75dce655bbbb55a3185ce99ea1a0db908a94dc268c52cdc0244a0014f",
+    "b09/1030/readings.json": "a2fe4375e7f23be43bb50ee3d896bb05e96a2c4e1c7ef0b2d6a784a55ed47206",
+    "b09/1030/battle.mp4": "c7d2f7138a9626635b158d8049b9f08d34e54ce208c6c2dfc77bc8c025b96604",
+    "b09/1031/battle.frames.csv": "7f33e36621d9ac43f2c2b7d775690f7923f93b8d50d31201ab727b98af0bbb93",
+    "b09/1031/readings.json": "6cdb048a3e45b09b9633700007a966653a374c7894f104362eddd790dd8f11bc",
+    "b09/1031/battle.mp4": "f2b5b21fa021340029a3565b66c3963c8454fe4d8eb5a0b249249984ed26f978",
+    "b09/1035/battle.frames.csv": "7c8586063d6365f7ab332435f30aa308d4b480fb5ef13c3e5b7a6f018fc73846",
+    "b09/1035/readings.json": "862d1d50308e886f555a4e5308bb6b45ab7ac53bc0aeab50a4ed5796a2b77bde",
+    "b09/1035/battle.mp4": "8bb48a3f9f77882517d9bc978f66f126f983afd1ff093267f7eb96345fa92c63"
+  }
+}

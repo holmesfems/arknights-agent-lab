@@ -1,0 +1,35 @@
+{
+  "run_id": "sui-20261226-r01", "battle_id": "b01", "region": "jp",
+  "topic": "rogue_5", "grade": 0, "mode": "NORMAL",
+  "candidates": ["ro5_n_1_1", "ro5_n_1_3"], "stage_id": "ro5_n_1_3",
+  "band": "rogue_5_band_3", "relics": ["rogue_5_relic_legacy_12"],
+  "active_coins": ["rogue_5_copper_buff_B_08_a", "rogue_5_copper_buff_B_07_a", "rogue_5_copper_buff_B_10_a"],
+  "before": {"life":10, "max_life":10, "shield":2, "hope":2, "hope_limit":8, "ingots":12, "level":1, "squad_cap":8},
+  "start": {"cost":10, "slots":8, "hud_life":12, "total":17, "killed":0, "speed":"1x", "paused":true, "pause_F_est":19},
+  "selection": {
+    "active_extra_groups": [],
+    "packs": {"g1":"s1", "g2":"s4", "g3":"s6", "g4":"EMPTY"},
+    "evidence": "053・054・055。左に大剣士、中央と右にオリジムシ。17体と一致する組を選択。抽選g4は追加なしと推定。route12は経路予告。",
+    "statue": [5,1], "boxes": [[1,1],[6,4]],
+    "box_guess": "trap_223_dynbox",
+    "notes": "同じ青白い外見の2個。色による種別は未確定。占有マスは全探索で配置から除外。彫像はC20の表示。"
+  },
+  "observations": {
+    "squad": "052", "normal": "053", "ranged": "054", "melee": "055",
+    "columns": ["image", "level", "skill", "skill_level", "cost", "HP", "ATK", "DEF", "RES", "block", "potential_inferred"],
+    "operator": {
+      "char_190_clour":  ["054",60,2,7,10,1189,525,150,0,1,6],
+      "char_507_rsnipe": ["059",55,0,0,10,1156,433,126,0,1,null],
+      "char_504_rguard": ["055",55,0,0,10,1375,334,306,0,2,null],
+      "char_196_sunbr":  ["057",60,1,7,16,2638,399,506,10,3,6],
+      "char_506_rmedic": ["061",55,0,0,16,1274,365,112,0,1,null],
+      "char_505_rcast":  ["060",55,0,0,17,1239,492,92,15,1,null],
+      "char_514_rdfend": ["062",55,0,0,18,2201,308,587,0,3,null],
+      "char_180_amgoat": ["056",80,2,7,19,1604,704,120,15,1,6]
+    },
+    "all_phase":1, "modules":"昇進1につき未適用", "support":false,
+    "talent_evidence":{"char_180_amgoat":"017", "char_190_clour":"032", "char_196_sunbr":"058"},
+    "pre_battle": {"char_180_amgoat":[1359,652,109], "char_190_clour":[1008,486,136], "char_196_sunbr":[2236,369,460]},
+    "account":"強化変更なし。招集時比でHP約+18%、攻撃+8%、防御+10%と整合。内訳と攻撃速度は未確認。"
+  }
+}

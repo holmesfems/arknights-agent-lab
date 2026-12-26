@@ -1,0 +1,21 @@
+{
+  "run": "b09reuse",
+  "sid": "ro5_b_4",
+  "start": 382,
+  "seed": 909977,
+  "stay": [
+    1,
+    15,
+    36,
+    24,
+    0,
+    10,
+    2298.0
+  ],
+  "rotation_count": 60,
+  "valid_all": 0,
+  "max_cooldown": 16.0,
+  "best": null,
+  "suffix": [],
+  "selected": "stay"
+}

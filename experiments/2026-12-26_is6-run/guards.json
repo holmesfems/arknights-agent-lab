@@ -1,0 +1,144 @@
+{
+  "assumption": "ro5_b_4 alt0. Sustained contact with 1 stationary target, no attack-speed/soil bonuses, survival or polarity; Surtr S2 17s only. Mask scales with current attack.",
+  "arrival": [
+    34.6,
+    "enemy_1123_spsbr_2"
+  ],
+  "results": [
+    {
+      "name": "怒潮ズィマー",
+      "frame_label": 711,
+      "deploy": 20.0,
+      "ready": 118.0,
+      "slack": 14.6,
+      "scenarios": [
+        {
+          "enemy": "enemy_1123_spsbr_2",
+          "scale": 1,
+          "dps": 583,
+          "blocked_dps": 2201
+        },
+        {
+          "enemy": "enemy_1123_spsbr_2",
+          "scale": 2.5,
+          "dps": 1582,
+          "blocked_dps": 5629
+        },
+        {
+          "enemy": "enemy_1125_spshld_2",
+          "scale": 1,
+          "dps": 33,
+          "blocked_dps": 753
+        },
+        {
+          "enemy": "enemy_1125_spshld_2",
+          "scale": 2.5,
+          "dps": 943,
+          "blocked_dps": 2742
+        },
+        {
+          "enemy": "enemy_2118_dylbhm",
+          "scale": 1,
+          "dps": 33,
+          "blocked_dps": 753
+        },
+        {
+          "enemy": "enemy_2118_dylbhm",
+          "scale": 2.5,
+          "dps": 832,
+          "blocked_dps": 2630
+        }
+      ]
+    },
+    {
+      "name": "マウンテン",
+      "frame_label": 712,
+      "deploy": 10.0,
+      "ready": 18.0,
+      "slack": 24.6,
+      "scenarios": [
+        {
+          "enemy": "enemy_1123_spsbr_2",
+          "scale": 1,
+          "dps": 562,
+          "blocked_dps": 1355
+        },
+        {
+          "enemy": "enemy_1123_spsbr_2",
+          "scale": 1.5,
+          "dps": 938,
+          "blocked_dps": 2129
+        },
+        {
+          "enemy": "enemy_1125_spshld_2",
+          "scale": 1,
+          "dps": 38,
+          "blocked_dps": 390
+        },
+        {
+          "enemy": "enemy_1125_spshld_2",
+          "scale": 1.5,
+          "dps": 57,
+          "blocked_dps": 586
+        },
+        {
+          "enemy": "enemy_2118_dylbhm",
+          "scale": 1,
+          "dps": 38,
+          "blocked_dps": 390
+        },
+        {
+          "enemy": "enemy_2118_dylbhm",
+          "scale": 1.5,
+          "dps": 57,
+          "blocked_dps": 586
+        }
+      ]
+    },
+    {
+      "name": "スルト",
+      "frame_label": 713,
+      "deploy": 19.0,
+      "ready": 32.0,
+      "slack": 15.6,
+      "scenarios": [
+        {
+          "enemy": "enemy_1123_spsbr_2",
+          "scale": 1,
+          "dps": 581,
+          "blocked_dps": 1561
+        },
+        {
+          "enemy": "enemy_1123_spsbr_2",
+          "scale": 1.8,
+          "dps": 1568,
+          "blocked_dps": 3332
+        },
+        {
+          "enemy": "enemy_1125_spshld_2",
+          "scale": 1,
+          "dps": 302,
+          "blocked_dps": 738
+        },
+        {
+          "enemy": "enemy_1125_spshld_2",
+          "scale": 1.8,
+          "dps": 815,
+          "blocked_dps": 1600
+        },
+        {
+          "enemy": "enemy_2118_dylbhm",
+          "scale": 1,
+          "dps": 302,
+          "blocked_dps": 738
+        },
+        {
+          "enemy": "enemy_2118_dylbhm",
+          "scale": 1.8,
+          "dps": 815,
+          "blocked_dps": 1600
+        }
+      ]
+    }
+  ]
+}

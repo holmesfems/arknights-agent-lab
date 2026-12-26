@@ -1,0 +1,8 @@
+{
+  "target": "b05rev",
+  "origin": "b05live",
+  "input": "b05live/input.json",
+  "change": {
+    "serial_fragments": true
+  }
+}

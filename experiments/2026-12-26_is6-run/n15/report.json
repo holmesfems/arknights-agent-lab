@@ -1,0 +1,150 @@
+{
+  "ro5_n_4_2": {
+    "name": "食い意地",
+    "score": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      696.8
+    ],
+    "steps": [
+      [
+        15.6,
+        "斬業ホシグマ",
+        [
+          10,
+          4
+        ],
+        "down"
+      ],
+      [
+        33.6,
+        "ケルシー・エスペランタ",
+        [
+          9,
+          3
+        ],
+        "right"
+      ],
+      [
+        48.6,
+        "フィリオプシス",
+        [
+          9,
+          2
+        ],
+        "down"
+      ],
+      [
+        67.6,
+        "エイヤフィヤトラ",
+        [
+          9,
+          1
+        ],
+        "down"
+      ]
+    ],
+    "results": [
+      {
+        "reason": "resolved",
+        "sec": 232.0,
+        "spawned": 16,
+        "extra": 0,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "斬業ホシグマ": 4106,
+          "ケルシー・エスペランタ": 1618,
+          "フィリオプシス": 1500,
+          "エイヤフィヤトラ": 1903
+        },
+        "peak": {
+          "斬業ホシグマ": 1
+        },
+        "used": 4,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "ACTIVATE_PREDEFINED",
+          "g2": "b",
+          "x1": "EMPTY"
+        },
+        "total": 16,
+        "enemy_hp": 1,
+        "enemy_atk": 1,
+        "flags": []
+      },
+      {
+        "reason": "resolved",
+        "sec": 231.4,
+        "spawned": 20,
+        "extra": 0,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "斬業ホシグマ": 3896,
+          "ケルシー・エスペランタ": 1436,
+          "フィリオプシス": 1085,
+          "エイヤフィヤトラ": 1678
+        },
+        "peak": {
+          "斬業ホシグマ": 4
+        },
+        "used": 4,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "ACTIVATE_PREDEFINED",
+          "g2": "c",
+          "x1": "EMPTY"
+        },
+        "total": 20,
+        "enemy_hp": 1,
+        "enemy_atk": 1.45,
+        "flags": []
+      },
+      {
+        "reason": "resolved",
+        "sec": 233.4,
+        "spawned": 15,
+        "extra": 0,
+        "loss": 0,
+        "hp_loss": 0,
+        "leaks": [],
+        "deaths": [],
+        "min_hp": {
+          "斬業ホシグマ": 3849,
+          "ケルシー・エスペランタ": 1409,
+          "フィリオプシス": 1500,
+          "エイヤフィヤトラ": 1653
+        },
+        "peak": {
+          "斬業ホシグマ": 2
+        },
+        "used": 4,
+        "pending": 0,
+        "alive": 0,
+        "draw": {
+          "t1": "ACTIVATE_PREDEFINED",
+          "t2": "ACTIVATE_PREDEFINED",
+          "g2": "a",
+          "x1": "EMPTY"
+        },
+        "total": 15,
+        "enemy_hp": 1,
+        "enemy_atk": 1.5,
+        "flags": []
+      }
+    ]
+  }
+}

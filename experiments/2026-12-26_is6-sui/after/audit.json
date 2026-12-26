@@ -1,0 +1,178 @@
+{
+  "run_id": "sui-20261226-r01",
+  "battle_id": "b01",
+  "plan": "827ac6a3762ed9a0",
+  "repeat": {
+    "logs": 11,
+    "proposals": 1281,
+    "simulations": 6405,
+    "wall_s": 150.3476
+  },
+  "local": {
+    "png_sha256": {
+      "006.png": "70e7f4cd93d4792a76cb904e84f27eb138431cd90f27efe423cbc44dac9940f7",
+      "007.png": "700eab646b1471074cf174b4e7f28fd7d0b5ded083cb6bd3a62d519a82b87877",
+      "037.png": "ccb8dc96bd1ffc1e1f67573e21cf1b3ab40fd3d7e0fc5448c32741dcfb47be2c",
+      "039.png": "816a5c7c7b331366947e1d8ae1472fc79ec7d687c75efe5ace4e37e9337e53b9",
+      "052.png": "1651dec9616ed3b0d7d1670df01c99c4b7293ab56f69a06ed3870ba64114252d",
+      "053.png": "4894eec00e8b4db91941398d6aff55650061a071824673d3520553cc65686f00",
+      "069.png": "34daaca13bfe552d8bb18ec01f997e2e670024b171c888ae56018f7ddbec1ec8",
+      "070.png": "b5b053b80723b8300254262d1a17c21660fd9519558bfc2a9f637868ac260b1f",
+      "073.png": "b2b3b7c61f5dd9a0ddda9b5de75d493840a5e2d07f7b71eae3f47f413727d26b",
+      "075.png": "4aa9fa6e578c8fc2e12e598fbc19ccd084fe8810ece387a3e1ddf9ca44cb465b",
+      "078.png": "dbdfa0b07f2778de3ee9c2c1727173332da247e7be8d22daf4438ddec769ac52",
+      "079.png": "16bc02f217b21efca6016a87e7ca5a3f68e6bfb2316e4576e2b9a195519a93b0",
+      "080.png": "e8f13a7710550b8b79611e4b438ecf7cec7ac8d80e4bc2b6dd2978ebde86417c",
+      "081.png": "7a14181895b2d9fec90c3278a8bd5c5bff3392239948139dd921824957704152",
+      "082.png": "e5dc947e288aa21c86fc7708a5ee52f743dd2bec77bc72df70ecd283331af8ae",
+      "083.png": "0bbf7e551a47ba5b1d55a49b8a80d5423a15852e923fbe96e2acb20bd3560ae1",
+      "084.png": "27ffb192dde3faab9a66d594b6843d01ba7f9fb0ec69b4eb9ed827a7199b0292",
+      "086.png": "364ac4d9e97eb86bab20d3a8c35a0c4c1451bcfca5cc29824b8a964e7661f6e9",
+      "087.png": "2b6ff1ec4b4e82c1e3655d931d182585fa914dedfb22f26f59aa035ba6706fe9"
+    },
+    "controls": [
+      {
+        "step": 1,
+        "clip": "073",
+        "name": "グム",
+        "pos": [
+          7,
+          1
+        ],
+        "facing": "right",
+        "score": 0.946,
+        "margin": 0.582,
+        "F": 187
+      },
+      {
+        "step": 2,
+        "clip": "078",
+        "name": "エイヤフィヤトラ",
+        "pos": [
+          6,
+          2
+        ],
+        "facing": "down",
+        "score": 0.958,
+        "margin": 0.464,
+        "F": 757
+      }
+    ],
+    "pauses": {
+      "070": {
+        "cost": 16,
+        "deploy_left": 8,
+        "life": 12,
+        "enemies": [
+          0,
+          17
+        ],
+        "bar_width": 32
+      },
+      "073": {
+        "cost": 0,
+        "deploy_left": 7,
+        "life": 12,
+        "enemies": [
+          0,
+          17
+        ],
+        "bar_width": 32
+      },
+      "074": {
+        "cost": 5,
+        "deploy_left": 7,
+        "life": 12,
+        "enemies": [
+          0,
+          17
+        ],
+        "bar_width": 32
+      },
+      "075": {
+        "cost": 19,
+        "deploy_left": 7,
+        "life": 12,
+        "enemies": [
+          0,
+          17
+        ],
+        "bar_width": 32
+      },
+      "078": {
+        "cost": 0,
+        "deploy_left": 6,
+        "life": 12,
+        "enemies": [
+          0,
+          17
+        ],
+        "bar_width": 32
+      },
+      "079": {
+        "cost": 10,
+        "deploy_left": 6,
+        "life": 12,
+        "enemies": [
+          2,
+          17
+        ],
+        "bar_width": 32
+      },
+      "080": {
+        "cost": 27,
+        "deploy_left": 6,
+        "life": 12,
+        "enemies": [
+          7,
+          17
+        ],
+        "bar_width": 78
+      },
+      "081": {
+        "cost": 49,
+        "deploy_left": 6,
+        "life": 12,
+        "enemies": [
+          9,
+          17
+        ],
+        "bar_width": 0
+      },
+      "082": {
+        "cost": 69,
+        "deploy_left": 6,
+        "life": 12,
+        "enemies": [
+          14,
+          17
+        ],
+        "bar_width": 0
+      },
+      "083": {
+        "cost": 90,
+        "deploy_left": 6,
+        "life": 12,
+        "enemies": [
+          16,
+          17
+        ],
+        "bar_width": 78
+      },
+      "084": {
+        "cost": 99,
+        "deploy_left": 6,
+        "life": 12,
+        "enemies": [
+          16,
+          17
+        ],
+        "bar_width": null
+      }
+    },
+    "clips": 17,
+    "frames": 5603,
+    "min_hand_score": 0.919,
+    "min_hand_margin": 0.461
+  }
+}

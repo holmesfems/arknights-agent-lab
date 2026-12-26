@@ -1,0 +1,243 @@
+{
+  "parent": "b09a",
+  "battle": "b09check",
+  "cases": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "mirror",
+      "choices": {
+        "t1": "s3",
+        "t2": "s2",
+        "t3": "s1",
+        "t5": "enemy_2105_dyrnge"
+      },
+      "route_draw": {
+        "t4": 42
+      },
+      "ritual": {
+        "rows_seed": 21,
+        "post_invulnerable": true,
+        "blast_radius": 1.45,
+        "wards": true
+      },
+      "power": 0.93
+    },
+    {
+      "name": "shards",
+      "choices": {
+        "t1": "s4",
+        "t2": "s3",
+        "t3": "s2",
+        "t5": "enemy_2104_dycast"
+      },
+      "route_draw": {
+        "t4": 41
+      },
+      "ritual": {
+        "rows_seed": 33,
+        "wave_on_break": false,
+        "independent": false,
+        "highland": true
+      },
+      "power": 0.95
+    },
+    {
+      "name": "no_dot",
+      "choices": {
+        "t1": "s4",
+        "t2": "s3",
+        "t3": "s2",
+        "t5": "enemy_2104_dycast"
+      },
+      "route_draw": {
+        "t4": 41
+      },
+      "ritual": {
+        "rows_seed": 33,
+        "wave_on_break": false,
+        "independent": false,
+        "highland": true
+      },
+      "power": 0.95,
+      "dot_credit": false
+    },
+    {
+      "name": "overlap_large",
+      "choices": {
+        "t1": "s4",
+        "t2": "s3",
+        "t3": "s2",
+        "t5": "enemy_2104_dycast"
+      },
+      "route_draw": {
+        "t4": 41
+      },
+      "ritual": {
+        "rows_seed": 33,
+        "wave_on_break": true,
+        "independent": true,
+        "highland": false
+      },
+      "power": 0.95
+    },
+    {
+      "name": "no_ward",
+      "choices": {
+        "t1": "s3",
+        "t2": "s2",
+        "t3": "s1",
+        "t5": "enemy_2105_dyrnge"
+      },
+      "route_draw": {
+        "t4": 42
+      },
+      "ritual": {
+        "rows_seed": 21,
+        "post_invulnerable": true,
+        "blast_radius": 1.45,
+        "wards": false
+      },
+      "power": 0.93
+    },
+    {
+      "name": "coin",
+      "choices": {
+        "t1": "s5",
+        "t2": "s1",
+        "t3": "s1",
+        "t5": "enemy_2104_dycast"
+      }
+    },
+    {
+      "name": "fire",
+      "choices": {
+        "t1": "s6",
+        "t2": "s2",
+        "t3": "s1",
+        "t5": "enemy_2105_dyrnge"
+      },
+      "route_draw": {
+        "t4": 42
+      },
+      "ritual": {
+        "rows_seed": 21,
+        "post_invulnerable": true,
+        "blast_radius": 1.45,
+        "wards": true
+      },
+      "power": 0.93
+    },
+    {
+      "name": "wide",
+      "ritual": {
+        "rows_seed": 62,
+        "independent": true,
+        "blast_radius": 1.5
+      }
+    },
+    {
+      "name": "fast",
+      "choices": {
+        "t1": "s4",
+        "t2": "s3",
+        "t3": "s2",
+        "t5": "enemy_2104_dycast"
+      },
+      "route_draw": {
+        "t4": 41
+      },
+      "ritual": {
+        "rows_seed": 78,
+        "wave_on_break": false,
+        "independent": false,
+        "highland": true
+      },
+      "power": 0.95,
+      "speed": 1.1
+    },
+    {
+      "name": "unblockable",
+      "ritual": {
+        "rows_seed": 5,
+        "unblock": true
+      }
+    },
+    {
+      "name": "reset",
+      "ritual": {
+        "rows_seed": 78,
+        "post_invulnerable": true,
+        "release": true
+      }
+    },
+    {
+      "name": "mirror_and_shards",
+      "choices": {
+        "t1": "s3",
+        "t2": "s3",
+        "t3": "s1",
+        "t5": "enemy_2105_dyrnge"
+      },
+      "route_draw": {
+        "t4": 42
+      },
+      "ritual": {
+        "rows_seed": 86,
+        "post_invulnerable": true,
+        "blast_radius": 1.45,
+        "wards": true
+      },
+      "power": 0.93,
+      "dot_credit": false
+    },
+    {
+      "name": "shards_and_swallow",
+      "choices": {
+        "t1": "s4",
+        "t2": "s3",
+        "t3": "s2",
+        "t5": "enemy_2105_dyrnge"
+      },
+      "route_draw": {
+        "t4": 41
+      },
+      "ritual": {
+        "rows_seed": 31,
+        "wave_on_break": false,
+        "independent": false,
+        "highland": true
+      },
+      "power": 0.95
+    },
+    {
+      "name": "overlap",
+      "choices": {
+        "t1": "s4",
+        "t2": "s3",
+        "t3": "s2",
+        "t5": "enemy_2104_dycast"
+      },
+      "route_draw": {
+        "t4": 41
+      },
+      "ritual": {
+        "rows_seed": 18,
+        "wave_on_break": true,
+        "independent": false,
+        "highland": true
+      },
+      "power": 0.95
+    },
+    {
+      "name": "weak",
+      "ritual": {
+        "rows_seed": 63,
+        "wards": false
+      },
+      "power": 0.88,
+      "atk_factor": 1.1
+    }
+  ]
+}

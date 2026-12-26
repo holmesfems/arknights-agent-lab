@@ -1,0 +1,224 @@
+{
+  "battle": "n21b",
+  "candidates": [
+    "ro5_n_5_2"
+  ],
+  "life": 11,
+  "shield": 4,
+  "slots": 8,
+  "hp": 1,
+  "heal": 1.3,
+  "seed": 2620,
+  "budget": 340,
+  "scenarios": [
+    {},
+    {
+      "power": 0.88,
+      "speed": 1.1,
+      "atk_factor": 1.12,
+      "seed": 9,
+      "stealth": [
+        "enemy_1314_wdnjd_2",
+        "enemy_1316_wdpjd_2"
+      ],
+      "awake_speed": 3,
+      "wait_s": 180
+    },
+    {
+      "power": 0.94,
+      "speed": 1.04,
+      "auto_ver": false,
+      "soil": false,
+      "seed": 18,
+      "awake_speed": 1,
+      "serial_fragments": false
+    }
+  ],
+  "chariot": true,
+  "soil": true,
+  "auto_ver": true,
+  "patch": {
+    "血掟テキサス": {
+      "hp": 2098,
+      "atk": 806,
+      "armor": 352,
+      "skill": {
+        "slot": 3
+      },
+      "level": 90,
+      "image": "308"
+    },
+    "エイヤフィヤトラ": {
+      "level": 90,
+      "image": "422",
+      "cost": 19,
+      "hp": 2269,
+      "atk": 893,
+      "armor": 134,
+      "res": 20,
+      "talent": {
+        "atk": 0.14
+      },
+      "skill": {
+        "slot": 3,
+        "wide": "x-3",
+        "delay": 18,
+        "need": 80,
+        "duration": 15,
+        "targets": 6,
+        "power": 2.3,
+        "interval": 0.5
+      }
+    },
+    "斬業ホシグマ": {
+      "level": 90,
+      "image": "432",
+      "cost": 25,
+      "hp": 4574,
+      "atk": 866,
+      "armor": 711,
+      "res": 15,
+      "skill": {
+        "slot": 3,
+        "wide": "x-2",
+        "delay": 8,
+        "need": 45,
+        "duration": 32,
+        "targets": 3,
+        "power": 3.3,
+        "hits": 2
+      },
+      "basis": "昇進後#432。残HPによる耐性や我執の恩恵は加算せず"
+    },
+    "ケルシー・エスペランタ": {
+      "level": 90,
+      "image": "639",
+      "hp": 2502,
+      "atk": 551,
+      "armor": 337,
+      "block": 1,
+      "skill": {
+        "slot": 2,
+        "need": 35,
+        "delay": 7,
+        "ammo": 10,
+        "power": 2.5,
+        "shot": 3.8,
+        "heal": 2
+      },
+      "basis": "#639 Lv90 S2特化3。離陸後の体力・防御・ブロック・加護は未加算"
+    },
+    "フィリオプシス": {
+      "image": "745",
+      "level": 80,
+      "hp": 2018,
+      "atk": 495,
+      "armor": 165,
+      "skill": {
+        "slot": 2,
+        "delay": 15,
+        "duration": 40,
+        "reduce": 2.1
+      },
+      "range": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "aura_sp": 0.3,
+      "basis": "帰還後 #745 S2特化3、1710/458/150、通常中央1延長を含む"
+    }
+  },
+  "fragment_packs": true,
+  "hit_tokens": true,
+  "mask": true,
+  "tactical": true,
+  "intensive": true,
+  "serial_fragments": true,
+  "sp_aura": true,
+  "squad": [
+    "エイヤフィヤトラ",
+    "グム",
+    "ヴァーミル",
+    "斬業ホシグマ",
+    "フィリオプシス",
+    "ケルシー・エスペランタ",
+    "怒潮ズィマー",
+    "血掟テキサス",
+    "レイディアン"
+  ],
+  "priority": [
+    "斬業ホシグマ",
+    "怒潮ズィマー",
+    "エイヤフィヤトラ",
+    "ケルシー・エスペランタ",
+    "レイディアン",
+    "フィリオプシス",
+    "グム",
+    "血掟テキサス",
+    "ヴァーミル"
+  ],
+  "inspection": true,
+  "arts": [
+    "enemy_1074_dbskar_2",
+    "enemy_2104_dycast"
+  ],
+  "unblock": [
+    "enemy_1313_wdfmr_2"
+  ],
+  "first_blow": [
+    "enemy_1314_wdnjd_2"
+  ],
+  "feed": true,
+  "min_ops": 5,
+  "alt": 2
+}

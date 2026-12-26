@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self' file:; img-src 'self' file:; base-uri 'none'">
+<title>歳の界園志異 ｜ 実測と予測の比較</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--obs:#54e5c9;--model:#ffcc71;--dim:#a6b9bb;--rule:#304147}
+body{margin:0;background:#0a1217;color:#eff7f6;font:15px/1.55 "Yu Gothic UI","Meiryo",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1460px;margin:auto;padding:20px 3vw 28px}a{color:var(--obs);text-underline-offset:4px}
+header,.line,.stats,nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap}header,.line{justify-content:space-between}
+h1{font-size:clamp(22px,2vw,30px);line-height:1.2;margin:5px 0}h2{font-size:17px;margin:0}small,.hint,footer{font-size:13px;color:var(--dim)}
+.eyebrow{font-size:12px;letter-spacing:1.1px;color:var(--dim)}.win{color:var(--obs);font-weight:bold}nav{font-size:14px;gap:14px}
+.grid{display:grid;grid-template-columns:minmax(0,2.45fr) minmax(310px,1fr);gap:19px;margin:17px 0}
+video{display:block;width:100%;aspect-ratio:16/9;background:black}button,select{font:inherit;color:inherit;cursor:pointer}
+button,select,.stats{background:#142229;border:1px solid var(--rule);padding:6px 11px;border-radius:4px}
+button:hover,select:hover,button:focus-visible,select:focus-visible{background:#23363f;outline-color:var(--obs)}
+.source{display:grid;grid-template-columns:auto auto auto minmax(130px,1fr);gap:8px;align-items:center;margin:10px 0 0}
+.source output{text-align:right;font:14px ui-monospace,Consolas,monospace;color:#d3e0e4}
+aside{display:flex;flex-direction:column;min-height:0;border-top:2px solid var(--obs);padding-top:10px}
+#marks{overflow:auto;flex:1 1 100px;scrollbar-width:thin;margin-top:6px;border-top:1px solid var(--rule)}
+#marks button{width:100%;border:0;border-bottom:1px solid #24353b;display:grid;grid-template-columns:67px auto 65px;align-items:center;gap:5px;background:none;text-align:left;padding:9px 5px;font-size:14px}
+#marks button span:first-child{font:14px Consolas,monospace;color:var(--obs)}#marks button small{text-align:right;font:12px Consolas,monospace}
+#marks button.active,#marks button:hover{background:#193338}.stats{justify-content:space-around;margin:10px 0;padding:10px;gap:8px}
+.stats div{text-align:center}.stats b{display:block;font:600 23px/1.4 Consolas,monospace}.obs{color:var(--obs)}.model{color:var(--model)}
+section{padding-top:14px;border-top:1px solid var(--rule)}.tabs{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#plot{display:block;width:100%;height:195px;cursor:crosshair;margin-top:8px;touch-action:pan-y}
+.hint{margin:6px 0}footer{margin-top:16px;padding-top:12px;border-top:1px solid var(--rule)}
+@media(max-width:860px){.grid{grid-template-columns:1fr}#marks{max-height:230px;flex-basis:220px}.source{grid-template-columns:auto auto auto}.source output{grid-column:1/-1;text-align:left}nav{font-size:13px}main{padding:13px}.line{gap:8px}}
+</style>
+<main>
+<header><div><div class="eyebrow" id="run"></div><h1 id="stage"></h1><div class="win">完全勝利　耐久 10/10　シールド 2　初回案の2手</div></div>
+<nav><a href="../086.png">勝利画面</a><a href="../087.png">停止地点</a><a href="recording-review.html">区間別の録画</a></nav></header>
+<div class="grid">
+<div><video id="movie" controls playsinline preload="metadata" src="run.mp4" poster="../074.png"></video>
+<div class="source"><button id="prev" title="録画を1コマ戻す">‹ 1コマ</button><button id="next" title="録画を1コマ進める">1コマ ›</button>
+<select id="rate" aria-label="動画の再生速度"><option value=".25">0.25倍</option><option value=".5">0.5倍</option><option value="1" selected>1倍</option><option value="2">2倍</option></select>
+<output id="loc"></output></div></div>
+<aside><div class="line"><h2>録画の観測点</h2><select id="series" aria-label="しおりの種類"><option value="marks">戦闘の流れ</option><option value="impacts">反撃の候補 11件</option></select></div>
+<div class="stats"><div><small>戦闘秒</small><b id="time"></b></div><div><small>実機</small><b class="obs" id="real"></b></div><div><small>予測</small><b class="model" id="sim"></b></div><div><small>実機 − 予測</small><b id="delta"></b></div></div>
+<small id="seriesNote">戦闘秒 / 事象 / 区間と録画コマ</small><div id="marks"></div></aside></div>
+<section><div class="line"><h2>進捗表示の比較</h2><div class="tabs"><b class="obs">● 実機</b><b class="model">┄ 予測</b>
+<select id="mode" aria-label="比較する予測"><option value="0">初回案の配置時刻</option><option value="1" selected>実測時刻で初回モデルを再生</option><option value="2">観測後の補正案</option></select></div></div>
+<svg id="plot" role="img" aria-label="横軸がゲーム内秒、縦軸が進捗。選択した時刻に移動"></svg>
+<div class="line"><small>グラフを押すと、その戦闘時刻の録画へ移動します。</small><b id="mae"></b></div>
+<p class="hint" id="explain"></p></section>
+<footer>録画は17区間の連結です。長い一時停止中の検討時間を除いています。ゲーム内時刻はコストとバー幅から推定し、99到達後は録画の実経過を使いました。進捗にはウェーブの17体を数え、彫像由来の追加個体は戦闘計算に含めています。1回の戦闘で観測した値です。</footer>
+</main>
+<script>
+"use strict"
+const data=/*DATA*/
+const $=id=>document.getElementById(id), movie=$("movie"), plot=$("plot")
+const labels=["比較対象は配置予定の186Fと756Fです。","配置時刻だけを187Fと757Fに置き換えた再生です。","同じ記録から初撃の遅れ、柵の耐久、敵HP、ひょうたんの反撃を補正した仮説です。独立した検証はしていません。"]
+const frames=data.clock, known=frames.map((f,i)=>[f,i]).filter(a=>a[0]!==null)
+const parts=Object.entries(data.offsets).sort((a,b)=>a[1]-b[1])
+const clamp=(n,a,b)=>Math.min(b,Math.max(a,n)), end=data.actual.at(-1)[0]
+let model=[], last=-1, chartX=()=>0, series=data.marks
+$("run").textContent="歳の界園志異　/　迎客入園　/　"+data.run+"　"+data.battle
+$("stage").textContent="作戦　"+data.stage
+document.title=data.stage+" ｜ 実測と予測の比較"
+const current=()=>clamp(Math.floor(movie.currentTime*data.fps+.001),0,frames.length-1)
+function go(frame) {
+  movie.pause()
+  movie.currentTime=(clamp(frame,0,frames.length-1)+.2)/data.fps
+  sync()
+}
+function jump(f) {
+  const pair=known.reduce((a,b)=>Math.abs(b[0]-f)<Math.abs(a[0]-f)?b:a)
+  go(pair[1])
+}
+const count=(line,f)=>line.reduce((n,p)=>p[0]<=f?p[1]:n,0)
+function sync(){
+  const index=current(), part=parts.filter(p=>p[1]<=index).at(-1)
+  let f=frames[index]
+  if(f===null && index>data.end)f=end
+  const live=f===null?null:count(data.actual,f), forecast=f===null?null:count(model,f)
+  $("time").textContent=f===null?"—":(f/data.hz).toFixed(2)
+  $("real").textContent=live??"—"
+  $("sim").textContent=forecast??"—"
+  $("delta").textContent=live===null?"—":(live>forecast?"+":"")+(live-forecast)
+  $("loc").textContent=part[0]+" / "+(index-part[1])+"　"+(index>data.end?"作戦終了":f===null?"戦闘外":"推定 "+f+"F")
+  const active=series.filter(m=>m.frame<=index).length-1
+  if(last!==active){
+    const buttons=$("marks").children
+    if(last>=0)buttons[last].classList.remove("active")
+    if(active>=0)buttons[active].classList.add("active")
+    last=active
+  }
+  const cursor=$("cursor")
+  if(cursor){cursor.setAttribute("x1",chartX(f||0));cursor.setAttribute("x2",chartX(f||0))}
+}
+function listMarks(){
+  last=-1
+  series=data[$("series").value]
+  $("seriesNote").textContent=series===data.marks?"戦闘秒 / 事象 / 区間と録画コマ":
+    "術師と右下のひょうたんのHPが同時に減少。術師の減少は最大HP比。実効反撃率を20%とすると、合計は約"+Math.round(data.no_heal.total)+"（最大HP "+data.no_heal.caster_hp+"）。"
+  $("marks").replaceChildren()
+  for(const m of series){
+    const b=document.createElement("button")
+    for(const [tag,value] of [["span",(m.F/data.hz).toFixed(2)+"s"],["span",m.label],["small",m.clip+"/"+m.v]]){
+      const item=document.createElement(tag);item.textContent=value;b.append(item)
+    }
+    if(m.remaining!==undefined){
+      const extra=document.createElement("small")
+      extra.textContent="ひょうたん残り "+(m.remaining*100).toFixed(1)+"%"
+      extra.style.display="block"
+      b.children[1].append(extra)
+    }
+    b.onclick=()=>go(m.frame)
+    $("marks").append(b)
+  }
+  $("marks").scrollTop=0
+}
+function draw(){
+  const w=plot.clientWidth,h=plot.clientHeight,left=29,right=w-17,top=13,bottom=h-27
+  const mode=Number($("mode").value)
+  model=data.models[mode]
+  const limit=Math.ceil(Math.max(end,model.at(-1)[0])/(data.hz*10))*10
+  chartX=f=>left+f/data.hz/limit*(right-left)
+  const y=n=>bottom-(bottom-top)*n/data.actual.at(-1)[1]
+  const node=(tag,attrs,txt)=>{const el=document.createElementNS("http://www.w3.org/2000/svg",tag)
+    for(const [k,v]of Object.entries(attrs))el.setAttribute(k,v)
+    if(txt!==undefined)el.textContent=txt
+    plot.append(el)
+  }
+  plot.replaceChildren()
+  for(const n of [0,4,8,12,17]){
+    node("line",{x1:left,y1:y(n),x2:right,y2:y(n),stroke:"#304147"})
+    node("text",{x:left-9,y:y(n)+4,fill:"#a6b9bb","text-anchor":"end","font-size":12},n)
+  }
+  for(let s=0;s<=limit;s+=w>610?10:30){
+    const x=chartX(s*data.hz)
+    node("line",{x1:x,x2:x,y1:top,y2:bottom,stroke:"#1d3036"})
+    node("text",{x:x,y:h-6,fill:"#a6b9bb","text-anchor":"middle","font-size":12},s+"s")
+  }
+  for(const [line,color,dash]of [[model,"#ffcc71","7 4"],[data.actual,"#54e5c9","none"]]){
+    const d="M"+left+" "+bottom+line.map(p=>"H"+chartX(p[0])+"V"+y(p[1])).join("")+"H"+right
+    node("path",{d:d,fill:"none",stroke:color,"stroke-width":2.2,"stroke-dasharray":dash})
+  }
+  for(const [f,n] of data.actual) node("circle",{cx:chartX(f),cy:y(n),r:3.5,fill:"#54e5c9",stroke:"#0a1217"})
+  node("line",{id:"cursor",stroke:"#fff",y1:top-4,y2:bottom+4,"stroke-width":1.5})
+  const mae=data.actual.reduce((d,[f,n])=>d+Math.abs(f-model[n-1][0]),0)/data.actual.length/data.hz
+  $("mae").textContent="13回の表示変化の平均絶対誤差　"+mae.toFixed(2)+"秒"
+  $("explain").textContent=labels[mode]
+  plot.onclick=e=>jump(clamp((e.clientX-plot.getBoundingClientRect().left-left)/(right-left),0,1)*limit*data.hz)
+  sync()
+}
+$("prev").onclick=()=>go(current()-1)
+$("next").onclick=()=>go(current()+1)
+$("rate").onchange=()=>movie.playbackRate=Number($("rate").value)
+$("mode").onchange=draw
+$("series").onchange=()=>{listMarks();sync()}
+for(const name of ["loadedmetadata","seeked","timeupdate","pause"])movie.addEventListener(name,sync)
+movie.addEventListener("play",()=>{function next(){sync();if(!movie.paused)requestAnimationFrame(next)}next()})
+window.addEventListener("resize",draw)
+listMarks()
+draw()
+</script>
+</html>

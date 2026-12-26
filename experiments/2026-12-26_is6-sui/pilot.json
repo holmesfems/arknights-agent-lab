@@ -1,0 +1,11 @@
+{
+  "seed": 261226,
+  "n": 100,
+  "distinct": 100,
+  "prepare_s": 0.3411147999995592,
+  "elapsed_s": 3.48728950000077,
+  "wins": 83,
+  "no_leak": 44,
+  "invalid": 0,
+  "options": 244
+}
